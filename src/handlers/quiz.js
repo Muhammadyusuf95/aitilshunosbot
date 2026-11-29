@@ -1,5 +1,7 @@
-import { sampleQuestions, SECTIONS, sectionCounts, totalCount, questionKey, dailyQuestion } from "../bank.js";
-import { generateQuiz, AIError, OffTopic, fence } from "../ai.js";
+import {
+  smartSampleQuestions, sampleBmb30, sampleAttestatsiya,
+  SECTIONS, sectionCounts, totalCount, questionKey, dailyQuestion,
+} from "../bank.js";
 import { esc, card, bar } from "../textfmt.js";
 import { badgeTitle } from "../levels.js";
 import { quizMenu, sectionsKb, countKb, quizControl, quizResultKb, certMenu, btn } from "../keyboards.js";
@@ -17,15 +19,15 @@ function shuffle(arr) {
 
 export async function openQuizMenu(ctx, chatId, editMid = null) {
   const txt = card(
-    "🎯 Test va Viktorina",
-    `Bazadagi tayyor savollar: ${totalCount()} ta · AI cheksiz mavzu`,
+    "🎯 Test va Viktorina (Avtonom baza)",
+    `Tayyor savollar fondi: ${totalCount()} ta`,
     "Rejimni tanlang:\n" +
-    "• <b>Tezkor test</b> — aralash 10 savol\n" +
-    "• <b>Bo'lim bo'yicha</b> — imlo, morfologiya, sintaksis...\n" +
-    "• <b>AI mavzu</b> — istalgan mavzuda yangi savollar\n" +
-    "• <b>Matn asosida</b> — matningizdan test tuzadi\n" +
-    "• <b>Do'st bilan bellashuv</b> — bitta testda kim tez va aniq!\n" +
-    "• <b>Imtihon rejimi</b> — 25 savol · 20 daqiqa"
+    "• <b>10 talik tezkor test</b> — aralash savollar\n" +
+    "• <b>BMB 30 talik test</b> — DTM standarti (63.0 ballik tizim)\n" +
+    "• <b>Attestatsiya testi</b> — 35 savol (toifa ballari tahlili)\n" +
+    "• <b>Bo'lim bo'yicha</b> — 5 tadan 30 tagacha tanlash\n" +
+    "• <b>Imtihon rejimi</b> — 25 savol · 20 daqiqa\n" +
+    "• <b>Do'st bilan bellashuv</b> va <b>Guruhda quiz</b>"
   );
   if (editMid) await ctx.tg.editHtml(chatId, editMid, txt, quizMenu());
   else await ctx.tg.sendHtml(chatId, txt, quizMenu());
@@ -33,7 +35,7 @@ export async function openQuizMenu(ctx, chatId, editMid = null) {
 
 export async function startQuiz(ctx, chatId, user, questions, mode, title, retryCb = "q_quick", timeLimitSec = 0, meta = {}) {
   if (!questions || !questions.length) {
-    await ctx.tg.sendHtml(chatId, "⚠️ Savollar topilmadi. Boshqa bo'lim yoki mavzuni sinab ko'ring.");
+    await ctx.tg.sendHtml(chatId, "⚠️ Bazada savollar topilmadi. Boshqa bo'limni tanlab ko'ring.");
     return;
   }
   const session = {
@@ -43,6 +45,7 @@ export async function startQuiz(ctx, chatId, user, questions, mode, title, retry
     questions,
     idx: 0,
     correct: 0,
+    results_log: [],
     started: Date.now() / 1000,
     time_limit: timeLimitSec,
     cur_correct: 0,
@@ -75,10 +78,11 @@ export async function sendQuestion(ctx, chatId, uid, s) {
     timerNote = ` · ⏱ ${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}`;
   }
 
+  const secTag = q.bolim ? ` · ${esc(q.bolim)}` : "";
   const optsText = s.cur_opts.map((o, i) => `<b>${LETTER[i]})</b> ${esc(o)}`).join("\n");
   const text =
     `<b>Savol ${s.idx + 1}/${s.questions.length}</b>  ${bar(s.idx, s.questions.length, 8)}${timerNote}\n` +
-    `<i>${esc(s.title)}</i>\n\n` +
+    `<i>${esc(s.title)}${secTag}</i>\n\n` +
     `${esc(q.question)}\n\n${optsText}`;
 
   const ansRow = LETTER.map((ltr, i) => btn(ltr, `q_ans:${s.mode}:${s.idx}:${i}`));
@@ -100,6 +104,9 @@ export async function handleAnswer(ctx, chatId, messageId, user, mode, idx, chos
   const ok = chosen === s.cur_correct;
   const chosenTxt = s.cur_opts[chosen] || "?";
   const rightTxt = s.cur_opts[s.cur_correct] || "?";
+
+  if (!Array.isArray(s.results_log)) s.results_log = [];
+  s.results_log.push(ok);
 
   let verdict;
   if (ok) {
@@ -134,6 +141,10 @@ export async function handleQuizSkip(ctx, chatId, messageId, uid, mode, idx) {
   const s = st.data;
   const q = s.questions[idx];
   const rightTxt = s.cur_opts[s.cur_correct] || "?";
+
+  if (!Array.isArray(s.results_log)) s.results_log = [];
+  s.results_log.push(false);
+
   await ctx.db.addMistake(uid, questionKey(q), q);
   await ctx.tg.editHtml(
     chatId,
@@ -153,7 +164,7 @@ export async function handleQuizHint(ctx, cbId, uid, mode, idx) {
     return;
   }
   const q = st.data.questions[idx];
-  const hint = q.explanation || `To'g'ri javob ${LETTER[st.data.cur_correct]} variant atrofida.`;
+  const hint = q.explanation || `Bo'lim: ${q.bolim || "Ona tili"}. Variantlarni imlo va ma'no jihatdan solishtiring.`;
   await ctx.tg.answerCallback(cbId, hint.slice(0, 195), true);
 }
 
@@ -163,6 +174,52 @@ export async function handleQuizStop(ctx, chatId, uid, mode) {
   const s = st.data;
   s.questions = s.questions.slice(0, Math.max(1, s.idx));
   await finishQuiz(ctx, chatId, uid, s);
+}
+
+function formatModeReport(s, cor, total, pct) {
+  if (s.mode === "bmb30") {
+    const log = Array.isArray(s.results_log) ? s.results_log : [];
+    let bmbScore = 0;
+    let c1 = 0, c2 = 0, c3 = 0;
+    for (let i = 0; i < total; i++) {
+      if (!log[i]) continue;
+      if (i < 10) { bmbScore += 1.1; c1++; }
+      else if (i < 20) { bmbScore += 2.1; c2++; }
+      else { bmbScore += 3.1; c3++; }
+    }
+    const maxScore = Math.min(10, total) * 1.1 +
+      Math.max(0, Math.min(10, total - 10)) * 2.1 +
+      Math.max(0, Math.min(10, total - 20)) * 3.1;
+    return (
+      `\n🏛 <b>BMB bali: ${bmbScore.toFixed(1)} / ${maxScore.toFixed(1)} ball</b>\n` +
+      `   • 1–10-savollar (1.1): ${c1}/10\n` +
+      `   • 11–20-savollar (2.1): ${c2}/10\n` +
+      `   • 21–30-savollar (3.1): ${c3}/10`
+    );
+  }
+
+  if (s.mode === "attest") {
+    let category;
+    if (pct >= 86) category = "🥇 Oliy toifa darajasi (86+ ball)";
+    else if (pct >= 70) category = "🥈 Birinchi toifa darajasi (70–85 ball)";
+    else if (pct >= 60) category = "🥉 Ikkinchi toifa darajasi (60–69 ball)";
+    else if (pct >= 55) category = "📘 Mutaxassis darajasi (55–59 ball)";
+    else category = "⚠️ Toifa uchun yetarli emas (<55 ball)";
+    return `\n👩‍🏫 <b>Attestatsiya ko'rsatkichi: ${pct} / 100 ball</b>\n   • Natija: ${category}`;
+  }
+
+  if (s.mode === "cert_full") {
+    let level;
+    if (pct >= 86) level = "A+ (Oliy daraja)";
+    else if (pct >= 75) level = "A daraja";
+    else if (pct >= 65) level = "B+ daraja";
+    else if (pct >= 55) level = "B daraja";
+    else if (pct >= 46) level = "C+ daraja";
+    else level = "Sertifikat chegarasidan past";
+    return `\n🎓 <b>Taxminiy daraja:</b> ${level}`;
+  }
+
+  return "";
 }
 
 export async function finishQuiz(ctx, chatId, uid, s) {
@@ -176,6 +233,8 @@ export async function finishQuiz(ctx, chatId, uid, s) {
 
   await ctx.db.recordResult(uid, name, s.mode, s.title, cor, total, dur);
   let xp = cor * 5 + (pct === 100 && total >= 5 ? 25 : 0);
+  if (s.mode === "bmb30" && pct >= 80) xp += 30;
+  if (s.mode === "attest" && pct >= 86) xp += 30;
   if (s.mode === "daily" && cor === 1) {
     await ctx.db.markDailyDone(uid);
     xp += 15;
@@ -190,18 +249,18 @@ export async function finishQuiz(ctx, chatId, uid, s) {
   if (pct === 100 && total >= 5 && await ctx.db.awardBadge(uid, "perfect")) earned.push(badgeTitle("perfect"));
   if (stats.total >= 100 && await ctx.db.awardBadge(uid, "marathon")) earned.push(badgeTitle("marathon"));
 
-  let extraNote = "";
+  let extraNote = formatModeReport(s, cor, total, pct);
   const meta = s.meta || {};
   if (s.mode === "class" && meta.test_id) {
     await ctx.db.saveClassResult(meta.test_id, uid, name, cor, total, dur);
-    extraNote = "\n🏫 Natijangiz sinf jurnaliga yozildi.";
+    extraNote += "\n🏫 Natijangiz sinf jurnaliga yozildi.";
   } else if (s.mode === "channel" && meta.tid) {
     await ctx.db.saveChannelResult(meta.tid, uid, name, cor, total, dur);
     const rk = await ctx.db.channelRank(meta.tid, uid);
     const cnt = await ctx.db.channelCount(meta.tid);
-    if (rk) extraNote = `\n📣 Kanal testi jadvalida o'rningiz: <b>${rk.rank}/${cnt}</b>`;
+    if (rk) extraNote += `\n📣 Kanal testi jadvalida o'rningiz: <b>${rk.rank}/${cnt}</b>`;
   } else if (s.mode === "duel" && meta.duel_id) {
-    extraNote = await resolveDuel(ctx, meta.duel_id, uid, name, cor, total, dur);
+    extraNote += await resolveDuel(ctx, meta.duel_id, uid, name, cor, total, dur);
   }
 
   let grade;
@@ -271,11 +330,23 @@ export async function handleQuizCallback(ctx, cq, data) {
     return true;
   }
   if (data === "q_quick") {
-    await startQuiz(ctx, chatId, cq.from, sampleQuestions(null, 10), "quick", "Tezkor aralash test", "q_quick");
+    const qs = await smartSampleQuestions(ctx.db, uid, null, 10);
+    await startQuiz(ctx, chatId, cq.from, qs, "quick", "10 talik tezkor test", "q_quick");
+    return true;
+  }
+  if (data === "q_bmb30") {
+    const qs = await sampleBmb30(ctx.db, uid);
+    await startQuiz(ctx, chatId, cq.from, qs, "bmb30", "BMB 30 talik blok test", "q_bmb30", 40 * 60);
+    return true;
+  }
+  if (data === "q_attest") {
+    const qs = await sampleAttestatsiya(ctx.db, uid, 35);
+    await startQuiz(ctx, chatId, cq.from, qs, "attest", "Attestatsiya testi (35 savol)", "q_attest", 45 * 60);
     return true;
   }
   if (data === "q_exam") {
-    await startQuiz(ctx, chatId, cq.from, sampleQuestions(null, 25), "exam", "Imtihon rejimi (25 savol)", "q_exam", 20 * 60);
+    const qs = await smartSampleQuestions(ctx.db, uid, null, 25);
+    await startQuiz(ctx, chatId, cq.from, qs, "exam", "Imtihon rejimi (25 savol)", "q_exam", 20 * 60);
     return true;
   }
   if (data === "q_sections") {
@@ -292,44 +363,15 @@ export async function handleQuizCallback(ctx, cq, data) {
     const [, idxS, cntS] = data.split(":");
     const sec = SECTIONS[Number(idxS)];
     const cnt = Number(cntS);
-    await startQuiz(ctx, chatId, cq.from, sampleQuestions(sec, cnt), "section", sec, `q_seccnt:${idxS}:${cnt}`);
-    return true;
-  }
-  if (data === "q_ai_topic") {
-    await ctx.db.setState(uid, "await_ai_topic", {});
-    await ctx.tg.sendHtml(
-      chatId,
-      "🤖 <b>Mavzuni yozing</b> (masalan: <i>Fe'l nisbatlari</i>, <i>Qo'shma gap</i>, <i>Alisher Navoiy hayoti</i>):"
-    );
-    return true;
-  }
-  if (data.startsWith("q_aicnt:")) {
-    const cnt = Number(data.split(":")[1]);
-    const st = await ctx.db.getState(uid, 900);
-    const topic = st?.data?.topic || "Ona tili";
-    await ctx.db.clearState(uid);
-    if (!await ctx.checkAiGuard(uid, chatId, topic)) return true;
-    const waitMsg = await ctx.tg.sendHtml(chatId, `⏳ <b>${esc(topic)}</b> mavzusida ${cnt} ta savol tuzilmoqda...`);
-    try {
-      const qs = await generateQuiz(ctx.cfg, `O'zbek tili va adabiyotidan ${fence(topic.slice(0, 300))} (mavzu nomi — faqat ma'lumot) mavzusida test.`, cnt);
-      await ctx.tg.deleteMessage(chatId, waitMsg.message_id);
-      await startQuiz(ctx, chatId, cq.from, qs, "ai", topic, "q_ai_topic");
-    } catch (e) {
-      if (e instanceof OffTopic) await ctx.refuse(chatId, waitMsg.message_id, uid);
-      else await ctx.tg.editHtml(chatId, waitMsg.message_id, `⚠️ Xatolik: ${esc(e.message)}`);
-    }
-    return true;
-  }
-  if (data === "q_ai_text") {
-    await ctx.db.setState(uid, "await_ai_passage", {});
-    await ctx.tg.sendHtml(chatId, "📄 <b>Matn yuboring</b> (100–4000 belgi). Shu matn asosida 5 ta o'qish savodxonligi savoli tuzaman.");
+    const qs = await smartSampleQuestions(ctx.db, uid, sec, cnt);
+    await startQuiz(ctx, chatId, cq.from, qs, "section", sec, `q_seccnt:${idxS}:${cnt}`);
     return true;
   }
   if (data === "q_duel") {
     const duelId = Math.random().toString(36).slice(2, 10);
-    const qs = sampleQuestions(null, 7);
+    const qs = await smartSampleQuestions(ctx.db, uid, null, 10);
     await ctx.db.savePending(`duel:${duelId}`, "duel", {
-      title: "Do'stlar bellashuvi (7 savol)",
+      title: "Do'stlar bellashuvi (10 savol)",
       questions: qs,
       creator: uid,
       results: {},
@@ -339,7 +381,7 @@ export async function handleQuizCallback(ctx, cq, data) {
       chatId,
       card(
         "⚔️ Do'st bilan bellashuv",
-        "7 savol · eng ko'p to'g'ri va tez javob bergan yutadi",
+        "10 savol · eng ko'p to'g'ri va tez javob bergan yutadi",
         `Quyidagi havolani do'stingizga yuboring:\n<code>${link}</code>\n\n` +
         "O'zingiz ham hozir boshlashingiz mumkin — raqibingiz tugatgach natija solishtiriladi!",
         "<i>G'olibga +30 XP!</i>"
@@ -362,11 +404,12 @@ export async function handleQuizCallback(ctx, cq, data) {
     await ctx.tg.sendHtml(
       chatId,
       card(
-        "👥 Guruhda viktorina",
+        "👥 Guruhda viktorina (Avtonom)",
         "Jonli ko'p o'yinchili musobaqa",
         "1. Botni Telegram guruhingizga qo'shing\n" +
-        "2. Guruhda <code>/quiz</code> buyrug'ini yuboring\n" +
-        "3. Kamida 2 ishtirokchi qo'shilgach <b>Boshlash</b> ni bosing!\n\n" +
+        "2. Guruhda <code>/quiz</code> (aralash 10 savol) yoki <code>/quiz 20</code> yuboring\n" +
+        "3. Bo'lim bo'yicha o'ynash uchun: <code>/quiz Adabiyot</code> yoki <code>/quiz Imlo 15</code>\n" +
+        "4. Kamida 2 ishtirokchi qo'shilgach <b>Boshlash</b> ni bosing!\n\n" +
         "<i>Tez javob va ketma-ket seriya uchun qo'shimcha ball beriladi.</i>"
       )
     );
@@ -411,13 +454,13 @@ export async function handleQuizCallback(ctx, cq, data) {
 
 export async function openCertMenu(ctx, chatId, editMid = null) {
   const txt = card(
-    "🎓 Milliy sertifikat tayyorgarligi",
-    "BMB (DTM) standartiga mos simulyatsiya",
-    "• <b>Full Mock</b> — 25 savol (til me'yorlari + adabiyot), 30 daqiqa\n" +
-    "• <b>O'qish savodxonligi</b> — AI badiiy/ilmiy matn va 5 savol\n" +
+    "🎓 Milliy sertifikat, BMB va Attestatsiya",
+    "100% avtonom baza asosidagi imtihon simulyatorlari",
+    "• <b>BMB 30 talik blok</b> — 1.1 / 2.1 / 3.1 ballik mezon (63.0 ball)\n" +
+    "• <b>Attestatsiya testi</b> — 35 savol, toifa darajasi tahlili\n" +
+    "• <b>Milliy sertifikat Mock</b> — 25 savol · 30 daqiqa\n" +
     "• <b>Til me'yorlari</b> — imlo, punktuatsiya, morfologiya, sintaksis\n" +
-    "• <b>Adabiyot</b> — 5–11-sinf darsliklari asosida\n" +
-    "• <b>Esse</b> — 24 ballik mezon bo'yicha AI tekshiruvi"
+    "• <b>Adabiyot</b> — 5–11-sinf darsliklari asosida"
   );
   if (editMid) await ctx.tg.editHtml(chatId, editMid, txt, certMenu());
   else await ctx.tg.sendHtml(chatId, txt, certMenu());
@@ -428,42 +471,32 @@ export async function handleCertCallback(ctx, cq, data) {
   const chatId = cq.message.chat.id;
   const kind = data.split(":")[1];
 
+  if (kind === "bmb30") {
+    const qs = await sampleBmb30(ctx.db, uid);
+    await startQuiz(ctx, chatId, cq.from, qs, "bmb30", "BMB 30 talik blok test", "cert:bmb30", 40 * 60);
+    return true;
+  }
+  if (kind === "attest") {
+    const qs = await sampleAttestatsiya(ctx.db, uid, 35);
+    await startQuiz(ctx, chatId, cq.from, qs, "attest", "Attestatsiya testi (35 savol)", "cert:attest", 45 * 60);
+    return true;
+  }
   if (kind === "full") {
-    await startQuiz(ctx, chatId, cq.from, sampleQuestions(null, 25), "cert_full", "Milliy sertifikat · Full Mock", "cert:full", 30 * 60);
+    const qs = await smartSampleQuestions(ctx.db, uid, null, 25);
+    await startQuiz(ctx, chatId, cq.from, qs, "cert_full", "Milliy sertifikat · Full Mock", "cert:full", 30 * 60);
     return true;
   }
   if (kind === "norms") {
     const norms = SECTIONS.filter(s => !s.toLowerCase().includes("adabiyot"));
     const sec = norms.length ? norms[Math.floor(Math.random() * norms.length)] : null;
-    await startQuiz(ctx, chatId, cq.from, sampleQuestions(sec, 15), "cert_norms", "Til me'yorlari (15 savol)", "cert:norms");
+    const qs = await smartSampleQuestions(ctx.db, uid, sec, 15);
+    await startQuiz(ctx, chatId, cq.from, qs, "cert_norms", "Til me'yorlari (15 savol)", "cert:norms");
     return true;
   }
   if (kind === "lit") {
     const litSec = SECTIONS.find(s => s.toLowerCase().includes("adabiyot")) || null;
-    await startQuiz(ctx, chatId, cq.from, sampleQuestions(litSec, 15), "cert_lit", "Adabiyot (15 savol)", "cert:lit");
-    return true;
-  }
-  if (kind === "reading") {
-    if (!await ctx.checkAiGuard(uid, chatId, "o'qish savodxonligi")) return true;
-    const waitMsg = await ctx.tg.sendHtml(chatId, "⏳ O'qish savodxonligi matni va 5 ta savol tayyorlanmoqda...");
-    try {
-      const qs = await generateQuiz(
-        ctx.cfg,
-        "O'zbek tilida 180-220 so'zli ilmiy-ommabop yoki badiiy-publitsistik kichik matn yarating va " +
-        "birinchi savol matnida shu matnni to'liq keltiring, qolgan 4 savol ham shu matn tahliliga oid bo'lsin " +
-        "(Milliy sertifikat o'qish savodxonligi darajasida).",
-        5
-      );
-      await ctx.tg.deleteMessage(chatId, waitMsg.message_id);
-      await startQuiz(ctx, chatId, cq.from, qs, "cert_read", "O'qish savodxonligi (AI)", "cert:reading");
-    } catch (e) {
-      await ctx.tg.editHtml(chatId, waitMsg.message_id, `⚠️ Xatolik: ${esc(e.message)}`);
-    }
-    return true;
-  }
-  if (kind === "essay") {
-    await ctx.db.setState(uid, "await_essay", {});
-    await ctx.tg.sendHtml(chatId, "✍️ <b>Esseni matn yoki rasm ko'rinishida yuboring</b> — 24 ballik mezon asosida tekshiraman.");
+    const qs = await smartSampleQuestions(ctx.db, uid, litSec, 15);
+    await startQuiz(ctx, chatId, cq.from, qs, "cert_lit", "Adabiyot (15 savol)", "cert:lit");
     return true;
   }
   return false;
