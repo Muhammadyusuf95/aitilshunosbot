@@ -45,10 +45,10 @@ export function subscribeKb(channelUrl) {
 export function quizMenu() {
   return {
     inline_keyboard: [
-      [btn("🎲 Tezkor test (10 savol)", "q_quick")],
-      [btn("📚 Bo'lim bo'yicha (Baza)", "q_sections"), btn("🤖 AI mavzu bo'yicha", "q_ai_topic")],
-      [btn("📄 Matn asosida test (AI)", "q_ai_text"), btn("⚔️ Do'st bilan bellashuv", "q_duel")],
-      [btn("⏱ Imtihon rejimi (25 savol · 20 daq)", "q_exam"), btn("👥 Guruhda viktorina", "q_group_help")],
+      [btn("🎲 10 talik tezkor test", "q_quick")],
+      [btn("🏛 BMB 30 talik test", "q_bmb30"), btn("👩‍🏫 Attestatsiya (35)", "q_attest")],
+      [btn("📚 Bo'lim bo'yicha", "q_sections"), btn("⏱ Imtihon (25 savol)", "q_exam")],
+      [btn("⚔️ Do'st bilan bellashuv", "q_duel"), btn("👥 Guruhda quiz", "q_group_help")],
     ],
   };
 }
@@ -68,7 +68,7 @@ export function sectionsKb(sections, counts) {
 export function countKb(prefix) {
   return {
     inline_keyboard: [
-      [5, 10, 15, 20].map(n => btn(`${n} ta`, `${prefix}:${n}`)),
+      [5, 10, 15, 20, 30].map(n => btn(`${n} ta`, `${prefix}:${n}`)),
       [btn("🔙 Orqaga", "q_back")],
     ],
   };
@@ -91,9 +91,10 @@ export function quizResultKb(retryCb, hasMistakes = false) {
 export function certMenu() {
   return {
     inline_keyboard: [
-      [btn("📋 Full Mock (25 savol · 30 daq)", "cert:full")],
-      [btn("📖 O'qish savodxonligi (AI)", "cert:reading"), btn("📐 Til me'yorlari (Baza)", "cert:norms")],
-      [btn("🏛 Adabiyot (5-11-sinf)", "cert:lit"), btn("✍️ Esse (24 ballik mezon)", "cert:essay")],
+      [btn("🏛 BMB 30 talik blok (63 ballik)", "cert:bmb30")],
+      [btn("👩‍🏫 Attestatsiya testi (35 savol)", "cert:attest")],
+      [btn("📋 Milliy sertifikat Mock (25 savol)", "cert:full")],
+      [btn("📐 Til me'yorlari (15)", "cert:norms"), btn("📖 Adabiyot (15)", "cert:lit")],
     ],
   };
 }
