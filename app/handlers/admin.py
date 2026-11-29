@@ -385,6 +385,20 @@ def cb_cancel(call):
         pass
 
 
+@on_msg(commands=["xavfsizlik", "security"])
+def cmd_security(message):
+    if not is_admin(message.from_user.id):
+        return
+    from app.security import CATEGORY_LABEL, strikes
+    st = strikes.stats()
+    lines = [f"▫️ Jami qoidabuzarlik (ishga tushgandan beri): <b>{st['total']}</b>",
+             f"▫️ Hozir cheklanganlar: <b>{st['active_blocks']}</b>"]
+    for cat, n in sorted(st["by_category"].items(), key=lambda x: -x[1]):
+        lines.append(f"   • {esc(CATEGORY_LABEL.get(cat) or cat)}: {n}")
+    lines.append("\nBekor qilish: <code>/unblock USER_ID</code>")
+    send_html(bot, message.chat.id, card("🛡 XAVFSIZLIK HISOBOTI", "", "\n".join(lines)))
+
+
 @on_msg(commands=["unblock"])
 def cmd_unblock(message):
     if not is_admin(message.from_user.id):

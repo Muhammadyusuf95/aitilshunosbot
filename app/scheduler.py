@@ -261,7 +261,7 @@ def _guard_run(key, delta):
 
 def keep_alive():
     """Bepul hostingda uxlab qolmaslik uchun o'z /health manzilini davriy chaqiradi."""
-    if not config.PUBLIC_URL.startswith("https://"):
+    if not config.KEEP_ALIVE or not config.PUBLIC_URL.startswith("https://"):
         return
     while True:
         time.sleep(600)

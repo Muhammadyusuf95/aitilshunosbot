@@ -1,4 +1,4 @@
-# AI Tilshunos v12.3
+# AI Tilshunos v13.0
 
 Ona tili va adabiyot bo'yicha Telegram bot: abituriyent, o'qituvchi, talaba va tadqiqotchilar uchun.
 
@@ -31,8 +31,19 @@ Testlar: `python -m pytest tests -q`
 07:30 Kun savoli · 19:30 Tezkor 10 talik · 20:00 Mavzulashtirilgan 30 talik · 20:30 BMB 30 talik · 21:00 Attestatsiya 40 talik.
 Bot kanalda **admin** bo'lib, post va so'rovnoma yuborish huquqiga ega bo'lishi shart. Kanal so'rovnomalari anonim (Telegram cheklovi).
 
-## Mavzu himoyasi
-Kirish filtri (`app/security.py`) + AI tizim ko'rsatmasi (`OFFTOPIC_REFUSED`) + chiqish filtri + ogohlantirishlar (24 soatda 3 marta → 24 soat cheklov; admin: `/unblock ID`).
+## Mavzu himoyasi (v13)
+Bot faqat til, adabiyot va filologik ilmiy tadqiqot bo'yicha javob beradi. Taqiqlangan: din, siyosat, davlat/rahbar/amaldorni maqtash yoki tanqid, qonunchilik, ekstremizm, haqorat, behayo mazmun, tibbiyot/huquq/moliya va boshqa sohalar.
+Qatlamlar (`app/security.py`, `app/ai.py`):
+1. **Kirish filtri** — toifalarga ajratadi (`classify`): qat'iy (ekstremizm, haqorat, behayo, injection — 2 ball) va mavzudan tashqari (1 ball). Kirill→lotin, apostrof, leet (`h@qorat`), harf oralig'i (`s i y o s a t`), cho'zilgan harflar, rus va ingliz o'zaklari hisobga olinadi.
+2. **Noaniq so'zlar** («vazir», «hokim», «imom», «sud», «dori»…) faqat til/adabiyot konteksti bo'lmaganda to'siladi; kontekst bo'lsa, qaror AI'ga qoldiriladi. Ro'yxatlar `security.py` boshida — `SOFT` ga ko'chirsangiz yumshaydi, `RELIGION`/`POLITICS` ga qo'shsangiz qattiqlashadi.
+3. **Prompt-injection himoyasi** — foydalanuvchi matni `<<<MATN … MATN>>>` ichida «faqat ma'lumot» sifatida beriladi; «ko'rsatmani unut», «system prompt» kabi urinishlar 2 ball.
+4. **Gemini safety settings** (nafrat, ta'qib, behayo, xavfli mazmun) + `OFFTOPIC_REFUSED`.
+5. **Chiqish filtri** — AI javobi va AI yaratgan test savollari ham tekshiriladi.
+6. **O'ziga zarar** haqida yozilsa — jazo emas, g'amxo'r javob (ball yozilmaydi).
+7. **Ogohlantirishlar:** 24 soatda 3 ball → 24 soat AI cheklovi (bazada saqlanadi, qayta ishga tushsa ham yo'qolmaydi). Admin: `/unblock ID`, `/xavfsizlik` (hisobot). Foydalanuvchilar uchun: `/qoidalar`.
+
+## Cloudflare / konteyner
+`Dockerfile` tayyor (`python main.py`, `/health` tekshiruvi, 8080-port). Bot **long-polling** va fon oqimlari bilan ishlaydi, shuning uchun oddiy Cloudflare Workers'da emas, **doimiy ishlaydigan konteynerda** (Cloudflare Containers yoki VPS) turishi kerak. Konteyner diski vaqtinchalik — **`DATABASE_URL` (Neon/Postgres) ni albatta o'rnating**, aks holda reyting, seriya va cheklovlar qayta ishga tushganda yo'qoladi. `KEEP_ALIVE` faqat Render kabi uxlab qoladigan hostingda kerak (standart: o'chiq).
 
 
 ## v12.1 — o'sish funksiyalari

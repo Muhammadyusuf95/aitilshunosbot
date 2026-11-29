@@ -8,8 +8,8 @@ from collections import OrderedDict
 from app import ai, config
 from app.db import get_db, today_str
 from app.runtime import answer_cb, bot, is_subscribed
-from app.security import (BLOCKED_TEXT, SECURITY_WARNING, check_hard_violation, check_security_violation,
-                          limiter, strikes)
+from app.security import (BLOCKED_TEXT, SECURITY_WARNING, SELFHARM_TEXT, classify, classify_output, limiter,
+                          strikes, warning_for)
 from app.textfmt import card, esc, md_to_html, send_html, send_long
 from app.ui import kb, rank_btn
 
@@ -155,19 +155,23 @@ def result_markup(user_id, tool_key=None, admin_post=None):
     return kb(rows)
 
 
-def violation(chat_id, user):
-    """Qoidabuzarlikni qayd etadi, foydalanuvchiga ogohlantirish yuboradi; 3-marta bo'lsa 24 soatga cheklaydi."""
-    count, blocked = strikes.add(user.id)
+def violation(chat_id, user, category=None):
+    """Qoidabuzarlikni qayd etadi, foydalanuvchiga ogohlantirish yuboradi; 3 ball to'lsa 24 soatga cheklaydi."""
+    if category == "selfharm":  # jazo emas — g'amxo'r javob, ball yozilmaydi
+        send_html(bot, chat_id, SELFHARM_TEXT)
+        return
+    count, blocked = strikes.add(user.id, category)
     if blocked:
         send_html(bot, chat_id, BLOCKED_TEXT)
         try:
             name = esc(user.first_name or "")
             send_html(bot, config.ADMIN_ID, f"🚨 <b>{name}</b> (<code>{user.id}</code>) takroriy qoidabuzarlik tufayli "
-                                            f"24 soatga cheklandi. Bekor qilish: <code>/unblock {user.id}</code>")
+                                            f"24 soatga cheklandi (toifa: {esc(str(category))}). "
+                                            f"Bekor qilish: <code>/unblock {user.id}</code>")
         except Exception:  # noqa: BLE001
             pass
     else:
-        send_html(bot, chat_id, SECURITY_WARNING + f"\n\n<i>Ogohlantirish: {count}/{strikes.LIMIT}</i>")
+        send_html(bot, chat_id, warning_for(category) + f"\n\n<i>Ogohlantirish: {count}/{strikes.LIMIT}</i>")
 
 
 def guard(chat_id, user, text):
@@ -175,8 +179,9 @@ def guard(chat_id, user, text):
     if strikes.is_blocked(user.id):
         send_html(bot, chat_id, BLOCKED_TEXT)
         return False
-    if check_security_violation(text):
-        violation(chat_id, user)
+    category = classify(text)
+    if category:
+        violation(chat_id, user, category)
         return False
     return True
 
@@ -187,9 +192,11 @@ def run_ai_text(chat_id, user, prompt, title, tool_key=None, check_text=None, vi
     if strikes.is_blocked(uid):
         send_html(bot, chat_id, BLOCKED_TEXT)
         return False
-    if check_text is not None and check_security_violation(check_text):
-        violation(chat_id, user)
-        return False
+    if check_text is not None:
+        category = classify(check_text)
+        if category:
+            violation(chat_id, user, category)
+            return False
     ok, why = limiter.check(uid, today_str())
     if not ok:
         send_html(bot, chat_id, why)
@@ -208,7 +215,7 @@ def run_ai_text(chat_id, user, prompt, title, tool_key=None, check_text=None, vi
         except Exception:  # noqa: BLE001
             pass
         if isinstance(e, ai.OffTopic):
-            violation(chat_id, user)
+            violation(chat_id, user, "offtopic")
             return False
         retry = kb([[("🔄 Qayta urinish", f"tool:{tool_key}")]]) if tool_key else None
         detail = f"\n\n<b>Admin uchun sabab:</b>\n<code>{esc(str(e)[:350])}</code>" if int(uid) == int(config.ADMIN_ID) else ""
@@ -220,7 +227,7 @@ def run_ai_text(chat_id, user, prompt, title, tool_key=None, check_text=None, vi
         bot.delete_message(chat_id, status.message_id)
     except Exception:  # noqa: BLE001
         pass
-    if check_hard_violation(text):  # chiqish filtri
+    if classify_output(text):  # chiqish filtri
         send_html(bot, chat_id, SECURITY_WARNING)
         return False
     pid = remember_admin_post(text) if int(uid) == int(config.ADMIN_ID) else None

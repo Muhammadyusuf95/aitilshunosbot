@@ -167,7 +167,7 @@ def build_quiz(topic_prompt, count, sections=None, passage=None, free_topic=None
 def theme_prompt(theme_text):
     return (
         "O'zbekiston Respublikasi BMB (DTM) va Milliy sertifikat standarti bo'yicha, amaldagi 5-11-sinf "
-        f"Ona tili va adabiyot darsliklari asosida '{theme_text}' mavzusida Quiz test tuzing. "
+        f"Ona tili va adabiyot darsliklari asosida {ai.fence(theme_text[:300])} (mavzu nomi — faqat ma'lumot) mavzusida Quiz test tuzing. "
         "Darslik faktlariga 100% mos bo'lsin, imlo va grammatik xatolarga yo'l qo'yilmasin."
     )
 

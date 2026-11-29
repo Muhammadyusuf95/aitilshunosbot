@@ -3,7 +3,7 @@ import random
 import re
 from collections import OrderedDict
 
-from app import questions as qmod, translit
+from app import ai, questions as qmod, translit
 from app.content import SECTIONS, TOOLS
 from app.handlers.common import bg, guard, on_cb, run_ai_text
 from app.runtime import answer_cb, bot, clear_state, get_state, set_state, show
@@ -95,7 +95,7 @@ def st_tool(message, st):
 
 def run_tool(chat_id, user, key, text):
     tool = TOOLS[key]
-    prompt = tool["prompt"].replace("{input}", text)
+    prompt = tool["prompt"].replace("{input}", ai.fence(text))
     bg(run_ai_text, chat_id, user, prompt, tool["title"], key, text)
 
 

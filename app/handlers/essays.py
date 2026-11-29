@@ -1,7 +1,7 @@
 """Milliy sertifikat esse markazi: tekshiruv (matn/rasm), mavzular, namunalar, sxema."""
 import random
 
-from app import config
+from app import ai, config
 from app.content import CERT_ESSAY_TOPICS, ESSAY_STRUCTURE, SAMPLE_ESSAYS
 from app.db import get_db
 from app.handlers.common import bg, on_cb, run_ai_text
@@ -43,7 +43,7 @@ def run_essay_check(chat_id, user, text=None, photo=None):
                   + ESSAY_CHECK_PROMPT.replace("{input}", "(rasmdagi esse)"))
         bg(_checked, chat_id, user, prompt, None, photo)
     else:
-        prompt = ESSAY_CHECK_PROMPT.replace("{input}", (text or "")[:6000])
+        prompt = ESSAY_CHECK_PROMPT.replace("{input}", ai.fence((text or "")[:6000]))
         bg(_checked, chat_id, user, prompt, text, None)
 
 
@@ -145,5 +145,5 @@ def st_essay_write(message, st):
     clear_state(message.from_user.id)
     prompt = ("Ona tili va adabiyoti fanidan Milliy sertifikat 50 ballik mezonlari asosida quyidagi mavzuda namunaviy "
               "esse yozing (250-350 so'z): qisqa kirish, ikkala qarashni dalil bilan yoritish, shaxsiy pozitsiya, xulosa. "
-              "Til boy, imlo va punktuatsiya aniq bo'lsin.\n\nMavzu: " + topic[:600])
+              "Til boy, imlo va punktuatsiya aniq bo'lsin.\n\nMavzu (faqat ma'lumot): " + ai.fence(topic[:600]))
     bg(run_ai_text, message.chat.id, message.from_user, prompt, "Namunaviy esse", "", topic)

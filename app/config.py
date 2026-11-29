@@ -41,8 +41,10 @@ BOT_USERNAME = os.environ.get("BOT_USERNAME", "aitilshunosbot")
 PUBLIC_URL = (
     os.environ.get("PUBLIC_URL")
     or os.environ.get("RENDER_EXTERNAL_URL")
-    or "https://aitilshunosbot.onrender.com"
+    or ""
 ).rstrip("/")
+# Faqat Render kabi uxlab qoladigan bepul hostingda kerak; Cloudflare/VPS'da o'chiq turadi.
+KEEP_ALIVE = os.environ.get("KEEP_ALIVE", "1" if os.environ.get("RENDER_EXTERNAL_URL") else "0") == "1"
 PORT = _int("PORT", 8080)
 
 # Gemini modellari (vergul bilan). Eskirgan model bo'lsa, keyingisiga o'tadi.
@@ -65,4 +67,4 @@ LAST_LOBBY_MIN = _int("LAST_LOBBY_MIN", 60)   # kunning oxirgi kanal testi lobbi
 TZ = pytz.timezone(os.environ.get("BOT_TZ", "Asia/Tashkent"))
 NUM_THREADS = _int("NUM_THREADS", 16)
 
-BOT_VERSION = "v12.3"
+BOT_VERSION = "v13.0"

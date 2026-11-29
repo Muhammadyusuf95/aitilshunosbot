@@ -1,6 +1,7 @@
 """Kirish nuqtalari: /start, /help, /cancel, menyu tugmalari, holat (state) yo'naltiruvchisi, rasm/matn fallback."""
 from app import config, levels, questions as qmod
 from app.db import get_db
+from app.security import RULES_TEXT
 from app.handlers import admin, profile, tests, tools
 from app.handlers.common import on_cb, on_msg, send_subscription_prompt, touch
 from app.runtime import answer_cb, bot, clear_state, get_state, invalidate_sub, is_subscribed
@@ -18,7 +19,18 @@ HELP_TEXT = card(
     "🛠 <b>Quiz yaratish</b> — o'z mavzu/matningizdan test\n\n"
     "💡 <b>Maslahat:</b> menyuga hojat yo'q — so'z, matn yoki <u>rasm</u> yuboring, bot nima qilishni taklif qiladi.\n\n"
     "<b>Buyruqlar:</b>\n/start — bosh sahifa\n/daily — kun savoli\n/profile — kabinet\n/top — reyting\n/eslatma — eslatmalarni yoqish/o'chirish\n"
-    "/cancel — joriy amalni bekor qilish\n\nGuruhda: <code>/quiz_start</code> · <code>/stop</code>")
+    "/qoidalar — bot nimaga javob beradi va nimaga bermaydi\n/cancel — joriy amalni bekor qilish\n\nGuruhda: <code>/quiz_start</code> · <code>/stop</code>")
+
+
+@on_msg(commands=["qoidalar", "rules"], gated=False)
+def cmd_rules(message):
+    send_html(bot, message.chat.id, RULES_TEXT)
+
+
+@on_cb("rules:show", gated=False)
+def cb_rules(call):
+    answer_cb(call)
+    send_html(bot, call.message.chat.id, RULES_TEXT)
 
 
 def send_menu_hint(chat_id, user_id):
