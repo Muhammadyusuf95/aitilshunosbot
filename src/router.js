@@ -1,11 +1,10 @@
-import { dailyQuestion, totalCount } from "./bank.js";
-import { generateText, OffTopic, fence } from "./ai.js";
+import { dailyQuestion, totalCount, searchTopicQuestions } from "./bank.js";
 import { RULES_TEXT, CATEGORY_LABEL } from "./security.js";
 import { esc, card } from "./textfmt.js";
 import {
   mainMenu, MENU_BUTTONS, BTN_QUIZ, BTN_CERT, BTN_DAILY, BTN_MISTAKES,
-  BTN_ESSAY, BTN_RESEARCH, BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE,
-  countKb, btn,
+  BTN_ESSAY, BTN_RESEARCH, BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE, BTN_ADMIN,
+  btn,
 } from "./keyboards.js";
 import { openQuizMenu, handleQuizCallback, openCertMenu, handleCertCallback, startQuiz } from "./handlers/quiz.js";
 import {
@@ -15,7 +14,7 @@ import {
   openToolsMenu, handleToolCallback, runTool,
 } from "./handlers/ai_tools.js";
 import { showRating, showProfile, handleProfileCallback, handleClassCallback, createAiClassTest } from "./handlers/social.js";
-import { openAdminMenu, handleAdminCallback, handleAdminState } from "./handlers/admin.js";
+import { openAdminMenu, handleAdminCallback, handleAdminState, showAdminUserCard } from "./handlers/admin.js";
 import { handleGroupQuizCmd, handleGroupCallback, handlePollAnswer } from "./handlers/group.js";
 
 const LETTER = ["A", "B", "C", "D"];
@@ -109,6 +108,16 @@ async function onPrivateMessage(ctx, msg) {
     return;
   }
 
+  if (ctx.isAdmin(uid) && text.startsWith("/user")) {
+    const target = Number((text.split(/\s+/)[1] || "").trim());
+    if (!target) {
+      await ctx.tg.sendHtml(chatId, "Foydalanish: <code>/user USER_ID</code>");
+    } else {
+      await showAdminUserCard(ctx, chatId, target);
+    }
+    return;
+  }
+
   if (text === "/qoidalar" || text === "/rules") {
     await ctx.tg.sendHtml(chatId, RULES_TEXT);
     return;
@@ -133,6 +142,7 @@ async function onPrivateMessage(ctx, msg) {
     } else {
       await ctx.db.kvSet(`block:${target}`, 0);
       await ctx.db.kvSet(`strikes:${target}`, "[]");
+      await ctx.db.setStatus(Number(target), "active");
       await ctx.tg.sendHtml(chatId, `✅ <code>${target}</code> cheklovi bekor qilindi.`);
     }
     return;
@@ -147,6 +157,7 @@ async function onPrivateMessage(ctx, msg) {
 
   if (MENU_BUTTONS.has(text)) {
     await ctx.db.clearState(uid);
+    if (text === BTN_ADMIN && ctx.isAdmin(uid)) return openAdminMenu(ctx, chatId);
     if (text === BTN_QUIZ) return openQuizMenu(ctx, chatId);
     if (text === BTN_CERT) return openCertMenu(ctx, chatId);
     if (text === BTN_DAILY) return openDailyQuestion(ctx, chatId, uid);
@@ -163,33 +174,10 @@ async function onPrivateMessage(ctx, msg) {
   if (st && st.action !== "quiz") {
     if (await handleAdminState(ctx, chatId, uid, st, text)) return;
 
-    if (st.action === "await_ai_topic" && text) {
-      await ctx.db.setState(uid, "await_ai_topic_cnt", { topic: text.slice(0, 120) });
-      await ctx.tg.sendHtml(chatId, `🤖 Mavzu: <b>${esc(text)}</b>\nSavollar sonini tanlang:`, countKb("q_aicnt"));
-      return;
-    }
-    if (st.action === "await_ai_passage" && text) {
-      await ctx.db.clearState(uid);
-      if (text.length < 80) {
-        await ctx.tg.sendHtml(chatId, "⚠️ Matn juda qisqa (kamida 80 belgi bo'lsin).");
-        return;
-      }
-      if (!await ctx.checkAiGuard(uid, chatId, text)) return;
-      const w = await ctx.tg.sendHtml(chatId, "⏳ Matn asosida 5 ta savol tuzilmoqda...");
-      const { generateQuiz } = await import("./ai.js");
-      try {
-        const qs = await generateQuiz(ctx.cfg, "Matnni tushunish va tahlil qilish bo'yicha 5 ta savol tuzing.", 5, null, text);
-        await ctx.tg.deleteMessage(chatId, w.message_id);
-        await startQuiz(ctx, chatId, user, qs, "passage", "Matn asosida test", "q_ai_text");
-      } catch (e) {
-        await ctx.tg.editHtml(chatId, w.message_id, `⚠️ ${esc(e.message)}`);
-      }
-      return;
-    }
     if (st.action === "await_essay") {
       const photo = msg.photo ? msg.photo[msg.photo.length - 1].file_id : null;
       if (!photo && text.length < 40) {
-        await ctx.tg.sendHtml(chatId, "⚠️ Esse matni kamida 40 belgidan iborat bo'lsin yoki daftar rasmini yuboring.");
+        await ctx.tg.sendHtml(chatId, "⚠️ Esse matni kamida 40 belgidan iborat bo'lsin.");
         return;
       }
       await ctx.db.clearState(uid);
@@ -256,14 +244,22 @@ async function onPrivateMessage(ctx, msg) {
   }
 
   if (text) {
-    if (!await ctx.checkAiGuard(uid, chatId, text)) return;
-    await ctx.tg.sendChatAction(chatId, "typing");
-    try {
-      const ans = await generateText(ctx.cfg, fence(text.slice(0, 3500)), 0.3);
-      await ctx.tg.sendLong(chatId, ans, mainMenu());
-    } catch (e) {
-      if (e instanceof OffTopic) await ctx.refuse(chatId, null, uid);
-      else await ctx.tg.sendHtml(chatId, `⚠️ ${esc(e.message)}`);
+    const { questions, exactCount } = searchTopicQuestions(text, 3);
+    if (exactCount > 0 && text.length >= 3) {
+      const preview = questions
+        .map((q, i) => `<b>${i + 1}. ${esc(q.question)}</b>\n✔️ Javob: <b>${esc(q.options[q.correct_option_id])}</b>`)
+        .join("\n\n");
+      await ctx.tg.sendHtml(
+        chatId,
+        card(`🔎 «${esc(text.slice(0, 40))}» bo'yicha bazadan topildi`, `${exactCount} ta mos savol`, preview),
+        mainMenu(ctx.isAdmin(uid))
+      );
+    } else {
+      await ctx.tg.sendHtml(
+        chatId,
+        "📌 Kerakli bo'limni pastki menyudan tanlang (<b>🎯 Test yechish</b>, <b>🎓 Milliy sertifikat</b>, <b>🔤 Alifbo o'girish</b>).",
+        mainMenu(ctx.isAdmin(uid))
+      );
     }
   }
 }
@@ -341,14 +337,14 @@ async function sendWelcome(ctx, chatId, user) {
   const txt = card(
     "🎓 AI Tilshunos — O'zbek tili va adabiyoti akademiyasi",
     `Xush kelibsiz, ${esc(user.first_name || "Do'st")}!`,
-    `• 🎯 <b>Test va viktorinalar</b> (${totalCount()} ta bazaviy + cheksiz AI savollar)\n` +
-    "• 🎓 <b>Milliy sertifikat</b> (Full Mock, o'qish savodxonligi, 24 ballik esse)\n" +
-    "• 📚 <b>Ilmiy tadqiqot</b> (OAK/GOST adabiyotlar, annotatsiya, dissertatsiya rejasi)\n" +
+    `• 🎯 <b>Test va viktorinalar</b> (${totalCount()} ta bazaviy savol, 10 talik, BMB 30, Attestatsiya)\n` +
+    "• 🎓 <b>Milliy sertifikat</b> (BMB 30, Attestatsiya 35, Mock 25, Til me'yorlari, Adabiyot)\n" +
+    "• ✍️ <b>Esse tayyorgarligi</b> (24 ballik mezon, namuna esselar, imlo tekshiruvi)\n" +
     "• 🔤 <b>Alifbo o'girish</b> (Lotin ↔ Yangi alifbo Ö Ğ Ş Ç ↔ Kirill)\n" +
-    "• 🛠 <b>Til vositalari</b> (imlo, morfologiya, sintaksis, aruz tahlili)\n\n" +
-    "<i>Quyidagi menyudan bo'lim tanlang yoki to'g'ridan-to'g'ri savol yozing!</i>"
+    "• 🛠 <b>Til vositalari</b> (imlo tuzatish, fonetik tahlil, bo'g'in va qoidalar)\n\n" +
+    "<i>Quyidagi menyudan kerakli bo'limni tanlang!</i>"
   );
-  await ctx.tg.sendHtml(chatId, txt, mainMenu());
+  await ctx.tg.sendHtml(chatId, txt, mainMenu(ctx.isAdmin(user.id)));
 }
 
 async function openDailyQuestion(ctx, chatId, uid) {
