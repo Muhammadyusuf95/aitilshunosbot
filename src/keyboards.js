@@ -10,24 +10,27 @@ export const BTN_TRANSLIT = "🔤 Alifbo o'girish";
 export const BTN_TOOLS = "🛠 Til vositalari";
 export const BTN_RATING = "🏆 Reyting";
 export const BTN_PROFILE = "👤 Profil va sinf";
+export const BTN_ADMIN = "🛡 Admin panel";
 
 export const MENU_BUTTONS = new Set([
   BTN_QUIZ, BTN_CERT, BTN_DAILY, BTN_MISTAKES, BTN_ESSAY,
-  BTN_RESEARCH, BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE,
+  BTN_RESEARCH, BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE, BTN_ADMIN,
 ]);
 
 export const btn = (text, callback_data) => ({ text, callback_data });
 export const urlBtn = (text, url) => ({ text, url });
 
-export function mainMenu() {
+export function mainMenu(isAdmin = false) {
+  const rows = [
+    [{ text: BTN_QUIZ }, { text: BTN_CERT }],
+    [{ text: BTN_DAILY }, { text: BTN_MISTAKES }],
+    [{ text: BTN_ESSAY }, { text: BTN_RESEARCH }],
+    [{ text: BTN_TRANSLIT }, { text: BTN_TOOLS }],
+    [{ text: BTN_RATING }, { text: BTN_PROFILE }],
+  ];
+  if (isAdmin) rows.push([{ text: BTN_ADMIN }]);
   return {
-    keyboard: [
-      [{ text: BTN_QUIZ }, { text: BTN_CERT }],
-      [{ text: BTN_DAILY }, { text: BTN_MISTAKES }],
-      [{ text: BTN_ESSAY }, { text: BTN_RESEARCH }],
-      [{ text: BTN_TRANSLIT }, { text: BTN_TOOLS }],
-      [{ text: BTN_RATING }, { text: BTN_PROFILE }],
-    ],
+    keyboard: rows,
     resize_keyboard: true,
     input_field_placeholder: "Bo'limni tanlang yoki matn yuboring...",
   };
@@ -102,8 +105,8 @@ export function certMenu() {
 export function essayMenu() {
   return {
     inline_keyboard: [
-      [btn("✍️ Esse yuborish (matn yoki rasm)", "essay:send")],
-      [btn("🎲 Mavzu generatsiya", "essay:topic"), btn("📖 Namuna esselar (5 ta)", "essay:samples")],
+      [btn("✍️ Esse tekshirish (matn)", "essay:send")],
+      [btn("🎲 Mavzu tanlash", "essay:topic"), btn("📖 Namuna esselar (5 ta)", "essay:samples")],
       [btn("📋 24 ballik mezonlar", "essay:rubric")],
     ],
   };
@@ -118,9 +121,9 @@ export function essaySamplesKb(samples) {
 export function researchMenu() {
   return {
     inline_keyboard: [
-      [btn("🔬 Ilmiy tahlil", "res:analyze"), btn("📝 Annotatsiya (UZ/RU/EN)", "res:abstract")],
-      [btn("📖 OAK / GOST adabiyotlar", "res:refs"), btn("🔄 Parafraz va akademik uslub", "res:paraphrase")],
-      [btn("🗂 Dissertatsiya rejasi", "res:outline"), btn("🔑 Kalit so'zlar + UDK", "res:keywords")],
+      [btn("🔬 Tadqiqot metodlari", "res:analyze"), btn("📝 Annotatsiya (UZ/RU/EN)", "res:abstract")],
+      [btn("📖 OAK / GOST namunalari", "res:refs"), btn("🗂 Dissertatsiya rejasi", "res:outline")],
+      [btn("🔑 UDK va kalit so'zlar", "res:keywords")],
     ],
   };
 }
@@ -138,9 +141,8 @@ export function translitMenu(active = "lat2new") {
 export function toolsMenu() {
   return {
     inline_keyboard: [
-      [btn("✅ Imlo va uslub tuzatish", "tool:spell"), btn("📚 So'z izohi (sinonim/etimologiya)", "tool:define")],
-      [btn("🧩 Morfologik tahlil", "tool:morph"), btn("🔗 Sintaktik tahlil", "tool:syntax")],
-      [btn("📜 G'azal / she'r tahlili (aruz)", "tool:poem"), btn("💬 Maqol va ibora izohi", "tool:idiom")],
+      [btn("✅ Imlo tekshiruvi", "tool:spell"), btn("📚 Bazadan qoida izlash", "tool:define")],
+      [btn("🧩 Fonetik / bo'g'in tahlil", "tool:morph"), btn("📜 She'r bo'g'in tahlili", "tool:poem")],
     ],
   };
 }
@@ -186,9 +188,10 @@ export function adminMenu() {
   return {
     inline_keyboard: [
       [btn("📊 Statistika", "adm:stats"), btn("👥 Foydalanuvchilar", "adm:users:0")],
+      [btn("🔍 Foydalanuvchi qidirish", "adm:user_find"), btn("📥 CSV eksport", "adm:export")],
       [btn("📢 Hammaga xabar", "adm:broadcast"), btn("📣 Kanalga post", "adm:ch_post")],
       [btn("📝 Kanalga test", "adm:ch_test"), btn("🏆 Kanalga reyting", "adm:ch_board")],
-      [btn("📥 CSV eksport", "adm:export"), btn("💚 Tizim holati", "adm:health")],
+      [btn("💚 Tizim holati", "adm:health")],
     ],
   };
 }
@@ -199,7 +202,7 @@ export function adminUsersNav(page, totalPages) {
   if (page + 1 < totalPages) nav.push(btn("Keyingi ➡️", `adm:users:${page + 1}`));
   const rows = [];
   if (nav.length) rows.push(nav);
-  rows.push([btn("🔙 Admin panel", "adm:menu")]);
+  rows.push([btn("🔍 Qidirish", "adm:user_find"), btn("🔙 Admin panel", "adm:menu")]);
   return { inline_keyboard: rows };
 }
 
