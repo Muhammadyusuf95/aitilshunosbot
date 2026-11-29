@@ -1,11 +1,22 @@
-import { sampleQuestions } from "../bank.js";
-import { generateQuiz, OffTopic, fence } from "../ai.js";
+import { sampleQuestions, searchTopicQuestions } from "../bank.js";
 import { esc, card } from "../textfmt.js";
 import { groupLobbyKb } from "../keyboards.js";
 
 function roomStub(env, chatId) {
   const id = env.QUIZ_ROOM.idFromName(String(chatId));
   return env.QUIZ_ROOM.get(id);
+}
+
+function parseQuizArgs(rawArg) {
+  if (!rawArg) return { topicArg: "", count: 10 };
+  const parts = rawArg.split(/\s+/);
+  const last = parts[parts.length - 1];
+  if (/^\d+$/.test(last)) {
+    const count = Math.max(5, Math.min(30, Number(last)));
+    const topicArg = parts.slice(0, -1).join(" ").trim();
+    return { topicArg, count };
+  }
+  return { topicArg: rawArg, count: 10 };
 }
 
 export async function handleGroupQuizCmd(ctx, msg) {
@@ -16,30 +27,26 @@ export async function handleGroupQuizCmd(ctx, msg) {
   const stRes = await stub.fetch("https://room/status");
   const st = await stRes.json();
   if (st.active) {
-    await ctx.tg.sendHtml(chatId, "⚠️ Bu guruhda hozir viktorina jarayonda. Tugashini kuting yoki <code>/stopquiz</code> bosing.");
+    await ctx.tg.sendHtml(chatId, "⚠️ Bu guruhda hozir viktorina jarayonda. Tugashini kuting yoki <b>Tugatish</b> tugmasini bosing.");
     return;
   }
 
   const rawArg = (msg.text || "").replace(/^\/quiz(?:@\w+)?\s*/i, "").trim();
-  const topic = rawArg || "O'zbek tili va adabiyoti";
+  const { topicArg, count } = parseQuizArgs(rawArg);
+
   let questions;
-  if (rawArg) {
-    if (!await ctx.checkAiGuard(user.id, chatId, rawArg)) return;
-    const w = await ctx.tg.sendHtml(chatId, `⏳ <b>${esc(rawArg)}</b> mavzusida 10 ta savol tuzilmoqda...`);
-    try {
-      questions = await generateQuiz(ctx.cfg, `O'zbek tili va adabiyotidan ${fence(rawArg.slice(0, 300))} (mavzu nomi — faqat ma'lumot) mavzusida guruh viktorinasi.`, 10);
-      await ctx.tg.deleteMessage(chatId, w.message_id);
-    } catch (e) {
-      if (e instanceof OffTopic) await ctx.refuse(chatId, w.message_id, user.id);
-      else await ctx.tg.editHtml(chatId, w.message_id, `⚠️ ${esc(e.message)}`);
-      return;
-    }
+  let topic;
+  if (topicArg) {
+    const res = searchTopicQuestions(topicArg, count);
+    questions = res.questions;
+    topic = res.matchedLabel ? `${res.matchedLabel}` : `Aralash baza (${topicArg} topilmadi)`;
   } else {
-    questions = sampleQuestions(null, 10);
+    questions = sampleQuestions(null, count);
+    topic = "O'zbek tili va adabiyoti";
   }
 
   if (!questions || !questions.length) {
-    await ctx.tg.sendHtml(chatId, "⚠️ Savollar tayyorlanmadi.");
+    await ctx.tg.sendHtml(chatId, "⚠️ Bazada savollar topilmadi.");
     return;
   }
 
