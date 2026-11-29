@@ -1,8 +1,7 @@
 import { tashkentDate } from "../config.js";
 import { esc, card } from "../textfmt.js";
 import { BADGES, levelFor, levelLine } from "../levels.js";
-import { sampleQuestions } from "../bank.js";
-import { generateQuiz, OffTopic, fence } from "../ai.js";
+import { smartSampleQuestions, sampleBmb30, searchTopicQuestions } from "../bank.js";
 import { startQuiz } from "./quiz.js";
 import { ratingTabs, profileKb, classMenu, btn } from "../keyboards.js";
 
@@ -186,6 +185,20 @@ export async function handleProfileCallback(ctx, cq, data) {
   return false;
 }
 
+async function notifyClassTest(ctx, code, title, tid) {
+  const members = await ctx.db.classMembers(code);
+  for (const m of members) {
+    try {
+      await ctx.tg.sendHtml(
+        m.user_id,
+        `📝 <b>Sinfingizda yangi test:</b> ${esc(title)}\nTestni ishlash uchun tugmani bosing:`,
+        { inline_keyboard: [[btn("▶️ Testni boshlash", `cls:take:${tid}`)]] }
+      );
+    } catch {}
+  }
+  return members.length;
+}
+
 export async function handleClassCallback(ctx, cq, data) {
   const uid = cq.from.id;
   const chatId = cq.message.chat.id;
@@ -245,8 +258,9 @@ export async function handleClassCallback(ctx, cq, data) {
       ),
       {
         inline_keyboard: [
-          [btn("➕ Bazadan test berish (10 savol)", `cls:addbank:${code}`)],
-          [btn("🤖 AI mavzudan test berish", `cls:addai:${code}`)],
+          [btn("➕ 10 talik aralash test berish", `cls:addbank:${code}`)],
+          [btn("🏛 BMB 30 talik blok berish", `cls:addbmb:${code}`)],
+          [btn("📚 Mavzu bo'yicha test (10 savol)", `cls:addai:${code}`)],
           ...testBtns,
           [btn("🔙 Orqaga", "cls:my")],
         ],
@@ -256,25 +270,29 @@ export async function handleClassCallback(ctx, cq, data) {
   }
   if (sub === "addbank") {
     const code = parts[2];
-    const qs = sampleQuestions(null, 10);
-    const tid = await ctx.db.addClassTest(code, `Sinf testi #${tashkentDate()}`, qs);
-    const members = await ctx.db.classMembers(code);
-    for (const m of members) {
-      try {
-        await ctx.tg.sendHtml(
-          m.user_id,
-          `📝 <b>Sinfingizda yangi test!</b>\nTestni ishlash uchun tugmani bosing:`,
-          { inline_keyboard: [[btn("▶️ Testni boshlash", `cls:take:${tid}`)]] }
-        );
-      } catch {}
-    }
-    await ctx.tg.sendHtml(chatId, `✅ Test yaratildi va <b>${members.length} ta</b> o'quvchiga yuborildi!`);
+    const title = `Sinf testi (10 savol · ${tashkentDate()})`;
+    const qs = await smartSampleQuestions(ctx.db, uid, null, 10);
+    const tid = await ctx.db.addClassTest(code, title, qs);
+    const sentCnt = await notifyClassTest(ctx, code, title, tid);
+    await ctx.tg.sendHtml(chatId, `✅ 10 talik test yaratildi va <b>${sentCnt} ta</b> o'quvchiga yuborildi!`);
+    return true;
+  }
+  if (sub === "addbmb") {
+    const code = parts[2];
+    const title = `BMB 30 talik blok (${tashkentDate()})`;
+    const qs = await sampleBmb30(ctx.db, uid);
+    const tid = await ctx.db.addClassTest(code, title, qs);
+    const sentCnt = await notifyClassTest(ctx, code, title, tid);
+    await ctx.tg.sendHtml(chatId, `✅ BMB 30 talik test yaratildi va <b>${sentCnt} ta</b> o'quvchiga yuborildi!`);
     return true;
   }
   if (sub === "addai") {
     const code = parts[2];
     await ctx.db.setState(uid, "await_class_ai", { code });
-    await ctx.tg.sendHtml(chatId, "🤖 Sinf testi uchun <b>mavzuni yozing</b> (masalan: <i>Sifat so'z turkumi</i>):");
+    await ctx.tg.sendHtml(
+      chatId,
+      "📚 Sinf testi uchun <b>mavzu yoki bo'lim nomini yozing</b> (masalan: <i>Imlo</i>, <i>Morfologiya</i>, <i>Adabiyot</i>):"
+    );
     return true;
   }
   if (sub === "st") {
@@ -314,24 +332,16 @@ export async function handleClassCallback(ctx, cq, data) {
 }
 
 export async function createAiClassTest(ctx, chatId, uid, code, topic) {
-  if (!await ctx.checkAiGuard(uid, chatId, topic)) return;
-  const w = await ctx.tg.sendHtml(chatId, "⏳ AI sinf testi tuzilmoqda...");
-  try {
-    const qs = await generateQuiz(ctx.cfg, `O'zbek tili va adabiyotidan ${fence(String(topic).slice(0, 300))} (mavzu nomi — faqat ma'lumot) mavzusida maktab sinf testi.`, 10);
-    const tid = await ctx.db.addClassTest(code, topic, qs);
-    const members = await ctx.db.classMembers(code);
-    for (const m of members) {
-      try {
-        await ctx.tg.sendHtml(
-          m.user_id,
-          `📝 <b>Yangi sinf testi:</b> ${esc(topic)}`,
-          { inline_keyboard: [[btn("▶️ Testni boshlash", `cls:take:${tid}`)]] }
-        );
-      } catch {}
-    }
-    await ctx.tg.editHtml(chatId, w.message_id, `✅ «${esc(topic)}» testi yaratildi va <b>${members.length} ta</b> o'quvchiga yuborildi!`);
-  } catch (e) {
-    if (e instanceof OffTopic) await ctx.refuse(chatId, w.message_id, uid);
-    else await ctx.tg.editHtml(chatId, w.message_id, `⚠️ ${esc(e.message)}`);
+  const { questions, matchedLabel } = searchTopicQuestions(topic, 10);
+  if (!questions.length) {
+    await ctx.tg.sendHtml(chatId, "⚠️ Bazada savollar topilmadi.");
+    return;
   }
+  const title = matchedLabel ? `${matchedLabel} (${topic})` : topic;
+  const tid = await ctx.db.addClassTest(code, title, questions);
+  const sentCnt = await notifyClassTest(ctx, code, title, tid);
+  await ctx.tg.sendHtml(
+    chatId,
+    `✅ «${esc(title)}» testi bazadan tuzildi va <b>${sentCnt} ta</b> o'quvchiga yuborildi!`
+  );
 }
