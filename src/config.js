@@ -22,7 +22,7 @@ export function getConfig(env) {
     QUIZ_PAUSE_MAX_MIN: num(env.QUIZ_PAUSE_MAX_MIN, 60),
     LAST_LOBBY_MIN: num(env.LAST_LOBBY_MIN, 60),
     BOT_TZ: env.BOT_TZ || "Asia/Tashkent",
-    BOT_VERSION: env.BOT_VERSION || "v12.3-cf",
+    BOT_VERSION: env.BOT_VERSION || "v13.0-cf",
     WEEKLY_PRIZE: env.WEEKLY_PRIZE || "",
   };
 }

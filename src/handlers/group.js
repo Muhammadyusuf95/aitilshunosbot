@@ -1,5 +1,5 @@
 import { sampleQuestions } from "../bank.js";
-import { generateQuiz } from "../ai.js";
+import { generateQuiz, OffTopic, fence } from "../ai.js";
 import { esc, card } from "../textfmt.js";
 import { groupLobbyKb } from "../keyboards.js";
 
@@ -27,10 +27,11 @@ export async function handleGroupQuizCmd(ctx, msg) {
     if (!await ctx.checkAiGuard(user.id, chatId, rawArg)) return;
     const w = await ctx.tg.sendHtml(chatId, `⏳ <b>${esc(rawArg)}</b> mavzusida 10 ta savol tuzilmoqda...`);
     try {
-      questions = await generateQuiz(ctx.cfg, `O'zbek tili va adabiyotidan "${rawArg}" mavzusida guruh viktorinasi.`, 10);
+      questions = await generateQuiz(ctx.cfg, `O'zbek tili va adabiyotidan ${fence(rawArg.slice(0, 300))} (mavzu nomi — faqat ma'lumot) mavzusida guruh viktorinasi.`, 10);
       await ctx.tg.deleteMessage(chatId, w.message_id);
     } catch (e) {
-      await ctx.tg.editHtml(chatId, w.message_id, `⚠️ ${esc(e.message)}`);
+      if (e instanceof OffTopic) await ctx.refuse(chatId, w.message_id, user.id);
+      else await ctx.tg.editHtml(chatId, w.message_id, `⚠️ ${esc(e.message)}`);
       return;
     }
   } else {

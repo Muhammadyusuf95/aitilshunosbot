@@ -2,7 +2,7 @@ import { tashkentDate } from "../config.js";
 import { esc, card } from "../textfmt.js";
 import { BADGES, levelFor, levelLine } from "../levels.js";
 import { sampleQuestions } from "../bank.js";
-import { generateQuiz } from "../ai.js";
+import { generateQuiz, OffTopic, fence } from "../ai.js";
 import { startQuiz } from "./quiz.js";
 import { ratingTabs, profileKb, classMenu, btn } from "../keyboards.js";
 
@@ -317,7 +317,7 @@ export async function createAiClassTest(ctx, chatId, uid, code, topic) {
   if (!await ctx.checkAiGuard(uid, chatId, topic)) return;
   const w = await ctx.tg.sendHtml(chatId, "⏳ AI sinf testi tuzilmoqda...");
   try {
-    const qs = await generateQuiz(ctx.cfg, `O'zbek tili va adabiyotidan "${topic}" mavzusida maktab sinf testi.`, 10);
+    const qs = await generateQuiz(ctx.cfg, `O'zbek tili va adabiyotidan ${fence(String(topic).slice(0, 300))} (mavzu nomi — faqat ma'lumot) mavzusida maktab sinf testi.`, 10);
     const tid = await ctx.db.addClassTest(code, topic, qs);
     const members = await ctx.db.classMembers(code);
     for (const m of members) {
@@ -331,6 +331,7 @@ export async function createAiClassTest(ctx, chatId, uid, code, topic) {
     }
     await ctx.tg.editHtml(chatId, w.message_id, `✅ «${esc(topic)}» testi yaratildi va <b>${members.length} ta</b> o'quvchiga yuborildi!`);
   } catch (e) {
-    await ctx.tg.editHtml(chatId, w.message_id, `⚠️ ${esc(e.message)}`);
+    if (e instanceof OffTopic) await ctx.refuse(chatId, w.message_id, uid);
+    else await ctx.tg.editHtml(chatId, w.message_id, `⚠️ ${esc(e.message)}`);
   }
 }

@@ -1,5 +1,5 @@
 import ESSAYS from "../data/essays.json";
-import { generateText, generateVision, AIError, OffTopic } from "../ai.js";
+import { generateText, generateVision, AIError, OffTopic, fence } from "../ai.js";
 import { convert, detectMode, MODES } from "../translit.js";
 import { esc, card, mdToHtml } from "../textfmt.js";
 import {
@@ -96,10 +96,10 @@ export async function runEssayReview(ctx, chatId, uid, text, photoFileId = null)
     if (photoFileId) {
       const { base64, mime } = await ctx.tg.downloadFile(photoFileId);
       const p = `${ESSAY_SYSTEM_PROMPT}\n\nRasmdagi qo'lyozma esseni avval o'qing, so'ng baholang.` +
-        (text ? `\nMavzu/izoh: ${text}` : "");
+        (text ? `\nMavzu/izoh:\n${fence(text.slice(0, 500))}` : "");
       ans = await generateVision(ctx.cfg, p, base64, mime, 0.25);
     } else {
-      ans = await generateText(ctx.cfg, `${ESSAY_SYSTEM_PROMPT}\n\nESSE MATNI:\n"""\n${text.slice(0, 6000)}\n"""`, 0.25);
+      ans = await generateText(ctx.cfg, `${ESSAY_SYSTEM_PROMPT}\n\nESSE MATNI:\n${fence(text.slice(0, 6000))}`, 0.25);
     }
     await ctx.tg.deleteMessage(chatId, w.message_id);
     const cnt = await ctx.db.kvIncr(`essay_cnt:${uid}`, 1);
@@ -109,7 +109,8 @@ export async function runEssayReview(ctx, chatId, uid, text, photoFileId = null)
     }
     await ctx.tg.sendLong(chatId, ans + "\n\n✨ *+20 XP qo'shildi!*");
   } catch (e) {
-    await ctx.tg.editHtml(chatId, w.message_id, e instanceof OffTopic ? "⚠️ Faqat o'zbek tilidagi esselar tekshiriladi." : `⚠️ ${esc(e.message)}`);
+    if (e instanceof OffTopic) await ctx.refuse(chatId, w.message_id, uid);
+    else await ctx.tg.editHtml(chatId, w.message_id, `⚠️ ${esc(e.message)}`);
   }
 }
 
@@ -154,11 +155,12 @@ export async function runResearch(ctx, chatId, uid, kind, text) {
   if (!await ctx.checkAiGuard(uid, chatId, text)) return;
   const w = await ctx.tg.sendHtml(chatId, "⏳ Akademik tahlil tayyorlanmoqda...");
   try {
-    const ans = await generateText(ctx.cfg, `${cfg[2]}\n\n"""\n${text.slice(0, 5000)}\n"""`, 0.3);
+    const ans = await generateText(ctx.cfg, `${cfg[2]}\n\n${fence(text.slice(0, 5000))}`, 0.3);
     await ctx.tg.deleteMessage(chatId, w.message_id);
     await ctx.tg.sendLong(chatId, ans, researchMenu());
   } catch (e) {
-    await ctx.tg.editHtml(chatId, w.message_id, e instanceof OffTopic ? "⚠️ Faqat filologik ilmiy mavzular." : `⚠️ ${esc(e.message)}`);
+    if (e instanceof OffTopic) await ctx.refuse(chatId, w.message_id, uid);
+    else await ctx.tg.editHtml(chatId, w.message_id, `⚠️ ${esc(e.message)}`);
   }
 }
 
@@ -249,10 +251,11 @@ export async function runTool(ctx, chatId, uid, kind, text) {
   if (!await ctx.checkAiGuard(uid, chatId, text)) return;
   const w = await ctx.tg.sendHtml(chatId, "⏳ Tahlil qilinmoqda...");
   try {
-    const ans = await generateText(ctx.cfg, `${cfg[2]}\n\n"""\n${text.slice(0, 4000)}\n"""`, 0.25);
+    const ans = await generateText(ctx.cfg, `${cfg[2]}\n\n${fence(text.slice(0, 4000))}`, 0.25);
     await ctx.tg.deleteMessage(chatId, w.message_id);
     await ctx.tg.sendLong(chatId, ans, toolsMenu());
   } catch (e) {
-    await ctx.tg.editHtml(chatId, w.message_id, e instanceof OffTopic ? "⚠️ Faqat til va adabiyot so'rovlari." : `⚠️ ${esc(e.message)}`);
+    if (e instanceof OffTopic) await ctx.refuse(chatId, w.message_id, uid);
+    else await ctx.tg.editHtml(chatId, w.message_id, `⚠️ ${esc(e.message)}`);
   }
 }

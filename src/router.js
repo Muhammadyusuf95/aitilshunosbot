@@ -1,5 +1,6 @@
 import { dailyQuestion, totalCount } from "./bank.js";
-import { generateText, OffTopic } from "./ai.js";
+import { generateText, OffTopic, fence } from "./ai.js";
+import { RULES_TEXT, CATEGORY_LABEL } from "./security.js";
 import { esc, card } from "./textfmt.js";
 import {
   mainMenu, MENU_BUTTONS, BTN_QUIZ, BTN_CERT, BTN_DAILY, BTN_MISTAKES,
@@ -105,6 +106,35 @@ async function onPrivateMessage(ctx, msg) {
   if (text === "/admin" && ctx.isAdmin(uid)) {
     await ctx.db.clearState(uid);
     await openAdminMenu(ctx, chatId);
+    return;
+  }
+
+  if (text === "/qoidalar" || text === "/rules") {
+    await ctx.tg.sendHtml(chatId, RULES_TEXT);
+    return;
+  }
+
+  if (ctx.isAdmin(uid) && text === "/xavfsizlik") {
+    const total = Number((await ctx.db.kvGet("sec_stat:total", 0)) || 0);
+    const lines = [`▫️ Jami qoidabuzarlik: <b>${total}</b>`];
+    for (const [cat, label] of Object.entries(CATEGORY_LABEL)) {
+      const n = Number((await ctx.db.kvGet(`sec_stat:${cat}`, 0)) || 0);
+      if (n && label) lines.push(`   • ${esc(label)}: ${n}`);
+    }
+    lines.push("\nBekor qilish: <code>/unblock USER_ID</code>");
+    await ctx.tg.sendHtml(chatId, card("🛡 XAVFSIZLIK HISOBOTI", "", lines.join("\n")));
+    return;
+  }
+
+  if (ctx.isAdmin(uid) && text.startsWith("/unblock")) {
+    const target = (text.split(/\s+/)[1] || "").trim();
+    if (!/^\d+$/.test(target)) {
+      await ctx.tg.sendHtml(chatId, "Foydalanish: <code>/unblock USER_ID</code>");
+    } else {
+      await ctx.db.kvSet(`block:${target}`, 0);
+      await ctx.db.kvSet(`strikes:${target}`, "[]");
+      await ctx.tg.sendHtml(chatId, `✅ <code>${target}</code> cheklovi bekor qilindi.`);
+    }
     return;
   }
 
@@ -229,15 +259,11 @@ async function onPrivateMessage(ctx, msg) {
     if (!await ctx.checkAiGuard(uid, chatId, text)) return;
     await ctx.tg.sendChatAction(chatId, "typing");
     try {
-      const ans = await generateText(ctx.cfg, text, 0.3);
+      const ans = await generateText(ctx.cfg, fence(text.slice(0, 3500)), 0.3);
       await ctx.tg.sendLong(chatId, ans, mainMenu());
     } catch (e) {
-      await ctx.tg.sendHtml(
-        chatId,
-        e instanceof OffTopic
-          ? "⚠️ Men faqat <b>o'zbek tili, adabiyot va filologiya</b> bo'yicha savollarga javob beraman."
-          : `⚠️ ${esc(e.message)}`
-      );
+      if (e instanceof OffTopic) await ctx.refuse(chatId, null, uid);
+      else await ctx.tg.sendHtml(chatId, `⚠️ ${esc(e.message)}`);
     }
   }
 }

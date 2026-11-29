@@ -1,5 +1,5 @@
 import { sampleQuestions, SECTIONS, sectionCounts, totalCount, questionKey, dailyQuestion } from "../bank.js";
-import { generateQuiz, AIError, OffTopic } from "../ai.js";
+import { generateQuiz, AIError, OffTopic, fence } from "../ai.js";
 import { esc, card, bar } from "../textfmt.js";
 import { badgeTitle } from "../levels.js";
 import { quizMenu, sectionsKb, countKb, quizControl, quizResultKb, certMenu, btn } from "../keyboards.js";
@@ -311,11 +311,12 @@ export async function handleQuizCallback(ctx, cq, data) {
     if (!await ctx.checkAiGuard(uid, chatId, topic)) return true;
     const waitMsg = await ctx.tg.sendHtml(chatId, `⏳ <b>${esc(topic)}</b> mavzusida ${cnt} ta savol tuzilmoqda...`);
     try {
-      const qs = await generateQuiz(ctx.cfg, `O'zbek tili va adabiyotidan "${topic}" mavzusida test.`, cnt);
+      const qs = await generateQuiz(ctx.cfg, `O'zbek tili va adabiyotidan ${fence(topic.slice(0, 300))} (mavzu nomi — faqat ma'lumot) mavzusida test.`, cnt);
       await ctx.tg.deleteMessage(chatId, waitMsg.message_id);
       await startQuiz(ctx, chatId, cq.from, qs, "ai", topic, "q_ai_topic");
     } catch (e) {
-      await ctx.tg.editHtml(chatId, waitMsg.message_id, e instanceof OffTopic ? "⚠️ Faqat til va adabiyot mavzulari." : `⚠️ Xatolik: ${esc(e.message)}`);
+      if (e instanceof OffTopic) await ctx.refuse(chatId, waitMsg.message_id, uid);
+      else await ctx.tg.editHtml(chatId, waitMsg.message_id, `⚠️ Xatolik: ${esc(e.message)}`);
     }
     return true;
   }

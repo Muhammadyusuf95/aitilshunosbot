@@ -1,6 +1,6 @@
 import { tashkentDate } from "./config.js";
 import { esc } from "./textfmt.js";
-import { checkSecurityViolation, checkHardViolation, SECURITY_WARNING, BLOCKED_TEXT, STRIKE_LIMIT, STRIKE_WINDOW } from "./security.js";
+import { classify, isHard, warningFor, BLOCKED_TEXT, SELFHARM_TEXT, STRIKE_LIMIT, STRIKE_WINDOW } from "./security.js";
 import { subscribeKb } from "./keyboards.js";
 
 export class BotContext {
@@ -24,6 +24,46 @@ export class BotContext {
     return `Foydalanuvchi ${user?.id || ""}`;
   }
 
+  /** Qoidabuzarlikni qayd etadi: ogohlantirish yuboradi, 3 ball to'lsa 24 soatga cheklaydi. */
+  async violation(uid, chatId, category) {
+    if (category === "selfharm") {  // jazo emas — g'amxo'r javob
+      await this.tg.sendHtml(chatId, SELFHARM_TEXT);
+      return;
+    }
+    const now = Math.floor(Date.now() / 1000);
+    const key = `strikes:${uid}`;
+    let raw = [];
+    try { raw = JSON.parse((await this.db.kvGet(key, "[]")) || "[]"); } catch {}
+    raw = raw.filter(t => now - Number(t) < STRIKE_WINDOW);
+    raw.push(now);
+    if (isHard(category)) raw.push(now);
+    try {
+      await this.db.kvIncr("sec_stat:total", 1);
+      await this.db.kvIncr(`sec_stat:${category}`, 1);
+    } catch {}
+    if (raw.length >= STRIKE_LIMIT && !this.isAdmin(uid)) {
+      await this.db.kvSet(`block:${uid}`, now + STRIKE_WINDOW);
+      await this.db.kvSet(key, "[]");
+      await this.tg.sendHtml(chatId, BLOCKED_TEXT);
+      try {
+        await this.tg.sendHtml(
+          this.cfg.ADMIN_ID,
+          `🚨 <code>${uid}</code> takroriy qoidabuzarlik tufayli 24 soatga cheklandi (toifa: ${esc(String(category))}). ` +
+          `Bekor qilish: <code>/unblock ${uid}</code>`
+        );
+      } catch {}
+    } else {
+      await this.db.kvSet(key, JSON.stringify(raw));
+      await this.tg.sendHtml(chatId, `${warningFor(category)}\n\n<i>Ogohlantirish: ${raw.length}/${STRIKE_LIMIT}.</i>`);
+    }
+  }
+
+  /** AI mavzudan tashqari deb rad etdi: kutish xabarini o'chiradi, ball yozadi. */
+  async refuse(chatId, waitMsgId, uid) {
+    try { if (waitMsgId) await this.tg.deleteMessage(chatId, waitMsgId); } catch {}
+    await this.violation(uid, chatId, "offtopic");
+  }
+
   async checkAiGuard(uid, chatId, text = "") {
     if (this.isAdmin(uid)) return true;
 
@@ -34,26 +74,9 @@ export class BotContext {
       return false;
     }
 
-    if (text && checkSecurityViolation(text)) {
-      const hard = checkHardViolation(text);
-      const key = `strikes:${uid}`;
-      let raw = [];
-      try { raw = JSON.parse((await this.db.kvGet(key, "[]")) || "[]"); } catch {}
-      raw = raw.filter(t => now - Number(t) < STRIKE_WINDOW);
-      raw.push(now);
-      if (hard) raw.push(now);
-      await this.db.kvSet(key, JSON.stringify(raw));
-
-      if (raw.length >= STRIKE_LIMIT) {
-        await this.db.kvSet(`block:${uid}`, now + STRIKE_WINDOW);
-        await this.db.kvSet(key, "[]");
-        await this.tg.sendHtml(chatId, BLOCKED_TEXT);
-      } else {
-        await this.tg.sendHtml(
-          chatId,
-          `${SECURITY_WARNING}\n\n<i>Ogohlantirish: ${raw.length}/${STRIKE_LIMIT}.</i>`
-        );
-      }
+    const category = text ? classify(text) : null;
+    if (category) {
+      await this.violation(uid, chatId, category);
       return false;
     }
 
