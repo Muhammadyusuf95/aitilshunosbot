@@ -38,3 +38,6 @@ QUIZ_PAUSE_MAX_MIN = "60"
 LAST_LOBBY_MIN = "60"
 BOT_TZ = "Asia/Tashkent"
 WEEKLY_PRIZE = ""
+[observability]
+enabled = true
+head_sampling_rate = 1
