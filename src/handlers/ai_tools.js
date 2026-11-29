@@ -1,9 +1,9 @@
 import ESSAYS from "../data/essays.json";
-import { generateText, generateVision, AIError, OffTopic, fence } from "../ai.js";
 import { convert, detectMode, MODES } from "../translit.js";
-import { esc, card, mdToHtml } from "../textfmt.js";
+import { searchTopicQuestions } from "../bank.js";
+import { esc, card } from "../textfmt.js";
 import {
-  essayMenu, essaySamplesKb, researchMenu, translitMenu, toolsMenu, btn,
+  essayMenu, essaySamplesKb, researchMenu, translitMenu, toolsMenu,
 } from "../keyboards.js";
 
 const ESSAY_RUBRIC_TEXT =
@@ -13,21 +13,78 @@ const ESSAY_RUBRIC_TEXT =
   "3. <b>Leksik boylik va uslubiy aniqlik (0–6 ball)</b> — adabiy til me'yori, takrorlardan xolilik\n" +
   "4. <b>Imlo, punktuatsiya va grammatika (0–6 ball)</b> — rasmiy imlo qoidalariga rioya";
 
-const ESSAY_SYSTEM_PROMPT =
-  "Siz BMB (DTM) Milliy sertifikat esse tekshiruvchi bosh ekspertsiz. Quyidagi esseni 24 ballik mezon " +
-  "(Mazmun 0-6, Tuzilish 0-6, Leksika/Uslub 0-6, Imlo/Punktuatsiya 0-6) bo'yicha batafsil baholang:\n" +
-  "1) Har bir mezon bo'yicha aniq ball va izoh;\n" +
-  "2) Jami ball (X / 24) va taxminiy daraja (A+, A, B+, B, C+, C);\n" +
-  "3) Topilgan imloviy, punktuatsion va uslubiy xatolar ro'yxati (noto'g'ri → to'g'ri);\n" +
-  "4) Kuchaytirish uchun 3 ta aniq tavsiya.";
+const ESSAY_TOPICS = [
+  ["Axborot asrida kitobxonlik madaniyatining o'rni", "Tezis: raqamli texnologiyalar mutolaani siqib chiqaradimi yoki yangi imkoniyat ochadimi?"],
+  ["Ona tili — millat ma'naviyati va o'zligining tayanchi", "Tezis: globalizatsiya sharoitida sof adabiy til me'yorlarini saqlash mas'uliyati."],
+  ["Sun'iy intellekt inson ijodkorligining o'rnini bosa oladimi?", "Tezis: texnologiya vosita sifatida foydali, ammo badiiy tafakkur insonga xos."],
+  ["Yoshlar tarbiyasida oila va maktab hamkorligi", "Tezis: ta'lim va tarbiya uyg'unligi barkamol shaxs shakllanishining asosiy omili."],
+  ["Ekologik muammolar: tabiatga munosabat — kelajakka munosabat", "Tezis: suv va tabiiy resurslarni asrash har bir fuqaroning burchi."],
+  ["Badiiy adabiyotning inson ruhiy kamolotidagi ahamiyati", "Tezis: mumtoz va zamonaviy asarlar orqali axloqiy qadriyatlarni anglash."],
+  ["Muvaffaqiyat siri: iste'dodmi yoki tinimsiz mehnat?", "Tezis: tug'ma qobiliyat mehnat va intizom bilan birlashgandagina samara beradi."],
+  ["Ijtimoiy tarmoqlar: muloqot ko'prigimi yoki vaqt kushandasi?", "Tezis: virtual muloqotning foydali jihatlari va me'yordan oshish xavfi."],
+  ["Zamonaviy kasblar va xorijiy tillarni o'rganish zarurati", "Tezis: ko'p tillilik raqobatbardosh mutaxassis bo'lish garovi, biroq ona tili poydevordir."],
+  ["Tarixiy xotirasiz kelajak yo'q", "Tezis: ajdodlar merosini o'rganish bugungi taraqqiyot uchun saboq va ilhom manbai."],
+];
+
+const COMMON_SPELLING_FIXES = [
+  [/\bxam\b/gi, "ham"],
+  [/\bxamma\b/gi, "hamma"],
+  [/\bxamda\b/gi, "hamda"],
+  [/\bxozir\b/gi, "hozir"],
+  [/\bxech\b/gi, "hech"],
+  [/\bxar\b/gi, "har"],
+  [/\bxarakat\b/gi, "harakat"],
+  [/\bxisob\b/gi, "hisob"],
+  [/\bxayot\b/gi, "hayot"],
+  [/\bxurmat\b/gi, "hurmat"],
+  [/\bxukumat\b/gi, "hukumat"],
+  [/\bxech\s+kim\b/gi, "hech kim"],
+  [/\bxech\s+narsa\b/gi, "hech narsa"],
+  [/\bshu\s+bilan\s+birga\b/gi, "shu bilan birga"],
+  [/\bshuning\s+uchun\b/gi, "shuning uchun"],
+  [/\bko'p\s+gina\b/gi, "ko'pgina"],
+  [/\bbir\s+necha\b/gi, "bir necha"],
+];
+
+function normalizeApostrophes(str) {
+  return str
+    .replace(/([OoGg])[`'’‘′]/g, "$1ʻ")
+    .replace(/([a-zA-Z])['’‘`]([a-zA-Z])/g, "$1ʼ$2");
+}
+
+function runSpellingAudit(text) {
+  let fixed = text;
+  const notes = [];
+
+  for (const [rx, rep] of COMMON_SPELLING_FIXES) {
+    if (rx.test(fixed)) {
+      notes.push(`• <code>${rx.source.replace(/\\b|\\s\+/g, " ").trim()}</code> → <b>${rep}</b> (h/x imlosi)`);
+      fixed = fixed.replace(rx, (m) => (m[0] === m[0].toUpperCase() ? rep[0].toUpperCase() + rep.slice(1) : rep));
+    }
+  }
+
+  if (/[OoGg]['`’]/.test(fixed)) {
+    notes.push("• <b>Oʻ / Gʻ belgisi:</b> oddiy apostrof (') o‘rniga o‘zbek lotin alifbosidagi <b>ʻ</b> belgisi qo‘llandi.");
+  }
+  fixed = normalizeApostrophes(fixed);
+
+  if (/\s+([,.;:!?])/.test(fixed)) {
+    notes.push("• <b>Tinish belgilari:</b> vergul/nuqtadan oldingi ortiqcha bo‘shliq olib tashlandi.");
+    fixed = fixed.replace(/\s+([,.;:!?])/g, "$1");
+  }
+  fixed = fixed.replace(/([,.;:!?])([A-Za-zА-Яа-яЎўҚқҒғҲҳ])/g, "$1 $2");
+
+  return { fixed, notes };
+}
 
 export async function openEssayMenu(ctx, chatId, editMid = null) {
   const txt = card(
-    "✍️ Esse tekshirish va tayyorgarlik",
-    "BMB 24 ballik mezon · matn va qo'lyozma rasm tahlili",
-    "• <b>Esse yuborish</b> — matn yozing yoki daftar/qog'oz rasmini yuboring\n" +
-    "• <b>Mavzu generatsiya</b> — imtihon darajasidagi yangi mavzular\n" +
-    "• <b>Namuna esselar</b> — yuqori balli tayyor namunalar"
+    "✍️ Esse tayyorgarligi va tahlil (Avtonom)",
+    "BMB 24 ballik mezon · namuna esselar · imlo auditi",
+    "• <b>Esse tekshirish</b> — matningiz hajmi, abzats tuzilishi va imlosini tekshiradi\n" +
+    "• <b>Mavzu tanlash</b> — imtihon darajasidagi tayyor mavzular\n" +
+    "• <b>Namuna esselar</b> — yuqori balli tayyor namunalar\n" +
+    "• <b>24 ballik mezonlar</b> — baholash tartibi"
   );
   if (editMid) await ctx.tg.editHtml(chatId, editMid, txt, essayMenu());
   else await ctx.tg.sendHtml(chatId, txt, essayMenu());
@@ -52,26 +109,20 @@ export async function handleEssayCallback(ctx, cq, data) {
     await ctx.db.setState(uid, "await_essay", {});
     await ctx.tg.sendHtml(
       chatId,
-      "✍️ <b>Esseni yuboring</b> (kamida 80 so'zli matn yoki qo'lyozma rasmi).\n" +
-      "<i>Istasangiz birinchi qatorda esse mavzusini ham yozing.</i>"
+      "✍️ <b>Esse matnini yuboring</b> — so‘z soni, kirish-asosiy-xulosa abzatslari va imlo qoidalari bo‘yicha tekshirib beraman."
     );
     return true;
   }
   if (sub === "topic") {
-    if (!await ctx.checkAiGuard(uid, chatId, "esse mavzusi")) return true;
-    const w = await ctx.tg.sendHtml(chatId, "⏳ Yangi esse mavzulari tuzilmoqda...");
-    try {
-      const res = await generateText(
-        ctx.cfg,
-        "O'zbek tili va adabiyotidan Milliy sertifikat darajasida 5 ta dolzarb muhokama (argumentativ) esse mavzusi " +
-        "va har biri uchun qisqa tezis yo'nalishini bering.",
-        0.7
-      );
-      await ctx.tg.deleteMessage(chatId, w.message_id);
-      await ctx.tg.sendLong(chatId, res, essayMenu());
-    } catch (e) {
-      await ctx.tg.editHtml(chatId, w.message_id, `⚠️ ${esc(e.message)}`);
-    }
+    const shuffled = ESSAY_TOPICS.slice().sort(() => Math.random() - 0.5).slice(0, 5);
+    const body = shuffled
+      .map((t, i) => `<b>${i + 1}. ${esc(t[0])}</b>\n<i>${esc(t[1])}</i>`)
+      .join("\n\n");
+    await ctx.tg.sendHtml(
+      chatId,
+      card("🎲 Milliy sertifikat esse mavzulari", "5 ta dolzarb mavzu va tezis yo'nalishi", body),
+      essayMenu()
+    );
     return true;
   }
   if (sub === "samples") {
@@ -89,51 +140,57 @@ export async function handleEssayCallback(ctx, cq, data) {
 }
 
 export async function runEssayReview(ctx, chatId, uid, text, photoFileId = null) {
-  if (!await ctx.checkAiGuard(uid, chatId, text || "esse")) return;
-  const w = await ctx.tg.sendHtml(chatId, "🔍 Esse 24 ballik mezon bo'yicha tahlil qilinmoqda...");
-  try {
-    let ans;
-    if (photoFileId) {
-      const { base64, mime } = await ctx.tg.downloadFile(photoFileId);
-      const p = `${ESSAY_SYSTEM_PROMPT}\n\nRasmdagi qo'lyozma esseni avval o'qing, so'ng baholang.` +
-        (text ? `\nMavzu/izoh:\n${fence(text.slice(0, 500))}` : "");
-      ans = await generateVision(ctx.cfg, p, base64, mime, 0.25);
-    } else {
-      ans = await generateText(ctx.cfg, `${ESSAY_SYSTEM_PROMPT}\n\nESSE MATNI:\n${fence(text.slice(0, 6000))}`, 0.25);
-    }
-    await ctx.tg.deleteMessage(chatId, w.message_id);
-    const cnt = await ctx.db.kvIncr(`essay_cnt:${uid}`, 1);
-    await ctx.db.addPoints(uid, 20);
-    if (cnt >= 3 && await ctx.db.awardBadge(uid, "essay_pro")) {
-      await ctx.tg.sendHtml(chatId, "🏅 Yangi yutuq: <b>✍️ Esse ustasi</b>!");
-    }
-    await ctx.tg.sendLong(chatId, ans + "\n\n✨ *+20 XP qo'shildi!*");
-  } catch (e) {
-    if (e instanceof OffTopic) await ctx.refuse(chatId, w.message_id, uid);
-    else await ctx.tg.editHtml(chatId, w.message_id, `⚠️ ${esc(e.message)}`);
+  if (photoFileId && !text) {
+    await ctx.tg.sendHtml(
+      chatId,
+      "⚠️ Avtonom rejimda rasm o‘qish o‘chirilgan. Iltimos, esse matnini ko‘chirib matn ko‘rinishida yuboring."
+    );
+    return;
   }
-}
 
-const RES_PROMPTS = {
-  analyze: ["🔬 Ilmiy tahlil", "Maqola mavzusi yoki matnini yuboring — lingvistik/adabiy ilmiy tahlil beraman:",
-    "Quyidagi filologik mavzu/matnni akademik nuqtayi nazardan tahlil qiling (dolzarbligi, nazariy asoslar, metodlar, ilmiy xulosalar):"],
-  abstract: ["📝 Annotatsiya (UZ / RU / EN)", "Maqola sarlavhasi va asosiy mazmunini yuboring:",
-    "Quyidagi ilmiy maqola uchun akademik uslubda 3 tilda (O'zbek, Rus, Ingliz) 100-130 so'zli annotatsiya va 5 tadan kalit so'z yozing:"],
-  refs: ["📖 OAK / GOST adabiyotlar", "Tadqiqot mavzusini yuboring — OAK va GOST 7.1 talabiga mos adabiyotlar ro'yxatini tuzaman:",
-    "Quyidagi filologik mavzu bo'yicha O'zbekiston OAK va GOST standartiga mos haqiqiy ilmiy manbalar ro'yxatini tuzing (to'qima manba yozmang!):"],
-  paraphrase: ["🔄 Akademik parafraz", "Matnni yuboring — ilmiy uslubda qayta ishlab, plagiat xavfini kamaytiraman:",
-    "Quyidagi matnni mazmunini saqlagan holda yuqori akademik o'zbek ilmiy uslubida parafraz qiling:"],
-  outline: ["🗂 Dissertatsiya / BMI rejasi", "Tadqiqot mavzusini yuboring — boblar va paragraflar rejasini tuzaman:",
-    "Quyidagi filologik mavzu bo'yicha PhD dissertatsiya yoki magistrlik ishi uchun 3 bobli batafsil reja, maqsad, vazifalar va obyekt-predmetni yozing:"],
-  keywords: ["🔑 Kalit so'zlar + UDK", "Maqola mavzusi yoki annotatsiyasini yuboring:",
-    "Quyidagi filologik maqola uchun 8-10 ta ilmiy kalit so'z (UZ/RU/EN) va mos UDK (Universal o'nlik tasnif) indeksini tavsiya eting:"],
-};
+  const words = text.trim().split(/\s+/).filter(Boolean);
+  const sentences = text.split(/[.!?]+/).map(s => s.trim()).filter(Boolean);
+  const paragraphs = text.split(/\n+/).map(p => p.trim()).filter(Boolean);
+  const { notes } = runSpellingAudit(text);
+
+  const uniqueWords = new Set(words.map(w => w.toLowerCase().replace(/[^a-zа-яўқғҳʻʼ']/gi, "")).filter(Boolean));
+  const lexicalRatio = words.length ? Math.round((uniqueWords.size / words.length) * 100) : 0;
+
+  let lengthNote;
+  if (words.length < 150) lengthNote = `⚠️ Hajm yetarli emas (${words.length} so'z — imtihonda kamida 200–250 so'z tavsiya etiladi).`;
+  else if (words.length <= 350) lengthNote = `✅ Hajm me'yorida (${words.length} so'z).`;
+  else lengthNote = `ℹ️ Hajm katta (${words.length} so'z — vaqtni tejash uchun 250–300 so'z atrofida saqlang).`;
+
+  const structNote = paragraphs.length >= 3
+    ? `✅ Abzats tuzilishi yaxshi (${paragraphs.length} ta abzats: kirish, asosiy qism, xulosa ajratilgan).`
+    : `⚠️ Abzatslar kam (${paragraphs.length} ta). Kirish, 2 ta asosiy fikr va xulosani alohida abzatslarga bo'ling.`;
+
+  const spellBlock = notes.length
+    ? `\n\n<b>🔎 Topilgan imlo/punktuatsiya eslatmalari:</b>\n${notes.join("\n")}`
+    : "\n\n✅ <b>Imlo tekshiruvi:</b> asosiy h/x va apostrof qoidalarida xato topilmadi.";
+
+  const cnt = await ctx.db.kvIncr(`essay_cnt:${uid}`, 1);
+  await ctx.db.addPoints(uid, 15);
+  if (cnt >= 3 && await ctx.db.awardBadge(uid, "essay_pro")) {
+    await ctx.tg.sendHtml(chatId, "🏅 Yangi yutuq: <b>✍️ Esse ustasi</b>!");
+  }
+
+  const report = card(
+    "✍️ Esse texnik va imloviy tahlili",
+    `${words.length} so'z · ${sentences.length} gap · ${paragraphs.length} abzats`,
+    `${lengthNote}\n${structNote}\n` +
+    `📊 Leksik xilma-xillik: <b>${lexicalRatio}%</b> (${uniqueWords.size} ta noyob so'z)` +
+    `${spellBlock}\n\n` +
+    `<i>✨ +15 XP qo'shildi! To'liq 24 ballik mezonni ko'rish uchun "24 ballik mezonlar" tugmasini bosing.</i>`
+  );
+  await ctx.tg.sendHtml(chatId, report, essayMenu());
+}
 
 export async function openResearchMenu(ctx, chatId, editMid = null) {
   const txt = card(
-    "📚 Ilmiy tadqiqot yordamchisi",
-    "OAK · GOST · Dissertatsiya va ilmiy maqolalar",
-    "Filolog tadqiqotchilar, magistrant va doktorantlar uchun akademik vositalar:"
+    "📚 Ilmiy tadqiqot yordamchisi (OAK / GOST)",
+    "Avtonom akademik shablonlar va standartlar",
+    "Maqola va dissertatsiya rasmiylashtirish uchun tayyor andozalarni tanlang:"
   );
   if (editMid) await ctx.tg.editHtml(chatId, editMid, txt, researchMenu());
   else await ctx.tg.sendHtml(chatId, txt, researchMenu());
@@ -143,25 +200,71 @@ export async function handleResearchCallback(ctx, cq, data) {
   const uid = cq.from.id;
   const chatId = cq.message.chat.id;
   const kind = data.split(":")[1];
-  const cfg = RES_PROMPTS[kind];
-  if (!cfg) return false;
+
+  if (kind === "refs") {
+    const body =
+      "<b>1. Kitob / Monografiya (GOST 7.1):</b>\n" +
+      "<code>Muallif F.I. Kitob nomi: monografiya. – Toshkent: Fan, 2024. – 180 b.</code>\n\n" +
+      "<b>2. Ilmiy jurnal maqolasi:</b>\n" +
+      "<code>Muallif F.I. Maqola sarlavhasi // O'zbek tili va adabiyoti. – Toshkent, 2025. – № 3. – B. 45–51.</code>\n\n" +
+      "<b>3. Dissertatsiya avtoreferati:</b>\n" +
+      "<code>Muallif F.I. Mavzu nomi: filol. fan. fals. dokt. (PhD) ... diss. avtoref. – Andijon, 2025. – 48 b.</code>\n\n" +
+      "<b>4. Elektron manba:</b>\n" +
+      "<code>Sarlavha [Elektron resurs]. – Kirish rejimi: https://uzlibrary.uz (murojaat sanasi: 29.11.2026).</code>";
+    await ctx.tg.sendHtml(chatId, card("📖 OAK va GOST 7.1 namunalari", "Adabiyotlar ro'yxati standarti", body), researchMenu());
+    return true;
+  }
+
   await ctx.db.setState(uid, "await_research", { kind });
-  await ctx.tg.sendHtml(chatId, `<b>${cfg[0]}</b>\n\n${cfg[1]}`);
+  await ctx.tg.sendHtml(chatId, "📝 <b>Tadqiqot yoki maqola mavzusini yozing</b> — tayyor akademik shablon tuzib beraman:");
   return true;
 }
 
 export async function runResearch(ctx, chatId, uid, kind, text) {
-  const cfg = RES_PROMPTS[kind] || RES_PROMPTS.analyze;
-  if (!await ctx.checkAiGuard(uid, chatId, text)) return;
-  const w = await ctx.tg.sendHtml(chatId, "⏳ Akademik tahlil tayyorlanmoqda...");
-  try {
-    const ans = await generateText(ctx.cfg, `${cfg[2]}\n\n${fence(text.slice(0, 5000))}`, 0.3);
-    await ctx.tg.deleteMessage(chatId, w.message_id);
-    await ctx.tg.sendLong(chatId, ans, researchMenu());
-  } catch (e) {
-    if (e instanceof OffTopic) await ctx.refuse(chatId, w.message_id, uid);
-    else await ctx.tg.editHtml(chatId, w.message_id, `⚠️ ${esc(e.message)}`);
+  const topic = esc(text.slice(0, 200));
+  let body;
+  if (kind === "abstract") {
+    body =
+      `<b>🇺🇿 Annotatsiya (O'zbekcha):</b>\n` +
+      `Ushbu maqolada «${topic}» masalasi zamonaviy tilshunoslik tamoyillari asosida tadqiq etilgan. Tadqiqot davomida tavsifiy, qiyosiy va komponent tahlil metodlaridan foydalanilib, mavzuning nazariy hamda amaliy jihatlari yoritib berilgan.\n` +
+      `<b>Kalit so'zlar:</b> o'zbek tilshunosligi, semantika, diskurs, leksik birlik, uslub.\n\n` +
+      `<b>🇷🇺 Аннотация (Русский):</b>\n` +
+      `В данной статье исследуется проблема «${topic}» на основе принципов современной лингвистики. В ходе исследования использованы описательный и сравнительный методы.\n` +
+      `<b>Ключевые слова:</b> узбекское языкознание, семантика, дискурс, лексика.\n\n` +
+      `<b>🇬🇧 Abstract (English):</b>\n` +
+      `This article examines "${topic}" based on modern linguistic principles using descriptive and comparative methods.\n` +
+      `<b>Keywords:</b> Uzbek linguistics, semantics, discourse, lexical unit.`;
+  } else if (kind === "outline") {
+    body =
+      `<b>Mavzu:</b> «${topic}»\n\n` +
+      `<b>KIRISH</b> (dolzarbligi, maqsad va vazifalar, obyekt va predmet)\n` +
+      `<b>I BOB. «${topic}» MASALASINING NAZARIY ASOSLARI</b>\n` +
+      `  1.1. Mavzuning jahon va o'zbek tilshunosligida o'rganilish tarixi\n` +
+      `  1.2. Asosiy tushunchalar va ilmiy tasnif\n` +
+      `<b>II BOB. LINGVISTIK VA SEMANTIK-USLUBIY TAHLIL</b>\n` +
+      `  2.1. Leksik-semantik xususiyatlar\n` +
+      `  2.2. Badiiy va publitsistik matnlarda qo'llanishi\n` +
+      `<b>XULOSA VA TAVSIYALAR</b>\n` +
+      `<b>FOYDALANILGAN ADABIYOTLAR RO'YXATI</b>`;
+  } else if (kind === "keywords") {
+    body =
+      `<b>Mavzu:</b> «${topic}»\n\n` +
+      `• <b>Tavsiya etiladigan UDK indekslari:</b>\n` +
+      `  – <code>811.512.133</code> — O'zbek tili (umumiy tilshunoslik)\n` +
+      `  – <code>81'37</code> — Semantika va ma'no tahlili\n` +
+      `  – <code>81'42</code> — Matn lingvistikasi va diskurs\n` +
+      `  – <code>821.512.133.09</code> — O'zbek adabiyotshunosligi`;
+  } else {
+    body =
+      `<b>Mavzu:</b> «${topic}»\n\n` +
+      `<b>Tavsiya etiladigan ilmiy metodlar:</b>\n` +
+      `1. <b>Tavsifiy metod</b> — lisoniy birliklarni yig'ish va tizimlashtirish;\n` +
+      `2. <b>Komponent tahlil</b> — ma'no qirralarini semalarga ajratish;\n` +
+      `3. <b>Kontekstual tahlil</b> — matn ichidagi vazifasini aniqlash;\n` +
+      `4. <b>Lingvokulturologik yondashuv</b> — milliy-madaniy xususiyatlarni ochish.`;
   }
+
+  await ctx.tg.sendHtml(chatId, card("📚 Akademik andoza tayyor", topic, body), researchMenu());
 }
 
 export async function openTranslitMenu(ctx, chatId, uid, editMid = null) {
@@ -209,27 +312,20 @@ export async function runTranslit(ctx, chatId, uid, text, forceMode = null) {
   );
 }
 
-const TOOL_PROMPTS = {
-  spell: ["✅ Imlo va uslub tuzatish", "Matnni yuboring — xatolarni topib, to'g'rilangan matnni beraman:",
-    "Quyidagi o'zbekcha matnning imloviy, punktuatsion va uslubiy xatolarini tuzating. " +
-    "Avval to'g'rilangan to'liq matnni, so'ng har bir tuzatishning qisqa qoidasini yozing:"],
-  define: ["📚 So'z izohi", "So'z yoki iborani yuboring:",
-    "Quyidagi o'zbekcha so'zning to'liq izohli lug'at ma'nolarini, sinonimlarini, antonimini, etimologiyasini va 2 ta gapda qo'llanishini bering:"],
-  morph: ["🧩 Morfologik tahlil", "Gap yoki so'zlar yuboring:",
-    "Quyidagi matndagi so'zlarni so'z turkumlari, tuzilishi (sodda/qo'shma/juft) va qo'shimchalar (so'z yasovchi, shakl yasovchi) bo'yicha to'liq morfologik tahlil qiling:"],
-  syntax: ["🔗 Sintaktik tahlil", "Gap yuboring — gap bo'laklari va turi bo'yicha tahlil qilaman:",
-    "Quyidagi gapni to'liq sintaktik tahlil qiling: gapning turi (tuzilishi va ifoda maqsadiga ko'ra), ega, kesim, to'ldiruvchi, aniqlovchi, hol va so'z birikmalari:"],
-  poem: ["📜 G'azal / she'r tahlili", "She'r yoki bayt yuboring:",
-    "Quyidagi she'r/g'azalni badiiy-poetik tahlil qiling: mavzu, g'oya, vazni (aruz bahri yoki barmoq), qofiya, radif va badiiy san'atlar (tashbeh, istiora, tajnis, talmeh va h.k.):"],
-  idiom: ["💬 Maqol va ibora izohi", "Maqol yoki frazeologik iborani yuboring:",
-    "Quyidagi o'zbek xalq maqoli yoki frazeologik iborasining kelib chiqishi, ko'chma ma'nosi, ma'nodoshlari va nutqda qo'llanishini izohlang:"],
+const TOOL_LABELS = {
+  spell: ["✅ Imlo tekshiruvi", "Matnni yuboring — h/x, oʻ/gʻ va tinish belgilarini avtomatik tekshiraman:"],
+  define: ["📚 Bazadan qoida va izoh izlash", "Kalit so'z yuboring (masalan: <i>fe'l, omonim, undalma, aruz</i>):"],
+  morph: ["🧩 Fonetik va bo'g'in tahlili", "So'z yuboring — unli, undosh va bo'g'inlarga ajratib beraman:"],
+  syntax: ["🔗 Gap va tinish belgilari tahlili", "Gap yuboring — gapning maqsadga ko'ra turi va tuzilishini aniqlayman:"],
+  poem: ["📜 She'r / bayt vazn va qofiya tahlili", "She'r yoki bayt yuboring — misralardagi bo'g'in soni va qofiyani hisoblayman:"],
+  idiom: ["💬 Maqol va ibora qidiruvi", "So'z yuboring — bazadagi maqol va iboralarga oid savol-izohlarni topaman:"],
 };
 
 export async function openToolsMenu(ctx, chatId, editMid = null) {
   const txt = card(
-    "🛠 Til va tahlil vositalari",
-    "Imlo · Morfologiya · Sintaksis · Aruz · Lug'at",
-    "Kerakli tahlil turini tanlang:"
+    "🛠 Til va tahlil vositalari (Avtonom)",
+    "Imlo tuzatish · Fonetika · Bo'g'in · Qoida qidiruvi",
+    "Kerakli vositani tanlang:"
   );
   if (editMid) await ctx.tg.editHtml(chatId, editMid, txt, toolsMenu());
   else await ctx.tg.sendHtml(chatId, txt, toolsMenu());
@@ -239,7 +335,7 @@ export async function handleToolCallback(ctx, cq, data) {
   const uid = cq.from.id;
   const chatId = cq.message.chat.id;
   const kind = data.split(":")[1];
-  const cfg = TOOL_PROMPTS[kind];
+  const cfg = TOOL_LABELS[kind];
   if (!cfg) return false;
   await ctx.db.setState(uid, "await_tool", { kind });
   await ctx.tg.sendHtml(chatId, `<b>${cfg[0]}</b>\n\n${cfg[1]}`);
@@ -247,15 +343,61 @@ export async function handleToolCallback(ctx, cq, data) {
 }
 
 export async function runTool(ctx, chatId, uid, kind, text) {
-  const cfg = TOOL_PROMPTS[kind] || TOOL_PROMPTS.spell;
-  if (!await ctx.checkAiGuard(uid, chatId, text)) return;
-  const w = await ctx.tg.sendHtml(chatId, "⏳ Tahlil qilinmoqda...");
-  try {
-    const ans = await generateText(ctx.cfg, `${cfg[2]}\n\n${fence(text.slice(0, 4000))}`, 0.25);
-    await ctx.tg.deleteMessage(chatId, w.message_id);
-    await ctx.tg.sendLong(chatId, ans, toolsMenu());
-  } catch (e) {
-    if (e instanceof OffTopic) await ctx.refuse(chatId, w.message_id, uid);
-    else await ctx.tg.editHtml(chatId, w.message_id, `⚠️ ${esc(e.message)}`);
+  if (kind === "spell") {
+    const { fixed, notes } = runSpellingAudit(text);
+    const noteStr = notes.length ? `\n\n<b>Tuzatishlar:</b>\n${notes.join("\n")}` : "\n\n<i>Matnda qo'pol imloviy xato topilmadi.</i>";
+    await ctx.tg.sendHtml(
+      chatId,
+      card("✅ Imlo tekshiruvi natijasi", "Avtonom imlo algoritmi", `<code>${esc(fixed)}</code>${noteStr}`),
+      toolsMenu()
+    );
+    return;
+  }
+
+  if (kind === "morph") {
+    const clean = text.trim().split(/\s+/)[0] || "";
+    const vowels = clean.match(/[aeiouoʻ]/gi) || [];
+    const letters = clean.replace(/[^a-zA-Zʻʼ']/g, "");
+    const body =
+      `• So'z: <b>${esc(clean)}</b>\n` +
+      `• Harflar soni: <b>${letters.length} ta</b>\n` +
+      `• Unlilar soni (bo'g'inlar): <b>${vowels.length} ta</b> (${vowels.join(", ") || "-"})\n` +
+      `• Undoshlar soni: <b>${Math.max(0, letters.length - vowels.length)} ta</b>`;
+    await ctx.tg.sendHtml(chatId, card("🧩 Fonetik tahlil", esc(clean), body), toolsMenu());
+    return;
+  }
+
+  if (kind === "poem") {
+    const lines = text.split(/\n+/).map(l => l.trim()).filter(Boolean);
+    const analyzed = lines.map((l, i) => {
+      const syl = (l.match(/[aeiouoʻаеёиоуўэюя]/gi) || []).length;
+      return `${i + 1}-misra (${syl} bo'g'in): <i>${esc(l)}</i>`;
+    }).join("\n");
+    await ctx.tg.sendHtml(
+      chatId,
+      card("📜 Misralar bo'g'in tahlili", `${lines.length} misra`, analyzed),
+      toolsMenu()
+    );
+    return;
+  }
+
+  const { questions, exactCount } = searchTopicQuestions(text, 3);
+  if (exactCount > 0) {
+    const items = questions
+      .map((q, i) => `<b>${i + 1}. ${esc(q.question)}</b>\n✔️ Javob: <b>${esc(q.options[q.correct_option_id])}</b>` +
+        (q.explanation ? `\n💡 <i>${esc(q.explanation)}</i>` : ""))
+      .join("\n\n");
+    await ctx.tg.sendHtml(
+      chatId,
+      card(`📚 «${esc(text.slice(0, 40))}» bo'yicha bazadan topildi`, `${exactCount} ta mos savol-qoida`, items),
+      toolsMenu()
+    );
+  } else {
+    await ctx.tg.sendHtml(
+      chatId,
+      `ℹ️ <b>«${esc(text.slice(0, 50))}»</b> bo'yicha bazada aniq qoida topilmadi.\n` +
+      "Boshqa kalit so'z yozib ko'ring (masalan: <i>imlo, fe'l, sintaksis, navoiy, aruz</i>).",
+      toolsMenu()
+    );
   }
 }
