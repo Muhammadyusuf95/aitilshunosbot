@@ -1,30 +1,102 @@
 import BAZA from "./data/baza.json";
 import { tashkentDate } from "./config.js";
 
-const RAW = Array.isArray(BAZA) ? BAZA : BAZA.questions || [];
-const ALL = [];
-const BY_SEC = {};
+function extractRawList(input) {
+  const data =
+    input && typeof input === "object" && "default" in input && !Array.isArray(input)
+      ? input.default
+      : input;
+
+  if (Array.isArray(data)) return data;
+  if (!data || typeof data !== "object") return [];
+
+  for (const key of ["questions", "tests", "items", "data", "baza", "savollar"]) {
+    if (Array.isArray(data[key])) return data[key];
+  }
+
+  const combined = [];
+  for (const [secName, val] of Object.entries(data)) {
+    if (Array.isArray(val)) {
+      for (const item of val) {
+        if (item && typeof item === "object") {
+          combined.push({ bolim: secName, ...item });
+        }
+      }
+    }
+  }
+  return combined;
+}
 
 export function validateQuestion(q) {
   if (!q || typeof q !== "object") return null;
-  const question = String(q.question || q.savol || "").trim();
-  const rawOpts = q.options || q.variantlar;
-  if (!question || !Array.isArray(rawOpts) || rawOpts.length < 4) return null;
 
-  const options = rawOpts.slice(0, 4).map(o => String(o ?? "").trim());
-  if (options.some(o => !o)) return null;
+  const question = String(
+    q.question ?? q.savol ?? q.text ?? q.q ?? q.matn ?? q.title ?? ""
+  ).trim();
+  if (!question) return null;
 
-  let correct = Number(q.correct_option_id ?? q.javob ?? 0);
-  if (!Number.isInteger(correct) || correct < 0 || correct > 3) correct = 0;
+  let rawOpts = q.options ?? q.variantlar ?? q.variants ?? q.opts ?? q.answers ?? q.choices;
+  if (!Array.isArray(rawOpts)) {
+    if (rawOpts && typeof rawOpts === "object") {
+      rawOpts = ["A", "B", "C", "D", "a", "b", "c", "d"]
+        .filter(k => k in rawOpts)
+        .slice(0, 4)
+        .map(k => rawOpts[k]);
+    } else if (("a" in q && "b" in q) || ("A" in q && "B" in q)) {
+      rawOpts = [q.a ?? q.A, q.b ?? q.B, q.c ?? q.C, q.d ?? q.D].filter(
+        v => v !== undefined && v !== null
+      );
+    }
+  }
+
+  if (!Array.isArray(rawOpts) || rawOpts.length < 2) return null;
+
+  const options = rawOpts
+    .slice(0, 4)
+    .map(o =>
+      (typeof o === "object" && o !== null
+        ? String(o.text ?? o.label ?? o.value ?? "")
+        : String(o ?? "")
+      ).trim()
+    )
+    .filter(Boolean);
+
+  if (options.length < 2) return null;
+  while (options.length < 4) options.push("—");
+
+  const rawAns =
+    q.correct_option_id ?? q.correct ?? q.answer ?? q.javob ?? q.ans ?? q.togri_javob ?? q.right ?? 0;
+  let correct = 0;
+
+  if (typeof rawAns === "number" && Number.isInteger(rawAns)) {
+    correct = rawAns >= 0 && rawAns <= 3 ? rawAns : rawAns >= 1 && rawAns <= 4 ? rawAns - 1 : 0;
+  } else {
+    const ansStr = String(rawAns).trim();
+    const upper = ansStr.toUpperCase();
+    if (["A", "B", "C", "D"].includes(upper)) {
+      correct = ["A", "B", "C", "D"].indexOf(upper);
+    } else if (/^[0-3]$/.test(ansStr)) {
+      correct = Number(ansStr);
+    } else if (ansStr === "4") {
+      correct = 3;
+    } else {
+      const idx = options.findIndex(o => o.toLowerCase() === ansStr.toLowerCase());
+      correct = idx >= 0 ? idx : 0;
+    }
+  }
 
   return {
     question,
     options,
     correct_option_id: correct,
-    explanation: String(q.explanation || q.izoh || "").trim(),
-    bolim: String(q.bolim || q.section || "Umumiy").trim() || "Umumiy",
+    explanation: String(q.explanation ?? q.izoh ?? q.tushuntirish ?? q.comment ?? "").trim(),
+    bolim: String(q.bolim ?? q.section ?? q.category ?? q.mavzu ?? "Umumiy").trim() || "Umumiy",
   };
 }
+
+const RAW = extractRawList(BAZA);
+const ALL = [];
+const BY_SEC = {};
 
 for (const q of RAW) {
   const v = validateQuestion(q);
