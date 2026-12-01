@@ -8838,7 +8838,987 @@
     ],
     "correct_option_id": 0,
     "explanation": ""
-  }
+  },
+    {
+      "id": "turon_olmosh_ravish_01",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi javobda harakat-holatning bajarilish oʻrnini va paytini ifodalovchi ravishlar qoʻllangan?\n1) oldinda 2) yaqinda 3) uzoqdan 4) orqada 5) olisda",
+      "options": [
+        "1,3,5",
+        "2,3,5",
+        "1,2,3",
+        "1,2,3,4,5"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_02",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Faqatgina arab tilidan oʻzlashgan soʻzlarga qoʻshilib, holat ravishi yasovchi qoʻshimcha qaysi javobda koʻrsatilgan?",
+      "options": [
+        "–larcha",
+        "–an",
+        "–ona",
+        "–alla"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_03",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Harakat-holatning kutilmagan paytda tez yuzaga kelganini ifodalovchi ravishlar qaysi javobda berilgan?\n1) birdan 2) toʻsatdan 3) qoʻqqisdan 4) birdaniga 5) zimdan",
+      "options": [
+        "1,2,3,4,5",
+        "1,2,3,4",
+        "1,2,3",
+        "1,2"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_04",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Yasama ravishlar qanday hosil qilinadi?\n1) yasashga asos qismga yasovchi qoʻshimcha qoʻshish bilan\n2) soʻzlarni bir-biriga qoʻshish bilan\n3) asosni takrorlash bilan\n4) asoslarni juftlash bilan",
+      "options": [
+        "1",
+        "1,2",
+        "1,2,3,4",
+        "1,2,4"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_05",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Ayrim ravishlar tarkibida qaysi qoʻshimchalar yaxlitlanib, asosdan ajralmas holga kelishi mumkin?\n1) –dan 2) –ga 3) –da 4) –lar 5) –i(-si) 6) –ra",
+      "options": [
+        "1,2,3",
+        "1,2,3,5",
+        "1,2,4,5,6",
+        "1,2,3,4,5,6"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_06",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda yasama ravish qoʻllangan?",
+      "options": [
+        "Bu gap otamning nomiga isnod-ku",
+        "Xotinchasiga tayangan erkakda gʻurur boʻlmaydi",
+        "Bu yerda nima qilib turibsiz, yigitcha?",
+        "Havo biroz sovuq boʻlsa ham koʻylakchang kelaverdim"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_07",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gaplarda ravish qoʻllanmagan?\n1) Hozir ham hech kim ismimni aytib chaqirmaydi\n2) Yigitlarimiz har qanday topshiriqni bajarishga hozir\n3) Toza qalbda dogʻ boʻlmas\n4) Meni toza ahmoq qilding, bola\n5) Ularni koʻchada yangi koʻrdim\n6) Sen yangi darsliklarni ham oʻqib chiq",
+      "options": [
+        "1,3,5",
+        "2,4,6",
+        "2,3,6",
+        "1,4,5"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_08",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda miqdor-daraja ravishi qoʻllangan?",
+      "options": [
+        "Bu hol bilan seni tirnoqcha ham oqlab boʻlmaydi",
+        "Oldinda meni shon-shuhrat kutmoqda edi",
+        "Terak bilan yongʻoq yonma-yon oʻsibdi",
+        "Orqadan soy sharqirab oqar edi"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_09",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda aniqlovchi vazifasida qoʻllangan ravish qatnashgan?",
+      "options": [
+        "Ular piyoda sekin-sekin oʻrdaga bordilar",
+        "Ajdodlar yodi hamisha qalbimizda yashaydi",
+        "Orqasiga qarasa, uzoqdan bir hoʻkiz uni toʻxtovsiz chaqirib kelyapti",
+        "Nasim Anvarning bolalikdagi yaqin doʻsti edi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_10",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda miqdor-daraja ravishi qoʻllanmagan?",
+      "options": [
+        "Yaxshiligingiz sira-sira yerda qolmaydi",
+        "Qaddini rostlab, eshikni uzoq taqillatdi",
+        "U aravani Nuriddin minganini koʻrib, xiyla yengil tortdi",
+        "Quyoncha boʻri ta’qibidan arang qochib qutilibdi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_11",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda holat ravishi qoʻllangan?",
+      "options": [
+        "Ruboiyni ichida oʻqidi",
+        "Yigitlar olgʻa qadam bosishdi",
+        "Qozi kambagʻalni sira yengolmagan ekan",
+        "Chol va kampir behad sevindi"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_12",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda ravish qoʻllanmagan?",
+      "options": [
+        "Choyni naridan beri ichib, otxonaga yugurdim",
+        "Men xuddi shuni kutib turgandek, darhol javob bera qoldim",
+        "Solmon ota gapni uzoqdan boshladi",
+        "Men yolgʻondan hazar qilaman"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_13",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda ravish qoʻllangan?",
+      "options": [
+        "Qish kechasi uzun boʻladi",
+        "Men kunduzi uyda boʻlmayman",
+        "Birdan kichik musbat sonlar kasr sonlardir",
+        "Yozning kechalari iliq va quruq boʻladi"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_14",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda maqsad ravishi qoʻllangan?",
+      "options": [
+        "Mahmudjon shartga noiloj koʻndi",
+        "Gap katta boʻlmasa Komil Hoji Toshkentdan azza-bazza kelarmidi?!",
+        "Bu kitobni men ham oʻqimoqchiman",
+        "Oldimizga qoʻygan maqsaddan, qasddan,\nQaytmasmiz manzilga yetmaguncha to"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_15",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Morfologik usul bilan, asosan, ravishlarning qaysi ma’no turi yasaladi?",
+      "options": [
+        "oʻrin",
+        "payt",
+        "holat",
+        "daraja-miqdor"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_16",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi qoʻshimcha yordamida payt ravishi yasaladi?",
+      "options": [
+        "–siga",
+        "–larcha",
+        "alla–",
+        "–layin"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_17",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda otlashgan ravish qoʻllangan?",
+      "options": [
+        "Mustaqillik yillarida ta’lim tizimi tubdan isloh qilindi",
+        "Ikkingiz ham tezda idoraga yetib kelinglar",
+        "Koʻpdan quyon qochib qutilmas",
+        "Onajonim kechalari kirib chiqar tushimga"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_18",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi javobda qoʻshma ravishlar berilmagan?",
+      "options": [
+        "shu payt, shu kuni",
+        "har doim, har dam",
+        "biroz, biratoʻla",
+        "bir xil, hech qachon"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_19",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda oʻrin ravishi qoʻllangan?\n1) Yaqindan musiqa ovozi eshitila boshladi\n2) Siz uni yaqindan tanimaysiz\n3) Bu taomil yaqindan odat tusiga kirdi",
+      "options": [
+        "1,2,3",
+        "2,3",
+        "1,3",
+        "1"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_20",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Yasama ravishlar tuzilishiga koʻra qanday soʻzlar boʻlishi mumkin?\n1) sodda soʻz 2) qoʻshma soʻz 3) juft soʻz 4) takroriy soʻz",
+      "options": [
+        "1,2",
+        "1",
+        "2",
+        "1,2,3,4"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_21",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda yasama daraja-miqdor ravishi qoʻllangan?",
+      "options": [
+        "Reaktiv samalyotlar yashindek uchadi",
+        "Vaziyatni xolisona baholash vijdon amri",
+        "Dorini ichgach xiyol yengil tortdi",
+        "Shunday vaziyatda zarracha xato qilishga ham haqqimiz yoʻq"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_22",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda ravish qoʻllangan?",
+      "options": [
+        "Ikkining ildizi birdan katta boʻladi",
+        "Normurod aka halol inson, yolgʻondan hazar qiladi",
+        "Shu gapga rostdan ishondingizmi?",
+        "Qutbning kechasi olti oy davom etadi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_23",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Shu payt yotogʻimizdan bolalar birin-ketin koʻzlarini uqalab, har yoqqa qarab chiqib kela boshladilar.\nUshbu gapda ravishlarning qaysi ma’no turlari qoʻllangan,",
+      "options": [
+        "holat, oʻrin, payt",
+        "holar, payt",
+        "holat, oʻrin",
+        "payt, oʻrin"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_24",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda predmetning belgisini bildirgan ravish qoʻllangan?",
+      "options": [
+        "Kelajagim koʻzlayman, burro-burro soʻzlayman",
+        "Biz qurilishda kechgacha yurib zerikmadik",
+        "Koʻpi ketdi, ozi qoldi",
+        "Qachondir seni tez fe’ling barbod qiladi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_25",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda belgining me’yoridan ortiqligini ifodalagan ravish sifat vazifasida qoʻllangan?",
+      "options": [
+        "“Sirius” kometasi Merkuriy sayyorasiga juda yaqin uchib oʻtishi kuzatilmoqda",
+        "Ular yolgʻizoyoq yoʻldan nuhoyatda sekin yurishdi",
+        "Erta oʻrtoqlarimga toza maqtanadigan boʻldim-da",
+        "Sayyoramizdan juda olis yulduzlargacha boʻlgan masofa million yorugʻlik yilini tashkil etadi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_26",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi javobda ham ot, ham sifat, ham ravish yasovchi qoʻshimcha koʻrsatilgan?",
+      "options": [
+        "–an",
+        "–in",
+        "bar–",
+        "–lab"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_27",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi hukm notoʻgʻri?",
+      "options": [
+        "Ravish otga tobelanishi mumkin",
+        "ravish fe’lga tobelanishi mumkin",
+        "ravish be’lgi ifodalovchi soʻzga tobelanishi mumkin",
+        "barcha hukmlar toʻgʻri"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_28",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi javobda sabab ravishi berilgan?",
+      "options": [
+        "ataylab",
+        "joʻrttaga",
+        "qasddan",
+        "noiloj"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_29",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda payt ravishi qoʻllangan?",
+      "options": [
+        "Majlis tugagach uyga qaytdik",
+        "Paxta terimi tugamaguncha hech qayoqqa keta olmayman",
+        "Hamshira ishga kechikib keldi",
+        "Shanba kuni ishdan vaqtli qaytdim"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_30",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda yasama sifatdan yasalgan yasama ravish qoʻllangan?",
+      "options": [
+        "Jinoyatchilarni tiriklay qoʻlga olishdi",
+        "Koʻchada oliftanamo kiyingan bir rus kishisi kimnidir kutib turardi",
+        "Biroz kuch toʻplash uchun chalqanchasiga yotdi",
+        "Lola aybdorlarcha yerga qaradi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_31",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda sifat vazifasida qoʻllangan ravish va ravish vazifasida qoʻllangan sifat qatnashgan?",
+      "options": [
+        "Kampir yangi hovlida uzoq yashamadi",
+        "Salim qiyin vazifani osongina hal qildi",
+        "Yaqin qarindoshlarimiz uzoqda yashashadi",
+        "Piyoda askarlar yaxshi tayyorlanishgan"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_32",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi koʻplikni ifodalovchi kishilik olmoshlari birlik ma’nosida qoʻllanishi mumkin?",
+      "options": [
+        "Biz, Siz",
+        "Siz, Ular",
+        "Biz, Ular",
+        "Biz, Siz, Ular"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_33",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Olmoshlarning qaysi turi egalik shakllarisiz kelishik shakllari bilan qoʻllanmaydi?",
+      "options": [
+        "kishilik",
+        "oʻzlik",
+        "koʻrsatish",
+        "boʻlishsizlik"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_34",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Olmoshlarining qaysi turi egalik shakllarini bilan qoʻllanmaydi?",
+      "options": [
+        "oʻzlik",
+        "kishilik",
+        "soʻroq",
+        "belgilash"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_35",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Tinglovchiga ishora qiluvchi shaxs olmoshlari qaysilar?",
+      "options": [
+        "men, biz",
+        "sen, siz",
+        "u, ular",
+        "sen, siz, u, ular"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_36",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Uch shaxsdan biriga ishora qiluvchi olmoshlar qaysi?",
+      "options": [
+        "kishilik",
+        "belgilash",
+        "koʻrsatish",
+        "gumon"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_37",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qanday olmoshlar ishtirok etgan gaplarning kesimi inkor shaklida boʻladi?",
+      "options": [
+        "koʻrsatish",
+        "belgilash",
+        "boʻlishsizlik",
+        "gumon"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_38",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Olmoshlarning qaysi turi gapda boshqa soʻzlarga nisbatan kuchliroq va balandroq talaffuz etiladi hamda mantiqiy urgʻuga ega boʻladi?",
+      "options": [
+        "boʻlishsizlik",
+        "belgilash",
+        "soʻroq",
+        "koʻrsatish"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_39",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Oldingi gap, gapdagi biron-bir soʻz, soʻz birikmasi oʻrnida qoʻllanib, ularga ishora qiluvchi yoki ularni aniqlab keluvchi olmosh turini belgilang",
+      "options": [
+        "belgilash",
+        "boʻlishsizlik",
+        "koʻrsatish",
+        "gumon"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_40",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Shaxs, narsa, belgi-xususiyat va harakat-holat kabilarni toʻpdan ajratib yoki jamlab-umumlashtirib ifodalovchi olmosh turi qaysi?",
+      "options": [
+        "boʻlishsizlik",
+        "belgilash",
+        "gumon",
+        "kishilik"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_41",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Koʻrsatish olmoshi oʻzi aniqlayotgan soʻzga nisbatan qanday holatda oʻrinlashadi?",
+      "options": [
+        "oʻzi aniqlayotgan soʻzdan oldin",
+        "oʻzi aniqlayotgan soʻzdan keyin",
+        "oʻzi aniqlayotgan soʻzdan oldin yoki keyin",
+        "koʻrsatish olmoshlari soʻzlarni aniqlamaydi"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_42",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gaplarda kishilik olmoshi qoʻllangan?\n1) U bola juda ayyor koʻrinadi\n2) U maktabni a’lo baholar bilan yakunlagan edi\n3) U tekis va asfalt yoʻldan besh-olti kilometr yurib qaytmoqchi edi\n4) U davlatda oʻquvchilar ham oʻng, ham soʻl qoʻl bilan yozishga orgatilar ekan",
+      "options": [
+        "1,3",
+        "2,4",
+        "1,4",
+        "2,3"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_43",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gaplarda boʻlishsizlik olmoshi qoʻllangan?\n1) Bolani bir nima chaqdi shekilli, gʻingshib qoʻydi\n2) Hammaga sovgʻa olibsan-u, menga bir narsa olib kelmabsan-da, joʻra?!\n3) Koʻchada bir kishi siz bilan uchrashmoqchi ekanligi aytdi\n4) Shunday yangilik boʻlibdi-yu, bir kishi meni ogohlantirmabdi-da!",
+      "options": [
+        "2,3,4",
+        "1,2,4",
+        "2,4",
+        "1,3"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_44",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi javobda olmosh gapga ishora qilmagan?",
+      "options": [
+        "Bizning qarorimiz shu: majlisda hamma qatnashadi",
+        "Orzum shul: oʻchmasin yongan chirogʻing",
+        "Istagim shuki, doimo tinchlik boʻlsin",
+        "Xolid toshni oʻn marta koʻtardi. Men ham shuncha koʻtardim."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_45",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Hamid Olimjon oʻz she’riyatida shunday kamolot darajasiga erishdiki, u soʻzdan tanbur torlaridek turli pardalarda foydalanar, uni oʻynata, jaranglata bilardi.\nGapda tushum kelishigidagi olmosh qaysi soʻzga ishora qilgan?",
+      "options": [
+        "she’riyat",
+        "tanbur",
+        "soʻz",
+        "H. Olimjon"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_46",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi hukm notoʻgʻri?",
+      "options": [
+        "Olmosh soʻz oʻrnida qoʻllana oladi.",
+        "Olmosh soʻz birikmasi oʻrnida qoʻllana oladi",
+        "Olmosh gap oʻrnida qoʻllana oladi",
+        "Olmosh matn oʻrnida qoʻllana olmaydi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_47",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Har uchala shaxsdagi kishilik olmoshlari oʻrnida qoʻllanib, koʻpincha shaxsni, ba’zan predmetni koʻrsatuvchi olmosh turi qaysi?",
+      "options": [
+        "gumon",
+        "belgilash",
+        "oʻzlik",
+        "koʻrsatish"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_48",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Hozirgi oʻzbek tilida kamtarlik ma’nosida ba’zan men olmoshi oʻrnida qaysi soʻz qoʻllanishi kuzatiladi?",
+      "options": [
+        "kamina",
+        "faqir",
+        "qulingiz",
+        "banda"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_49",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "“Janoblarini yangi bir vazifaga tayinlamoq niyatida edim”,—dedi Husayn Boyqaro Alisherga.\nMazkur gapdagi janoblari soʻzi qaysi kishilik olmoshi oʻrnida qoʻllangan?",
+      "options": [
+        "sen",
+        "men",
+        "biz",
+        "u"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_50",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Olmoshlarning qaysi turlari takroriy holda qoʻllana oladi?\n1) oʻzlik 2) koʻrsatish 3) belgilash 4) soʻroq",
+      "options": [
+        "1,3,4",
+        "1,2,4",
+        "1,2,3,4",
+        "2,3,4"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_51",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Olmoshlarning qaysi turlari juft holda qoʻllana oladi?\n1) koʻrsatish 2) kishilik 3) belgilash 4) boʻlishsizlik",
+      "options": [
+        "1,2,3,4",
+        "1,2,4",
+        "1,2",
+        "1,2,3"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_52",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Olmoshlarning qaysi turi qoʻshma soʻz shaklida boʻlishi kuzatiladi?\n1) belgilash 2) boʻlishsizlik 3) koʻrsatish 4) gumon 5) soʻroq",
+      "options": [
+        "1,2,3,4,5",
+        "1,2,4",
+        "1,2,3",
+        "1,2,5"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_53",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Quyida qoʻllangan olmoshlar nechta?\nBarcha shodlik senga boʻlsin, bari sitam, zorlik menga\nBarcha dildorlik senga-yu, barcha xushtorlik menga.",
+      "options": [
+        "6",
+        "8",
+        "4",
+        "7"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_54",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda gumon olmoshi qoʻllanmagan?",
+      "options": [
+        "Aniq yili esimda yoʻq,\nAllaqaysi zamonda\nBir qishloqda ota-oʻgʻil\nYashar ekan omonda.",
+        "Kimdir ot yetaklab oʻtar azonda,\nUzilar koʻchaning sahargi tushi",
+        "Hazil-huzul bilan birpasda allaqancha piyozni qanorlarga joyladik",
+        "Bu uyga koʻpdan beri hech kim kirmagan ekan, hamma yoqda oʻrgimchak toʻr yoyib tashlagan."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_55",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda belgi-xususiyat soʻrogʻ oʻrnida narsahodisa soʻrogʻini ifodalovchi olmosh qoʻllangan?\n1) “Nima ishlari bor ekan?”,—soʻradi Zulayho xola\n2) Bu nima sharmandagarchilik, bu nima behayolik!\n3) Nima masalada boʻlsa ham, tortinmasdan, bemalol murojaat qilishingiz mumkin\n4) Nima sogʻlikka foydali va nima zararli ekanini yaxshi bilasan, bolam",
+      "options": [
+        "1,2,3,4",
+        "1,2,4",
+        "1,2,3",
+        "1,2"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_56",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi javobda narsaning miqdori gumonli ekanligi ifodalangan?",
+      "options": [
+        "Allaqayerdan oyim paydo boʻldi",
+        "Oʻzbek oyim nimadir demoqchi edi, Oybodoq dasturxon koʻtarib kirib qoldi",
+        "Hazil-huzul bilan birpasda allaqancha piyozni qanorlarga joyladik",
+        "Normurod Shomurodov allaqanday shubhadan yuragi zirqirab oʻz kabinetiga kirdi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_57",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda boʻlishsizlik olmoshi qoʻllanmagan?",
+      "options": [
+        "Hunarli odam hech qachon kam boʻlmaydi",
+        "Hech bandaning boshiga farzand dogʻini solmasin",
+        "Hech bir masala barcha davrlarda ham ta’lim va tarbiyachalik muhim boʻlmagan.",
+        "Nega buncha gʻamgin nayning navosi,\nNega qalbim toʻla oʻkinch va malol?"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_58",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Sodda olmoshlar berilgan javobni belgilang.",
+      "options": [
+        "hech qachon, har qanday",
+        "kimdir, allaqaysi",
+        "bunaqa, shunday",
+        "ana u, mana bu"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_59",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Olmoshlarning qaysi turida bir vaqtda kelishik, egalik shakli belgisiz qoʻllanishi mumkin?",
+      "options": [
+        "kishilik",
+        "soʻroq",
+        "oʻzlik",
+        "gumon"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_60",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Kishilik olmoshlari kelishik qoʻshimchalari bilan turlanganda qanday fonetik hodisalar kuzatiladi?\n1) tovush tushishi 2) tovush almashishi 3) tovush orttirilishi",
+      "options": [
+        "1,2,3",
+        "1,2",
+        "2,3",
+        "1,3"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_61",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Nechanchi shaxsdagi kishilik olmoshlari nutq ishtirokchilarini ifodalaydi?",
+      "options": [
+        "I shaxs",
+        "II shaxs",
+        "III shaxs",
+        "I va II shaxs"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_62",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda belgilash olmoshi ot oʻrnida qoʻllangan?",
+      "options": [
+        "Hamma yaratiqning ibtidosi va intihosi bor",
+        "Har qaysi oliygohda qiroatxonalar tashkil etilgan",
+        "Ovozi har qachongidan ham ta’sirliroq edi",
+        "Hamma perronda. Hamma oʻz jigarini qidiradi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_63",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Miqdor oʻrnida qoʻllangan belgilash olmoshi qoʻllangan javobni tanlang",
+      "options": [
+        "Har kim ekkanini oʻradi",
+        "Har qayerda har qanaqa rasm-rusumlar odat tusiga aylangan",
+        "Biznikiga mehmon keldi,\nHammasining qoshi qora",
+        "Hozir har qancha mahsulot boʻlsa ham, sotib olishga tayyormiz"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_64",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Toʻpdan ajratilgan shaxsni ifodalovchi olmosh qoʻllangan gapni toping.",
+      "options": [
+        "Butun xalq yopirilib, Katta Fargʻona kanalini qazidik",
+        "Sinfimizdagi barcha oʻquvchilar sport toʻgaraklariga qatnashadilar",
+        "Hamma nopok, hamma egri, yolgʻiz siz toʻgʻri",
+        "Har bir inson oʻz baxti uchun kurashadi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_65",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi javobda takroriy olmosh qoʻllangan?",
+      "options": [
+        "uncha-muncha",
+        "siz-u biz",
+        "ana-mana",
+        "u-bu"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_66",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi hukm notoʻgʻri?",
+      "options": [
+        "Faqat bir asosdan tashkil topgan olmoshlar sodda olmoshlar sanaladi",
+        "Ikki asosdan tashkil topgan olmoshlar qoʻshma olmoshlar sanaladi",
+        "Qoʻshma olmosh qismlari ajratib yoziladi",
+        "Yasama sodda olmosh qismlari ajratib yoziladi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_67",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Qaysi gapda soʻroq olmoshi soʻroq ma’nosini ifodalamagan?",
+      "options": [
+        "Qayerda ahillik boʻlsa, oʻsha yerda qut-baraka boʻladi",
+        "Kim yaxshi oʻqisa, oʻsha talaba boʻladi",
+        "Nimani eksang, shuni oʻrasan",
+        "A, B va C"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_68",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "I shaxs koʻplikdagi kishilik olmoshi I shaxs birlikdagi kishilik olmoshi oʻrnida qoʻllansa, qanday uslubiy ma’no anglashiladi?\n1) kamtarlik 2) oʻzini ta’kidlamaslik 3) hurmat 4) kuchaytirish",
+      "options": [
+        "1,3,4",
+        "1,2,4",
+        "1,2",
+        "1,2,3"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_69",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Aslida birlik sondagi olmoshning koʻplik shakli boʻlgan kishilik olmoshi qaysi?",
+      "options": [
+        "biz",
+        "siz",
+        "ular",
+        "biz, siz, ular"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_olmosh_ravish_70",
+      "type": "quiz",
+      "bolim": "Olmosh va ravish",
+      "question": "Olmoshlarning qaysi turi shaxs, predmet, belgi, harakat, oʻrin, payt, sabab va maqsad kabilarni aniqlash uchun qoʻllanadi?",
+      "options": [
+        "kishilik olmoshlari",
+        "soʻroq olmoshlari",
+        "koʻrsatish olmoshlari",
+        "belgilash olmoshlari"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    }
   ],
   "open_tasks": [
     {
