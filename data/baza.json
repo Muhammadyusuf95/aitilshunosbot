@@ -1,6 +1,6 @@
 {
   "source_title": "ONA TILI VA ADABIYOT TESTLAR BAZASI",
-  "total_questions": 101,
+  "total_questions": 159,
   "manbalar": [
     "MILLIY TEST SINOVI (Eshmurodov aprobatsiya)",
     "Asosiy @Onatilidanyordam_2.pdf",
@@ -3113,6 +3113,818 @@
       ],
       "correct_option_id": 1,
       "explanation": "B javob to'g'ri. Bunday vazifani modal so'zlar bajaradi."
+    },
+    {
+      "id": "mts_57",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi qatorda holat fe'li berilgan?",
+      "options": [
+        "qizardi",
+        "So'zlamoq",
+        "chopdi",
+        "Yiqilmoq"
+      ],
+      "correct_option_id": 0,
+      "explanation": "To'g'ri javob: A) qizardi"
+    },
+    {
+      "id": "mts_58",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Bajaruvchining harakat va holat jarayonida qay darajada ishtirok etishini bildiruvchi fe'l shakllari...",
+      "options": [
+        "O'timli fe'llar.",
+        "O'timsiz fe'llar.",
+        "Fe'l nisbatlari.",
+        "Fe'l mayllari"
+      ],
+      "correct_option_id": 2,
+      "explanation": "To'g'ri javob: C) Fe'l nisbatlari."
+    },
+    {
+      "id": "mts_59",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaytmoq fe'lidan qaysi qo'shimcha orqali orttirma sifat hosil qilish mumkin?",
+      "options": [
+        "-tir",
+        "-giz",
+        "-dir",
+        "-ar"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) -ar"
+    },
+    {
+      "id": "mts_60",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "1) U sumkasidan kitobini chiqardi.\n2) U doim aylanishga chiqardi. Ushbu gaplardagi -ar qo'shimchasini izohlang.",
+      "options": [
+        "1-gapda orttirma nisbat, 2-gapda aniq nisbat",
+        "1-gapda aniq nisbat, 2-gapda orttirma nisbat",
+        "1-gapda aniq nisbat, 2-gapda birgalik nisbat",
+        "Har ikkala gapda orttirma nisbat"
+      ],
+      "correct_option_id": 0,
+      "explanation": "To'g'ri javob: A) 1-gapda orttirma nisbat, 2-gapda aniq nisbat"
+    },
+    {
+      "id": "mts_61",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Ushbu so'zlardan qaysilari orttirma nisbatda?\n1) shoshir;\n2) gapir;\n3) botir;\n4) chaqir;\n5) pishir;\n6) eskir;\n7) ichir;\n8) tushir;",
+      "options": [
+        "1, 2, 3, 5,8",
+        "2, 3, 5, 7, 8",
+        "1, 3, 5, 7, 8",
+        "1, 4, 5, 6, 7"
+      ],
+      "correct_option_id": 2,
+      "explanation": "To'g'ri javob: C) 1, 3, 5, 7, 8"
+    },
+    {
+      "id": "mts_62",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Fe'lning harakat va holat jarayonida bajaruvchining qay darajada ishtirok etishini bildiruvchi shakllari qanday ataladi?",
+      "options": [
+        "fe'l mayli shaklari",
+        "fe'lning vazifa shaklari",
+        "fe'lning nisbat shakllari",
+        "fe'lning harakat tarzi shakllari"
+      ],
+      "correct_option_id": 2,
+      "explanation": "To'g'ri javob: C) fe'lning nisbat shakllari"
+    },
+    {
+      "id": "mts_63",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi nisbat fe'l harakat bajaruvchisining birdan ortiq ekanligini ifodalaydi?",
+      "options": [
+        "birgalik nisbat",
+        "o'zlik nisbat",
+        "majhul nisbat",
+        "orttirma nisba"
+      ],
+      "correct_option_id": 0,
+      "explanation": "To'g'ri javob: A) birgalik nisbat"
+    },
+    {
+      "id": "mts_64",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Nisbat yasovchi qo'shimchalar vazifasiga ko'ra qaysi qo'shimchalarga kiradi?",
+      "options": [
+        "so'z yasovchi",
+        "lug'aviy shakl yasovchi",
+        "munosabat qo'shimchasi",
+        "sintaktik shakl yasovchi qo'shimcha"
+      ],
+      "correct_option_id": 1,
+      "explanation": "To'g'ri javob: B) lug'aviy shakl yasovchi"
+    },
+    {
+      "id": "mts_65",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Fe'llarning barcha nisbatlarini qaysi nisbat shaklidan hosil qilish mumkin?",
+      "options": [
+        "aniq nisbati",
+        "orttirma nisbat",
+        "majhul nisbat",
+        "o'zlik nisbat"
+      ],
+      "correct_option_id": 0,
+      "explanation": "To'g'ri javob: A) aniq nisbati"
+    },
+    {
+      "id": "mts_66",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Quyidagi izohlardan qay biri to'g'ri?",
+      "options": [
+        "-tir faqat bir bo'g'inli fe'llarga qo'shiladi",
+        "-t unli bilan tugagan so'zga va r, y undoshlari bilan tugagan bir bo'g'inli fe'llarga qo'shiladi",
+        "-dir jarangli undosh bilan tugagan (kel so'zidan tashqari) bir bo'g'inli yoki z tovushi bilan tugagan fe'llarga qo'shiladi",
+        "A, B, C"
+      ],
+      "correct_option_id": 2,
+      "explanation": "To'g'ri javob: C) -dir jarangli undosh bilan tugagan (kel so'zidan tashqari) bir bo'g'inli yoki z tovushi bilan tugagan fe'llarga qo'shiladi"
+    },
+    {
+      "id": "mts_67",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "O'timli fe'llar qatorini aniqlang.",
+      "options": [
+        "o'qitmoq, yozmoq, bajarmoq, supurmoq",
+        "kiyinmoq, quvonmoq, joylashmoq, uxlamoq",
+        "ishlamoq, qaramoq (unga), ekilmoq, terilmoq",
+        "B, C"
+      ],
+      "correct_option_id": 0,
+      "explanation": "To'g'ri javob: A) o'qitmoq, yozmoq, bajarmoq, supurmoq"
+    },
+    {
+      "id": "mts_68",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Yemoq va demoq fe'llariga qaysi nisbat qo'shimchasi qo'shilsa, bitta y tovushi orttiriladi?",
+      "options": [
+        "aniq",
+        "majhul",
+        "birgalik",
+        "B va C"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) B va C"
+    },
+    {
+      "id": "mts_69",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qanday so'zlarga -illa qo'shimchasi qo'shganda -ulla shaklida yoziladi?",
+      "options": [
+        "tarkibida u unlisi bor so'zlarga",
+        "tarkibida o unlisi bor so'zlarda",
+        "-illa qo'shimchasi faqat -illa tarzida yoziladi",
+        "A, B"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) A, B"
+    },
+    {
+      "id": "mts_70",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi fe'llar doimo chiziqcha bilan yoziladi?",
+      "options": [
+        "takror fe'llar",
+        "qo'shma fe'llar",
+        "juft fe'llar",
+        "A va C"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) A va C"
+    },
+    {
+      "id": "mts_71",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi qatorda sof fe'lga misol keltirilgan?",
+      "options": [
+        "she'r yodlash",
+        "uyga qayt",
+        "qaqragan cho'llar",
+        "yukni ortib"
+      ],
+      "correct_option_id": 1,
+      "explanation": "To'g'ri javob: B) uyga qayt"
+    },
+    {
+      "id": "mts_72",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Juft so'zlarga xos xususiyatlarni aniqlang.\n1) Birdan ortiq asosdan tashkil topishi\n2) Asoslar orasiga boshqa qo'shimchalar qo'shib bo'lmasligi\n3) Birga bitta so'roqqa javob bo'lishi\n4) Doimo chiziqcha bilan yozilishi",
+      "options": [
+        "1",
+        "1,2",
+        "1,2,3",
+        "1,2,3,4"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) 1,2,3,4"
+    },
+    {
+      "id": "mts_73",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Sen men aytgan joyga borgin, xo'pmi? Sof fe'l tarkibidagi qo'shimcha qaysi bandda to'g'ri izohlangan?",
+      "options": [
+        "o'tgan zamon sifatdosh shakli ko'rsatkichi",
+        "maslahat ma'nosidagi kelasi zamon qo'shimchasi",
+        "buyruq maylining II shaxs ko'rsatkichi",
+        "nisbat qo'shimchasi"
+      ],
+      "correct_option_id": 2,
+      "explanation": "To'g'ri javob: C) buyruq maylining II shaxs ko'rsatkichi"
+    },
+    {
+      "id": "mts_74",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Boshlamoq ko'makchi fe'li ravishdoshning qaysi shakliga qo'shiladi?",
+      "options": [
+        "-i(-b)",
+        "-a(-y)",
+        "-gach",
+        "-(i)b,-ay)"
+      ],
+      "correct_option_id": 1,
+      "explanation": "To'g'ri javob: B) -a(-y)"
+    },
+    {
+      "id": "mts_75",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "O'zlik nisbatdagi fe'l ishtirok etgan gapni aniqlang.",
+      "options": [
+        "Ular mening hujjatlarimni qayerga joylashdi.",
+        "Yangi ariqqa suv ochish marosimi kechqurun o'tkaziladimi?",
+        "Bu - men tug'ilgan o'lka.",
+        "Sochlar taraldi, qoshga o'smalar qo'yildi, qo'lga xinolar surildi"
+      ],
+      "correct_option_id": 2,
+      "explanation": "To'g'ri javob: C) Bu - men tug'ilgan o'lka."
+    },
+    {
+      "id": "mts_76",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Ko'makchi fe'lning qaysi shakli harakatning boshlanishini bildiradi?",
+      "options": [
+        "boshlamoq",
+        "olmoq",
+        "yotmoq",
+        "chiqmoq"
+      ],
+      "correct_option_id": 0,
+      "explanation": "To'g'ri javob: A) boshlamoq"
+    },
+    {
+      "id": "mts_77",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Ko'makchi fe'lning qaysi biri harakatning to'la yakunlanganini bildiradi?",
+      "options": [
+        "boshlamoq",
+        "olmoq",
+        "yotmoq",
+        "chiqmoq"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) chiqmoq"
+    },
+    {
+      "id": "mts_78",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Mustaqil va yordamchi fe'llardan iborat qaysi birlik qo'shib ham yozilishi mumkin?\n1) ayta ber;\n2) bora oladi;\n3) olib qochdi;\n4) bilar ekan.",
+      "options": [
+        "1,2, 3,4",
+        "1,2",
+        "1,2,4",
+        "1,3"
+      ],
+      "correct_option_id": 2,
+      "explanation": "To'g'ri javob: C) 1,2,4"
+    },
+    {
+      "id": "mts_79",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Ikki fe'l juftligidan tashkil topgan qaysi birliklar fe'l turkumiga oid so'zlar hisoblanadi?",
+      "options": [
+        "bordi-keldi",
+        "keldi-ketdi",
+        "ur-yiqit",
+        "aytdi-qo'ydi"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) aytdi-qo'ydi"
+    },
+    {
+      "id": "mts_80",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Ko'makchi fe'lli so'z qo'shilmasida -ma bo'lishsizlik qo'shimchasi qanday ma'noni ifodalaydi?",
+      "options": [
+        "yetakchi fe'lga qo'shilsa-davomiy bo'lishsizlik ma'nosi, ko'makchi fe'lga qo'shilsa bir martalik harakat inkorini ifodalaydi",
+        "yetakchi fe'lda-bir martalik harakat miqdorini, ko'makchi fe'lda davomiy bo'lishsizlikni",
+        "yetakchi fe'lda inkor, ko'makchi fe'lda tasdiq ma'nosini ifodalaydi",
+        "yetakchi va ko'makchi fe'lga qo'shilganda ma'noning farqi bo'lmaydi."
+      ],
+      "correct_option_id": 0,
+      "explanation": "To'g'ri javob: A) yetakchi fe'lga qo'shilsa-davomiy bo'lishsizlik ma'nosi, ko'makchi fe'lga qo'shilsa bir martalik harakat inkorini ifodalaydi"
+    },
+    {
+      "id": "mts_81",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi ko'makchi fe'l harakatni bajarishga imkoniyat mavjudligi ma'nosini ifodalaydi?",
+      "options": [
+        "yotmoq",
+        "yurmoq",
+        "boshlamoq",
+        "olmoq"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) olmoq"
+    },
+    {
+      "id": "mts_82",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Fe'l tuzilishiga ko'ra qanday turlardan iborat?",
+      "options": [
+        "sodda tub, sodda yasama",
+        "yasama, tub, qo'shma,takror",
+        "tub, yasama, qo'shma",
+        "sodda, qo'shma, juft, takror"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) sodda, qo'shma, juft, takror"
+    },
+    {
+      "id": "mts_83",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Fe'lning bo'lishsiz shaklidan qaysi biri umuman bormaganlikni bildiradi?",
+      "options": [
+        "borganim yo'q",
+        "borgan emasman",
+        "bormaganman",
+        "barchasi"
+      ],
+      "correct_option_id": 1,
+      "explanation": "To'g'ri javob: B) borgan emasman"
+    },
+    {
+      "id": "mts_84",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi qo'shimchadan fe'l yasalganda ayrim tovush tushishi ro'y beradi?",
+      "options": [
+        "-a",
+        "-ay",
+        "-illa",
+        "A,B,C"
+      ],
+      "correct_option_id": 1,
+      "explanation": "To'g'ri javob: B) -ay"
+    },
+    {
+      "id": "mts_85",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi so'z turkumidan affiksatsion yo'l bilan fe'l yasab bo'lamaydi?",
+      "options": [
+        "otlardan",
+        "sifatlardan",
+        "fe'llardan",
+        "olmoshlardan"
+      ],
+      "correct_option_id": 2,
+      "explanation": "To'g'ri javob: C) fe'llardan"
+    },
+    {
+      "id": "mts_86",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "To'liqsiz fe'l bilan birga qo'llangan yetakchi fe'lni aniqlang.\n1) aytgan;\n2) borardi;\n3) kelayotgan;\n4) olarkan;\n5) yonib turgan emish;\n6) yozgandi; 7)bilsaydi.",
+      "options": [
+        "2, 4, 6, 7",
+        "1, 3, 5",
+        "2, 4, 5, 6, 7",
+        "1, 4, 5, 6, 7"
+      ],
+      "correct_option_id": 2,
+      "explanation": "To'g'ri javob: C) 2, 4, 5, 6, 7"
+    },
+    {
+      "id": "mts_87",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Sifatdosh ishtirok etgan gapni aniqlang.",
+      "options": [
+        "Bildirmasdan olsa bo'ladi-ku!",
+        "Onam bilgani yaxshi bo'lmadi.",
+        "Ko'rdim-u, chaqirgani jur'at qila olmadim.",
+        "Menga do'q urgani kelmagandirsan, har holda?!"
+      ],
+      "correct_option_id": 1,
+      "explanation": "To'g'ri javob: B) Onam bilgani yaxshi bo'lmadi."
+    },
+    {
+      "id": "mts_88",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Orttirma nisbat shaklidan hosil qilingan birgalik nisbatidagi fe'l qaysi gapda mavjud?",
+      "options": [
+        "Ular o'qishni tugatib qaytishadi.",
+        "Ona-bola uzoq yig'lashdilar.",
+        "Kiyim-kechaklaringni joylashtir, hali tushlik qilishimiz kerak.",
+        "Arz qil, yordam berishadi, yo'l-yo'riq ko'rsatishadi."
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) Arz qil, yordam berishadi, yo'l-yo'riq ko'rsatishadi."
+    },
+    {
+      "id": "mts_89",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Orttirma nisbat shaklidagi fe'l?",
+      "options": [
+        "o'timli fe'l bo'ladi",
+        "o'timsiz fe'l bo'ladi",
+        "o'timli yoki o'timsiz fe'l bo'lishi mumkin",
+        "o'timli ham, o'timsiz ham bo'lmaydi"
+      ],
+      "correct_option_id": 0,
+      "explanation": "To'g'ri javob: A) o'timli fe'l bo'ladi"
+    },
+    {
+      "id": "mts_90",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Ajratib ko'rsatilgan fe'lning nisbatini aniqlang. Men bilan tortishmang, baribir yutqizasiz.",
+      "options": [
+        "aniq nisbat",
+        "o'zlik nisbat",
+        "majhul nisbat",
+        "orttirma nisbat"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) orttirma nisbat"
+    },
+    {
+      "id": "mts_91",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Ravishdoshning bo'lishsiz shaklini hosil qiluvchi qo'shimchani aniqlang.",
+      "options": [
+        "-maslik",
+        "-ma",
+        "-mas",
+        "to'g'ri javob yo'q"
+      ],
+      "correct_option_id": 1,
+      "explanation": "To'g'ri javob: B) -ma"
+    },
+    {
+      "id": "mts_92",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "To'liqsiz fe'l qo'llangan gapni aniqlang.",
+      "options": [
+        "Bor erdi avval zamonda bir kishi, Doimo yolg'onchilik qilg'on ishi.",
+        "Nega kerak edi shu chiroy, shu o't, Shu yoniq yulduzni ko'zga yashirmoq.",
+        "G'urbatda g'arib shodmon bo'lmas emish, El anga shafiq-u mehribon bo'lmas emish",
+        "A, B, C"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) A, B, C"
+    },
+    {
+      "id": "mts_93",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "To'tini o'z ismini aytishga o'rgatishadi. Ismni ko'p qaytarishadi. Keyin bir kuni, ehtimol, bexosdanmi yoki o'z kayfiyatini bildirish uchunmi, u talab qilinayotgan so'zni aytib yuboradi va shu ondayoq mukofot oladi. Berilgan parchada fe'l nisbatlarining necha turi qo'llangan?",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "4"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) 4"
+    },
+    {
+      "id": "mts_94",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "O'z tilingizda fikrlashga, toza gapirishga, nutqingizni har xil yot unsurlardan saqlashga harakat qiling. Til mavsumiy libos emaski, ob-havoning o'zgarishiga qarab almashtirilsa. Kishi boshqa tilda bilimli bo'la oladi, ammo faqat o'z tilida barkamol bo'lishi mumkin. Ushbu gapdagi fe'l yasovchi qo'shimchalar sonini toping.",
+      "options": [
+        "3 ta",
+        "4 ta",
+        "2 ta",
+        "1 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": "To'g'ri javob: A) 3 ta"
+    },
+    {
+      "id": "mts_95",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Berilgan gaplardan tarkibida ikkita so'z yasovchi, ikkita lug'aviy shakl yasovchi qo'shimchasi bor bo'lgan fe'l qaysi nisbatda ekanligini aniqlang.\n1) Doshqozonga olov yoqilgan, kabobpaz sixlarini qo'raga tergan, boyagi qassob bola allaqachon qo'yni tinchitgan edi.\n2) Karavot simlari asabiy g'ijirlab ketdi.\n3) Shunda to'satdan yuragi tez-tez gursillab ura boshladi.\n4) Mustaqillikning zafarli qadami, huzurbaxsh nasimi bilan Andijonning Ko'makay qishlog'i ham o'zgartirildi.",
+      "options": [
+        "aniq",
+        "o'zlik",
+        "majhul",
+        "orttirma"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) orttirma"
+    },
+    {
+      "id": "mts_96",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "(1) Qadim zamonda kushoniylar davlatida pahlavon Shukriolloh ismli sarkarda yashagan va uning dovrug'i ellarda doston ekan. (2) Sarkarda jangga sovut-dubulg'asiz, qalqonsiz kirar hamda bu jangda uning qo'shini hamisha g'alaba qilarkan. (3) Bir kuni temirchi sarkardaning iltimosiga ko'ra unga qalqon, sovut yasab beribdi va u navbatdagi jangda hammani hayron qoldirib, qalqon, sovut kiygan holda qilich bilan paydo bo'libdi. (4) Shunda atrofdagilar ajablanib: \"Ey sarkarda, bu holda hech jangga kirmas edingiz-ku?!\" - deyishibdi. (5) Sarkarda bir xo'rsinib javob beribdi: \"Janglarda meni duo qilib turguvchi onaizorim olamdan o'tdilar. U kishining duolari menga qalqon, sovut, dubulg'a edi. Endi u kishi yo'qlar...\" Berilgan matndagi qaysi gaplarda sodda yasama fe'llar ishtirok etgan?",
+      "options": [
+        "2, 4",
+        "1, 3",
+        "2,5",
+        "1, 4"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) 1, 4"
+    },
+    {
+      "id": "mts_97",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "O'n ming uyli Qo'ng'irot elining boyvachchalari bilan yig'ilib, mollarini semirtirib, bir yerga jam bo'lib, bir baxmal o'tovni tikib, shu o'tovning ichida hamma boyvachchalar bilan qimiz ichib, o'z kayf-safosi bilan o'tirar edi. Ushbu gapda qatnashgan ravishdoshlar nisbatini aniqlang.",
+      "options": [
+        "o'zlik va orttirma",
+        "o'zlik, orttirma, aniq",
+        "aniq va orttirma",
+        "majhul va aniq"
+      ],
+      "correct_option_id": 1,
+      "explanation": "To'g'ri javob: B) o'zlik, orttirma, aniq"
+    },
+    {
+      "id": "mts_98",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi gapda o'zlik nisbat shaklidagi fe'l qo'llangan?\n1) Nurga to'ldi dara, to'ldi soy, Nur yog'ildi qorong'i jarga\n2) Yaltiraydi, doim tovlanar, Oy nuriga cho'miluvchi tosh\n3) Uning og'ilga kirib qilgan taftishi Qobil boboga bir umid bag'ishlagan edi, bu so'zdan haddan ziyoda sevindi\n4) Ammo kampirning dodiga odam tez to'plandi",
+      "options": [
+        "1,2,3,4",
+        "1,2,4",
+        "1,3,4",
+        "2,3,4"
+      ],
+      "correct_option_id": 2,
+      "explanation": "To'g'ri javob: C) 1,3,4"
+    },
+    {
+      "id": "mts_99",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Onangni har ko'rganingda, unga salom berganingda ko'zlaridan dilidagini anglashga harakat qil. Gapda fe'lning qaysi vazifa shakli qo'llanmagan?",
+      "options": [
+        "sifatdosh",
+        "harakat nomi",
+        "ravishdosh",
+        "sof fe'l"
+      ],
+      "correct_option_id": 2,
+      "explanation": "To'g'ri javob: C) ravishdosh"
+    },
+    {
+      "id": "mts_100",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "1) Eshik qo'qqisdan ochildi\n2) Yo'l yuribdi, yo'l yursa ham, mo'l yuribdi\n3) Qumri meni oldindan ogohlantirgandi. Har uchala gapda qo'llangan -di birligi bilan bog'liq javoblar mosligini tanlang.\na) zamon qo'shimchasi\nb) to'liqsiz fe'l\nd) shaxs-son shakli",
+      "options": [
+        "1-a, 2-b, 3-d",
+        "1-a, 2-d, 3-b",
+        "1-a, 2-a, 3-b",
+        "1-b, 2-a, 3-d"
+      ],
+      "correct_option_id": 1,
+      "explanation": "To'g'ri javob: B) 1-a, 2-d, 3-b"
+    },
+    {
+      "id": "mts_101",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi to'liqsiz fe'l gapning umumiy mazmuniga noaniqlik, gumon ma'nosini kiritadi?",
+      "options": [
+        "edi",
+        "ekan",
+        "emish",
+        "emas"
+      ],
+      "correct_option_id": 2,
+      "explanation": "To'g'ri javob: C) emish"
+    },
+    {
+      "id": "mts_102",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qanday fe'llar holat fe'llari sanaladi?\n1) shaxslarning ichki kechinmalarini ifodalovchi fe'llar\n2) narsalarning bir holatdan ikkinchi holatga o'tishini ifodalovchi fe'llar\n3) shaxs va narsalarning jismoniy faoliyati natijasida ro'y bergan harakatni ifodalovchi fe'llar",
+      "options": [
+        "1,2,3",
+        "1",
+        "1,2",
+        "1,3"
+      ],
+      "correct_option_id": 2,
+      "explanation": "To'g'ri javob: C) 1,2"
+    },
+    {
+      "id": "mts_103",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi yasama fe'llar tarkibida fonetik hodisa yuz bermagan?",
+      "options": [
+        "yig'la, pasay, shovulla, susay",
+        "angla, sarg'ay, yashar, ulg'ay",
+        "yasha, sana, ata, qiyna",
+        "barchasida fonetik hodisa sodir bo'lgan"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) barchasida fonetik hodisa sodir bo'lgan"
+    },
+    {
+      "id": "mts_104",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Fe'lning qaysi vazifa shakli otlashish, turlanish va tuslanish xususiyatiga ega?",
+      "options": [
+        "ravishdosh",
+        "sifatdosh",
+        "harakat nomi",
+        "sifatdosh va harakat nomi"
+      ],
+      "correct_option_id": 1,
+      "explanation": "To'g'ri javob: B) sifatdosh"
+    },
+    {
+      "id": "mts_105",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Tushum kelishigidagi so'zlar bilan bog'lanmaydigan fe'llarga qanday fe'llar deyiladi?",
+      "options": [
+        "holat fe'llari",
+        "harakat fe'llari",
+        "o'timli fe'llar",
+        "o'timsiz fe'llar"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) o'timsiz fe'llar"
+    },
+    {
+      "id": "mts_106",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi gapda o'timli fe'lni o'timsiz fe'lga aylantirgan vosita qo'llangan?",
+      "options": [
+        "Qizlar ham, bolalar ham-hamma sinfdoshlarim meni yaxshi ko'rishadi.",
+        "Suyun do'mbirasini chalib hammani kuldiradi.",
+        "Shu payt uzoqdan ikki otliq ko'rindi.",
+        "Alisher uyga kirishi bilan qolganlar jim bo'lishdi."
+      ],
+      "correct_option_id": 2,
+      "explanation": "To'g'ri javob: C) Shu payt uzoqdan ikki otliq ko'rindi."
+    },
+    {
+      "id": "mts_107",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi javobda fe'lning harakat nomi shakliga xos bo'lmagan xususiyat ko'rsatilgan?",
+      "options": [
+        "Harakat nomi otlar kabi egalik, kelishik, ko'plik qo'shimchalari bilan qo'llanishi mumkin.",
+        "Harakat nomi gapda otlar bajargan sintaktik vazifada qo'llanishi mumkin.",
+        "Harakat nomi fe'lning munosabat shakllari bilan qo'llanishi mumkin.",
+        "Fe'l asosida harakat nomi shakli qo'shilishi natijasida tovush o'zgarishi yuz berishi mumkin."
+      ],
+      "correct_option_id": 2,
+      "explanation": "To'g'ri javob: C) Harakat nomi fe'lning munosabat shakllari bilan qo'llanishi mumkin."
+    },
+    {
+      "id": "mts_108",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi ravishdosh shakllari yordamida payt ma'nosini ifodalash mumkin?\n1) -gach\n2) -guncha\n3) -gancha\n4) -ib(-b)\n5) -gani",
+      "options": [
+        "1,2,4",
+        "1,2,3,4",
+        "1,3,5",
+        "1,2,3"
+      ],
+      "correct_option_id": 0,
+      "explanation": "To'g'ri javob: A) 1,2,4"
+    },
+    {
+      "id": "mts_109",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi so'zlardan fe'l yasalishi jarayonida fonetik o'zgarish sodir bo'lmaydi?",
+      "options": [
+        "ot, son, yosh",
+        "qiyin, o'yin, o'rin",
+        "sariq, qizil, ulug'",
+        "eski, qora, tinch"
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) eski, qora, tinch"
+    },
+    {
+      "id": "mts_110",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi gapda majhul nisbat shaklidagi fe'l qo'llangan?",
+      "options": [
+        "Daraxtlarning yaproqlari sarg'ayib to'kilmoqda.",
+        "Daraxtlarning yaproqlari yomg'irda yuvilmoqda.",
+        "Daraxtlarning shoxlari hosildan egilmoqda.",
+        "Daraxtlarning mevasi qoplarda terilmoqda."
+      ],
+      "correct_option_id": 3,
+      "explanation": "To'g'ri javob: D) Daraxtlarning mevasi qoplarda terilmoqda."
+    },
+    {
+      "id": "mts_111",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Sajda qilgan paytingda qalbingdagilarni Robbingga to'kib solmaguncha boshingni ko'tarma. Ushbu hikmatda fe'lning qaysi vazifa shakli qo'llanmagan?",
+      "options": [
+        "harakat nomi",
+        "sifatdosh",
+        "ravishdosh",
+        "sof fe'l"
+      ],
+      "correct_option_id": 0,
+      "explanation": "To'g'ri javob: A) harakat nomi"
+    },
+    {
+      "id": "mts_112",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi javobda qayd etilgan fe'llar bajaruvchining harakat-holat jarayoniga qay darajada ishtirok etishiga ko'ra farqlanadi?",
+      "options": [
+        "aytdi, ayttirdi, aytishdi",
+        "aytdi, aytmoqda, aytar",
+        "aytsa, aytgin, aytdi",
+        "aytyapman, aytyapsan, aytyapti"
+      ],
+      "correct_option_id": 0,
+      "explanation": "To'g'ri javob: A) aytdi, ayttirdi, aytishdi"
+    },
+    {
+      "id": "mts_113",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Qaysi gapda imloviy jihatdan xato yozilgan fe'l qo'llangan?",
+      "options": [
+        "Hozir yomg'ir yog'ayapti, shuning uchun keyinroq yo'lga chiqamiz.",
+        "Oyim fermada ishlagan, o'n uchta sigirni yolg'iz o'zi sog'gan.",
+        "Bolalar suv bilan to'ldirilgan idishlarni ikkita-ikkita bo'lib tashishdi.",
+        "Puch yong'oq bilan qo'yin to'lg'azma."
+      ],
+      "correct_option_id": 0,
+      "explanation": "To'g'ri javob: A) Hozir yomg'ir yog'ayapti, shuning uchun keyinroq yo'lga chiqamiz."
+    },
+    {
+      "id": "mts_114",
+      "type": "quiz",
+      "bolim": "Fe'l so'z turkumi",
+      "question": "Bajaruvchining ta'siri bilan boshqa shaxs tomonidan amalga oshgan harakat-holatni ifodalovchi fe'l nisbatini aniqlang.",
+      "options": [
+        "orttirma",
+        "majhul",
+        "birgalik",
+        "o'zlik"
+      ],
+      "correct_option_id": 0,
+      "explanation": "To'g'ri javob: A) orttirma"
     }
   ],
   "open_tasks": [
