@@ -1,0 +1,79 @@
+// Ommaviy xabarlar navbati.
+// Cloudflare bepul tarifida bitta ishga tushishda 50 tagacha tashqi so'rov mumkin, shuning uchun
+// xabarlar har daqiqada BATCH tadan bo'laklab yuboriladi (cron har daqiqa ishlaydi).
+import { esc } from "./textfmt.js";
+import { btn } from "./keyboards.js";
+
+export const BATCH = 38;
+
+export async function enqueueBroadcast(ctx, html, notifyChat = null, markup = null) {
+  return ctx.db.createJob("broadcast", { text: html, markup }, notifyChat);
+}
+
+export async function enqueueReminder(ctx, dates) {
+  return ctx.db.createJob("reminder", { dates }, null);
+}
+
+export async function enqueueQuizAlert(ctx, hhmm) {
+  return ctx.db.createJob("quiz_alert", { hhmm }, null);
+}
+
+function messageFor(kind, payload, user) {
+  if (kind === "broadcast") return { text: payload.text, markup: payload.markup || null };
+  if (kind === "reminder") {
+    const st = Number(user.streak || 0);
+    const name = esc(user.first_name || "Do'st");
+    const text = st >= 2
+      ? `🔥 Salom, <b>${name}</b>! <b>${st} kunlik</b> seriyangiz uzilib qolmasligi uchun bugun kamida 1 ta savolga javob bering!`
+      : `👋 Salom, <b>${name}</b>! Bugungi <b>Kun savoli</b> sizni kutmoqda (+20 XP).`;
+    return { text, markup: { inline_keyboard: [[btn("📅 Kun savoli", "daily_start")]] } };
+  }
+  if (kind === "quiz_alert") {
+    return {
+      text: `⏰ <b>Kechki mashq vaqti (${esc(payload.hhmm || "")})!</b>\nBilimingizni mustahkamlash uchun 10 savollik tezkor testni boshlang:`,
+      markup: { inline_keyboard: [[btn("🎲 Tezkor test (10 savol)", "q_quick")]] },
+    };
+  }
+  return null;
+}
+
+/** Har daqiqada chaqiriladi: navbatdagi ishning keyingi bo'lagini yuboradi. */
+export async function processJobs(ctx) {
+  const job = await ctx.db.nextJob();
+  if (!job) return;
+  let payload = {};
+  try { payload = JSON.parse(job.payload || "{}"); } catch {}
+
+  const users = await ctx.db.userIdsAfter(job.cursor, BATCH, job.kind === "broadcast" ? "all" : job.kind, payload.dates || []);
+
+  if (!users.length) {
+    await ctx.db.updateJob(job.id, job.cursor, job.sent, job.failed, "done");
+    if (job.notify_chat) {
+      try {
+        await ctx.tg.sendHtml(
+          job.notify_chat,
+          `✅ Xabar yuborish yakunlandi.\nYetkazildi: <b>${job.sent}</b> · Xato/blok: <b>${job.failed}</b>`
+        );
+      } catch {}
+    }
+    return;
+  }
+
+  const last = users[users.length - 1].user_id;
+  if (!await ctx.db.claimJobBatch(job.id, job.cursor, last)) return; // boshqa ishchi oldi
+
+  let sent = 0;
+  const blocked = [];
+  for (const u of users) {
+    const m = messageFor(job.kind, payload, u);
+    if (!m) break;
+    try {
+      await ctx.tg.sendHtml(u.user_id, m.text, m.markup);
+      sent++;
+    } catch (e) {
+      if (e.code === 403 || e.code === 400) blocked.push(u.user_id);
+    }
+  }
+  if (blocked.length) await ctx.db.blockMany(blocked);
+  await ctx.db.updateJob(job.id, last, job.sent + sent, job.failed + (users.length - sent), "pending");
+}

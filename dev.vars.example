@@ -1,0 +1,4 @@
+# Mahalliy (offline) ishlab chiqish uchun: nusxa oling -> .dev.vars
+TELEGRAM_TOKEN=123456:ABC...
+WEBHOOK_SECRET=uzun-tasodifiy-satr
+ADMIN_ID=123456789

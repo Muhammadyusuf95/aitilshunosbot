@@ -1,45 +1,55 @@
-# AI Tilshunos Bot — Cloudflare Workers + D1 + Durable Objects
+# AI Tilshunos Bot v14 — Cloudflare Workers + D1 + Durable Objects
 
-Ushbu loyiha `aitilshunosbot` Telegram botining **Cloudflare Workers** infratuzilmasiga to'liq ko'chirilgan (serverless, bepul tarifda 24/7 uxlamasdan ishlaydigan) versiyasi.
+Telegram bot: o'zbek tili va adabiyoti (testlar, esse, BMB, milliy sertifikat, alifbo o'girish).
+**Tashqi AI'siz, to'liq bazaga asoslangan** — internet/AI uzilsa ham ishlaydi.
 
-## Arxitektura
-- **Cloudflare Workers (`src/index.js`)**: Telegram Webhook va 7 ta Cron Trigger (kun savoli, seriya eslatmalari, haftalik g'oliblar, kechki viktorinalar).
-- **Cloudflare D1 (`schema.sql`)**: SQLite bazasi (foydalanuvchilar, test natijalari, xatolar banki, yutuqlar, sinflar, kanal testlari, holatlar).
-- **Cloudflare Durable Objects (`src/quiz_room.js`)**: Guruh viktorinalari (`/quiz`) uchun real-vaqt xotirasi va taymerlari (`alarm()`).
-- **Bundled Data (`src/data/baza.json`, `src/data/essays.json`)**: Savollar bazasi va namuna esselar Worker ichiga integratsiya qilingan.
+## Tuzilma
+```
+src/index.js      kirish nuqtasi: webhook, bosh sahifa (/), /api/stats, /health
+src/router.js     xabar va tugmalar marshrutlari, buyruqlar
+src/guard.js      xavfsizlik: maxfiy kalit, takroriy update, spamdan himoya
+src/stats.js      ommaviy statistika (a'zolar soni)
+src/jobs.js       ommaviy xabarlar navbati (bepul tarif chegarasiga mos)
+src/cron.js       har daqiqalik trigger: kun savoli, eslatmalar, g'oliblar
+src/inline.js     inline rejim (@bot so'z)
+src/handlers/     test, esse, vositalar, ijtimoiy, admin, guruh
+src/data/         baza.json (savollar), essays.json
+schema.sql        D1 jadvallari (qayta ishga tushirish xavfsiz)
+legacy-python/    eski Render versiyasi (arxiv)
+```
 
-## Ishga tushirish bosqichlari (5 daqiqa)
-
-### 1. Bog'liqliklarni o'rnatish
+## Ishga tushirish
 ```bash
 npm install
 npx wrangler login
-```
-
-### 2. D1 ma'lumotlar bazasini yaratish
-```bash
-npx wrangler d1 create aitilshunos-db
-```
-Chiqgan `database_id` qiymatini `wrangler.toml` faylidagi `REPLACE_WITH_YOUR_D1_DATABASE_ID` o'rniga yozing.
-
-So'ng jadvallarni yarating:
-```bash
-npm run db:init
-```
-
-### 3. Maxfiy kalitlarni (Secrets) kiritish
-```bash
+npx wrangler d1 create aitilshunos-db      # database_id ni wrangler.toml ga yozing
+npm run db:init                            # jadvallarni yaratish/yangilash (xavfsiz)
 npx wrangler secret put TELEGRAM_TOKEN
-npx wrangler secret put GEMINI_API_KEY
-npx wrangler secret put WEBHOOK_SECRET
+npx wrangler secret put WEBHOOK_SECRET     # MAJBURIY: uzun tasodifiy satr
+npx wrangler secret put ADMIN_ID           # yoki wrangler.toml [vars] da
+npm test && npm run deploy
 ```
-*(Eslatma: `WEBHOOK_SECRET` uchun istalgan maxfiy so'z kiriting, masalan `uztil2026secret`)*
+Keyin brauzerda bir marta oching:
+`https://aitilshunosbot.<subdomain>.workers.dev/set-webhook?secret=<WEBHOOK_SECRET>`
+(webhook, buyruqlar menyusi va bot tavsifini o'zi sozlaydi).
 
-### 4. Deploy qilish va Webhook ulash
+**GEMINI_API_KEY endi kerak emas** — AI olib tashlangan.
+
+## Offline ishlab chiqish
 ```bash
-npm run deploy
+cp .dev.vars.example .dev.vars
+npm run db:init:local
+npm run dev        # lokal D1 + Workers
 ```
-Deploy yakunlangach brauzerda quyidagi manzilni bir marta oching:
-`https://aitilshunosbot.<sizning-subdomain>.workers.dev/set-webhook?secret=<WEBHOOK_SECRET>`
 
-Tayyor! Bot 24/7 ishlaydi.
+## BotFather'da bir martalik sozlamalar
+- `/setinline` — inline rejimni yoqing (placeholder: `so'z yozing...`)
+- `/setjoingroups` — yoqilgan bo'lsin (guruhda `/quiz`)
+- Botni kanalda **admin** qiling (obuna tekshiruvi va kanalga e'lonlar uchun)
+
+## Yangiliklar (v14)
+- 👥 A'zolar soni: start xabari, `/stats`, bosh sahifa, `/api/stats`, bot tavsifi (har kuni yangilanadi), kanalga marra e'lonlari
+- 🔒 Webhook maxfiy kaliti majburiy, vaqt-xavfsiz taqqoslash, takroriy update to'sig'i, spam limiti, xatolar haqida adminga xabar
+- 📬 Ommaviy xabar navbati: bepul tarifdagi 50 so'rov chegarasida ham hamma foydalanuvchiga yetadi
+- 🕶 Maxfiylik: `/maxfiylik`, `/ochirish`, reytingda ismni yashirish
+- 🙋 Auditoriya tanlash, ulashish tugmalari, inline rejim, yangi buyruqlar (`/test /kun /top /profil /taklif`)

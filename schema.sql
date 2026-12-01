@@ -123,3 +123,36 @@ CREATE TABLE IF NOT EXISTS poll_map (
     chat_id TEXT NOT NULL,
     created_at INTEGER NOT NULL
 );
+
+-- ===== v14: yangi jadvallar (xavfsiz qayta ishga tushirish mumkin) =====
+
+-- Foydalanuvchi sozlamalari: auditoriya turi va reytingda ismni yashirish
+CREATE TABLE IF NOT EXISTS user_prefs (
+    user_id INTEGER PRIMARY KEY,
+    audience TEXT DEFAULT '',
+    anon INTEGER DEFAULT 0
+);
+
+-- Telegram qayta yuborgan update'larni ikki marta ishlamaslik uchun
+CREATE TABLE IF NOT EXISTS seen_updates (
+    update_id INTEGER PRIMARY KEY,
+    ts INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_seen_ts ON seen_updates(ts);
+
+-- Ommaviy xabarlar navbati (Cloudflare bepul tarifidagi 50 so'rov chegarasi uchun bo'lak-bo'lak yuboriladi)
+CREATE TABLE IF NOT EXISTS jobs (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    kind TEXT NOT NULL,
+    payload TEXT NOT NULL,
+    cursor INTEGER DEFAULT 0,
+    sent INTEGER DEFAULT 0,
+    failed INTEGER DEFAULT 0,
+    status TEXT DEFAULT 'pending',
+    notify_chat INTEGER,
+    created_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_jobs_status ON jobs(status);
+
+CREATE INDEX IF NOT EXISTS idx_users_status ON users(status);
+CREATE INDEX IF NOT EXISTS idx_users_last_active ON users(last_active);

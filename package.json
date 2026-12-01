@@ -1,6 +1,6 @@
 {
   "name": "aitilshunosbot-cloudflare",
-  "version": "13.0.0",
+  "version": "14.0.0",
   "private": true,
   "description": "AI Tilshunos Telegram Bot — Cloudflare Workers + D1 + Durable Objects",
   "main": "src/index.js",
@@ -8,9 +8,11 @@
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "db:init": "wrangler d1 execute aitilshunos-db --remote --file=./schema.sql",
-    "db:init:local": "wrangler d1 execute aitilshunos-db --local --file=./schema.sql"
+    "db:init:local": "wrangler d1 execute aitilshunos-db --local --file=./schema.sql",
+    "test": "node --import ./tests/json-loader.mjs --test tests/*.test.mjs"
   },
   "devDependencies": {
-    "wrangler": "^3.90.0"
-  }
+    "wrangler": "^4.0.0"
+  },
+  "type": "module"
 }
