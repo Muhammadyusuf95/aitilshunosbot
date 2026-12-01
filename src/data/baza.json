@@ -1,5 +1,4 @@
-[
-{
+    {
       "id": "fon_50_01",
       "type": "quiz",
       "bolim": "Fonetika",
@@ -657,4 +656,3 @@
       "correct_option_id": 2,
       "explanation": ""
     }
-]
