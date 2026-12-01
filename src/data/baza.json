@@ -9818,6 +9818,5297 @@
       ],
       "correct_option_id": 2,
       "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_01",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Gar shul eshitganim boʻlmasa roʻyo...\nUshbu misradagi gar soʻzi qaysi soʻz turkumiga xos?",
+      "options": [
+        "yuklama",
+        "bogʻlovchi",
+        "koʻmakchi",
+        "gar soʻz emas, qoʻshimcha"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_02",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Modal soʻzlarning morfologik xususiyatlari qaysi qatorda koʻrsatilgan?",
+      "options": [
+        "kirish soʻz vazifasida keladi",
+        "modal ma’nolarni anglatish uchun xizmat qiladi",
+        "morfologik jihatdan oʻzgarmaydi",
+        "A, B"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_03",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Chiqish kelishigidagi soʻzlar bilan qoʻllanadigan koʻmakchini toping.",
+      "options": [
+        "oʻzga",
+        "chamasi",
+        "uzra",
+        "bilan"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_04",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Oʻzaro sinonim boʻlgan modal soʻzlar qatnashgan gapni aniqlang.",
+      "options": [
+        "Chamasi, yangi asar koʻrish boshlangan edi.",
+        "Oʻshanda bahor fasli edi, shekilli.",
+        "Ehtimol, xatosini tushungandir",
+        "A, B, C"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_05",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Har bir ulugʻ ishning zamini - mehnat,\nMehnat-la yaralur shoh asarlar ham (R.B)).\nUshbu gapda yuklamaning qaysi ma’no turi ishtirok etgan?",
+      "options": [
+        "Kuchaytiruv-ta’kid yuklamasi.",
+        "Gumon yuklamasi.",
+        "Soʻroq va taajjub yuklamasi.",
+        "Aniqlov yuklamasi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_06",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi qatordagi gapda otlashgan undov ishtirok etgan?",
+      "options": [
+        "E, e, bu voqeani Toshkan aholi orasidan eshitmagan qolmadi (O).",
+        "Va beizn qilgan ishimdan Pushaymonim va ohim yoʻqdir (H.O.)",
+        "Kura orasida arava gildiraklarining taqir-tuquri eshitilardi (H.Gʻ.).",
+        "Xalqning dardini eshitay deb kelibsiz-da"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_08",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Aftidan, xonada odam koʻpga oʻxshaydi (M.Q.).\nUshbu gapdagi modal soʻzning ma’no turini aniqlang.",
+      "options": [
+        "ishonch, aniqlik ma’nosi.",
+        "gumon, chama ma’nosi.",
+        "tasdiq, ma’qullash ma’nosi.",
+        "eslatish ma’nosi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_10",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Takroriy bogʻlovchilar qaysi javobda berilgan?",
+      "options": [
+        "goʻyoki, va, chunonchi, shuniki.",
+        "xohlash, ba’zi, toki, birdan.",
+        "xoh, ba’zan, yoki, yohu.",
+        "ba’zisi, ammo, balki, hamda."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_11",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi javobda undov soʻzlar berilgan?",
+      "options": [
+        "kitobni oʻqi, javob bergin.",
+        "salom, kisht, tak-tak.",
+        "salomlashgan, pishilladi, ayqirdi.",
+        "xayrlashdi, taqilladi, mana bu."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_12",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Oʻrin, yoʻnalishni birliruvchi koʻmakchilar qaysi javobda berilgan?",
+      "options": [
+        "Shu toʻgʻrida derektsiyaga yozma yozib bering.",
+        "Boʻtaboyning yordami bilan oʻziga uy qilib oldi.",
+        "Mana oʻshandan buyon bir yigitning umrichalik vaqt oʻtdi.",
+        "Rasul tramvay bekatiga tomon shoshildi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_13",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi qatordagi gapda otlashgan taqlid soʻz ishtirok etgan?",
+      "options": [
+        "Baxmal tingir-tingir chertib uydan dutor olib chiqdi (O).",
+        "Kechki sukunat bagʻrini suvning bir tekis shov-shuvigina buzayotgandek koʻrinardi. (S.Z.).",
+        "Mahallada shivir-shivir gap paydo boʻldi (H.Gʻ).",
+        "Qobil bobo ogʻil eshigi yonida dagʻ-dagʻ titraydi, oyoqlari bukilib-bukilib ketadi (A.Q.)."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_14",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi javobda kuchaytiruv yuklamalari berilgan?",
+      "options": [
+        "Yo siz nafas olmaysizmi?",
+        "Bularning hammasi pul-da, axir!",
+        "O, salom, azizim, salom!",
+        "Obbo sen-ey, shunaqa degin!"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_15",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi koʻmakchilar joʻnalish kelshigidagi soʻzlar bilan birikish mumkin?",
+      "options": [
+        "yarasha, qarab, qadar, koʻra",
+        "burun, boshqa, keyin, tortib",
+        "uchun, sari, kabi, haqida",
+        "orqali, qaraganda, beri"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_16",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Ergashtiruvchi bogʻlovchilar qoʻllangan qatorni toping.",
+      "options": [
+        "Agar kimdir senga yomonlik qilsa, sen unga faqat yaxshilik tila",
+        "Biz vaqtni toʻxtatib qolish qudratiga ega emasmiz, lekin u sizni oʻzgartirish imkoniyatiga ega.",
+        "Ulugʻvor gʻoya hayot bilan koʻkaradi va ulgʻayadi, ammo oʻlmaydi.",
+        "Quyosh dam yalt etib bir koʻrinib qoladi, dam bulutlar ichiga bekinib oladi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_17",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi qatorda otlashmagan taqlid soʻz ishtirok etgan?",
+      "options": [
+        "Kechayu kunduz taraq-turuq, jarang-jurungi quloqlarni qomatga keltiradi.",
+        "Uzoq-yaqindan oʻrdaklarning gʻaq-gʻuqi eshitildi.",
+        "Murodjonning yuragi bir me’yorda gurs-gurs uradi.",
+        "Ichkaridan sado chiqmas, faqat ahyon-ahyonda qogʻozlarning shitir-shitiri eshitilib turardi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_19",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Sof koʻmakchilar qaysi javobda berilgan?",
+      "options": [
+        "qadar, yangilik, oʻxshash.",
+        "yangilgʻ, sayin, uzra",
+        "uzr, sayqal, yangi.",
+        "ustida, oʻxshovchi, yuzada."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_20",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi javobda ayiruv yuklamalari berilgan?",
+      "options": [
+        "ham, hamda, hamki",
+        "xuddi, -dir, sari",
+        "shafqat, goʻyo, goʻyoki.",
+        "faqat, -gina (-kina)."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_21",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Quyidagi grammatik xususiyatlar qaysi soʻz turkumiga xos? Ot yoki otlashgan soʻzdan keyin keladi, oʻzidan keyingi soʻzga tobelantiradii, oʻzi bogʻlangan soʻz bilan birga bir gap boʻlagi vazifasini bajaradi.",
+      "options": [
+        "undov soʻzlar.",
+        "bogʻlovchilar.",
+        "yuklamalar.",
+        "koʻmakchilar."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_22",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi javobda faqat mustaqil soʻz turkumlari berilgan?",
+      "options": [
+        "faqat, ham, axir",
+        "goʻyo, goh",
+        "toʻq, gohida, hamkor.",
+        "bilan, uchun, biroq"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_23",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Teng bogʻlovchilar qanday vazifa bajaradi?",
+      "options": [
+        "Soʻz va gaplarga qoʻshimcha ma’no yuklaydi.",
+        "Ot va otlashgan soʻzlardan keyin kelib ularning boshqa soʻzga munosabatini belgilaydi.",
+        "Egrash gapli qoʻshma gap qismlarini bogʻlaydi.",
+        "Soʻzlarni, teng munosabatli qoʻshma gap qismlarini bogʻlaydi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_24",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Yuklamalar bogʻlovchi vazifasida kelgan qatorni toping.",
+      "options": [
+        "Davron oʻqishdan erta keldi-ku.",
+        "Erta- kech umidimiz sizdan-a.",
+        "Uyni boshga koʻtargan shu bola-dA",
+        "Koʻngil yigʻlaydi-yu, koʻzlarda nam yoʻq."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_25",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Koʻmakchi ishtirok etgan gapni aniqlang.",
+      "options": [
+        "Oʻqituvchining nutqi muattar gulga oʻxshab xushnisor va tabiiy boʻladi.",
+        "Uy-roʻzgor ilmi ham katta ilmdir.",
+        "Bolalar ijodiy oʻyin orqali hayotlarini bunyod etadilar.",
+        "Mazmunidan bu tortishuv oldinroq boshlangan edi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_26",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi gapdagi joʻnalish kelishigi qoʻshimchasini koʻmakchi bilan almashtirish mumkin?",
+      "options": [
+        "Oʻzingga ehtiyot boʻl, bolam.",
+        "Sizga xabar qilmoqchi edi.",
+        "Kishiga zebu ziynat ilm va hikmatdir.",
+        "Oʻziga biriktirilgan yerlarni borib koʻrdi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_27",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi javobda bogʻlovchi vazifasida qoʻllangan koʻmakchi berilgan?",
+      "options": [
+        "Latofat yuzlarini kaftlari bilan tusdi.",
+        "Yuqori bilan oʻzim kelishaman.",
+        "U bilan Zafar mashinadan tushishlari bilan Hanifa xola koʻrindi.",
+        "Toʻxtamish istehzo bilan jilmaydi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_28",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi javobda bosh kelishikdagi soʻzlarga bogʻlanadigan koʻmakchilar berilgan?",
+      "options": [
+        "kabi, yangligʻ, bilan.",
+        "keyin, soʻng, koʻra",
+        "tagida, ostida, ichiga",
+        "birga, bugun, qoʻqqisdan"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_29",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi qatorda undov soʻzlar berilgan?",
+      "options": [
+        "oh, qars, rahmat, piq-piq, kisht, duk-duk.",
+        "voy, yarq, balli, gʻuv-gʻuv, xoʻoʻsh, gʻir-gʻir.",
+        "uf, oʻhoʻ, chu, beh-beh, drr, ey.",
+        "soʻzsiz, salom, balli, lip-lip, ship-ship."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_30",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi javobda birgalik, vosita ma’nolarini ifodalaydigan koʻmakchi berilgan?",
+      "options": [
+        "Bu haqda tashvish chekmang.",
+        "U holda siz bilan kelishib olsak.",
+        "Nima uchun biz emas.",
+        "U kema ustida aylanib yuribdi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_31",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi javobda biriktiruv bogʻlovchisi berilgan?",
+      "options": [
+        "Lekin yana oʻsha sovuqqon tovushda soʻradi.",
+        "Asosan, harbiy jabhalardagi muxandis va boshqa xodimlar.",
+        "Lekin avliyo erda ham, koʻkda ham koʻrinmas edi.",
+        "Bular ham harbiy kemalar, albatta."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_32",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Oʻxshatish, qiyoslash ma’nosini bildiruvchi koʻmakchi.",
+      "options": [
+        "uchun",
+        "sari",
+        "sayin",
+        "kabi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_33",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Vazifadosh koʻmakchini belgilang.",
+      "options": [
+        "koʻra",
+        "sari",
+        "kabi",
+        "uchun"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_34",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qadar koʻmakchisining ma’nosi",
+      "options": [
+        "yoʻnalish",
+        "maqsad",
+        "chegara",
+        "vazifadosh"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_35",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Sari koʻmakchisining ma’nosi",
+      "options": [
+        "yoʻnalish",
+        "maqsad",
+        "chegara",
+        "vazifadosh"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_36",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qanday soʻzlar vazifadosh koʻmakchilarga mansub?",
+      "options": [
+        "Tomon, deb, ost, roʻpara",
+        "Deya, oldin, boʻylab",
+        "orqa, keyin, tomon, qosh",
+        "A, B, C"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_37",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Uyushiq boʻlaklarni va uyushiq gaplarni oʻzaro biriktirib keluvchi bogʻlovchilar….hisoblanadi.",
+      "options": [
+        "Biriktiruv bogʻlovchi",
+        "Zidlov bogʻlovchi",
+        "Ayiruv bogʻlovchi",
+        "Inkor bogʻlovchi"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_38",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Quyidagi bogʻlovchilardan qaysi biri bogʻlovchi vazifasida takror holda qoʻllaniladi?",
+      "options": [
+        "Hamda",
+        "Ammo",
+        "Ham",
+        "Hamisha"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_39",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Bilan, kabi, singari, uchun, sari, sayin kabi koʻmakchilar qanday kelishik shaklida kelganda ismlarga qoʻshiladi?",
+      "options": [
+        "Joʻnalish kelishik",
+        "Chiqish kelishik",
+        "Tushum kelishik",
+        "Bosh kelishik"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_40",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Bilan koʻmakchisi uyushiq boʻlaklarni bogʻlab kelganda qanday vazifani bajaradi",
+      "options": [
+        "Bogʻlovchi",
+        "Yuklama",
+        "koʻmakchi",
+        "Koʻmakchi, yuklama"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_41",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Quyidagi soʻzlardan qaysilari bogʻlovchilarga mansub?",
+      "options": [
+        "Tomon, singari, ammo",
+        "Ammo, biroq, yangligʻ",
+        "Va, ammo, biroq",
+        "Va, chunki, kabi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_42",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Inkor bogʻlovchisi ishtirok etgan gapni aniqlang.",
+      "options": [
+        "U kishi hamma bilan qoʻl berib xayrlashdi-da, menga qolganda, burilib ketdi.",
+        "Bu qoʻshiqda na nolish bor, na azob",
+        "Na qoʻshiq, na kulgi, na churq etgan ovoz eshitilmaydigan bu hovli goʻristonga oʻxshaydi.",
+        "B, C"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_44",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Yozuvda undov soʻzlardan keyin ……… qoʻyiladi.",
+      "options": [
+        "ikki nuqta",
+        "nuqta",
+        "nuqtali vergul",
+        "vergul"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_45",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Xayriyat shukur modal soʻzlari qanday manoni anglatadi?",
+      "options": [
+        "gumon",
+        "achinish",
+        "quvonish",
+        "tasdiq"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_46",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Ishonch munosabati modal soʻzlarini toping.",
+      "options": [
+        "albatta, balki",
+        "xullas, afsus",
+        "shaksiz, xayriyat",
+        "albatta, shaksiz"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_48",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi qatorda ayiruv-chegaralov yuklamasi berilgan?",
+      "options": [
+        "–gina",
+        "-ku, -da",
+        "–a",
+        "-ham"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_49",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Hayvon, parranda kabilarni kelish, ketish, toʻxtash kabilarga undashni bildiruvchi soʻzlar qaysi soʻz turkumiga oid boʻladi?",
+      "options": [
+        "Taqlid soʻzlar",
+        "Modal soʻzlar",
+        "Undov soʻzlar",
+        "Fe’l"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_51",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi qatordagi gapda kelishik qoʻshimchasini koʻmakchi bilan almashtirish mumkin?",
+      "options": [
+        "Mehnat hamisha inson hayoti va madaniyatining asosi boʻlgan",
+        "Olimjon Fargʻonadagi ukasi bilan telefonda gaplashdi",
+        "Bogʻimizdagi olmalardan yaxshi hosil oldik",
+        "Salima maktabga erta ketdi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_52",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Ergashtiruvchi bogʻlovchilar qanday munosabatli qoʻshma gap qismlarini bogʻlash uchun xizmat qiladi?",
+      "options": [
+        "Qoʻshma gapning teng huquqli qismlarini",
+        "Qoʻshma gap tarkibidagi uyushiq boʻlaklarini",
+        "Tobe-hokim munosabatli qoʻshma gap qismlarini",
+        "Qoʻshma gapning teng huquqli qismlari va uyushiq boʻlaklarni"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_54",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Buyruq-xitob undovi mavjud gap berilgan qatorni toping.",
+      "options": [
+        "Oh, qanday goʻzal bu olam!",
+        "Och qoldingmi, a? Voy sen-ey, – deya Chuchuk uloqchaning shalpangquloqlaridan tortqilab qoʻydi.",
+        "– E, juda ajoyib ekan-ku, – dedi Elmurod ajablanib.",
+        "– Hoy, aylanay oʻgʻrigina bolam, boshimda shunday musibat turganda koʻzimga uyqu keladimi?"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_55",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Tarkibida undov soʻz ishtirok etgan gapni koʻrsating.",
+      "options": [
+        "– Bu nima gap, taqsir, – deb soʻrashibdi. Mehmonga izzat-hurmat shumi?",
+        "Namoz gʻazabi oshib, dagʻ-dagʻ qaltiray boshladi.",
+        "– Shoshma, Qorakoʻz shoshma… Drr!",
+        "Boshdagi toj yal-yal yonarmish."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_56",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Undov soʻz ishtirok etmagan gapni aniqlang.",
+      "options": [
+        "Abduqodir “tis” deb barmogʻini labiga qoʻydi.",
+        "Dardga darmon boʻladigan ham shu soʻz, turmushga ogʻu soladigan ham xuddi shu soʻz.",
+        "Oʻ! hoʻkiz yoʻq, ogʻil koʻcha tomondan teshilgan.",
+        "Oʻh! – deb yubordi bir yigitcha."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_57",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "His-hayajon undovi ishtirok etgan gapni koʻrasating.",
+      "options": [
+        "– Voy-boʻ – deb yubordi u. – Yerimiz muncha chiroyli! Globusning oʻzginasi-ya!",
+        "Oh, bizning odamlar, dilkash odamlar…",
+        "– O, muazzam Enasoy daryosi!",
+        "A, B, C"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_58",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "His-hayajon undovi hayron qolish ma’nosini anglatgan gapni toping.",
+      "options": [
+        "Iye, butun boshli bir odam tirilib keladi-yu, ovoragarchiligi bormi?",
+        "Oh, qanday goʻzal bu olam!",
+        "Oh zolim falak, yiqil boshimga!",
+        "Vo-yey, bolam boyaqish-ey."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_60",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Erkalash, rohatlanish, norozilik, gʻazab-nafrat, ogʻriq singari hissiyotlarni ifodalovchi soʻzlar qanday soʻzlar?",
+      "options": [
+        "buyruq-xitob undovlari",
+        "haydash-chaqirish undovlari",
+        "modal soʻzlar",
+        "his-hayajon undovlari"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_61",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "His-hayajon undovlari qaysi qatorda koʻrsatilgan?",
+      "options": [
+        "hey, voy, oh, uh",
+        "uf, iye, voy-boʻ, oh",
+        "oh, hey, chu, oʻh-hoʻ",
+        "voy, xoʻsh, chip-chip"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_63",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Undov soʻz ishtirok etgan gapni toping?",
+      "options": [
+        "Chiroq lip-lip etdi.",
+        "Tiss, – dedi Sayyora, barmogʻini labiga qoʻyib.",
+        "Ehtimol, ertalab oʻziga isitib berish uchun shunaqa deyayotgandir.",
+        "Otasining xuddi oʻzi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_64",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Undov soʻz ishtirok etmagan gap berilgan qatorni koʻrsating.",
+      "options": [
+        "Iya, bularni nima qilasan?",
+        "Hammasi oʻtkinchi, xoʻsh, nima oʻtmas?",
+        "Ey qotil, nega shunday katta azim terakni nobud qilding?",
+        "Boshidagi yal-yal yonarmish."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_65",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Holatga taqlidni bildirgan soʻzlar berilgan qatorni aniqlang.",
+      "options": [
+        "lip-lip, jimir-jimir, voy-dod",
+        "jimir-jimir, dagʻ-dagʻ, lip-lip",
+        "yal-yal, dupur-dupur, tars-turs",
+        "chars-churs, tars-tars, tap-tap"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_68",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi qatorda tovushga taqlidni bildirgan soʻz berilgan?",
+      "options": [
+        "Shunday boʻlsa ham, vujudini tutgan qlt-qalt titroqni bosib hazilomuz qichqirdi.",
+        "Birovning oldiga borib “vov-vov” qilib hursa, podshoh gunohkorni yetmish ikki darra urdirar ekan.",
+        "Dildorning yuragi duk-duk urardi.",
+        "B, C"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_69",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Holatga taqlidni bildirgan soʻz qatnashgan gap berilgan qatorni koʻrsating.",
+      "options": [
+        "Endi, ehtimol, dir-dir qaltirayotgan bolalar yuk koʻtarishga yaramas edi.",
+        "Birovning oldiga borib “vov-vov” qilib hursa, podshoh gunohkorni yetmish ikki darra urdirar ekan.",
+        "Yetti qaroqchi yulduz tikkaga kelganda, gʻoʻngʻir- gʻoʻngʻir ovozdan uygʻonib ketdim.",
+        "Yangi soʻyilgan kurka shoʻrvasi qozonda biliq-biliq qaynardi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_70",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Modal soʻz ishtirok etgan gap qaysi qatorda berilgan?",
+      "options": [
+        "Xullas, ana shu ajriqzordan sal oʻtgandan keyin qishloqcha boshlanadi.",
+        "Lekin Me’morning, avvalo, raiyat, qolaversa, saltanat oldidagi mavqeyi, Xuroson-u Movarounnahrdagi shuhrati unga qarshi keskin chora koʻrishga yoʻl qoʻymas edi.",
+        "Aftidan, Gʻulomjon bu gʻalvalarni ataylab boshlagan.",
+        "A, B, C"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_71",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Avvalo, insonning qalbi goʻzal boʻlmogʻi kerak.\nUshbu gapdagi modal soʻz qanday ma’no anglatgan?",
+      "options": [
+        "ishonch",
+        "tasdiq",
+        "fikrning tartibi",
+        "fikrning dalillanishi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_73",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Fikrning tartibi, fikrning dalillanishi, fikrni xulosalash, gumon ishonch kabi ma’no turlari qaysi soʻzlarga mansub?",
+      "options": [
+        "undov soʻzlarga",
+        "taqlid soʻzlarga",
+        "modal soʻzlarga",
+        "yuklamalarga"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_75",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Uning “koʻcha bolasi” ekanligini aftidan bilib olish qiyin emas edi.\nUshbu gapdagi modal soʻz qanday ma’noga ega?",
+      "options": [
+        "gumon",
+        "tasdiq",
+        "modal soʻz ishtirok etmagan",
+        "fikrni dalillash"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_76",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi qatordagi gapda fikrni xulosalashni ifodalagan modal soʻz ishtirok etgan?",
+      "options": [
+        "Xayriyat, daraning oxiriga yaqinlashgan sayin asov soy sayozlashib, nihoyat, qoyatoshlar chekinib, yaylov koʻrindi.",
+        "Xullas, ana shu ajriqzordan sal oʻtgandan keyin qishloqcha boshlanadi.",
+        "Xayr, oʻgʻrigina bolam, kelib tur.",
+        "Yomgʻir yogʻyapti shekilli, deb oʻylab, boshini ichiga tiqib, yotaveradi, keyin bitta-bitta hiqildogʻidan tutib xaltaga solaman."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_77",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Fikrning dalillanishini ifodalovchi modal soʻz qaysi qatorda berilgan?",
+      "options": [
+        "haqiqatdan",
+        "umuman",
+        "jumladan",
+        "avvalo"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_78",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi gap tarkibida modal soʻz mavjud emas?",
+      "options": [
+        "Shubhasiz, biz gʻolib chiqamiz.",
+        "Aftidan, u yolgʻon gapiryapti.",
+        "Balki, siz haqdirsiz.",
+        "Bizning gʻolib chiqishimiz shubhasiz."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_79",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Bayon qilinayotgan fikrga soʻzlovchining munosabatini bildirgan soʻzlar…",
+      "options": [
+        "undov soʻzlar",
+        "modal soʻzlar",
+        "taqlid soʻzlar",
+        "undalmalar"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_80",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Ishonch ma’nosini ifodalagan modal soʻz ishtirok etgan qatorni toping.",
+      "options": [
+        "Xayriyat, daraning oxiriga yaqinlashgan sayin asov soy sayozlashib, nihoyat, qoyatoshlar chekinib, yaylov koʻrindi.",
+        "Xullas, Umidjon deyarli har kuni bitta yangi ertak oʻylab topib, buvisiga soʻzlab beradigan boʻldi.",
+        "Ularga qarshi kurashish hammamizning burchimiz, albatta.",
+        "Avvalo, insonning qalbi goʻzal boʻlmogʻi lozim."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_81",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi qatordagi gapda gumon ma’nosini ifodalagan modal soʻz ishtirok etgan?",
+      "options": [
+        "Kattasi ham uygʻonib ketdi, shekilli, qoʻshilishib yigʻlashga tushdi.",
+        "Afsuski, besh qoʻl barobar emas.",
+        "Ularga qarshi kurashish hammamizning burchimiz, albatta.",
+        "Xullas, ajriqzordan oʻtgandan keyin qishloqcha boshlanadi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_82",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Tasdiq ma’nosini ifodalagan modal soʻz ishtirok etgan gapni toping.",
+      "options": [
+        "Ularga qarshi kurashish hammamizning burchimiz, albatta.",
+        "Shubhasiz, biz gʻolib chiqamiz.",
+        "Darhaqiqat, chang-toʻzon ancha narilab, Karki tomonga ketardi.",
+        "Aftidan, u yolgʻon gapiryapti."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_83",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Inkor soʻz berilgan qotorni aniqlang.",
+      "options": [
+        "aslo",
+        "umuman",
+        "hech qachon",
+        "A, B, C"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_84",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Faqat bogʻlovchilar berilgan qatorni toping.",
+      "options": [
+        "basharti, goʻyo, shuning uchun",
+        "nahotki, agar, shuning uchun",
+        "agar, hatto, mayli",
+        "qadar, sari, balki"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_85",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Koʻmakchilar berilgan qatorni koʻrsating.",
+      "options": [
+        "nahotki, boshqa, orqali",
+        "basharti, qadar, keyin",
+        "boshqa, orqali, qadar",
+        "hatto, sari, orqali"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_86",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Faqat taqlid soʻzlar berilgan qatorni koʻrsating.",
+      "options": [
+        "eh, gʻir-gʻir, taqir-tuqur, shekilli",
+        "ehtimol, ofarin, evoh, yalt-yult",
+        "gʻir-gʻir, taqir-tuqur, yalt-yult",
+        "eh, gʻir-gʻir, shekilli"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_87",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Faqat undov soʻzlar berilgan qatorni toping.",
+      "options": [
+        "eh, ofarin, evoh",
+        "hoy, afsuski, yalt-yult",
+        "hoy, duv-duv, beh-beh",
+        "beh-beh, qars-qurs, evoh"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_88",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Akramning xayolini mototsiklning “pat-pat”i buzib yubordi.\nUshbu gap tarkibidagi taqlid soʻzning sintaktik vazifasini aniqlang.",
+      "options": [
+        "aniqlovchi",
+        "ega",
+        "kesim",
+        "toʻldiruvchi"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_89",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Yoʻlkaning oxirida milt-milt shu’la koʻrinardi.\nUshbu gapdagi ostiga chizilgan soʻzning sintaktik vazifasini aniqlang.",
+      "options": [
+        "aniqlovchi",
+        "ega",
+        "hol",
+        "toʻldiruvchi"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_90",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Polvonlar epchillikda bir-biridan oʻtadi, kurashda goh unisi, goh bunisi yutadi.\nUshbu gapdagi ayiruv bogʻlovchisi nimaga xizmat qilgan?",
+      "options": [
+        "qoʻshma gap qismlarini bogʻlash uchun",
+        "uyushgan boʻlaklarni bogʻlash uchun",
+        "qoʻshma gap qismlari va uyushiq boʻlaklarni bogʻlash uchun",
+        "oʻzaro tobe boʻlaklarni bogʻlash uchun"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_91",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi gapda teng bogʻlovchi qoʻllangan?",
+      "options": [
+        "Haqiqat tikanli gulga oʻxshaydi, shuning uchun ham u hidlashni bilmaganlarning burniga sanchiladi.",
+        "El netib topgay menikim, Gar oʻzimni topmasam.",
+        "Menga Pushkin bir jahon-u, Menga Bayron bir jahon, Lek Navoiydek bobom bor, Koʻksi qalqon oʻzbegim.",
+        "Barcha gaplarda teng bogʻlovchi mavjud."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_92",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi gapda ham yuklamasi bogʻlovchi vazifasida qoʻllangan?",
+      "options": [
+        "Sekin unga yaqin bordimi bu manzara bizning koʻngilga yaqin-da, qadrdon!",
+        "Men ham eshitgan va koʻrganimni aytaman-da, joʻra.",
+        "Oʻzi balo togʻining boshida oʻtirarmish kun-u tun, yoz ham qish.",
+        "Barcha javoblarda yuklama sifatida qoʻllangan."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_93",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Yana ular futbol haqida nazariy bilimlarga ega boʻlishimizni talab qiladilar.\nUshbu gapdagi koʻmakchining ma’no turini belgilang.",
+      "options": [
+        "maqsad ma’nosi",
+        "yoʻnalish ma’nosi",
+        "chegara ma’nosi",
+        "fikr mavzusi ma’nosi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_96",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi gapda vazifadosh bogʻlovchi ishtirok etmagan?",
+      "options": [
+        "Bulut boʻldi-da, yomgʻir yogʻmadi.",
+        "Birrov kirdi-da, chiqib ketdi.",
+        "... chars-churs uchqun sochdi-da, axiyri gurillab ketdi.",
+        "Choy qaynatib ichishni-da unutdi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_97",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi gapda uchta oʻrinda yordamchi soʻz turkumiga oid birliklar qoʻllangan?",
+      "options": [
+        "Men ham eshitgan va koʻrganimni aytaman-da, joʻra.",
+        "Yupanch topdingmi dunyoga kelib, Ustoz yo shogirddan, yoki tengdoshdan.",
+        "Biladilar-da bu kishi. Yovlar bilan olishgan-a",
+        "berilgan barcha gaplarda"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_98",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi gapda zidlov bogʻlovchisi vazifasidagi soʻz qoʻllangan?",
+      "options": [
+        "U turmushidan, oʻtgan umridan rozi, lekin ana shu roziligini tushuntirib berolmasdi.",
+        "Boʻrondan soʻng Olimjon brigadasidagi ishlar ozaymadi, balki yana koʻpaydi.",
+        "Ma’nisiz hayot kechirish yomon turmush kechirish degani emas, ammo sekin-asta oʻlish demakdir.",
+        "Berilgan barcha gaplarda"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_100",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Atash ma’nosini tamoman yoʻqotib, faqat oʻzi birikkan soʻzni boshqa soʻzga tobelantirib bogʻlash uchun xizmat qiladigan soʻzlarni toping.",
+      "options": [
+        "lekin, shuning uchun, hamda",
+        "uchun, singari, kabi, tufayli",
+        "axir, nahotki, menimcha, chamasi",
+        "tomon, keyin, misoli, qadar"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_07",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "His-hayajon undovlaridan tuzilgan qatorni aniqlang.",
+      "options": [
+        "ie, hay-hay, eh, barakalla, salom.",
+        "gah, chuh, allo, pisht, drr.",
+        "voy, oʻh-hoʻ, tak, xix, chuh.",
+        "ofarin, xayr, o, kisht."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_09",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Teng bogʻlovchilar qaysi javobda berilgan?",
+      "options": [
+        "qancha, birinchi, choʻyandan.",
+        "nega, nechanchi, negaki, chunon.",
+        "goʻyo, agarki, chunki, hamdard.",
+        "balli, hamisha, hamdam, yoʻqot."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_18",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Ziyofat, keldi-ketdi alla-pallagacha davom etdi.\nUshbu gapda qoʻllangan soʻz turkumlarining turi va miqdorini aniqlang.",
+      "options": [
+        "1ta ot, 1ta ravish, 2ta fe’l",
+        "2ta ot, 1ta ravish, 2ta fe’l",
+        "3ta ot, 1ta ravish, 1 ta fe’l",
+        "2 ta ot, 1ta ravish, 1ta fe’l"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_43",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Tarkibida bogʻlovchisi bor boʻlgan gaplarni aniqlang.",
+      "options": [
+        "Kun ilishi bilan daraxtlar kurtak yoza boshlaydi",
+        "Akam mukofot oldi",
+        "Yorning oʻzi emas, balki guli keldi",
+        "A, C"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_47",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Grammatik ma’no yordamchi soʻz bilan ifodalangan gapni toping.",
+      "options": [
+        "Sen bilan men ertaga kinoga boramiz.",
+        "Salim bilan telefon orqali gaplashdim.",
+        "Maktabga boramiz.",
+        "Keldik va ketamiz."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_50",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qulluq, qulluq, ming marta qulluq, Dilbarxon!\nUshbu gapdagi qulluq soʻzi qaysi soʻz turkumiga mansub?",
+      "options": [
+        "Ot",
+        "Ravish",
+        "Modal soʻz",
+        "Undov"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_53",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Qaysi gap tarkibidagi undov soʻzdan keyin vergul qoʻyilmaydi?",
+      "options": [
+        "Oh, qanday goʻzal bu olam!",
+        "Oh, zolim falak, yiqil boshimga!",
+        "Oh, bizning odamlar, dilkash odamlar…",
+        "Hey, menga qara Gulchehra, – dedi u."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_59",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Undov soʻz ma’nosidan anglashilgan soʻroq gap berilgan qatorni toping.",
+      "options": [
+        "Oʻh-hoʻ, muncha muzdek?",
+        "Iya, bularni nima qilasan?",
+        "Hammasi oʻtkinchi, xoʻsh, nima oʻtmas?",
+        "Ey qotil, nega shunday katta azim terakni nobud qilding?"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_62",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Buyruq-xitob undovlari berilgan qatorni toping.",
+      "options": [
+        "hey, xey, chu, beh-beh",
+        "hoy, hey, kisht, oh",
+        "uf, chu, voy, voy-boʻ",
+        "xoʻsh, hey, oh, chip-chip"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_66",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Ovozga taqlidni bildirgan soʻz ishtirok etgan gapni toping.",
+      "options": [
+        "Namoz gʻazabi oshib, dagʻ-dagʻ qaltiray boshladi.",
+        "Shoikrom onasining barmoqlari tars-tars yorilib ketganini endi payqadi.",
+        "Toʻrtta savagʻich bilan tap-tap urib, par singari qilib titibdi.",
+        "Boshidagi toj yal-yal yonarmish."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_67",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Taqlid soʻzlar qaysi jihatiga koʻra tovushga va holatga taqlid turlariga boʻlinadi?",
+      "options": [
+        "tuzilishiga koʻra",
+        "nimaga taqlidni bildirishiga koʻra",
+        "ma’nosiga koʻra",
+        "hosil boʻlish usuliga koʻra"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_72",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Sof modal soʻz ishtirok etmagan gapni aniqlang.",
+      "options": [
+        "Abduqodirning ham tomogʻiga bir narsa kelib tiqildi, shekilli, gapirolmadi.",
+        "Xullas, Umidjon deyarli har kuni bitta yangi ibratli ertak oʻylab topib, buvisiga soʻzlab beradigan boʻlibdi.",
+        "Chamasi, hammasining ogʻzi tekkan ekan oʻsha goʻshtga.",
+        "Avsuski, rejadagi ishlar koʻngildagidek bajarilmadi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_74",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Vazifadosh modal soʻzlar toʻgʻri berilgan qatorni aniqlang.",
+      "options": [
+        "aftidan, chamasi, balki, ehtimol",
+        "shubhasiz, attang, albatta, xullas",
+        "balki, avvalambor, masalan, taxminan",
+        "ehtimol, demak, haqiqatdan, umuman"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_94",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Yuklama qatnashgan gapni toping.",
+      "options": [
+        "Abdumalik ota nevaralarim yeyishar deb, bahorda koʻchat ekadi.",
+        "Vatanimiz poytaxtida, ya’ni Toshkentda diqqatga sazovor joylar koʻp.",
+        "Bu xabar unda hech qanday norozilik tugʻdirmadi.",
+        "Ahmad bu gapni sira kutmagandi, tok urgandek eti jimirlashib ketdi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_95",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Quyidagilardan qaysi biri yuklama?\n1) balki; 2) nahotki; 3) nihoyat; 4) axir; 5) agar; 6) hech; 7) sira",
+      "options": [
+        "2, 4, 6, 7",
+        "1, 2, 4, 7",
+        "2, 3, 5, 6",
+        "2, 3, 4, 7"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_alohida_99",
+      "type": "quiz",
+      "bolim": "Yordamchi va alohida soʻzlar",
+      "question": "Vazifadosh bogʻlovchilar yana qanday vazifada kelishi mumkin?\n1) yuklama; 2) koʻmakchi; 3) modal soʻz; 4) undov soʻz",
+      "options": [
+        "1, 2, 3, 4",
+        "1, 2, 3",
+        "1,2",
+        "1"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_01",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gapda mavhum ot ishtirok etgan?",
+      "options": [
+        "Oʻtirganlarning hammasi \"gur\" etib ustimga yopirildi.",
+        "Hamma narsani ogʻzida pishirdi-qoʻydi, azamat.",
+        "Butun falokat va razolat ana shunda.",
+        "Axir peshonamda bitta-yu bitta, yakka-yu yagona qizim-a!"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_02",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Osmon goʻzal oyi, quyoshi bilan, Inson goʻzal mardlik, bardoshi bilan. Fazilati, odobi, xulqi bilan, Chin xislati – noyob qalb mulki bilan.\nUshbu gapda nechta ot soʻz turkumiga mansub soʻzlar mavjud?",
+      "options": [
+        "13 ta",
+        "12 ta",
+        "11 ta",
+        "14 ta"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_03",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Mavhum ot yasovchi qoʻshimchalar bilan yasalgan ot ishtirok etgan gapni toping.",
+      "options": [
+        "Shu on dushman piyodalarining allanechuk mast hayqirigʻi eshitildi.",
+        "Bundan uch-toʻrt kun avval Uzoq Sharqdan telegramma keldi.",
+        "Vujudimda hokimlik qilayotgan oʻsha tuygʻular oʻrnini shafqat, odamiylik egallab oldi.",
+        "U kishi diplom yoqladilarmi?"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_04",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gapda -lar qoʻshimchasi uslubiy ma’no ifodalamagan?",
+      "options": [
+        "Humoyun Mirzo kecha oqshomlarda muborak huzuringizga otlangan ekan.",
+        "Shu payt qayerdandir ayol kishilarning shivir-shiviri eshitildi.",
+        "Hirotlar ham notinch boʻlib ketdi.",
+        "U kishi diplom yoqladilarmi?"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_05",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Sen yigʻlayver, goʻzal boʻlasan, Dard chekaver husning ortadi. Senga yarashmaydi tabassum, Qiyofangga ogʻir botadi.\nUshbu gapda ot soʻz turkumiga mansub nechta soʻz qatnashgan?",
+      "options": [
+        "6 ta",
+        "5 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_06",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Quyidagi she’riy misralarda nechta ot soʻz turkumiga mansub soʻz qatnashgan? Yashash, bu – orzular qanotin kermoq, Yashash, bu – muhabbat gullarin termoq, Yashash, bu – umrning gulgun damlari, El uchun yashamoq, el uchun bermoq.",
+      "options": [
+        "8 ta",
+        "10 ta",
+        "11 ta",
+        "9 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_07",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Quyida berilgan gapda nechta shaxs oti qatnashgan? Bahor oxirlab qolayotgan kunlarda shahzoda Abusaid qirq yigiti bilan ovga chiqdi.",
+      "options": [
+        "1 ta",
+        "3 ta",
+        "2 ta",
+        "4 ta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_08",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Yasama mavhum ot qatnashgan gapni toping.",
+      "options": [
+        "Aziz shaharda oʻqib qaytdi.",
+        "Kezib-kezib topganlarim sogʻinch boʻldi.",
+        "Toshkentlik mehmonga Registon juda yoqdi.",
+        "Hasad – yurakning zanglashi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_09",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi qatorda turdosh otlardan hosil boʻlgan atoqli otlar berilgan?",
+      "options": [
+        "Rentgen, Xosiyatxon",
+        "Asal, Lola",
+        "Kimsanboy, Unsin",
+        "Ulugʻ, Tuygʻun"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_10",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Quyida keltirilgan misralarda -lar qoʻshimchasi qanday ma’no anglatgan? Sening xotirangni unutmas aslo, Mening yuraklarim, Oʻrta Osiyo.",
+      "options": [
+        "koʻplik",
+        "tur",
+        "kuchayitirish",
+        "hurmat"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_11",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi maqolda ikki oʻrinda narsa oti qoʻllangan.",
+      "options": [
+        "Koʻkka boqma, koʻpga boq!",
+        "Sayoq yurgan tayoq yeydi.",
+        "Asal aynimas, sariyogʻ sasimas.",
+        "Uying tor boʻlsa ham, koʻngling keng boʻlsin!"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_12",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi javobda mavhum otlar berilgan?",
+      "options": [
+        "dars, saylov, terim",
+        "ta’til, chopiq, urush.",
+        "sukunat, maktab, ziyo",
+        "baxt, hasad, andisha"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_13",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi qatorda shaxs oti yasovchi qoʻshimchalar berilgan?",
+      "options": [
+        "-lik, -inch, -ch, -dosh",
+        "-gar, -chi, -k, -don",
+        "-xon, -chi, -dosh, -boz",
+        "-loq, -choq, -chi, -dosh"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_14",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Endilikda ma’lumki, oʻsimliklar asosiy ozuqani quyosh nuri va havodan oladi.\nUshbu gapdagi ot soʻz turkumiga mansub soʻzlar sonini toping.",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_15",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Iste’dodli shoirlar: Suvon Soqiy, Israoil Toʻxtamishev, Rustam Musurmon, Sharofat Ashurova, Rustam Ochil va boshqa ijodkorlar yangi-yangi she’rlari bilan kitobxonlar qalbiga kirib bormoqdalar.\nUshbu gapda nechta shaxs oti ishtirok etgan hamda ularning nechtasi yasama hisoblanadi?",
+      "options": [
+        "3 ta shaxs oti ishtirok etgan, ulardan 2 tasi yasama",
+        "5 ta shaxs oti ishtirok etgan, ulardan 2 tasi yasama",
+        "5 ta shaxs oti ishtirok etgan, ulardan 5 tasi yasama",
+        "8 ta shaxs oti ishtirok etgan, ulardan 7 tasi yasama"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_16",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi qatorda narsa otlarini yasovchi qoʻshimchaiar berilgan?",
+      "options": [
+        "-gi, -k -don, -gich",
+        "-ma, -boz, -kor, -gʻich",
+        "-indi, -goh, -im, -ik",
+        "-oq, -gʻi, -gar, -ak"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_17",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi qatorda faoliyat-jarayon nomini bildiruvchi otlar berilgan?",
+      "options": [
+        "chorvachilik, tanlov, chopiq, loygarchilik, terim",
+        "ezmalik, terim, baxt, hunar, qalam",
+        "chaquv, umum, xayol, yalqovlik, guzar",
+        "xayrlashuv, serobgarchihk, hayot, goʻzallik, hasad"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_18",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Faoliyat-jarayon nomini bildiruvchi otlarni aniqlang.",
+      "options": [
+        "qoʻrqinch, odamiylik, yogʻingarchilik,",
+        "ishonch, dehqonchilik, haqiqat",
+        "suyanch, duradgorlik, samimiyat",
+        "yupanch, ustachilik, qabohat"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_19",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Berilgan qoʻshimchalarning qaysi biri atoqli otlarga qoʻshilishi mumkin?",
+      "options": [
+        "-lik, -lar",
+        "-li, -lik, -lar",
+        "-lik, -dosh",
+        "-dosh, -lar"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_20",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Oʻrin-joy ma’nosini bildiruvchi otlarni aniqlang.",
+      "options": [
+        "mahalla, bostirma, bezak",
+        "koʻcha, guzar, shahar",
+        "qishloq, toʻplam, toshloq",
+        "tugma, achitqi, qamishzor"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_21",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Quyida berilgan gapda nechta ot turkumiga mansub soʻz qoʻllangan? Zaruriy muolajalar qilinganidan keyin bemorning sogʻligi xiyla yaxshilandi.",
+      "options": [
+        "4 ta",
+        "3 ta",
+        "2 ta",
+        "5 ta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_22",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Ma’naviyat insonning, xalqning, jamiyatning kuch-qudratidir.\nUshbu gapda nechta oʻrinda ot turkumiga mansub soʻz qoʻllangan?",
+      "options": [
+        "3 ta",
+        "4 ta",
+        "5 ta",
+        "6 ta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_23",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Oʻrin-joy otlari qaysi javobda qayd etilgan?",
+      "options": [
+        "Sirdaryo, Amudaryo, Orol dengizi",
+        "qishloq, maydon, qoʻra",
+        "guzar, Oltiariq, saylgoh",
+        "barcha javoblarda oʻrin-joy otlari bor"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_24",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Shaxs otlari qaysi javobda toʻgʻri koʻrsatilgan?\n1) Zuhra; 2) Amper; 3) Hasan; 4) rentgen; 5) murabbiy; 6) Asal; 7) muxlis; 8) Anor",
+      "options": [
+        "barchasi",
+        "1, 2, 3, 6, 8",
+        "5, 7",
+        "1, 3"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_25",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Berilgan otlardan qay birlari shaxs nomlari hisoblanadi? 1. Asal; 2. rentgen; 3. Goʻzal; 4. oʻqituvchi; 5. prezident",
+      "options": [
+        "1, 2, 3, 5",
+        "1, 3",
+        "1, 3, 5",
+        "2, 4, 5"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_26",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gapda joy nomi qoʻllangan?",
+      "options": [
+        "U vaqtda Toshkent ikki shahardan iborat edi.",
+        "Anvar mehmonxonadan ciqar ekan, ortga bir qarab qoʻydi.",
+        "Sayyohlar toshloq yerlardan yurishlariga toʻgʻri keldi.",
+        "Oybek maktabga bormaslik uchun bahona izladi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_27",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi javobda otlarning kichraytirish-erkalash shakli qoʻllangan?",
+      "options": [
+        "Erinchoqqa hamma narsa oʻyinchoq.",
+        "Boburshoh temuriylarning eng soʻnggi ilinji edi.",
+        "Darsda Karimgina yoʻq.",
+        "Bu Olimtoy yaratgan robort."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_28",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gapda shaxs oti qoʻllanmagan?",
+      "options": [
+        "Rashidboy ertasi kuni togʻ ortiga joʻnadi.",
+        "Aravakash moʻmingina, muloyim, kamgap ekan.",
+        "Shayxontohurda baqqollar, zargarlar, sartaroshlar serob.",
+        "Men asli buxorolikman."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_29",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Narsa oti yasovchi qoʻshimchalarni toping?\n1) -gi, 2) -k, 3) -oq, 4) -lik, 5) -indi, 6) -gar, 7) -gich",
+      "options": [
+        "2, 4, 5",
+        "1, 2, 3, 5, 7",
+        "1, 2, 3, 4, 5, 7",
+        "3, 4, 7"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_30",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gapda grammatik koʻplik ma’nosi ifodalangan?",
+      "options": [
+        "Koʻzlarim hali harf tanimas edi.",
+        "Qalam ushlolmasdi hali qoʻllarim.",
+        "Sevinchlarim daryoday toshdi.",
+        "Tez orada qishloqdagi hamma Ahmadlarni yigʻishdi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_31",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gapda faqat narsa-buyum otlari mavjud?",
+      "options": [
+        "Oʻlmasning onasi uyda oʻtiradi, doʻppi tikadi.",
+        "Qizlari ham onasiga qarashadigan boʻlib qolgan.",
+        "Biri igna tortadi, biri piltakach uradi, bitgan doʻppini taxtakachga bostiradi, yana biri ipak qaynatadi, quritadi, xullas, namozgarda boshlangan doʻppi ertasiga tayyor boʻladi.",
+        "Dangasa va yalqov odamlar hech qachon sanoqda boʻlmaydi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_32",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi qoʻshimcha oʻrin-joy bildiruvchi turdosh va atoqli otlarga qoʻshiladi?",
+      "options": [
+        "-lik",
+        "-zor",
+        "-loq",
+        "-iston"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_33",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Oʻrin-joy bildiruvchi turdosh va atoqli otlarga qoʻshilib, shaxsning shu hududga mansubligini bildiruvchi qoʻshimchani aniqlang.",
+      "options": [
+        "-xona",
+        "-iston",
+        "-lik",
+        "-loq"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_34",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Gaplarning qaysi birida ham tub, ham yasama narsa otlari berilgan?",
+      "options": [
+        "Opasi savatda olma, behi, anor, nashvati olib kirib, dasturxon tuzashga tushdi.",
+        "Mundoq qarab razm solsam, koʻpchilikning qoʻlida kasov, bolta, oʻroq…",
+        "Burchakda kichkina sovutgich ham bor edi.",
+        "Siddiq Moʻmin Rishtonlik mashhur shoir."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_35",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gapda faqat tub narsa otlari berilgan?",
+      "options": [
+        "Opasi savatda olma, behi, anor, nashvati olib kirib, dasturxon tuzashga tushdi.",
+        "Mundoq qarab razm solsam, koʻpchilikning qoʻlida kasov, bolta, oʻroq…",
+        "Mashinada kichkina sovutgich ham bor edi.",
+        "Boychechakning tovlanib turgan gulbarglari hammaning koʻnglidagi gina-adovatga barham berdi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_36",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Yana bir necha kun turib kelmoq uchun Otabek Margʻilonga, Hasanali ota Yusufbek hojini tinchlatish uchun Toshkentga joʻnadilar.\nMazkur gapda necha oʻrinda shaxs nomi mavjud?",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "5"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_37",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gapda faqat shaxs otlari mavjud?",
+      "options": [
+        "Oʻlmasning onasi uyda oʻtiradi, doʻppi tikadi.",
+        "Qizlari ham onasiga qarashadigan boʻlib qolgan.",
+        "Biri igna tortadi, biri piltakach uradi, bitgan doʻppini taxtakachga bostiradi, biri ipak qaynatadi, quritadi, xullas, namozgarda boshlangan doʻppi ertasiga tayyor boʻladi.",
+        "Dangasa va yalqov odamlar hech qachon sanoqda boʻlmaydi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_38",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Otlarning qaysi lugʻaviy shakli erkalash bilan birga achinish ma’nosini ham ifodalaydi?",
+      "options": [
+        "-gina,",
+        "-boy",
+        "-xon",
+        "-cha"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_39",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gapda oltita turdosh ot mavjud?",
+      "options": [
+        "Shamol qorni yuz-koʻzlarga keltirib uradi. Sovuq suyak-suyaklargacha oʻtib ketayotgandek boʻladi.",
+        "Bu qoʻshiqda na nolish bor, na azob, yashash ishtiyoqi, pok muhabbat, bitmas-tuganmas orzu va qudrat bor edi.",
+        "Chumchuqlar, chittak, toʻrgʻaylar, sa’valar oʻz toʻplari bilan vijir-vijir, chugʻur-chugʻur sayrab kuladilar.",
+        "Koʻchada, xiyobonlarda baqir-chaqir, yugur-yugur, ur-yiqit boshlanib ketgan edi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_41",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi javobda keltirilgan gapda narsa otlari yasovchi qoʻshimcha mavjud?",
+      "options": [
+        "Mashinada kichkina sovutgich ham bor edi.",
+        "Opasi savatda olma, behi, anor olib kirdi.",
+        "Zargarlik tarozisi ota meros aslida.",
+        "Baqqollar, nosvoychilar jazirama oftob tigʻida oʻtirishardi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_42",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Koʻzlarim hali harf tanimas edi,\nQalam ushlolmasdi hali qoʻllarim.\nKapalak izidan quvib tinmasdan,\nYulduzlarni sanar edim tunlari.\nUshbu she’riy parchada -lar qoʻshimchasi nechta oʻrinda grammatik ma’no ifodalagan?",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_43",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "-lar qoʻshimchasi tasviriylik, ifodalilikni kuchaytirgan javobni belgiiang.",
+      "options": [
+        "Opamlar salom aytdilar.",
+        "Mirzachoʻllar obod boʻldi.",
+        "Olimjonlar kelishdi.",
+        "Koʻz yoshlarini artdi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_44",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi qatordagi gapda turdosh otning barcha turi qatnashgan?",
+      "options": [
+        "Dadam kunduzi gʻoʻzani chopiq qilib juda charchagan ekan, sira uygʻonmadi.",
+        "Yolqin akam traktor terimidan boʻshagandan keyin hovlining kamchi- liklarini tuzatadi.",
+        "Mundoq razm solib qarasam, koʻpchilikning qoʻlida kosov, bolta, oʻroq.",
+        "Ukasining soʻrogʻini kutmay, oiladagi yangiliklardan gapira boshladi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_45",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Tarkibida faqat ot turkumidagi soʻzlar qatnashgan gaplarni toping.\n1. Mardlik – insonning husni.\n2. Shavkatlarning uzumzor bogʻi bor.\n3. Hamma ishlarning boshi toʻgʻrilik va halollikdir.\n4. Zargarlik tarozisi ota meros.",
+      "options": [
+        "1",
+        "1, 2, 3, 4",
+        "1, 3, 4",
+        "1,4"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_46",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gaplarda ikkitadan otlarning erkalash va kichraytirish shakli qatnashgan?\n1. Voy, boʻyginangdan aylanib ketay seni, sogʻintirib qoʻyding-ku ayajoningni!\n2. Qishloqda Aykadan chiroyli kuchukcha yoʻq, Sobirjon zerikkan paytlarida u bilan gaplashadi.\n3. Obbo, azamat-ey, Qoʻzivoymas, Qoʻchqorvoy boʻlib ketibsan-ku!\n4. Ertaga yaxshilab uycha yasab berib ketaman.",
+      "options": [
+        "1, 2",
+        "1, 3, 4",
+        "2, 3",
+        "1, 2, 3"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_47",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi qatordagi gapda faqat oʻrin-joy oti qatnashgan?",
+      "options": [
+        "U shosha-pisha kiyinib, endi tashqariga chiqayotgan hame diki, eshik ohista taqillab, ostonada Mehriniso koʻrindi.",
+        "Biz koʻchib kelgan hovli katta edi, qator qilib solingan ikki uy, bir ayvon.",
+        "Bu yerlarni qoʻriqxonaga aylantirar emish, shuning uchun uy hayvonlarini boqish mumkin emas ekan.",
+        "Choʻponotaning katta hovlisi, otlar bogʻlanadigan bostirmasi bor."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_48",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi soʻzda mavhum ot yasovchi -inch qoʻshimchasi berilgan?",
+      "options": [
+        "oʻtinch",
+        "sevinch",
+        "notinch",
+        "qoʻrqinch"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_49",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gapda shaxs oti berilmagan?",
+      "options": [
+        "Ey voiz, pastga tushgin, bu gap chiqdi qayerdan? Navoiy bilan Pushkin turib keldi qabrdan.",
+        "Muqimiyni koʻrganman. Xushfe’l, dono odam edi.",
+        "Notiq dedi: Taqdir shul.",
+        "Yana bir necha kun turib kelmoq uchun Otabek Margʻilonga joʻnadi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_50",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gapda sodda yasama mavhum ot qoʻllangan?",
+      "options": [
+        "Nedin gʻamnok koʻrinasiz?",
+        "U baxtidan sarmast koʻrinardi.",
+        "Saxiylik va oliyjanoblik ulugʻvor fazilatdir.",
+        "Seni hur va ozod kuylayman."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_51",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi qatordagi otlarda koʻplik morfologik yoʻl bilan hosil qilingan?",
+      "options": [
+        "uylar, doʻstlar",
+        "koʻp odamlar, ancha yillar",
+        "toʻrt tapiyola, minglab odamlar",
+        "koʻpi mkoniyatlar, gullar"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_52",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Faoliyat-jarayon oti yasovchi qoʻshimchalar berilgan qatorni toping.",
+      "options": [
+        "-lik, -chilik, -garchilik, -(i)m, -don",
+        "-chilik, -garchilik, -lik, -chi",
+        "-lik, -chilik, -garchilik, -(i)m, -(i)k, -iq",
+        "-lik, -chilik, -garchilik, -dosh"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_53",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Otlarda koʻplik shakli koʻplik ma’nosidan tashqari qanday ma’nolarni ifodalashi mumkin?\n1) hurmat; 2) umumlashtirish; 3) kuchaytirish; 4) narsa va hodisaning xilma-xilligi.",
+      "options": [
+        "1, 3, 4",
+        "1, 2",
+        "1, 2, 3, 4",
+        "1, 2, 3"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_54",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Shunday yashar – sokin, bezavol,\nPastakkina tandiri bilan,\nKatta uyda kichkina bir chol,\nKichkina bir kampiri bilan. She’riy parchada ot turkumiga oid nechta soʻz ishtirok etgan?",
+      "options": [
+        "5",
+        "6",
+        "3",
+        "4"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_55",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gapda mavhum ot ishtirok etgan?",
+      "options": [
+        "Axir peshonamda bitta-yu bitta, yakka-yu yagona qizim-a!",
+        "Oʻtirganlarning hammasi “gur” etib ustimga yopirildi.",
+        "Hamma narsani ogʻzida pishirdi-qoʻydi azamat!",
+        "Butun falokat va razolat ana shunda."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_56",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Yasama mavhum otqatnashgan gapni toping.",
+      "options": [
+        "Aziz shaharda oʻqib qaytdi.",
+        "Toshkentlik mehmonga Registon juda yoqdi.",
+        "Hasad – yurakning zanglashi.",
+        "Kezib-kezib topganlarim sogʻinch boʻldi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_57",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Aqldan gʻamginlik, shodlik, oʻktamlik,\nAqldan borlig-u, yoʻqlig-u, kamlik.\nUshbu baytda ot turkumiga oid nechta soʻz ishtirok etgan?",
+      "options": [
+        "8",
+        "6",
+        "2",
+        "4"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_58",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Quyida berilgan gapdagi shaxs va narsa otlarining miqdorini aniqlang. Men oʻqimay turib ham, boshimda shu qadrdon qalpoqcham bor ekan, albatta, agronom ham, injener ham, artist ham boʻla olaman deb qattiq ishonardim.",
+      "options": [
+        "3 ta shaxs oti, 2 ta narsa oti",
+        "3 ta shaxs oti, 1 ta narsa oti",
+        "4 ta shaxs oti, 1 ta narsa oti",
+        "4 ta shaxs oti, 2 ta narsa oti"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_59",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Kulgi, qadimgi, sezgi, yozgi, tepki, chopqi.\nUshbu soʻzlardan ot turkumiga tegishli boʻlmaganlarini ajrating.",
+      "options": [
+        "kulgi, sezgi",
+        "tepki, chopqi",
+        "yozgi, qadimgi",
+        "yozgi, sezgi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_60",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi qatorda qismlari mavhum otlardan iborat boʻlgan juft otlar berilgan?",
+      "options": [
+        "orzu-armon, koʻcha-koʻy, savdo-sotiq",
+        "oʻy-xayol, his-tuygʻu, aql-idrok",
+        "yigʻim-terim, kam-koʻst, huzur-halovat",
+        "fan-texnika, arzon-garov, odob-axloq"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_61",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "-lik qoʻshimchasi haqidagi toʻgʻri fikrlarni aniqlang.\n1) -lik qoʻshimchasi oʻrin-joy bildiruvchi turdosh otlarga qoʻshilib, shaxsning shu hududga mansubligini bildiradi; 2) -lik qoʻshimchasi atoqli otlarga qoʻshilib, shaxsning shu hududga mansubligini bildiradi; 3) -lik qoʻshimchasi mavhum otlar yasaydi; 4) -lik qoʻshimchasi faoliyat-jarayon otlarini yasaydi",
+      "options": [
+        "1, 2",
+        "1, 2, 3, 4",
+        "1, 3, 4",
+        "1, 2, 3"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_62",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Otlardagi koʻplik shakli haqidagi qaysi hukm notoʻgʻri?",
+      "options": [
+        "Hurmat ma’nosini ifodalagan koʻplik shakli egalik qoʻshimchalari bilan birga qoʻllanadi.",
+        "Koʻplik shakli atoqli otlarga qoʻshilganda oʻzi qoʻshilgan otning koʻpligini emas, balki uning boshqalar bilan birgalikda ekanligini bildiradi.",
+        "Bu qoʻshimcha kesatish ma’nosini ham beradi.",
+        "Bu qoʻshimchaning shakldoshi mavjud."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_63",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gapda qoʻshma soʻzdan yasalgan mavhum ot qatnashgan?",
+      "options": [
+        "Shu sevinch ikkovlariga ham kuch-gʻayrat, dadillik baxsh etgandek boʻldi.",
+        "Toshning bardoshi zoʻr.",
+        "Vujudimga hokimilik qilayotgan oʻsha tuygʻular oʻrnini shafqat, odamiylik, sofdillik egallab oldi.",
+        "Mardlik – insonning husni."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_64",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Quyidagi she’riy parchada munosabat shakllari necha oʻrinda qoʻllangan? Sen millatning mulkisan, Chiroyisan, koʻrkisan, Fe’l-atvorini, ruhini Aks ettirgan koʻzgusan.",
+      "options": [
+        "9",
+        "11",
+        "10",
+        "12"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_65",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Tub ot berilgan qatorni toping.",
+      "options": [
+        "sobitlik",
+        "ilinj",
+        "nodon",
+        "tilla"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_66",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi javobda keltirilgan gapda mavhum ot(lar) ishtirok etgan?",
+      "options": [
+        "Sadoqat va ishonch tuygʻusi bilan yashamoq lozim.",
+        "Hamma narsani ogʻzida pishirdi-qoʻydi, azamat!",
+        "Oʻtirganlarning hammasi \"gur\" etib ustimga yopirildi.",
+        "Axir peshonamda bitta-yu bitta, yakka-yu yagona qizim-a!"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_67",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gapdagi yasama shaxs otining asosi faqat sirgʻaluvchilardan iborat?",
+      "options": [
+        "Saroy ahli podshoning hukmini kutib jim qotdi.",
+        "Shayxontohurda baqqollar, sartaroshlar juda serob.",
+        "Toʻgʻri, dehqonchilik qilish sizday shaharliklarga yarashmaydi.",
+        "Boʻlay desang bogʻbon, yo Vatanga posbon..."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_68",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi javobdagi soʻzlarda -choq qoʻshimchasi ot yasovchi qoʻshimcha vazifasini bajargan?",
+      "options": [
+        "maqtanchoq, quvlashmachoq",
+        "ovunchoq, oʻyinchoq",
+        "qoʻzichoq, oʻyinchoq",
+        "erinchoq, qoʻzichoq"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_69",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Koʻchada, xiyobonlarda baqir-chaqir, yugur-yugur, ur-yiqit boshlanib ketgan edi.\nUshbu gapdagi otlar sonini aniqlang.",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "2"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_70",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Otlarning turlanishi deganda nimani tushunasiz?",
+      "options": [
+        "kelishik qoʻshimchalari bilan oʻzgarishi.",
+        "egalik qoʻshimchalari bilan oʻzgarishi",
+        "shaxs-son qoʻshimchalari bilan oʻzgarishi.",
+        "egalik va kelishik shakllari bilan oʻzgarishi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_71",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Takroriy otlarni aniqlang.",
+      "options": [
+        "qoʻziqorin, achchiqtosh, uchburchak",
+        "dori-darmon, yosh-qari, qoʻni-qoʻshni",
+        "aka-uka, opa-singil, ota-ona",
+        "non-pon, choy-poy, tovuq-povuq"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_72",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qoʻshma otlarni aniqlang.",
+      "options": [
+        "belkurak, belbogʻ, qoʻlqop, tustovuq",
+        "dori-darmon, yosh-qari, qoʻni-qoʻshni",
+        "ota-ona, aka-uka, qarindosh-urugʻ, oʻgʻil-qiz",
+        "osh-posh, koʻz-poʻz, tuz-puz, tovoq-povoq"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_73",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Bahor keldi. Gul mavsumi boshlanib ketdi. Daraxtlarda gul, bolalarning doʻppilariga lolalar qistirilgan. Savatlarda uyum-uyum gunafshalar.\nUshbu gapda nechta ot turkumiga mansub soʻz qatnashgan?",
+      "options": [
+        "11",
+        "8",
+        "9",
+        "10"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_74",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gapda sodda, juft va qoʻshma otlar mavjud?",
+      "options": [
+        "Boychechakning tovlanib turgan barglari hammaning koʻnglidagi gina-adovatga barham berdi.",
+        "Oradan uch-toʻrt kun oʻtgach, dadam Qipchoqlardan hovli topib keldi.",
+        "Ammam koʻrpa-yostiq, amakim qozon-tovoq, boshqa tanish-bilishlarim choynak-piyola deganday, har kim baholi qudrat qarashib, oʻsha hovliga koʻchdik.",
+        "Somonsuvoq qilingan tekis tomning ustiga oʻrikning bir shoxi egilib turardi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_75",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Mavhum otlar qaysi qatorda berilgan?",
+      "options": [
+        "gul, iz",
+        "jamol, chiroy",
+        "bulut, chana",
+        "ovunch, oʻkinch"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_76",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gaplarda -dan qoʻshimchasi oʻrnida -ni qoʻshimchasini qoʻllasa boʻladi?\n1) Solih maxdum hamon Ra’nodan koyib kelardi. 2) Mehmonlardan yoshi ulugʻi gapirdi. 3) Ona qizining peshonasidan oʻpdi. 4) Bolaning kelganidan xursand boʻldim.",
+      "options": [
+        "1, 3",
+        "1, 2, 3, 4",
+        "1, 2",
+        "1, 2, 3"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_77",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Yurtimizda yashayotgan har qaysi inson oʻzini, eng avvalo, Oʻzbekiston fuqarosi deb, shundan keyingina muayyan hudud vakili, aytaylik, xorazmlik, samarqandlik yoki Fargʻona vodiysi farzandi deb his qilishi lozim. (I. Karimov) Ushbu gapda qaratqich kelishigi qoʻshimchasi necha oʻrinda belgisiz qoʻllangan?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_78",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Quyida berilgan gapda nechta shaxs oti qatnashgan? Bahor oxirlab qolayotgan kunlarda shahzoda Abusaid qirq yigiti bilan ovga chiqdi.",
+      "options": [
+        "1 ta",
+        "3 ta",
+        "4 ta",
+        "2 ta"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_79",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Quyidagilarning qadriga yoʻqotilgandan keyin yetamiz: yoshlik, sogʻlik. Gapdagi mavhum otlar tarkibidagi sirgʻaluvchilar miqdorini aniqlang.",
+      "options": [
+        "7 ta",
+        "6 ta",
+        "8 ta",
+        "5 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_80",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Quyida keltirigan she’riy parchada qaysi kelishik belgisiz qoʻllangan? Har navda bir gulda, har gulda bir roʻy,\nHar daraxt bargi bir dunyo hikoya.\nHar birin hosili oʻzgasiga koʻrk,\nBiri biri uchun qudrat, bimoya.",
+      "options": [
+        "qaratqich kelishigi",
+        "oʻrin-payt kelishigi",
+        "joʻnalish kelishigi",
+        "tushum kelishigi"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_81",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Oʻqituvchilik soʻzi haqidagi toʻgʻri hukmni toping.",
+      "options": [
+        "shaxs oti",
+        "narsa oti",
+        "tub ot",
+        "faoliyat-jarayon oti"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_82",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Amr qildimki, vazirlar ushbu toʻrt sifatga ega boʻlgan kishilardan boʻlishi lozim: birinchisi – asillik, toza nasllilik, ikkinchisi – aql-farosatlilik, uchinchisi – sipoh-u el ahvolidan xabardorlik, toʻrtinchisi – sabr-chidamlilik va tinchliksevarlik.\nUshbu gapdagi nechta soʻz tarkibida ot yasovchi qoʻshimcha ikki marta qoʻllangan?",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_83",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Quyida keltirilgan gapdagi yasama otlar sonini aniqlang. Qayerda tinchlik hukm sursa, u joyda sotqinlik, odamgarchilik, gʻam-gʻussa boʻlmaydi.",
+      "options": [
+        "2 ta",
+        "5 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_84",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Tilingni avayla – omondir boshing,\nSoʻzingni avayla – uzayar yoshing.\nUshbu parchada ismlarning nechta munosabat shakli qatnashgan?",
+      "options": [
+        "7",
+        "8",
+        "6",
+        "9"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_85",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi javobda tarkibida kelishik qoʻshimchasi bilan turlangan soʻz mavjud?",
+      "options": [
+        "Nargiza joʻrttaga gapirmadi.",
+        "Laziz tezlikka e’tibor berdi.",
+        "Birdan yomgʻir yogʻib, hamma tarqalib ketdi.",
+        "Nodir harbiychasiga yurib olgʻa intildi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_86",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Quyidagi gapda nechta ot turkumiga mansub soʻz qatnashgan? Qoʻqqisdan osmonni bulut qoplaydi-yu, chelak-chelak suv quyadi.",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_87",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Koʻzlarim hali harf tanimas edi,\nQalam ushlolmasdi hali qoʻllarim.\nKapalak izidan quvib tinmasdan,\nYulduzlarni sanar edim tunlari.\nUshbu she’riy parchada -lar qoʻshimchasi nechta oʻrinda uslubiy vazifa bajargan?",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_88",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi gap(lar)da shaxs oti, narsa oti, oʻrin-joy oti ishtirok etgan?\n1. Oʻlmasning onasi uyda oʻtiradi, doʻppi tikadi.\n2. Eshikni ochishim bilan dadam qoʻlidagi gazetasini, oyim supurgini tashlab menga qaradi.\n3. Qutidor doʻkoniga joʻnagandan keyin Oftoboyim Toʻybekani mehmonxonaga buyurdi va oʻzi xamir qilishga oʻtirdi.",
+      "options": [
+        "1, 2, 3",
+        "1, 2",
+        "3",
+        "1, 3"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_ot_90",
+      "type": "quiz",
+      "bolim": "Ot",
+      "question": "Qaysi qatordagi -i, -si egalik qoʻshimchasi oʻz vazifasini yoʻqotgan?\n1. Kechasi yomgʻir yogʻdi.\n2. Ona tuni bilan uxlamadi.\n3. Oʻtgan yili hosil yaxshi boʻlgan.",
+      "options": [
+        "1, 2, 3",
+        "1, 2",
+        "2, 3",
+        "1, 3"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_01",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi javobda ismlar guruhiga mansub soʻzlar koʻrsatilgan?\n1) ot\n2) sifat\n3) son\n4) olmosh\n5) harakat nomi\n6) sifatdosh\n7) taqlid soʻzlar",
+      "options": [
+        "1,2,3,4,5",
+        "1,2,3,4,5,6,7",
+        "1,2,3,4,5,7",
+        "1,2,3,4"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_02",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi gapda son otlashmagan?",
+      "options": [
+        "Oltovlon ola boʻlsa, ogʻzidagin oldirar.",
+        "Ikkalasi ham musobaqaga jiddiy tayyorgarlik koʻrgan ekan.",
+        "Shunday qilib, toʻrtovlari ham piyoda yoʻlga chiqishibdi.",
+        "Ikkinchisi ham uygʻonib ketdi, shekilli, qoʻshilishib yigʻlashga tushdi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_03",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi gapda -lar qoʻshimchasi ham koʻplik, ham hurmatlash ma’nosini ifodalagan?",
+      "options": [
+        "Dadamlar keldilar",
+        "Xayriniso dadamning opalari boʻladilar",
+        "Bu ishingdan oyinglar xursand boʻladilar",
+        "Karimaxonning akalari—zavodda ishchi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_04",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi soʻzlarga egalik shakllari qoʻshilsa, tovush tushish hodisasi sodir boʻladi?\n1) bagʻir 2) yurak 3) burun 4) boʻyin 5) qishloq",
+      "options": [
+        "1,2,3,4,5",
+        "1,3,4",
+        "2,5",
+        "1,3,4,5"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_05",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaralmishga tobelangan soʻz qaysi kelishik shaklida boʻladi?",
+      "options": [
+        "qaratqich",
+        "tushum",
+        "joʻnalish",
+        "chiqish"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_06",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Yer haydasang kuz hayda, kuz haydamasang yuz hayda.\nMazkur maqolning necha oʻrnida kelishik shakllari belgisiz qoʻllangan?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_07",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Kichraytirish shakli -cha va erkalash shakli -gina shaxs nomlari(antronim)larga qoʻshilsa, qanday uslubiy ma’no ifodalaydi?",
+      "options": [
+        "kamsitish, achinish",
+        "kamsitish, hurmatlash",
+        "achinish, hurmatlash",
+        "kichraytirish, hurmatlash"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_08",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi soʻzlar tarkibida subyektiv munosabat shakllari qoʻllangan?",
+      "options": [
+        "kitoblar, guldek, xalqniki",
+        "maktabgacha, stulcha, toychoq",
+        "akaxon, oyijon, qizgina",
+        "Olimtoy, dadamlar, muzday"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_09",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi gapda butun miqdorning qismini ifodalovchi son qoʻllangan?\n1) Bolalar eshaklarga yem berib, oʻzlari ham oz-ozdan yem yeb olishguncha yarim soatcha vaqt oʻtdi.\n2) Oʻzbekiston Respublikasi maydonining qariyb beshdan toʻrt qismi tekisliklardan iborat.\n3) Yoʻlning kengligi 10 metrni tashkil qiladi.\n4) Rejaning uchdan ikki qismi bajarildi.",
+      "options": [
+        "1,2,3,4",
+        "1,2,4",
+        "1,2,3",
+        "1,3,4"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_10",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi javobda shaxs oti yasovchi qoʻshimchalar berilgan?",
+      "options": [
+        "-kor, -bon, -dosh",
+        "-ma, -don, -in",
+        "-qoq, -liq, -loq",
+        "-im, -iq, -gʻin"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_11",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Gʻoʻzapoyasi yigʻib olingan paxtazorda traktorchilar shudgorni boshlashdi, Mazkur gapda nechta yasama ot qoʻllangan?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_12",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi javobda ogʻirlikni ifodalovchi tarixiy oʻlchov soʻz berilgan?",
+      "options": [
+        "qadoq",
+        "farsax",
+        "tanob",
+        "paqir"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_13",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Ayrim sanoq sonlardan jamlovchi son hosil qilish natijasida qanday fonetik oʻzgarish roʻy beradi?",
+      "options": [
+        "tovush tushishi",
+        "tovush almashishi",
+        "tovush ortishi",
+        "tovush moslashishi"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_14",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi gapda chama son qoʻllanmagan?",
+      "options": [
+        "Bekatda oʻn odam avtobus kutib turishardi.",
+        "Barvasta, yoshi ellikka borib qolgan boʻlsa ham, qomati sambitdek tik.",
+        "Mashrab bilan Akmal esa oʻn besh-yigirma bolaga javobgar.",
+        "Shoikrom oʻn kuncha ilgari ishga ketayotib, birrov kirib ukasidan hol soʻragan edi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_15",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "–ov, -ala, -ovlon qoʻshimchalari yordamida sonning qaysi ma’no turi hosil qilinadi?",
+      "options": [
+        "chama son",
+        "jamlovchi son",
+        "tartib son",
+        "taqsim son"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_16",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Asoslari tub+yasama shaklda boʻlgan qoʻshma otni toping\n1) qiymataxta 2) gulbeor 3) uchburchak 4) tishkovlagich",
+      "options": [
+        "1,2,4",
+        "1,2,4",
+        "1,3,4",
+        "2,3,4"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_17",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Belgining odatdagi me’yorda ekanligi qaysi daraja orqali ifodalanadi?",
+      "options": [
+        "orttirma",
+        "oddiy",
+        "ozaytirma",
+        "qiyosiy"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_18",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi hisob soʻzlar butunning qismini hisoblash uchun ishlatiladi?",
+      "options": [
+        "nafar, tup, bosh",
+        "siqim, quchoq, bogʻ",
+        "burda, tilim, shingil",
+        "chaqmoq, quloch, bochka"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_19",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Sonning qaysi turi ma’no jihatdan otlarga yaqin turadi?",
+      "options": [
+        "tartib son",
+        "jamlovchi son",
+        "taqsim son",
+        "dona son"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_20",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Taqsim sonlar qanday hosil qilinishi mumkin?\n1) sanoq songa –tadan qoʻshimchasini qoʻshish orqali\n2) ikki sanoq sonni juftlash orqali\n3) sanoq son bilan qoʻllangan hisob soʻzga chiqish kelishigini qoʻshish orqali",
+      "options": [
+        "1,2,3",
+        "1,2",
+        "1,3",
+        "2,3"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_21",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi javobda hisob soʻzlarga xos xususiyat notoʻgʻri koʻrsatilgan?",
+      "options": [
+        "hisob soʻzlar odatda ot turkumiga mansub soʻzlar boʻladi",
+        "hisob soʻzlar oʻzidan oldingi sanoq son bilan bitta soʻroqqa javob boʻladi",
+        "hisob soʻzlar oʻzidan oldingi sanoq son bilan bitta sintaktik vazifada qoʻllanadi",
+        "hisob soʻzlar oʻlchanayotgan soʻz bilan qoʻllanadi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_22",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Hisob soʻz qoʻllanmagan javobni belgilang",
+      "options": [
+        "Mehnat-u mashaqqat bilan ikki xum oltin yigʻganman",
+        "Toʻrt tovoq palov hash-pash deguncha yoʻq boʻldi",
+        "Qol, sen uchun ikki etak paxta terib beraman",
+        "Sotiboldi xotining yonidan jilmaslik uchun savat toʻqiy boshladi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_23",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Narsalarning miqdorini donalab sanashda ishlatiladigan sonlar qanday ataladi?",
+      "options": [
+        "miqdor son",
+        "dona son",
+        "sanoq son",
+        "tartib son"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_24",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Sonlar qaysi soʻz turkumlarining yasalishiga asos boʻlishi mumkin?\n1)ot 2) sifat 3) ravish 4) fe’l",
+      "options": [
+        "1,2,4",
+        "1,4",
+        "1,2,3,4",
+        "1,3,4"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_25",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Chama sonlar qanday hosil qilinadi?\n1) sanoq songa –tacha, -lab, -larcha qoʻshimchalarini qoʻshish orqali\n2) ikki sanoq sonni juftlash orqali\n3) sanoq son bilan qoʻllangan hisob soʻzga –cha qoʻshimchasini qoʻshish orqali\n4) sanoq son oldidan taxminan, qariyb, deyarli, taqriban kabi soʻzlarni keltirish orqali\n5) sanoq son bilan qoʻllangan hisob soʻzga –dan kelishik shaklini qoʻshish orqali",
+      "options": [
+        "1,2,3,4",
+        "1,3,5",
+        "1,2,3,4,5",
+        "1,3,4"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_26",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Ikkala maktabdan qatnashgan sakkiz nafar oʻquvchi birinchi marta yarim finalgacha yetib borib, minglab oʻquvchilarning olqishiga sazovor boʻldi.\nGapda sonning qaysi ma’no turlari qatnashgan?\n1) dona son 2) chama son 3) tartib son 4) kasr son 5) jamlovchi son 6) sanoq son",
+      "options": [
+        "1,2,3,4,5,6",
+        "3,4,5,6",
+        "1,2,3,4,5",
+        "1,2,3,5,6"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_27",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi javobda taqsim son qoʻllanmagan?",
+      "options": [
+        "Men ikkoviga bittadan ezilgan shaftoli beraman",
+        "Har birining oldiga bir siqimdan mayiz, bir choynakdan choy qoʻyib chiqdik",
+        "Pakana buvi tuxum olib, hammamizga ikkita-ikkita ulashib chiqdi",
+        "Stullarning beshtadan uchtasi ta’mirlandi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_28",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi javobda berilgan qoʻshimchalar oʻn soniga boʻlinadigan aniq va yirik sonlargagina qoʻshilishi kuzatiladi?",
+      "options": [
+        "-ov, -ala,-ovlon",
+        "-lab, -larcha",
+        "–inchi,-ta",
+        "–tadan, -lab"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_29",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi javobda butun miqdorning qismini ifodalovchi son qoʻllangan?",
+      "options": [
+        "Odamlar ikkita-ikkita boʻlib maydonda toʻplana boshladi",
+        "Poyezddan tushgan uch-toʻrt yoʻlovchi tarqalib, Yigitalining yolgʻiz oʻzi qoldi",
+        "Ikkala guruh ham musobaqalarni yuqori saviyada oʻtkazmoqda",
+        "Rejaning uchdan ikki qismi arang bajarildi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_30",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi qatorda songa oid grammatik xususiyat notoʻgʻri berilgan?",
+      "options": [
+        "son boshqa soʻz turkumlaridan yasalmaydi",
+        "sonning ma’no turlari maxsus qoʻshimchalar bilan yasalmaydi",
+        "son otlashmasa turlanmaydi",
+        "son tuzilishiga koʻra toʻrt xil boʻladi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_31",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Kasr sonni topng",
+      "options": [
+        "Ikki hovli qoʻshib yuborilgan edi",
+        "Qizarib-boʻzarib ketmondek oyning yarmi koʻrindi",
+        "toʻrt-beshtacha chakana havaskorlar kelibdi",
+        "Novvoyxonadan ikkita issiq kulcha olib chiqay"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_32",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qurbon ota ikkinchi samovarga xumdan suv olib quymoqda edi. Gapdagi tartib sonning sintaktik vazifasini toping",
+      "options": [
+        "kesim",
+        "hol",
+        "aniqlovchi",
+        "ega"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_33",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi qatorda sonlarni yozishda imlo xatosiga yoʻl qoʻyilgan?",
+      "options": [
+        "bitta, ikkita",
+        "ikkov, oltala",
+        "uchchala, toʻrttala",
+        "yettovlon, uchdan bir"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_34",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Chiqish kelishigi bilan qoʻllangan tartib sonlar ma’nosiga koʻra qaysi soʻz turkumiga yaqin turadi?",
+      "options": [
+        "otlarga",
+        "sifatlarga",
+        "ravishlarga",
+        "modal soʻzlarga"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_35",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Sonning qaysi turi chiqish kelishigini olib kirish soʻz vazifasida keladi?",
+      "options": [
+        "kasr son",
+        "taqsim son",
+        "tartib son",
+        "dona son"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_36",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Uning chaqnoq koʻzlari, siyrak qoshi, oʻychan turishi katta bardoshini, sadoqatini, aqlini aks ettirib turardi.\nGapda qoʻllangan yasama sifatlar miqdori nechta?",
+      "options": [
+        "2ta",
+        "3ta",
+        "1ta",
+        "4ta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_37",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Avaz dahlizdan rangdor vassali, sertokcha uyga kirdi. Gapdagi sifatga tobe bogʻlangan sifat qaysi javobda berilgan?",
+      "options": [
+        "rangdor",
+        "vassali",
+        "sertokcha",
+        "dahlizdan"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_38",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Makon-zamon sifati yasovchi qoʻshimchalar qaysi javobda berilgan?",
+      "options": [
+        "–gi, -ki, -qi",
+        "–li, -dor, -ser",
+        "–no, -siz, -be",
+        "–ba, mand, -dor"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_39",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi javobda belgini toʻgʻridan-toʻgʻri ifodalaydigan sifatlar berilgan?",
+      "options": [
+        "gʻishtin, qishki, aqlli",
+        "nomdor, devoriy, hovliqma",
+        "havoyi, sheryurak, terma",
+        "nomusli, ayyor, talabchan"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_40",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Shirinsuxan, oqkoʻngil insonlar mevali daraxtga oʻxshaydi.\nUshbu gap yuzasidan bildirilgan qaysi fikrlar toʻgʻri?\n1) uchta yasama sifat qoʻllangan\n2) bitta sodda yasama sifat qoʻllangan\n3) xususiyat bildiruvchi sifatlar qoʻllangan\n4) ikkita qoʻshma yasama sifat qoʻllangan",
+      "options": [
+        "1,2,3,4",
+        "1,2,3",
+        "2,3",
+        "2,3,4"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_41",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Belgini kuchaytirib, ta’kidlab ifodalash qanday sifatlarga xos holat sanaladi?",
+      "options": [
+        "sodda sifatlar",
+        "takroriy sifatlar",
+        "qoʻshma sifatlar",
+        "juft va takroriy sifatlar"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_42",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Sifatning qaysi darajasi leksik va morfologik usullar bilan hosil qilinadi?",
+      "options": [
+        "qiyosiy",
+        "orttirma",
+        "ozaytirma",
+        "B va C"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_43",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Sifatning qaysi darajasi orqali belgining me’yordan biroz kam ekanligi ifodalanadi?",
+      "options": [
+        "oddiy",
+        "qiyosiy",
+        "orttirma",
+        "ozaytirma"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_44",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi gapda orttirma daraja shaklidagi sifat qoʻllanmagan?",
+      "options": [
+        "Ish juda nozik, gʻoyatda qoʻrqinchli edi",
+        "Hovli ham, uy ham boʻm-boʻsh, hamma yoq suv quygandek jimjit edi",
+        "Oʻng tomonda, jar boshida pastakkina bir uychadan shovqin eshitildi",
+        "Qor tip-tiniq shudring tomchisiga aylandi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_45",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Aksariyati nisbiy sifatlardan tashkil topgan sifatning ma’no turini aniqlang.",
+      "options": [
+        "hajm-oʻlchov",
+        "shakl-koʻrinish",
+        "holat",
+        "makon-zamon"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_46",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Usta qarigina, burni choʻtirroq, juda soʻzamol, mahmadona kishi.\nGapda sifatning qaysi ma’no turlari qatnashgan?\n1) xususiyat 2) shakl-koʻrinish 3) holat",
+      "options": [
+        "1,2,3",
+        "2",
+        "2,3",
+        "1,3"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_47",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi javobda sodda sifatlar qoʻllanmagan?",
+      "options": [
+        "qoʻrqoq, sersuv, boʻydor",
+        "atrofdagi, koʻkimtir, mayin",
+        "tiniq, sovuq, koʻrkam",
+        "ochkoʻz, sherdil, ogʻoroyoq"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_48",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qismlari oʻzaro zid ma’noli boʻlgan tub+yasama shaklidagi juft sifat berilgan javobni tanlang",
+      "options": [
+        "achchiq-chuchuk",
+        "issiq-sovuq",
+        "xom-pishiq",
+        "boy-badavlat"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_49",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi gapda sifat ravishga xos sintaktik vazifa bajargan?",
+      "options": [
+        "Yaxshidan bogʻ qoladi, yomondan—dogʻ",
+        "Koʻp oʻqigan koʻp bilar",
+        "Qattiq toshni yumshoq suv yemiradi",
+        "Kalta oʻylasang, qattiq adashasan"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_50",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi javobda juft sifat berilmagan?",
+      "options": [
+        "qoʻydi-chiqdi",
+        "oldi-qochdi",
+        "kuydi-pishdi",
+        "mosh-guruch"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_51",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": ". Dona, Tup, nafar, bosh kabi soʻzlar vositasida sonning qaysi ma’no turi hosil qilinadi?",
+      "options": [
+        "chama son",
+        "jamlovchi son",
+        "dona son",
+        "taqsim son"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_52",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi qoʻshimcha yordamida umumlashtirish, kuchaytirish, hurmat kabi uslubiy ma’nolarni ifodalash mumkin?",
+      "options": [
+        "–cha",
+        "–lar",
+        "–xon",
+        "–gina"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_53",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Bir turdagi shaxs va narsalarning umumiy otini yoki ulardan birining nomini ifodalashiga koʻra otlar qanday turlarga boʻlinadi?",
+      "options": [
+        "atoqli va turdosh otlar",
+        "aniq va mavhum otlar",
+        "sanaladigan va sanalmaydigan otlar",
+        "yakka va toʻda otlar"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_54",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi qatorda bosh harflar imlosi bilan bogʻliq xatoga yoʻl qoʻyilgan?",
+      "options": [
+        "Samarqand chinni zavodi",
+        "Buxoro viloyati hokimligi",
+        "Oʻzbekiston Respublikasi Oliy Sudi",
+        "Favqulodda Vaziyatlar Vazirligi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_55",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Oʻlchov soʻz(numerativ)lar haqida bildirilgan qaysi fikr toʻgʻri emas?",
+      "options": [
+        "Oʻlchov soʻzlar sanoq son bilan oʻlchanayotgan narsaning orasida qoʻllanadi.",
+        "Oʻzidan oldingi sanoq son bilan bitta soʻroqqa javob boʻlsa-da, bitta sintaktik vazifa bajarmaydi.",
+        "Otning oʻlchovini ifodalaydi.",
+        "Ayrim oʻlchov soʻzlar alohida olinganda narsa(predmet) ma’nosini ifodalaydi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_56",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "–imtir qoʻshimchasi yordamida qaysi sifatlarning ozaytirma darajasini hosil qilish mumkin?\n1) oq 2) qora 3) sariq 4) qizil 5) koʻk 6) yashil",
+      "options": [
+        "1,2,5",
+        "1,3,4,5",
+        "1,2,3,4,5",
+        "1,2,5,6"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_57",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Sonning qaysi turi chiqish kelishigi qoʻshimchasi bilan qoʻllanib, fikrning ahamiyatlilik darajasini ifodalaydigan modal soʻz vazifasida qoʻllanadi?",
+      "options": [
+        "dona son",
+        "chama son",
+        "jamlovchi son",
+        "tartib son"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_58",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qanday hollarda qaratqich va tushum kelishigi qoʻshimchalari belgili qoʻllanishi lozim?\n1) atoqli ot tarkibida\n2) olmosh tarkibida\n3) sifatdosh tarkibida\n4) harakat nomi tarkibida",
+      "options": [
+        "1,2,3",
+        "1,2,4",
+        "1,3,4",
+        "2,3,4"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_59",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "–zor, -loq, -goh kabilar qanday qoʻshimchalar sanaladi?",
+      "options": [
+        "shaxs oti yasovchi",
+        "narsa oti yasovchi",
+        "oʻrin-joy oti yasovchi",
+        "faoliyat-jarayon oti yasovchi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_60",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi javobda ot, sifat, fe’l yasovchi shakldosh(omonim) qoʻshimchalar qayd etilgan?",
+      "options": [
+        "–ik, -iq, -a",
+        "–ma, -qi, -la",
+        "–ay, -oq, -cha",
+        "–ar, -gi, -k"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_61",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi javobda ot va sifat yasovchi shakldosh(omonim) qoʻshimchalar juftligi berilmagan?",
+      "options": [
+        "aravakash—mehnatkash",
+        "qalamdon—qadrdon",
+        "ekin—erkin",
+        "koʻrik—chirik"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_62",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Sodda tub otlarni toping.",
+      "options": [
+        "qirqim, oʻrim",
+        "chopiq, tortiq",
+        "yutuq, buyruq",
+        "beshik, oʻrik"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_63",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Baqqol amaki pakana, yuzi katta, peshonasi keng, soqoli siyrak, burni puchuq, iyagi kalta odam edi.\nMazkur gapning necha oʻrnida sifat qoʻllangan?",
+      "options": [
+        "6 ta",
+        "5 ta",
+        "4 ta",
+        "3 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_64",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi gapda ikki usulda yasalgan ikki yasama sifat qoʻllangan?",
+      "options": [
+        "Oldimizda mevali va mevasiz daraxtlari koʻp boʻlgan oʻrmon.",
+        "Nodon, kaltafahm odamdan yaxshi gap chiqmaydi.",
+        "Mehnatsevar, zahmatkash insonlar odamlarning koʻrkidir.",
+        "Sofdil va jonkuyar odamlar bilan bu dunyo oboddir."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_65",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Doʻmbirachi qadimiy qozoq hayotidan dostonlar aytmoqda.\nUshbu gapda nechta soʻz yasovchi qoʻshimcha qoʻllangan?",
+      "options": [
+        "4 ta",
+        "3 ta",
+        "2 ta",
+        "1 ta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_66",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi gapda nisbiy sifat qoʻllangan?",
+      "options": [
+        "Uning jussasi kichkina boʻlsa ham, yuzlari jiddiy, boqishlari oʻtkir, ovozi esa jarangdor.",
+        "Hovlimizga koʻcha eshikdan kirishda kichkina, gʻishtin uycha bor.",
+        "U oltmishlarga borib qolgan boʻlsa ham, yoshlardek ikki yuzi qip-qizil, sergʻayrat va tavakkalchi odam edi.",
+        "Temur yuksak insoniylikka ega boʻlgan buyuk shaxs edi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_67",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi gapda qoʻllangan sifat belgining me’yoridan ortiq ekanligini bildirgan?",
+      "options": [
+        "Dunyoda eng bebaho, ammo benazir tarqatiladigan xazina bor. Bu—ona mehri.",
+        "Gulzorga toʻkilgan bulturgi xazon ilma-teshik boʻlib, jigarrang tus olgan.",
+        "Shamning qizgʻish shu’lasi kulbaga fayz berib turar edi.",
+        "Dunyoda doʻstlikdan yoqimliroq, suyumliroq narsa yoʻq."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_68",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi gapda sifatning ma’nosiga koʻra faqat bir turi qoʻllangan?",
+      "options": [
+        "Koʻm-koʻk osmonda suzib yurgan paxta kabi yumshoq bulutlar yonayotgandek lovullardi.",
+        "Hovli tor, devorlari baland, xuddi katta hovuzga oʻxshardi.",
+        "Yoʻllarimda zangori koʻllar, Oyna kabi tiniq va bejon.",
+        "Bir pasda qoʻlidagi qizil gullarning muattar ifori xonani tutib ketdi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_69",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Samoning zangorisimon sahnida toʻlishmagan qandaydir beshakl oy xira, rangsiz koʻrinadi.\nGapda qoʻllangan yasama soʻzlar qanday sintaktik vazifa bajargan?\n1) aniqlovchi 2) hol 3) toʻldiruvchi 4) kesim",
+      "options": [
+        "1,2",
+        "1,2,4",
+        "1,3,4",
+        "2,3,4"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_sifat_son_70",
+      "type": "quiz",
+      "bolim": "Sifat va son",
+      "question": "Qaysi gapda otlashgan sifat(lar) qoʻllanmagan?",
+      "options": [
+        "Yaxshidan bogʻ qoladi, yomondan—dogʻ.",
+        "Ilgʻorlarga mukofot topshirildi.",
+        "Sinfimizda a’lochi oʻquvchilar koʻp.",
+        "Yoshlar olovga yaqinroq, keksalar esa uzoqroq oʻtirishdi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_01",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Bu olim riyoziyot fanining barcha tarmoqlarini mukammal egallagan.\nUshbu gapda tobe bogʻlanishlar soni nechta?",
+      "options": [
+        "7 ta",
+        "4 ta",
+        "5 ta",
+        "6 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_02",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Mana shu tirranchalarni himoya qilolmaganim uchun boya rosa poʻstagimni qoqishdi.\nUshbu gapda nechta soʻz birikmasi mavjud?",
+      "options": [
+        "5 ta",
+        "6 ta",
+        "4 ta",
+        "7 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_03",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Moslashuv usulida birikkan soʻz birikmalari berilgan qatorni aniqlang.",
+      "options": [
+        "oʻz vazifasi, beda oʻrish",
+        "olcha guli, quyosh nuri",
+        "gul hidi, kitob oʻqimoq",
+        "matematika darsi, she’rni yodlash"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_04",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Soʻz birikmasi berilgan qatorni aniqlang.",
+      "options": [
+        "daryo boʻylab",
+        "gazetadagi maqola",
+        "oy-u quyosh",
+        "hovli katta"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_05",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi javobda boshqaruvli soʻz birikmasi berilgan?",
+      "options": [
+        "zimdan kuzatmoq",
+        "toʻsatdan uchratmoq",
+        "chindan harakat qilmoq",
+        "chaqimchidan hazar qilmoq"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_06",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Derazaning ochiq tabaqasidan kirayotgan shamol darpardani xomushgina silkitar edi.\nBerilgan gapda nechta otli soʻz birikmasi mavjud?",
+      "options": [
+        "3 ta",
+        "1 ta",
+        "4 ta",
+        "2 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_07",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Shimoldan esgan mayin shamol murakkab birikmadagi tobe qismni aniqlang.",
+      "options": [
+        "shimoldan",
+        "shimoldan esgan",
+        "mayin shamol",
+        "shimoldan esgan mayin"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_08",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Inson uchun hamisha vatanni sevmoq iymondandir.\nUshbu jumlada tobe bogʻlanishlar va Grammatik bogʻlanishlar farqi nechta?",
+      "options": [
+        "0 ta",
+        "1 ta",
+        "2 ta",
+        "3 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_09",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Soʻz birikmalarini bogʻlovchi vositalarni aniqlang.\n1) kelishik 2) egalik 3) shaxs-son 4) bogʻlovchi 5) koʻmakchi",
+      "options": [
+        "1,2,3,4,5",
+        "1,2,3,5",
+        "1,2,5",
+        "1,2,3"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_10",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi javobda soʻz birikmasi berilgan?",
+      "options": [
+        "hattoki men",
+        "isyon va itoat",
+        "yongʻoq magʻiz",
+        "oʻqib turmoq"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_11",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi gapda kesimlik shakllariga ega boʻlmagan kesim berilgan?",
+      "options": [
+        "Vatanni sevmoq iymondandir.",
+        "Vazifani birgalikda bajardik",
+        "Ezgulikning osmonida uch.",
+        "Oldindadir hali zahmat, oldindadir imkonimiz."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_12",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Soʻz birikmasining qaysi usulda bogʻlanishi aniqlovchili soʻz birikmasini yuzga keltiradi?\n1) boshqaruv 2) bitishuv 3) moslashuv",
+      "options": [
+        "1,2,3",
+        "1,3",
+        "2,3",
+        "3"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_13",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Zargarov sahrodagi ishlarning miqyosini yaxshi tasvirlab berdi.\nMazkur gapda nechta soʻz faqat tobe boʻlak vazifasini bajargan?",
+      "options": [
+        "4 ta",
+        "3 ta",
+        "2 ta",
+        "1 ta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_14",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Men kitob va daftarlarni ukam hamda singlim uchun oldim.\nUshbu gap yuzasidan bildirilgan toʻgʻri mulohazalarni belgilang.\n1) 4 ta soʻz birikmasi mavjud\n2) 2 ta soʻz qoʻshilmasi mavjud\n3) 5 ta tobe bogʻlanish mavjud\n4) 7 ta grammatik bogʻlanish mavjud",
+      "options": [
+        "1,2,3,4",
+        "1,2",
+        "1,2,3",
+        "2,3"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_15",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi qatorda bitishuvli soʻz birikmasi berilgan?",
+      "options": [
+        "daftar varaq",
+        "“Bobur” bogʻi",
+        "gul hidi",
+        "Navoiy gʻazali"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_16",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Soʻz qoʻshilmasi ishtirok etgan gapni toping.",
+      "options": [
+        "Vatanga boʻlgan muhabbat ostonada tugʻiladi",
+        "Shaharda koʻp qavatli baland binolarni qurish avj olgan",
+        "Biz rostgoʻylik va halollikni hamisha ulugʻlaymiz",
+        "Doniyor oʻn ikkinchi qavatning ayvonida oʻtirib, shaharni tomosha qilar edi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_17",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Gap qaysi qatorda berilgan?",
+      "options": [
+        "qop-qora koʻzlar",
+        "atrof koʻm-koʻk",
+        "katta umid",
+        "achchiq piyoz"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_18",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Quyidagi gapda nechta soʻz birikmasi borligini aniqlang. Katta sement koʻprik ustidan mashinalar tinimsiz oʻtib turibdi.",
+      "options": [
+        "3ta",
+        "4 ta",
+        "5 ta",
+        "6 ta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_19",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qani qoʻlni bering, bir tabriklab qoʻyay.\nBerilgan gapda fe’llar kesimga xos qaysi qoʻshimchalarni olgan?",
+      "options": [
+        "-la, -b",
+        "-b, -ay",
+        "-ing, -b",
+        "-ing, -ay"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_20",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Tilshunosilikning qaysi boʻlimida soʻzlarning oʻzaro bogʻlanishi va gap qonun-qoidalari oʻrganiladi?",
+      "options": [
+        "morfologiya",
+        "punktuatsiya",
+        "sintaksis",
+        "grammatika"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_21",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Tilshunoslikning qaysi boʻlimida tinish belgilari va unin qoidalari oʻrganiladi?",
+      "options": [
+        "morfologiya",
+        "punktuatsiya",
+        "sintaksis",
+        "grammatika"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_22",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Har qanday til oʻzining soʻz, qoʻshimcha va iboralari qaysi boʻlimda namayon etadi?",
+      "options": [
+        "morfologiya",
+        "punktuatsiya",
+        "sintaksis",
+        "grammatika"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_23",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Soʻzlarning oʻzaro grammatik bogʻlanishidan qanday hodisalar sodir boʻladi?\n1) soʻz qoʻshilmasi 2) ega-kesim munosabatli gap 3) soʻz birikmasi",
+      "options": [
+        "1,2,3",
+        "2,3",
+        "1,3",
+        "1,2"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_24",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi javobda kesimlik shakllari koʻrsatilgan?\n1) mayl shakllari 2) zamon shakllari 3) shaxs-son shakllari 4) boʻlishli-boʻlishsizlik shakllari 5) bogʻlamalar",
+      "options": [
+        "1,2,3,4,5",
+        "1,2,3,4",
+        "1,2,3,5"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_25",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Soʻzlarning qaysi usulda bogʻlanishi toʻldiruvchili birikmani yuzga keltiradi?",
+      "options": [
+        "boshqaruv",
+        "bitishuv",
+        "moslashuv",
+        "moslashuv va bitishuv"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_26",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Soʻzlarning oʻzaro qanday bogʻlanishidan holli birikma hosil boʻladi?",
+      "options": [
+        "boshqaruv",
+        "bitishuv va boshqaruv",
+        "moslashuv",
+        "bitishuv"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_27",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Keksa bogʻbonni hamma oʻquvchilar va oʻqituvchilar hurmat qilishadi.\nBerilgan gapda jami nechta grammatik bogʻlanish mavjud?",
+      "options": [
+        "4 ta",
+        "5 ta",
+        "6 ta",
+        "7 ta"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_28",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Yulduzni benarvon uradigan bunday odamlardan hayiqish kerak.\nGapda nechta soʻz birikmasi mavjud?",
+      "options": [
+        "3 ta",
+        "4 ta",
+        "5 ta",
+        "6 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_29",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Kechqurunlari buvimdan turli rivoyatlarni maroq bilan tinglardim.\nMazkur gap nechta tobe bogʻlanishdan iborat?",
+      "options": [
+        "4 ta",
+        "5 ta",
+        "6 ta",
+        "7 ta"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_30",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Kechqurunlari buvimdan turli rivoyatlarni maroq bilan tinglardim.\nMazkur gapda jami nechta grammatik bogʻlanish mavjud?",
+      "options": [
+        "4 ta",
+        "5 ta",
+        "6 ta",
+        "7 ta"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_31",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Kechqurunlari buvimdan turli rivoyatlarni maroq bilan tinglardim.\nMazkur gapda jami nechta soʻz birikmasi ishtirok etgan?",
+      "options": [
+        "4 ta",
+        "5 ta",
+        "6 ta",
+        "7 ta"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_32",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Kechqurunlari buvimdan turli rivoyatlarni maroq bilan tinglardim.\nMazkur gapda jami nechta fe’lli soʻz birikmasi ishtirok etgan?",
+      "options": [
+        "4 ta",
+        "5 ta",
+        "3 ta",
+        "2 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_33",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Kechqurunlari buvimdan turli rivoyatlarni maroq bilan tinglardim.\nMazkur gapda jami nechta otli soʻz birikmasi ishtirok etgan?",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "0 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_34",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Kechqurunlari buvimdan turli rivoyatlarni maroq bilan tinglardim.\nMazkur gapda jami nechta bitushuvli soʻz birikmasi ishtirok etgan?",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_35",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Kechqurunlari buvimdan turli rivoyatlarni maroq bilan tinglardim.\nMazkur gapda jami nechta holli soʻz birikmasi ishtirok etgan?",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_36",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Kechqurunlari buvimdan turli rivoyatlarni maroq bilan tinglardim.\nMazkur gapda jami nechta aniqlovchili soʻz birikmasi ishtirok etgan?",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_37",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Kechqurunlari buvimdan turli rivoyatlarni maroq bilan tinglardim.\nMazkur gapda jami nechta toʻldiruvchili soʻz birikmasi ishtirok etgan?",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_38",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi javobda ikka qismi ham yasama soʻz boʻlgan birikmalar berilgan?",
+      "options": [
+        "mayin shamol, chinni payola, noiloj koʻnmoq",
+        "mardona ishlamoq, yigitcha fikrlamoq, gulduros qarsaklar",
+        "goʻzal yashamoq, qiziqarli kitoblar, sekinroq soʻzlamoq",
+        "qizgʻish shu’lalar, serunum tuproq, shoirona fikrlamoq"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_39",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi javobda soʻz qoʻshilmasi berilgan?",
+      "options": [
+        "charm etik",
+        "maktab bogʻi",
+        "gul va daf",
+        "faqat oʻzim"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_40",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi javobda boshqaruvli soʻz birikmasi berilgan?",
+      "options": [
+        "test ishlamoq",
+        "obdon tekshirmoq",
+        "yongʻoq magʻiz",
+        "gul qizil"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_41",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi javobda bitishuvli soʻz birikmasi berilgan?",
+      "options": [
+        "test ishlamoq",
+        "obdon tekshirmoq",
+        "yongʻoq magʻiz",
+        "gul qizil"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_42",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi javobda moslashuvli soʻz birikmasi berilgan?",
+      "options": [
+        "test ishlamoq",
+        "obdon tekshirmoq",
+        "yongʻoq magʻiz",
+        "gul qizil"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_43",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi javobda ega-kesim moslashuvli gap berilgan?",
+      "options": [
+        "test ishlamoq",
+        "obdon tekshirmoq",
+        "yongʻoq magʻiz",
+        "gul qizil"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_44",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi javobda holli soʻz birikmasi berilgan?",
+      "options": [
+        "tez odam",
+        "oy bormoq",
+        "rasm chizmoq",
+        "manzil yaqin"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_45",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi javobda toʻldiruvchili soʻz birikmasi berilgan?",
+      "options": [
+        "tez odam",
+        "oy bormoq",
+        "rasm chizmoq",
+        "manzil yaqin"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_46",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi javobda aniqlovchili soʻz birikmasi berilgan?",
+      "options": [
+        "tez odam",
+        "oy bormoq",
+        "rasm chizmoq",
+        "manzil yaqin"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_47",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qoʻshni qishloqdan gurs-gurs ovozlar uzluksiz eshitilardi.\nQaysi javobda mazkur gapning sintaktik tahlili toʻgʻri koʻrsatilgan?",
+      "options": [
+        "aniqlovchi-hol-aniqlovchi-ega-hol-kesim",
+        "aniqlovchi-hol-hol-ega-hol-kesim",
+        "aniqlovchi-toʻldiruvchi-aniqlovchi-ega-hol-kesim",
+        "aniqlovchi-hol-aniqlovchi-ega-hol-toʻldiruvchikesim"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_48",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Kechasi tiniq osmonda xira yulduzlar charaqlaydi.\nUshbu gapda nechta soʻz faqat hokim qism vazifasini bajargan?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_49",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Kechasi tiniq osmonda xira yulduzlar charaqlaydi.\nUshbu gapda nechta soʻz faqat tobe qism vazifasini bajargan?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_50",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Kechasi tiniq osmonda xira yulduzlar charaqlaydi.\nUshbu gapda nechta soʻz ham tobe, ham hokim qism vazifasini bajargan?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_51",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi gapda ham vositali toʻldiruvchi, ham vositasiz toʻldiruvchilarni bevosita tobelantirib kelgan kesim qatnashgan?",
+      "options": [
+        "Insonning haqiqiy qadr-qimmati shundaki, uni hatto hasadchilar ham maqtashga majbur boʻladilar.",
+        "Uquvsiz insonga qattiqqoʻllik bilan bilim yo hunar oʻrgatib boʻlmaydi.",
+        "Odamlarni bir-biridan ajratadigan soʻzni aytishdan saqlaning.",
+        "Derazaning ochiq tabaqasidan kirayotgan mayin shamol darpardani xomiishgina silkitardi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_52",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Tobe boglanishlarda ham tobe, ham hokim qism vazifasini bajargan vositasiz toʻldiruvchi ishtirok etgan gapni aniqlang.",
+      "options": [
+        "Odamlarni bir-biridan ajratadigan soʻzni aytishdan saqlaning.",
+        "Tilda xalqning bor-yoʻgʻ i, uning vatani butkul gavdalanadi.",
+        "Soʻz - inson qudratining qoʻmondoni, u hayotning buyuk qurolidir.",
+        "Bema’ni fikrlar har kimda ham boʻladi, faqat aqlli kishigina uni aytmaydi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_53",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi gapda vositali toʻldiruvchiga tobelanib kelgan vositasiz toʻldiruvchi qatnashgan?",
+      "options": [
+        "Yaxshi insonni hatto hasadchilar ham maqtashga majbur boʻladilar.",
+        "Ey farzand, hamisha fozillar bilan hamsuhbat boʻlishni oʻzingga odat qil.",
+        "Bema’ni fikrlar har kimda ham boʻladi, faqat aqlli kishigina uni aytmaydi.",
+        "Til doʻstlik va hamjihatlikni qaror toptirishning eng muhim vositasidir."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_54",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Tobe va hokim qismlari yasama soʻz bilan ifodalangan boshqaruvli soʻz birikmasi qatnashgan gapni aniqlang.",
+      "options": [
+        "U begʻubor yaylov havosida ulgʻaygan kamgap va qaysargina bir bola edi.",
+        "Gʻulomjon tabiatan quvnoq, shoʻx yigit edi.",
+        "Shoir doʻstlikni ulugʻlab koʻplab she’rlar bitgan.",
+        "Qollarining keskin harakati bilan xalqqa tinchlanishni buyurdi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_55",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Qaysi gapda tobe va hokim qismlari yasama soʻz bilan ifodalangan bitishuvli soʻz birikmasi uchraydi?",
+      "options": [
+        "Tabobatda achchiqtoshdan juda unumli foydalaniladi.",
+        "Choʻlning, yillar oʻtsa ham, eskirmagan tartib-qoidalari bor.",
+        "Darhaqiqat, shoirning yuragi sof tuygʻulardan oziqlanadi.",
+        "Insonlarga qilingan yaxshilik umrga sayqal beradi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_56",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Tobe va hokim qismlari yasama soʻz bilan ifodalangan boshqaruvli soʻz birikmasi qatnashgan gapni aniqlang.",
+      "options": [
+        "Kitob mutolaasi inson aqlini charxlaydi.",
+        "Ertalabki choy ustida biroz hangomalashgach, hammamiz yoʻlga otlandik.",
+        "Xalq achchiqtoshdan davo sifatida foydalanadi.",
+        "Gʻulomjon ertalab atayin sizni izlab kelgan ekan."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_57",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Tobe qismigina yasama soʻz bilan ifodalangan bitishuvli soʻz birikmalari qatnashgan gapni aniqlang.",
+      "options": [
+        "Har birimiz bilimlarimizni muntazam boyitishga intilishimiz kerak.",
+        "Keng moviy dengizlar va baland togʻ lar bagʻrida sayr etish inson aqlini charxlaydi.",
+        "Mutafakkirlarimiz ilmsiz insonlarni mevasiz daraxtga oʻxshatganlar.",
+        "U nimalar haqidadir tinimsiz gapirar, gapni gapga ulab yuborar edi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_58",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Tobe qismigina yasama soʻz bilan ifodalangan bitishuvli soʻz birikmasi qatnashgan gapni aniqlang.",
+      "options": [
+        "Sababsiz kulgi yomon tarbiya natijasidir.",
+        "U nimalar haqidadir tinimsiz gapirar, sira toʻxtamas edi.",
+        "Ezgulik yoʻlida qilingan yaxshilik umrga sayqal beradi.",
+        "Nooʻrin aytilgan soʻz boshga kulfat keltiradi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_59",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Tobe qismigina yasama soʻz bilan ifodalangan bitishuvli soʻz birikmasi qatnashgan gapni aniqlang.",
+      "options": [
+        "Dilozordan Xudo bezor.",
+        "U kuyovining bachkana qiliqlariga ichida bir gʻ ijinar edi.",
+        "Serdaraxt oʻrmonni suv olmas.",
+        "Lekin u bu haqda tirnoqcha ham qaygʻ urmayapti."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_60",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Faqat hokim qismigina yasama soʻz bilan ifodalangan bitishuvli soʻz birikmasi qatnashgan gapni aniqlang.",
+      "options": [
+        "U kuyovining bu qiliqlariga ichida gʻ ijinar edi.",
+        "Koʻksim togʻ etgan - Vatan sevgisi.",
+        "Lekin u bu haqda tirnoqcha ham qaygʻurmayapti.",
+        "Mevasiz daraxt faqat oʻtinlikka yaraydi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_61",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Faqat hokim qismigina yasama soʻz bilan ifodalangan boshqaruvli soʻz birikmasi qatnashgan gapni aniqlang.",
+      "options": [
+        "Sezgir kitobxon kichik soxtalikni ham darrov fahmlaydi.",
+        "Mevali daraxtga tosh otadilar.",
+        "Darhaqiqat, shoirning yuragi sof tuygʻulardan oziqlanadi.",
+        "Kitob bilan doʻstlashgan insondan yomonlik chiqmaydi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_62",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Hokim qismigina yasama soʻz bilan ifodalangan bitishuvli soʻz birikmasi qatnashgan gapni aniqlang.",
+      "options": [
+        "Nooʻrin aytilgan soʻz boshga kulfat keltirishi mumkin.",
+        "Kitob bilan doʻstlashgan insondan yomonlik chiqmaydi.",
+        "U nimalar haqidadir tinimsiz gapirar, - sira toʻxtamas edi.",
+        "Doʻstlari uning asl niyatini darrov fahmladilar."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_63",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Tobe qismigina yasama soʻz bilan ifodalangan boshqaruvli soʻz birikmasi qatnashgan gapni aniqlang.",
+      "options": [
+        "Sezgir kitobxon kichik soxtalikni ham darrov fahmlaydi.",
+        "Men oʻzimni kulgidan toʻxtata olmadim.",
+        "Bemaza qovunning urugʻ i koʻp.",
+        "Kitob mutolaasi inson tafakkurini rivojlantiradi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_64",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Tobe qismi ham, hokim qismi ham yasama soʻz bilan ifodalangan boshqaruvli soʻz birikmalarini aniqlang.\n1) yutuqdan ruhlanmoq;\n2) bilimdon oʻquvchi;\n3) ta’sirli soʻzlamoq;\n4) tuygʻularni his qilish;\n5) yurtdoshlarga gʻamxoʻrlik.",
+      "options": [
+        "1, 4, 5",
+        "1, 3, 5",
+        "1, 2, 4",
+        "2, 3, 4"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_65",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Faqat hokim qismi yasama soʻz bilan ifodalangan bitishuvli soʻz birikmalarini aniqlang.\n1) qat’iy ishonch;\n2) jadal rivojlanmoq;\n3) oʻtkir oʻroq;\n4) aniq fikrlash;\n5) gul taqdim etmoq.",
+      "options": [
+        "2, 3, 4",
+        "1, 2, 5",
+        "3, 4, 5",
+        "1, 2, 4"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_66",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Tobe qismi ham, hokim qismi ham yasama soʻz bilan ifodalangan bitishuvli soʻz birikmalarini aniqlang.\n1) chiroyli gapirmoq; 2) tez harakatlanmoq; 3) bilimdon oʻquvchi; 4) ta’sirli soʻzlamoq; 5) kitobxonlar ishtiroki.",
+      "options": [
+        "1, 2, 4",
+        "2, 3, 5",
+        "1, 3, 4",
+        "3, 4, 5"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_67",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Haqiqat tikanli gulga oʻxshaydi, u hidlashni bilmaganlarning burniga sanchiladi.\nUshbu gapdagi soʻz birikmalari haqida berilgan toʻgʻri ma’lumotni aniqlang.",
+      "options": [
+        "4 ta boshqaruvli soʻz birikmasi qatnashgan.",
+        "Faqat bitta bitishuvli soʻz birikmasi qatnashgan.",
+        "Faqat bitta otli soʻz birikmasi mavjud.",
+        "4 ta fe’lli soʻz birikmasi mavjud."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_68",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Yulduzni benarvon uradigan bunday odamlardan hayiqish kerak.\nUshbu gapda nechta soʻz birikmasi bor?",
+      "options": [
+        "3 ta",
+        "6 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_69",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Hayotjon Gʻulomjonning mardligiga, chidamliligi, qanoatliligi va sadoqatiga qoyil qoldi.\nUshbu gapda gap boʻlaklari nechta soʻz birikmasini hosil qilgan?",
+      "options": [
+        "7 ta",
+        "8 ta",
+        "6 ta",
+        "5 ta"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_soz_birikmasi_70",
+      "type": "quiz",
+      "bolim": "Soʻz birikmasi",
+      "question": "Hayotjon yosh Gʻulomjonning mardligi, chidamliligi va sabriga qoyil qoldi.\nUshbu gap haqidagi qaysi ma’lumot toʻgʻri emas?",
+      "options": [
+        "Boshqaruv usulida birikkan soʻz birikmalari soni 3 ta.",
+        "Qaratqich aniqlovchiga tobelangan sifatlovchi aniqlovchi qatnashgan.",
+        "Moslashuv usulida birikkan soʻz birikmalari soni 2 ta.",
+        "Uyushiq boʻlaklarga tobelang; qaratqich aniqlovchi qatnashgau. bitishuvli birikma qatnashgan."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_01",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Yordamchi soʻzlar haqida aytilgan qaysi ilmiy mulohaza notoʻgʻri?",
+      "options": [
+        "Yordamchi soʻzlar yasalmaydi.",
+        "Yordamchi soʻzlar soʻz yasalishiga asos boʻlmaydi.",
+        "Yordamchi soʻzlar grammatik ma’noga ega emas.",
+        "Yordamchilar soʻzlarni va gaplarni bogʻlaydi, ularning ma’nosiga qoʻshimcha ma’no yuklaydi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_02",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda inkor bogʻlovchisi qoʻllangan?",
+      "options": [
+        "Goʻringda oʻt yongur amirlar—xudbin,\nBilganlar na nomus, na vijdon, na din.",
+        "Javob ololmadi hech kim ham zotan,\nNa sulton, na gado, na shoh, na faqir.",
+        "Bepoyon dasht bagʻrida yashiringan chashmani na Qahramon, na Bahrom topa olmadi.",
+        "Hamid yaratmoqchi boʻlgan yangi paxta navi haqida hozircha na institut direktoriga, na doʻsti Umidjonga hech nima demadi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_03",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qanday soʻzlar mustaqil holda sintaktik vazifa bajarmasa ham, ammo oʻzidan oldingiz soʻz bilan birga sintaktik vazifa bajaradi?",
+      "options": [
+        "bogʻlovchi",
+        "koʻmakchi",
+        "yuklama",
+        "bogʻlovchi va koʻmakchi"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_04",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qanday soʻzlar til birliklarini: soʻzlarni va gaplarni bogʻlash uchun xizmat qilmaydi?",
+      "options": [
+        "bogʻlovchi",
+        "koʻmakchi",
+        "yuklama",
+        "bogʻlovchi va koʻmakchi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_05",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda yordamchi soʻzlarning har uch turiga oid boʻlgan soʻzlar qoʻllangan?",
+      "options": [
+        "Xalqimiz faqat jusman emas, balki ruhan ham uygʻoq boʻlmogʻI darkor.",
+        "Xizmatkorlar och, lekin boy bilan buni gaplashishga hech kimning yuragi dov bermaydi.",
+        "Buyuk bobomiz turkiy, forsiy, arabiy, urdu, xitoy, moʻgʻul va boshqa tillardagi soʻzlardan ham mahorat ila foydalangan.",
+        "Axir men uning chinakam sehrli qalpoq ekanligini sinab koʻrishim kerak edi-da…"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_06",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Koʻmakchilar qanday soʻzlar bilan qoʻllanmaydi?\n1) fe’lning sifatdosh shakli bilan;\n2) fe’lning ravishdosh shakli bilan;\n3) fe’lning harakat nomi shakli bilan;\n4) sof fe’l shakli bilan",
+      "options": [
+        "1,2,3,4",
+        "1,2,4",
+        "1,3",
+        "2,4"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_07",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Koʻmakchi qoʻllangan gapni toping.",
+      "options": [
+        "Devor usti yomgʻirdan uviy boshladi.",
+        "Bu kitob qoʻliga tushgandan keyin bosh koʻtarmay mutolaaga tushdi.",
+        "Bugun uch nafar oʻquvchi sababli dars qoldirgan.",
+        "Vafo bilan hayo bir-birini taqozo qiluvchi tushunchalardir."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_08",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda zidlov bogʻlovchisi qoʻllanmagan?",
+      "options": [
+        "Boʻrondan soʻng Olimjon brigadasidagi ishlar ozaymaydi, balki yana ham koʻpayadi.",
+        "Inson goʻzalligi bilan emas, balki mehnati bilan kamol topadi.",
+        "Xalqni qoʻrqitgan emas, balki xalq dardiga sherik boʻlgan odam marddir.",
+        "Yomgʻir maydalab yogʻa boshladi, balki biroz oʻtib qorga aylanar."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_09",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi javobda yuklamaning uch ma’no turiga oid boʻlgan soʻzlar berilgan?",
+      "options": [
+        "hatto, axir, xolos",
+        "atigi, ham, sira",
+        "gʻirt, faqat, nahot",
+        "hech, xuddi, goʻyo"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_10",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda soʻzning ma’nosiga qoʻshimcha ma’no yuklagan yuklama qoʻllangan?",
+      "options": [
+        "Dalalarda ish boshlanganmi?",
+        "Dalalarda ish boshlangandir.",
+        "Dalalarda ham ish boshlangan.",
+        "Dalalarda ish boshlangan-ku."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_11",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Yuklamalarning qaysi ma’no turi faqat soʻz yuklamalardan tashkil topgan?",
+      "options": [
+        "soʻroq-taajjub",
+        "ayiruv-chegaralov",
+        "oʻxshatish-qiyoslash",
+        "kuchaytiruv-ta’kid"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_12",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Oʻzidan oldingi soʻzdan chiziqcha bilan ajratib yoziladigan qoʻshimcha yuklamani toping.",
+      "options": [
+        "–dir",
+        "–mi",
+        "–ku",
+        "–gina"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_13",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda gumon yuklamasi qoʻllangan?",
+      "options": [
+        "Oʻgʻlim, singlingga ovqatni yedir.",
+        "Oqni qora qilmaslik adolatdir.",
+        "Karvon allaqachon rabotga yetib kelgandir.",
+        "Men aytmagan soʻzni aytajak kimdir."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_14",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda nuqtalar oʻrnida ayiruv-chegaralov yuklamasi qoʻllanadi?",
+      "options": [
+        "Choy qaynatib ichishni… unutdi.",
+        "U Kalomullohga qoʻlini qoʻyib, … haqiqatni aytishga ont ichdi.",
+        "Men bu holdan … hayratga tushmayman.",
+        "Qishki ta’til boshlandi…?"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_15",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Yordamchi soʻzlarning har biriga bittadan namuna berilgan javobni aniqlang?",
+      "options": [
+        "kabi, agar, hatto",
+        "chunki, uzra, ya’ni",
+        "yoki, axir, zinhor",
+        "eng, doir, sari"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_16",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi javobda sof koʻmakchilar berilgan?",
+      "options": [
+        "bilan, qadar, sayin",
+        "orqali, sababli, bois",
+        "tomon, qarab, ustida",
+        "boʻylab, toʻgʻrisida, tashqari"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_17",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi javobda mavzu ma’nosini ifodalaydigan koʻmakchi berilgan?",
+      "options": [
+        "singari",
+        "doir",
+        "toʻgʻrisida",
+        "binoan"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_18",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda atash ma’nosini tamoman yoʻqotib, faqat oʻzi birikkan soʻzni boshqa soʻzga tobelantirib bogʻlash uchun xizmat qiladigan soʻz qoʻllangan?",
+      "options": [
+        "Gap futbol oʻyini ustida ketardi.",
+        "Akam hozirgina dala tomon ketdi.",
+        "U hamma qishloq bolalari kabi yoshlikdan mehnatga kirishgan edi.",
+        "Oradan ancha vaqt oʻtgandan keyin Shiroq oʻtovdan chiqdi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_19",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Soʻzlarni bir-biriga ham teng, ham tobe bogʻlovchi soʻzni belgilang.",
+      "options": [
+        "bilan",
+        "balki",
+        "hamda",
+        "negaki"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_20",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda galma-gallik ma’nosini ifodalovchi ayiruv bogʻlovchisi qoʻllangan?",
+      "options": [
+        "Quyosh goh yalt etib koʻrinib qoladi, goh bulutlar ichiga bekinib oladi.",
+        "Yolgʻon yo farzandga urar, yo davlatga urar.",
+        "U turmushidan, oʻtgan umridan rozi, lekin ana shu roziligini tushuntirib berolmas edi.",
+        "Istagan bu maqsadimga erishaman yoki oʻlim meni bu yoʻlda halok etadi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_21",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Quyidagi hukmlarning nechtasi toʻgʻri?\n1) Teng bogʻlovchilar ikki sodda gapni bogʻlasa, bogʻlangan qoʻshma gap hosil boʻladi;\n2) Ergashtiruvchi bogʻlovchilar ikki sodda gapni bogʻlasa, ergashgan qoʻshma gap hosil boʻladi;\n3) Ikki sodda gap bogʻlovchi vositalarsiz, ohang yordamida bogʻlansa, bogʻlovchisiz qoʻshma gap hosil boʻladi;\n4) Qoʻshma gaplar bogʻlovchi vositalariga koʻra uch xil boʻladi: bogʻlangan qoʻshma gap, ergashgan qoʻshma gap va bogʻlovchisiz qoʻshma gap.",
+      "options": [
+        "bittasi",
+        "ikkitasi",
+        "uchtasi",
+        "toʻrttasi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_22",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi javobda bogʻlovchining kelib chiqishiga koʻra bir turi qoʻllangan?",
+      "options": [
+        "hamda, balki",
+        "ham, -da",
+        "yoki, na…na",
+        "biroq, agar"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_23",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi javobda bogʻlovchining vazifasiga koʻra ikki turi qoʻllangan?",
+      "options": [
+        "hamda, biroq",
+        "yoxud, na…na",
+        "negaki, lekin",
+        "va, yo"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_24",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda teng bogʻlovchi uyushiq aniqlovchilarni bogʻlashga xizmat qilgan?",
+      "options": [
+        "Bir tovuqqa ham don, ham suv kerak.",
+        "Badia bilan Ma’suma beka arava tagiga kirib yashirindi.",
+        "Yo ilm, yo hunar oʻrganinglar.",
+        "Na kampirning, na Qoratoyning yupatishlari kor qildi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_25",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi yordamchi soʻz qatnashgan gapning kesimi tasdiq shaklida boʻlmaydi?",
+      "options": [
+        "yo…yo",
+        "na…na",
+        "dam…dam",
+        "goh…goh"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_26",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda teng bogʻlovchining ikki turi birin-ketin qoʻllangan?",
+      "options": [
+        "Sen na boy erursan va na kambagʻal…",
+        "Yoʻqchilik gʻayratli, ishchan odamning eshigidan moʻralaydiyu, biroq ichkariga kira olmaydi.",
+        "Hamma gullarning hidi bor, ammo lekin rayhonning hidi boʻlakcha.",
+        "Na sen nazar qilding holimga bir bor,\nNa men ayta bildim senga biror soʻz."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_27",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda sabab munosabati ifodalangan?",
+      "options": [
+        "Ukalarim bezovta boʻlmasin deb, toʻngʻich botir toʻqayning chekkasiga qochdi.",
+        "Abdumalik ota nevaralarini yeyishar deb, har bahorda koʻchat ekadi.",
+        "Tezroq yetib boray deb, aravani otdan ajratdi.",
+        "Oyim meni urishdi deb, bola uydan chiqib ketdi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_28",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Ba’zan, goho ravishlari, bir soni, dam oti takror holda qoʻllanib, galma-gallik ma’nosini ifodalasa, qanday bogʻlovchi vazifasida qoʻllanadi?",
+      "options": [
+        "biriktiruv",
+        "zidlov",
+        "ayiruv",
+        "inkor"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_29",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Yakka, yolgʻiz, tanho sifatlari, bir soni yuklamaning qaysi ma’no turi vazifasida qoʻllanadi?",
+      "options": [
+        "ayiruv-chegaralov",
+        "kuchaytiruv-ta’kid",
+        "soʻroq-taajjub",
+        "oʻxshatish-qiyoslash"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_30",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gaplarda bir soʻzi yordamchi soʻz vazifasida qoʻllangan?\n1) Bugun darsda bir Karim yoʻq.\n2) Saylovga bir kun qoldi.\n3) Bolani bir nima chaqdi, shekilli.\n4) Bir kattaning gapiga kir, bir kichikning.",
+      "options": [
+        "1,3",
+        "2,4",
+        "1,4",
+        "2,3"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_31",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi javobda shart bogʻlovchisi berilmagan?",
+      "options": [
+        "garchi",
+        "mabodo",
+        "basharti",
+        "toki"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_32",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Notoʻgʻri hukmni toping.",
+      "options": [
+        "Yoʻnalish ma’nosini ifodalovchi koʻmakchilar faqat sof koʻmakchilardan iborat.",
+        "Ayrim koʻmakchilar bir necha xil grammatik ma’no ifodalaydi.",
+        "Koʻmakchilar va kelishiklar bir xil grammatik vazifa bajaradi.",
+        "Koʻmakchilar oʻzidan oldingi soʻz bilan bir butun ohangga ega boʻladi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_33",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda bilan koʻmakchisi vosita ma’nosini ifodalagan?",
+      "options": [
+        "Testni doʻstim bilan ishladim.",
+        "Taomni ishtaha bilan yedi.",
+        "Qishloqqa avtobus bilan qaytdik.",
+        "Sening gaping bilan shu koʻyga tushdim."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_34",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Uchun koʻmakchisi qanday ma’noni ifodalamaydi?",
+      "options": [
+        "sabab",
+        "maqsad",
+        "oʻxshatish",
+        "atalganlik"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_35",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Chiqish kelishidagi soʻzlar bilan qoʻllanuvchi koʻmakchilar berilgan javobni belgilang.",
+      "options": [
+        "singari, haqida, tufayli",
+        "asosan, qadar, doir",
+        "boshqa, keyin, buyon",
+        "ost, ust, ich"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_36",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda koʻmakchini kelishik qoʻshimchasi bilan almashtirib boʻlmaydi?",
+      "options": [
+        "Bolalar bogʻchasi uchun hadya qildim.",
+        "Xat qizil qalam bilan yozilgan ekan.",
+        "Sayohat vaqtida koʻrganlarim haqida gapirib berdim.",
+        "Kechga qadar chizmani kitobdan koʻchirdim."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_37",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Hovlining yarmigacha ariq tortib ekilgan qulupnay pushtalari uzra suv yaltiraydi.\nUshbu gapda qoʻllangan koʻmakchi qanday grammatik ma’no ifodalagan?",
+      "options": [
+        "vosita",
+        "chegara",
+        "oʻxshatish",
+        "oʻrin"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_38",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Bosh va joʻnalish kelishigidagi soʻzlar bilan qoʻllanuvchi koʻmakchini toping.",
+      "options": [
+        "kabi",
+        "qadar",
+        "tomon",
+        "binoan"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_39",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Joʻnalish va chiqish kelishigidagi soʻzlar bilan qoʻllanuvchi koʻmakchini toping.",
+      "options": [
+        "qaramay",
+        "boʻlak",
+        "koʻra",
+        "bilan"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_40",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Koʻmakchi haqida aytilgan qaysi fikr toʻgʻri emas?",
+      "options": [
+        "Koʻmakchilar oʻzidan oldingi soʻz bilan bitta soʻroqqa javob boʻladi.",
+        "Koʻmakchilar oʻzidan oldingi soʻz bilan bitta sintaktik vazifa bajaradi.",
+        "Koʻmakchilar oʻzidan oldingi soʻz bilan bitta umumiy urgʻu oladi.",
+        "Koʻmakchilar bilan qoʻllangan soʻzlar barcha kelishik shakllarida boʻladi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_41",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Oʻxshatish ma’nosini ifodalovchi koʻmakchilar qaysi kelishik shaklidagi soʻzlar bilan qoʻllanadi?",
+      "options": [
+        "bosh kelishik",
+        "qaratqich kelishigi",
+        "joʻnalish kelishigi",
+        "chiqish kelishigi"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_42",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Yuklama qoʻllanmagan gapni toping.",
+      "options": [
+        "Qiz keng atlas koʻylagini hilpiratib sahnaning oʻrtasiga keldida, nimanidir e’lon qildi.",
+        "Nosir oxun eski boʻlsa-da ozoda libosda edi.",
+        "Choy qaynatib ichishni-da unutdi.",
+        "Oydan-da goʻzaldir, kundan-da goʻzal."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_43",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Oʻrtada boʻlsin-chun qadr ham izzat,\nAyriliq va oʻlim yaralganmi yo? Qoʻshmisrada qoʻllangan yordamchi soʻz turkumiga oid birliklar miqdorini aniqlang.",
+      "options": [
+        "6 ta",
+        "5 ta",
+        "4 ta",
+        "3 ta"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_44",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda –gina shakli ot turkumiga xos grammatik shakl sanaladi?",
+      "options": [
+        "Daraxtlar, ariqlar, koʻpriklargina tanish.",
+        "Bizni porloq kelajakka mana shu yoʻlgina eltadi.",
+        "Bu haqida Shahnozagina biladi.",
+        "Zumradgina oʻrmonda adashib qolibdi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_45",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda nuqtalar oʻrnida zidlov bogʻlovchisi qoʻllanishi lozim.",
+      "options": [
+        "Dunyoda kasblar koʻp…odamiylik kasbi hammasidan ulugʻdir.",
+        "Otni soy boʻyiga bogʻladi…oʻzi yuqoriga chiqib ketdi.",
+        "Kozimbek…Manzuraxon perronda kezishar edi.",
+        "Shu payt boshimiz ustida chaqmoq chaqdi…momaqaldiroq gumburladi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_46",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi yordamchilar orqali oʻxshatish ma’nosi ifodalanishi mumkin?\n1) koʻmakchi 2) bogʻlovchi 3) yuklama",
+      "options": [
+        "1,2,3",
+        "1,3",
+        "2,3",
+        "1,2"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_47",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Vazifadosh bogʻlovchilar yana qanday vazifalarda qoʻllanadi?\n1) koʻmakchi 2) yuklama 3) modal soʻz 4) taqlid soʻz",
+      "options": [
+        "2,3,4",
+        "1,2,3",
+        "1,2,4",
+        "1,3,4"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_48",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Qaysi gapda ayiruv-chegaralov yuklamasi qoʻllangan?",
+      "options": [
+        "Suvsiz choʻlda mard Hasan, Yakka ketib boradi.",
+        "Bu olamda oy tanho, Muborak quyosh tanho.",
+        "Yolgʻiz boshing uchun nega buncha harakat qilasan?",
+        "Men Sizni vaziyatdan xabardor qilmoqchi edim, xolos."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_49",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "U ilonni aldagani uchun, ya’ni unga dunyodagi eng tansiq taom insonniki emas, balki qurbaqaning goʻshti ekanini aytgani uchun ta’qibga uchragan emish.\nUshbu gapda atash ma’nosiga ega boʻlmagan soʻzlar miqdori nechta?",
+      "options": [
+        "10 ta",
+        "8 ta",
+        "6 ta",
+        "4 ta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_yordamchi_50",
+      "type": "quiz",
+      "bolim": "Yordamchi soʻz turkumlari",
+      "question": "Yordamchi soʻzlar haqida aytilgan qaysi hukm toʻgʻri emas?",
+      "options": [
+        "Yordamchi soʻzlar grammatik jihatdan oʻzgaradi.",
+        "Yordamchi soʻzlar atash ma’nosiga ega emas.",
+        "Yordamchi soʻzlar ma’lum bir soʻroqqa javob boʻlmaydi.",
+        "Yordamchi soʻzlar mustaqil holda sintaktik vazifa bajara olmaydi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
     }
   ],
   "open_tasks": [
