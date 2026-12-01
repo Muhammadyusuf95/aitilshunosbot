@@ -1,0 +1,658 @@
+    {
+      "id": "fon_50_01",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Ko'ngil, singlisi, kongress so'zlarining birinchi bo'g'ini qaysi qatorda to'g'ri izohlangan?",
+      "options": [
+        "har uchala so'zning birinchi bo'g'ini ochiq bo'g'in",
+        "har uchala so'zning birinchi bo'g'ini yopiq bo'g'in",
+        "ko'ngil so'zida ochiq, singlisi, kongress so'zlarida yopiq bo'g'in",
+        "ko'ngil, singlisi so'zlarida ochiq, kongress so'zida yopiq bo'g'in"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_02",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Berilgan so'zlarning qaysi birida birinchi bo'g'in ochiq bo'g'in hisoblanadi?\n1) dengiz; 2) shtanga; 3) singlim; 4) ko'ngil",
+      "options": [
+        "1, 2, 3, 4",
+        "2, 3",
+        "1, 4",
+        "1, 3, 4"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_03",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Quyida berilgan gapda nechta ochiq bo'g'in borligini aniqlang. Go'zallik tuyg'usini singdirmay turib barkamol insonni voyaga yetkazish mumkin emas.",
+      "options": [
+        "12 ta",
+        "11 ta",
+        "10 ta",
+        "9 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_04",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Qaysi so'zning yopiq bo'g'ini unli va jarangli undoshdan iborat?",
+      "options": [
+        "qadriyat",
+        "yoqimli",
+        "iztirob",
+        "fazilat"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_05",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Qator undoshli so'zlar berilgan javobni belgilang.",
+      "options": [
+        "traktor, paxta, chaqqon",
+        "ikki, million, metall",
+        "stol, do'st, daraxt",
+        "paxta, nimcha, o'simlik"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_06",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Kitobni qadrlamoq kerak, bu tafakkur darsiga izzat-ehtirom bilan qadam qo'ymoq lozim. Ushbu gapda qo'sh va qator undoshli so'zlar miqdorini aniqlang.",
+      "options": [
+        "1 ta qo'sh undosh, 2 ta qator undoshli so'z",
+        "2 ta qo'sh undosh, 2 ta qator undoshli so'z",
+        "2 ta qo'sh undosh, 3 ta qator undoshli so'z",
+        "2 ta qo'sh undosh, 4 ta qator undoshli so'z"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_07",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Kitobni qadrlamoq kerak, bu tafakkur sabog'iga izzat-ehtirom bilan qa-dam qo'ymoq lozim. Ushbu gapda qator undoshli so'zlar miqdorini aniqlang.",
+      "options": [
+        "1 ta qator undoshli so'z",
+        "2 ta qator undoshli so'z",
+        "3 ta qator undoshli so'z",
+        "4 ta qator undoshli so'z"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_08",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Yopiq bo'ginlaridan biri faqat jarangli undoshlardan tashkil topgan so'zni toping.",
+      "options": [
+        "kitob",
+        "paxta",
+        "sunbul",
+        "toshloq"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_09",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Faqat ochiq bo'ginli so'zlarni toping.",
+      "options": [
+        "g'o'za, baraka, ibora",
+        "arava, ashula, ilgari",
+        "ilova, olim, andisha",
+        "ijod, izza, rubob"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_10",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Yopiq bo'g'inlaridan biri faqat jarangli undoshlardan tashkil topgan so'zni toping.",
+      "options": [
+        "g'alla",
+        "kitob",
+        "po'lat",
+        "toshloq"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_11",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "«Tubsiz dengiz dedingizmi, dengiz tengsiz dedingizmi?» Ushbu gapda nechta ochiq bo'g'in mavjud?",
+      "options": [
+        "8 ta",
+        "5 ta",
+        "4 ta",
+        "3 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_12",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Qaysi qatorda berilgan so'zdagi yopiq bo'g'in jarangli undoshlardan iborat?",
+      "options": [
+        "gulchilik, yig'ilish",
+        "qahqaha, kuchay",
+        "mehnatkash, bodom",
+        "noto'g'ri, lolalar"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_13",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Quyidagi so'zlarning qaysi biri tarkibida ochiq bo'g'in bor?",
+      "options": [
+        "ishlatmoq",
+        "otlantirmoq",
+        "tasdiqlamoq",
+        "san'atkorlik"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_14",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Yopiq bo'g'inlaridan biri faqat lab undoshlaridan tashkil topgan so'zni toping.",
+      "options": [
+        "konduktor",
+        "bolg'a",
+        "mavsum",
+        "maktab"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_15",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Qaysi qatorda qator undoshlar mavjud emas?",
+      "options": [
+        "ilm, sabr",
+        "tong, teng",
+        "do'st, past",
+        "hammasida qator undoshlar mavjud"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_16",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Bo'g'inlarga ajratish bilan asos va qo'shimchalarga ajratish teng keladigan qatorni toping.",
+      "options": [
+        "bargi, toshim",
+        "bargga, toshda",
+        "bog'da, shahri",
+        "taxti, ko'rki"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_17",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Bo'g'inlarga ajratish bilan asos va qo'shimchalarga ajratish teng kelmaydigan qatorni toping.",
+      "options": [
+        "taxtim, bargga",
+        "toshda, shahrim",
+        "baxtim, shahri",
+        "bog'im, tog'dan"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_18",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Qator kelgan undoshlarni toping.",
+      "options": [
+        "kaptar",
+        "metall",
+        "to'rtta",
+        "katta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_19",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Tarkibida yonma-yon bir xil undosh kelgan so'zlar...",
+      "options": [
+        "qator undoshli so'zlar",
+        "qo'sh undoshli so'zlar",
+        "juft undoshli so'zlar",
+        "bir xil undoshli so'zlar"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_20",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Qator undoshli so'z ishtirok etgan gapni toping.",
+      "options": [
+        "So'zning doriga o'xshashini, ortiqchasi zarar qilishini bilasizmi?",
+        "O'zbekistonning kelajagi yorug', ertasi porloq",
+        "Ravon nutq insonning ko'rki, fazilati",
+        "Yoldoshini tashlagan yo'lda qolur"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_21",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Quyidagi berilgan gapda nechta ochiq bo'g'in bor? Bilimga eltuvchi yagona yo'l bu faoliyatdir.",
+      "options": [
+        "10",
+        "9",
+        "11",
+        "13"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_22",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "O'zak va qo'shimchaga ajratish bilan bo'g'inga ajratish teng kelgan so'zlarni toping.\n1) o'yna; 2) o'yla; 3) sabrsizlikdan; 4) bargi; 5) suvsizlik; 6) ko'nglim; 7) tongga",
+      "options": [
+        "2, 3, 5, 7",
+        "1, 2, 3, 6, 7",
+        "1, 2, 5, 7",
+        "1, 2, 4, 7"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_23",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Gramm, metall kabi so'zlarga qo'shimchalar qay tarzda qo'shiladi?",
+      "options": [
+        "qo'sh undoshdan biri yozilmaydi",
+        "qo'sh undoshdan keyin bir unli orttiriladi",
+        "unli harf bilan boshlanuvchi qo'shimchalar qo'shilganda qo'sh undosh saqlanib, undosh bilan boshlanuvchi qo'shimchalar qo'shilganda qo'sh undoshdan biri yozilmaydi",
+        "qo'sh undoshdan so'ng to'g'ridan to'g'ri qo'shiladi"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_24",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Berilgan qaysi so'zlarda qo'sh undosh bir undosh sifatida talaffuz qilinadi?\n1) chaqqon; 2) million; 3) metall",
+      "options": [
+        "2, 3",
+        "1, 2, 3",
+        "2",
+        "3"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_25",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Qaysi qatorda so'zlar bo'g'inlarga to'g'ri ajratilgan?",
+      "options": [
+        "tang-lay, deng-iz",
+        "de-ngiz, ko'-ngil",
+        "sin-gil, ko'n-gil",
+        "tong-gi, ten-gi"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_26",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Ikki xil keng unli qator kelgan so'zlarni toping.\n1) soat; 2) muallif; 3) oila; 4) matbaa; 5) saodat; 6) sharoit; 7) zoomagazin; 8) maosh; 9) taom; 10) tamoil",
+      "options": [
+        "1, 2, 4, 5, 7, 8, 9",
+        "2, 3, 4, 7, 8",
+        "1, 4, 5, 7, 8, 9",
+        "1, 5, 8, 9"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_27",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Talaffuz qilinganda tovush ortadigan tor-keng unli qator kelgan so'zlarni toping.\n1) tabiat; 2) ilm; 3) teatr; 4) shariat; 5) doim; 6) muomala; 7) shoir; 8) okean",
+      "options": [
+        "1, 3, 4, 5, 7",
+        "1, 4, 5, 7",
+        "1, 3, 4, 5, 7, 8",
+        "1, 2, 4, 5, 7"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_29",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Nuqtalar o'rniga qo'sh unli qo'yilishi kerak bo'lgan so'zlarni toping.\n1) badi...y; 2) insho...t; 3) sun...y; 4) tabi...y; 5) matba...; 6) istehzo...muz",
+      "options": [
+        "1, 2, 3, 4, 5, 6",
+        "1, 4, 5, 6",
+        "1, 2, 4, 5, 6",
+        "1, 2, 4"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_30",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Qaysi so'zda qator kelgan keng unlilar orasiga og'zaki nutqda bir undosh qo'shib talaffuz qilinadi?",
+      "options": [
+        "maosh",
+        "saodat",
+        "maorif",
+        "soat"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_32",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Til undoshlari qator kelgan so'zlarni toping.\n1) zavq; 2) nutq; 3) turq; 4) nasr; 5) qadr; 6) mehr; 7) ilm; 8) shart",
+      "options": [
+        "2, 3, 4, 5, 8",
+        "2, 3, 4, 5, 6, 8",
+        "4, 5, 8",
+        "1, 4, 5, 7, 8"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_33",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Qaysi so'zlarda til oldi undoshlari qator kelgan?\n1) sehr; 2) baxt; 3) shart; 4) qasd; 5) rizq; 6) qadr; 7) asr; 8) asl",
+      "options": [
+        "2, 3, 4, 7, 8",
+        "2, 3, 4, 5, 6, 7, 8",
+        "1, 3, 5, 7",
+        "3, 4, 6, 7, 8"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_34",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Jarangli til oldi undoshlari qator kelgan so'zlarni belgilang.\n1) qasr; 2) davr; 3) amr; 4) qadr; 5) qayd; 6) burj; 7) ganj; 8) nazm",
+      "options": [
+        "2, 4, 5, 6",
+        "1, 3, 4, 7, 8",
+        "4, 6, 7",
+        "2, 4, 5, 6, 7"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_35",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Til undoshlaridan sirg'aluvchi va portlovchi undoshlar qator kelgan so'zlarni toping.",
+      "options": [
+        "qadr, davr",
+        "qalb, sabr",
+        "asr, asl",
+        "sharq, baxt"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_36",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Jarangsiz sirg'aluvchi undoshlar qator kelgan so'zlarni aniqlang.",
+      "options": [
+        "baxt, daraxt",
+        "fasl, fahm",
+        "do'st, ust",
+        "bahs, shaxs"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_37",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Qator undoshlar ifodalangan so'z berilgan javobni belgilang.",
+      "options": [
+        "istiqlol",
+        "istara",
+        "estrada",
+        "ishtirok"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_38",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Qo'sh undoshlardan biri tushirilganda, so'zning lug'aviy ma'nosi o'zgaradigan qatorni toping.",
+      "options": [
+        "grammatika, zarra, taraqqiyot",
+        "issiq, do'ppi, qattiq",
+        "ellar, sodda, nonning",
+        "jajji, yo'lla, million"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_39",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Quyida berilgan so'zlardan qaysilarida talaffuzda tovush orttirilishi to'liq kuzatiladi?",
+      "options": [
+        "shariat, toifa, Noila",
+        "iftixor, itoat, faxr",
+        "faxr, hukm, fazo",
+        "iftixor, fazo, toifa"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_40",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Bo'g'iz undoshlari bilan boshlanuvchi ochiq bo'g'inli so'zlar qatorini toping.",
+      "options": [
+        "...avola, ...imo, ...ikoya",
+        "...ayvon, ...emiri, ...ola",
+        "...imoya, ...ujayra, ...omuza",
+        "...odisa, ...ulosa, ...uvaydo"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_41",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Qaysi qatorda yonma-yon kelgan undoshlar orasida bir unli orttirilsa, yangi so'z hosil bo'ladi?\n1) aql; 2) asl; 3) ahl; 4) qahr; 5) asr; 6) qurt",
+      "options": [
+        "1, 2, 3, 4, 5, 6",
+        "1, 2, 3, 5, 6",
+        "2, 4, 5, 6",
+        "2, 3, 5, 6"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_42",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Shovulladi tun bo'yi shamol,\nQaldiroqlar ko'chdi larzakor.\nShivirlading yonimda xushhol:\n«Yana keldi, do'stginam, bahor».\nUshbu parchada til undoshlari bilan boshlanuvchi bo'g'inlar sonini aniqlang.",
+      "options": [
+        "27",
+        "28",
+        "29",
+        "30"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_44",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Kamtar bo'l, barchani etkil bahramand,\nSening ham martabang bo'lg'usi baland.\nUrug' aralashib avval tuproqqa,\nSo'ngra bo'y cho'zadi osmonfalakka.\nBerilgan she'riy parchada jarangli undosh bilan tugagan yopiq bo'g'inlar nechta?",
+      "options": [
+        "19 ta",
+        "16 ta",
+        "18 ta",
+        "20 ta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_45",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Shovulladi tun bo'yi shamol,\nQaldiroqlar ko'chdi larzakor.\nShivirlading yonimda xushhol:\n«Yana keldi, do'stginam, bahor».\nUshbu parchada til undoshlari bilan boshlanuvchi ochiq bo'g'inlar sonini aniqlang.",
+      "options": [
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_46",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Quyidagi qaysi gap tarkibida chuqur til orqa tovushi bor qator undoshli so'z ot kesimga bog'lanib aniqlovchi vazifasida kelgan?",
+      "options": [
+        "Narzi uzoqdagi ota-onasi kabi bu yerdagilar uchun ham aziz va qadrli jigarbanddir",
+        "Tarixiy va milliy yodgorliklar bizning milliy boyligimiz, cheksiz faxrimizdir",
+        "Qish qahridan qarsillaydi qayrag'ochlar",
+        "Artib ko'ngillar zangini, qishni bahor aylab keling"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_47",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Portlovchi undoshlar qator kelgan so'zlarni toping.",
+      "options": [
+        "nutq, xursand",
+        "mayf, xayr",
+        "zavq, zabt",
+        "qasd, stul"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_48",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Juft, farzand, baxt, rizq, farz, band, fasl, shaxs, jahl, harf, stul. Yuqorida portlovchi undoshlar qator kelgan nechta so'z mavjud?",
+      "options": [
+        "2 ta",
+        "3 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_49",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Juft, farzand, baxt, rizq, farz, band, fasl, shaxs, jahl, harf, stul. Yuqorida sirg'aluvchi undoshlar qator kelgan nechta so'z mavjud?",
+      "options": [
+        "6 ta",
+        "3 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "fon_50_50",
+      "type": "quiz",
+      "bolim": "Fonetika",
+      "question": "Juft, farzand, baxt, rizq, farz, band, fasl, shaxs, jahl, harf, stul. Yuqorida sirg'aluvchi va portlovchi undoshlar qator kelgan nechta so'z mavjud?",
+      "options": [
+        "2 ta",
+        "3 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    }
