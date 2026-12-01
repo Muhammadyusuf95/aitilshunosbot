@@ -8138,7 +8138,707 @@
       ],
       "correct_option_id": 3,
       "explanation": ""
-    }
+    }, 
+  {
+    "id": "turon_mustaqil_01",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Olmoshlar qanday til birlik(lar)i oʻrnida almashinib qoʻllanadi, ularga ishora qiladi?\n1) soʻz 2) soʻz birikmasi 3) gap 4) matn",
+    "options": [
+      "1",
+      "1,2",
+      "1,2,3",
+      "1,2,3,4"
+    ],
+    "correct_option_id": 2,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_02",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gapda vositali toʻldiruvchi vazifasida qoʻllangan olmosh vositasiz toʻldiruvchi vazifasida qoʻllangan soʻzga ishora qilgan?",
+    "options": [
+      "Kitobni koʻp oʻqisangiz, undan koʻp hikmat topasiz.",
+      "Qizchaga biror narsa boʻlganini payqagan Alisher bor kuchi bilan unga qarab yugurdi.",
+      "Dushmaningiz bilan tortishayotganingizda ham unga ochiqchasiga va mardlarcha fikr bildiring.",
+      "Istagim shuki, doimo tinchlik boʻlsin."
+    ],
+    "correct_option_id": 0,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_03",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gapda turli til birliklari oʻrnida qoʻllanib, ularga ishora qiluvchi yoki biror soʻzni aniqlab keluvchi olmosh turi qoʻllangan?",
+    "options": [
+      "Ikromjon xotinini qoldirib, oʻzi idora tarafga ketdi.",
+      "Kim shaxmat toʻgaragiga qatnashadi?",
+      "Har kim ekkanini oʻradi.",
+      "Bu cholni butun yurt izzat qiladi."
+    ],
+    "correct_option_id": 3,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_04",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Gumon olmoshlari qanday hosil qilinadi?\n1) soʻroq olmoshlariga –dir qoʻshimchasini qoʻshish bilan;\n2) soʻroq olmoshlariga alla- qoʻshimchasini qoʻshish bilan;\n3) Bir soʻzini kishi, narsa, nima kabi soʻzlar bilan qoʻllash orqali;\n4) alla- qoʻshimchasini narsa soʻziga qoʻshish orqali.",
+    "options": [
+      "1,2,3,4",
+      "1,2,3",
+      "1,2",
+      "1,2,4"
+    ],
+    "correct_option_id": 0,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_05",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gapda olmoshning ma’nosiga koʻra uch turi qoʻllangan?",
+    "options": [
+      "Kim oʻz yurtini sevmasa, u hech nimani seva olmaydi.",
+      "U haqida hech qanaqa xat-xabar yoʻq.",
+      "Majlisda bu masala haqida hech kim churq etmadi.",
+      "Normurod Shomurodov allaqanday shubhadan butun vujudi titrab oʻz kabinetiga kirdi."
+    ],
+    "correct_option_id": 3,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_06",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi olmosh qatnashgan gapning kesimi tasdiq shaklida boʻlmaydi?",
+    "options": [
+      "har kim",
+      "hech kim",
+      "allakim",
+      "kimdir"
+    ],
+    "correct_option_id": 1,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_07",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Koʻrsatish olmoshlariga qanday qoʻshimchalar qoʻshilsa, tovush ortishi sodir boʻladi?\n1) egalik 2) kelishik 3) koʻplik 4) qarashlilik 5) oʻxshatish",
+    "options": [
+      "1,2,3,4,5",
+      "1,2,3,4",
+      "1,2,5",
+      "1,3,4"
+    ],
+    "correct_option_id": 2,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_08",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gaplarda olmoshdan yasalgan soʻz qoʻllangan?\n1) Oʻzligini anglashga bel bogʻlagan har bir xalq va millat buyuk ajdodlari xizmatlarini e’zozlashni oʻrniga qoʻyadi.\n2) Baxtni har kim oʻzicha tushunadi.\n3) Mana, bir umrni yashadim sensiz,\nQaytmas shodliklarning qaytishin kutib.\n4) Koʻzimga qarab turib “sensiramang”, deydi-ya!",
+    "options": [
+      "1,2,3",
+      "1,2,4",
+      "1,2,3,4",
+      "2,3,4"
+    ],
+    "correct_option_id": 2,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_09",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi javobda olmosh berilgan?",
+    "options": [
+      "oʻzboshimcha",
+      "oʻzbilarmon",
+      "oʻz-oʻzimdan",
+      "manman"
+    ],
+    "correct_option_id": 2,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_10",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Eski oʻzbek tilida kamtarlik ifodasi sifatida men olmoshi oʻrnida koʻpincha qaysi soʻzlar qoʻllangan?\n1) kamina 2) banda 3) faqir 4) qulingiz 5) odam",
+    "options": [
+      "1,2,3,4,5",
+      "1,2,3,4",
+      "1,3,4,5",
+      "1,2,4"
+    ],
+    "correct_option_id": 1,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_11",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Olmoshning ma’nosiga koʻra qaysi turi uch xil: sodda, qoʻshma va takroriy shaklda qoʻllanadi?",
+    "options": [
+      "kishilik olmoshlari",
+      "boʻlishsizlik olmoshlari",
+      "gumon olmoshlari",
+      "belgilash olmoshlari"
+    ],
+    "correct_option_id": 3,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_12",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi javobda harakat-holatning belgisini ifodalagan soʻz qoʻllangan?",
+    "options": [
+      "tonggi shabada",
+      "sekin yurmoq",
+      "a’lo kayfiyat",
+      "mazali quymoq"
+    ],
+    "correct_option_id": 1,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_13",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi javobda holat ravishlari berilgan?",
+    "options": [
+      "yayov, qoʻqqisdan, arang",
+      "hamon, endi, doim",
+      "olgʻa, ichkari, yaqin",
+      "kam, xiyol, ancha"
+    ],
+    "correct_option_id": 0,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_14",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gapda orttirma darajagi ravish qoʻllangan?",
+    "options": [
+      "Dunyoda eng bebaho, ammo benazir tarqatiladigan xazina bu—ona mehri.",
+      "Ular yolgʻizoyoq yoʻldan nihoyatda sekin yurib borishdi.",
+      "Bogʻ juda katta, bir gektarcha keladi.",
+      "Onamning ismi Enaxon, nihoyatda koʻngilchan, zahmatkash ayol."
+    ],
+    "correct_option_id": 1,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_15",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gapda yasama ravish qoʻllangan?",
+    "options": [
+      "Barno ertalab tursa, yonida mushugi yoʻq.",
+      "Hoʻkiz kechqurun qorni ochib, charchab kelsa, oldiga bir bogʻ quruq poyani tashlab qoʻyarkan.",
+      "“Xafa boʻlma, oʻgʻlim”,—dedi Davronov asta boshini koʻtarib.",
+      "Sobir bolalarcha soddalik bilan zavqlanib gapirdi."
+    ],
+    "correct_option_id": 3,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_16",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Boshqaruvli soʻz birikmasini toping.",
+    "options": [
+      "toʻsatdan kelmoq",
+      "chindan ishonmoq",
+      "birga ovqatlanmoq",
+      "koʻpga boqmoq"
+    ],
+    "correct_option_id": 3,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_17",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gapda otlashgan sifat qoʻllangan?",
+    "options": [
+      "Markaziy Osiyoning erksevar xalqi dushmanga qarshi mardona kurashdi.",
+      "Kimdir yelpib-yelpib barra-barra goʻshatlardan kabob pishiryapti.",
+      "Chakalakzor qorongʻida sirli va vahimali koʻrinar edi.",
+      "Bu masalada kattalarimiz nima desa, shu boʻladi."
+    ],
+    "correct_option_id": 3,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_18",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gapda ravishning grammatik vazifasini bajargan sifat(lar) qoʻllangan?",
+    "options": [
+      "Otin bibi qari, jiddiy, sersavlat xotin.",
+      "Oldimizda mevali va mevasiz daraxtlari koʻp boʻlgan oʻrmon.",
+      "Doʻstsiz odamning mevasiz daraxtdan farqi yoʻq.",
+      "Shamolda egilayotgan daraxtlar vahimali guvullaydi."
+    ],
+    "correct_option_id": 3,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_19",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gapda tarkibida ikki xil fonetik oʻzgarish boʻlgan yasama sifat qoʻllangan?",
+    "options": [
+      "Ariqlarda suv emas, oʻynoqi nur oqadi.",
+      "Shamning qizgʻish shu’lasi kulbaga fayz berib turar edi.",
+      "Sargʻish sochlari biroz jingalak shakl olgan edi.",
+      "Birdan sovuq shamol izgʻib qoldi."
+    ],
+    "correct_option_id": 0,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_20",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gapda ravish aniqlovchi vazifasida qoʻllangan?",
+    "options": [
+      "Ikki oshna kechki salqin bilan piyoda yoʻlga chiqishdi.",
+      "Uzoq-yaqin ovullardan mehmonlar kelishgan edi.",
+      "Ajdodlar yodi hamisha qalbimizda yashaydi.",
+      "Erta-indin ta’til boshlanadi."
+    ],
+    "correct_option_id": 1,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_21",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi javobda nisbiy sifatlar qayd etilgan?",
+    "options": [
+      "toʻlin, uzviy, ogʻzaki",
+      "qimmat, qattiq, eski",
+      "aqlli, sergap, erkin",
+      "qora, xushboʻy, achchiq"
+    ],
+    "correct_option_id": 0,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_22",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi javobda fe’lga bogʻlanib, harakatning belgisini ifodalay oladigan sifatlar berilgan?",
+    "options": [
+      "oilaviy, sharsimon, qishki",
+      "keng, chuqur, yaxshi",
+      "muattar, nordon, qoʻngʻir",
+      "toʻkin, yetuk, baodob"
+    ],
+    "correct_option_id": 1,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_23",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Ot va sifat yasovchi shakldosh qoʻshimchalar berilgan javobni toping.",
+    "options": [
+      "–kash, -oq, -ma",
+      "–zor, -loq, -liq",
+      "–kich, -indi, -xon",
+      "–paz, -im, -ot"
+    ],
+    "correct_option_id": 0,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_24",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi javobda chama son hosil qiluvchi qoʻshimchalar qayd etilgan?",
+    "options": [
+      "–tacha, -lab, -ala",
+      "–ovlon, -lab, -tadan",
+      "–lab, -larcha, -tacha",
+      "–larcha, -inchi, -ala"
+    ],
+    "correct_option_id": 2,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_25",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Har qanday sanoq sonlardan sonning qaysi ma’no turini hosil qilib boʻlmaydi?",
+    "options": [
+      "dona son",
+      "taqsim son",
+      "tartib son",
+      "jamlovchi son"
+    ],
+    "correct_option_id": 3,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_26",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi javobda maydon oʻlchovini ifodalovchi tarixiy soʻz berilgan?",
+    "options": [
+      "tanob",
+      "botmon",
+      "dahsar",
+      "farsax"
+    ],
+    "correct_option_id": 0,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_27",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gaplarda sonning ikki ma’no turi qoʻllangan?\n1) Bitta qovunning narxi oʻn ming soʻm turadi.\n2) Men ikkoviga bittadan ezilgan shaftoli beraman.\n3)Poyezddan tushgan yigirma-oʻttiz yoʻlovchi tarqalib, bekatda ikki kishi qoldi.\n4) Birinchi kun gazlamaning ikkidan bir qismi sotildi.",
+    "options": [
+      "1,2,3,4",
+      "1,2,4",
+      "1,3,4",
+      "2,3,4"
+    ],
+    "correct_option_id": 0,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_28",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Toʻqson sonidan sonning qaysi ma’no turini hosil qilib boʻlmaydi?",
+    "options": [
+      "dona son",
+      "tartib son",
+      "taqsim son",
+      "jamlovchi son"
+    ],
+    "correct_option_id": 3,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_29",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gapda oʻlchov soʻz qoʻllanmagan?",
+    "options": [
+      "Faqat bir-ikki tilim handalak yedi-yu, uch-toʻrt piyola choy ichdi.",
+      "Bir mahal Abdullajon polizdan ikkita qirqmani uzib chiqdi.",
+      "Uch-toʻrt qadam narida yotgan aravani endi koʻrdi.",
+      "Hali oʻngga, hali soʻlga birilib, ikki soat, uch soat yoʻl yurdik."
+    ],
+    "correct_option_id": 1,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_30",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Oʻlchov soʻz(numerativ)larga chiqish kelishigi qoʻshimchasini qoʻshish bilan sonning qaysi ma’no turi hosil qilinadi?",
+    "options": [
+      "chama son",
+      "taqsim son",
+      "tartib son",
+      "jamlovchi son"
+    ],
+    "correct_option_id": 1,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_31",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gapda qismlari mustaqil holda qoʻllanmaydigan juft sifat qoʻllangan?",
+    "options": [
+      "Ba’zan algʻov-dalgʻov shamol esib turar edi.",
+      "Menga oʻxshash esli-hushli yigitga zoriqib oʻtirgan ekan.",
+      "Shoshilish, yengil-yelpi ishlarga havas—nodonlar ishi.",
+      "Shu payt toshdan tushib kelayotgan sargʻish qoʻngʻir ayiqning bahaybat gavdasi koʻrinib qoldi."
+    ],
+    "correct_option_id": 0,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_32",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi javobda berilgan fe’llar bajaruvchining harakat-holat jarayoniga qay darajada ishtirok etishiga koʻra farqlanadi?",
+    "options": [
+      "chizdi, chizdirdi, chizishdi",
+      "chizdi, chizmoqda, chizar",
+      "chizibman, chizibsan, chizibdi",
+      "chizdi, chizsa, chizsin"
+    ],
+    "correct_option_id": 0,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_33",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Fe’llarning munosabat shakllari haqida aytilgan qaysi hukm toʻgʻri emas?",
+    "options": [
+      "Fe’lga qoʻshilib, gapda kesim vazifasida qoʻllanishiga xoslovchi shakllar fe’lning munosabat shakllari hisoblanadi.",
+      "Fe’llarning zamon, shaxs-son, mayl shakllari munosabat shakllari sanaladi.",
+      "Munosabat shakllari va ma’nosidan xoli boʻlgan fe’l fe’lning noaniq shakli hisoblanadi.",
+      "Fe’llarning munosabat shakllari fe’llarning vazifa shakllari deb ham nomlanadi."
+    ],
+    "correct_option_id": 3,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_34",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Odobli va adolatli insonning qalami odamlarni zavqlantiradi, bir-biriga yaqinlashtiradi, doʻstlikni mustahkamlaydi.\nGapda qoʻllangan yasama soʻzlar miqdorini toping.",
+    "options": [
+      "7 ta",
+      "6 ta",
+      "5 ta",
+      "4 ta"
+    ],
+    "correct_option_id": 1,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_35",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Devor boʻylab yuksalgan daraxtlarning tepasida yirik-yirik oshqovoqlar quyoshning soʻnggi shu’lalari bilan oltinlanadi.\nGapda qaysi turkumga oid yasama soʻzlar qoʻllangan?\n1) ot 2) sifat 3) ravish 4) fe’l",
+    "options": [
+      "1,2,3",
+      "1,2,4",
+      "1,3,4",
+      "2,3,4"
+    ],
+    "correct_option_id": 1,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_36",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gapda ravishdan yasalgan fe’l qoʻllangan?",
+    "options": [
+      "Koʻklam. Butun mavjudot qaytadan yasharmoqda.",
+      "Xadichaning uzunchoq sargʻish yuzi qizardi.",
+      "Mirtursun Xalifaning terakzoriga yaqinlashgach, u qadamini sekinlatdi.",
+      "Bir-birimiz bilan tezda eski qadrdonlardek suhbatlashdik."
+    ],
+    "correct_option_id": 2,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_37",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi koʻmakchi fe’l yetakchi fe’lga birikib, harakatning davomli sodir boʻlishini ifodalaydi?",
+    "options": [
+      "tashlamoq",
+      "yubormoq",
+      "turmoq",
+      "chiqmoq"
+    ],
+    "correct_option_id": 2,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_38",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gapda zamon qoʻshimchasi shaxs-son ma’nosini ham ifodalagan?",
+    "options": [
+      "Bugun ertaroq uxladim.",
+      "Yakshanba kuni choyxonaga borasiz.",
+      "Shimol tomondan salqin shamol esmoqda.",
+      "Akang armiyadan tezroq kelsa!"
+    ],
+    "correct_option_id": 2,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_39",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Fe’lning zamon va shaxs-son qoʻshimchalarisiz qismi…",
+    "options": [
+      "III shaxs xabar maylini ifodalaydi",
+      "II shaxs buyruq-istak maylini ifodalaydi",
+      "III shaxs shart maylini ifodalaydi",
+      "I shaxs maqsad maylini ifodalaydi"
+    ],
+    "correct_option_id": 1,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_40",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi soʻzlardan bir xil qoʻshimchalar yordamida fe’l yasash mumkin?",
+    "options": [
+      "doʻst, eski",
+      "foyda, kuch",
+      "egar, qulf",
+      "ulugʻ, tinch"
+    ],
+    "correct_option_id": 2,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_41",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Berilganlardan oʻtimli fe’lni toping.",
+    "options": [
+      "qoldi",
+      "qoldirdi",
+      "qolishdi",
+      "qolindi"
+    ],
+    "correct_option_id": 1,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_42",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi gapda egalik qoʻshimcha(lar)i qoʻllanmagan?",
+    "options": [
+      "Kechasi ishlaydi, kunduzi uxlaydi.",
+      "Bilganim naf keltirgay.",
+      "Tiling bilan dilingni bir tut.",
+      "Toshkent shahri oʻn bitta tumandan tashkil topgan."
+    ],
+    "correct_option_id": 0,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_43",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Quyida bayon etilgan ilmiy mulohazalarning nechtasi toʻgʻri?\n1) joʻnalish, oʻrin-payt, chiqish kelishigi shakllari shaxs va narsa otlariga qoʻshilib, vositali toʻldiruvchini shakllantiradi.\n2) joʻnalish, oʻrin-payt, chiqish kelishigi shakllari oʻrin otlariga qoʻshilib, oʻrin holini shakllantiradi.\n3) joʻnalish, oʻrin-payt, chiqish kelishigi shakllari payt otlariga qoʻshilib, payt holini shakllantiradi.\n4) joʻnalish, oʻrin-payt, chiqish kelishigi shakllari otlarga qoʻshilib, vositali toʻldiruvchi, oʻrin holi va payt holini shakllantiradi.",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "toʻrttasi"
+    ],
+    "correct_option_id": 3,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_44",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Kechasi Saidiyning hujrasiga Kozimbek bilan A’zamjon keldi. Saida Kozimbekdan otasining sogʻligʻini soʻradi.\nUshbu gaplarda qoʻllangan turlovchi qoʻshimchalar miqdorini toping.",
+    "options": [
+      "9 ta",
+      "8 ta",
+      "7 ta",
+      "6 ta"
+    ],
+    "correct_option_id": 1,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_45",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi javobda narsa oti yasovchi qoʻshimchalar berilgan?",
+    "options": [
+      "–oq, -gi, -don",
+      "–qoq, -qin, -im",
+      "–kor, dor, -dosh",
+      "–zor, -goh, -liq"
+    ],
+    "correct_option_id": 0,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_46",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi qatorda ravish yasovchi qoʻshimchalar berilgan?",
+    "options": [
+      "–ay, -la, -lan",
+      "–viy, -ki, -chan",
+      "–ona, -larcha, -lab",
+      "–iston, -chi, -kor"
+    ],
+    "correct_option_id": 2,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_47",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Qaysi javobda berilgan soʻzlardan oʻrin-joy otlari yasalmaydi?",
+    "options": [
+      "olma, oʻrik",
+      "tosh, qum",
+      "jang, sayl",
+      "qalam, sham"
+    ],
+    "correct_option_id": 3,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_48",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Mavhum otlar koʻplik qoʻshimchasi bilan qoʻllanganda koʻpincha qanday uslubiy ma’no ifodalanadi?",
+    "options": [
+      "ta’kidlash",
+      "chamalash",
+      "hurmatlash",
+      "umumlashtirish"
+    ],
+    "correct_option_id": 0,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_49",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Imloviy jihatdan xato yozilgan otni toping.",
+    "options": [
+      "Sogʻliqni saqlash vazirligi",
+      "Toshkent traktor zavodi",
+      "Samarqand chinni zavodi",
+      "Xalqaro olimpiya qoʻmitasi"
+    ],
+    "correct_option_id": 3,
+    "explanation": ""
+  },
+  {
+    "id": "turon_mustaqil_50",
+    "type": "quiz",
+    "bolim": "Mustaqil soʻz turkumlari",
+    "question": "Soʻzlarga egalik shakllari qoʻshilishi natijasida qanday tovush oʻzgarishlari sodir boʻladi?\n1) tovush tushishi; 2) tovush almashishi; 3) tovush ortishi",
+    "options": [
+      "1,2,3",
+      "1,2",
+      "1,3",
+      "2,3"
+    ],
+    "correct_option_id": 0,
+    "explanation": ""
+  }
   ],
   "open_tasks": [
     {
