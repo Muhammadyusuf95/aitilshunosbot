@@ -84,10 +84,11 @@ export function quizControl(mode, idx, total) {
   return { inline_keyboard: [row] };
 }
 
-export function quizResultKb(retryCb, hasMistakes = false) {
+export function quizResultKb(retryCb, hasMistakes = false, shareUrl = "") {
   const rows = [[btn("🔄 Qayta ishlash", retryCb)]];
   if (hasMistakes) rows[0].push(btn("🔁 Xatolarni ishlash", "mistakes_start"));
   rows.push([btn("🎯 Test menyusi", "q_back"), btn("🏆 Reyting", "rating:all")]);
+  if (shareUrl) rows.push([{ text: "📤 Natijani ulashish", url: shareUrl }]);
   return { inline_keyboard: rows };
 }
 
@@ -161,7 +162,35 @@ export function ratingTabs(active = "all") {
   };
 }
 
-export function profileKb(reminders, quizAlerts = true) {
+export const AUDIENCES = {
+  abit: { label: "🎓 Abituriyent / sertifikat topshiruvchi", tip: "Tavsiya: avval <b>BMB 30</b> va <b>Milliy sertifikat</b> bo'limlarini sinab ko'ring, xatolar bankini muntazam ishlang." },
+  pupil: { label: "📘 O'quvchi", tip: "Tavsiya: har kuni <b>Kun savoli</b> va 10 talik tezkor testni yeching — seriya bonusi oshadi." },
+  teacher: { label: "👩‍🏫 O'qituvchi", tip: "Tavsiya: <b>Profil va sinf</b> bo'limida sinf oching va o'quvchilaringizga havola yuboring." },
+  student: { label: "🔬 Talaba / tadqiqotchi", tip: "Tavsiya: <b>Ilmiy tadqiqot</b> va <b>Til vositalari</b> bo'limlari sizga qulay." },
+  lover: { label: "❤️ O'zbek tili ixlosmandi", tip: "Tavsiya: <b>Alifbo o'girish</b>, <b>Kun savoli</b> va musobaqalarni sinab ko'ring." },
+};
+
+export function audienceKb() {
+  return { inline_keyboard: Object.entries(AUDIENCES).map(([k, v]) => [btn(v.label, `aud:${k}`)]) };
+}
+
+/** Ulashish tugmalari: Telegram'ning o'z ulashish oynasi orqali (qo'shimcha ruxsat shart emas). */
+export function shareKb(botUsername, uid = 0) {
+  const link = `https://t.me/${botUsername}${uid ? `?start=ref_${uid}` : ""}`;
+  const text = "🎓 O'zbek tili va adabiyoti testlari, esse va sertifikat tayyorgarligi — bepul bot!";
+  return {
+    inline_keyboard: [[{ text: "📤 Do'stlarga ulashish", url: `https://t.me/share/url?url=${encodeURIComponent(link)}&text=${encodeURIComponent(text)}` }]],
+  };
+}
+
+export function deleteConfirmKb(withConfirm) {
+  if (!withConfirm) {
+    return { inline_keyboard: [[btn("🗑 Ma'lumotlarimni o'chirish", "del:ask")]] };
+  }
+  return { inline_keyboard: [[btn("🗑 Ha, o'chirish", "del:yes"), btn("↩️ Yo'q", "del:no")]] };
+}
+
+export function profileKb(reminders, quizAlerts = true, anon = false) {
   const rTxt = reminders ? "🔔 Eslatma: Yoqilgan" : "🔕 Eslatma: O'chirilgan";
   const qTxt = quizAlerts ? "📢 Viktorina: Yoqilgan" : "🔕 Viktorina: O'chirilgan";
   return {
@@ -169,6 +198,7 @@ export function profileKb(reminders, quizAlerts = true) {
       [btn("🏅 Yutuqlar (Badges)", "prof:badges"), btn("📅 Imtihon sanasi", "prof:exam")],
       [btn("🤝 Do'st taklif qilish", "prof:invite"), btn("🏫 Sinf / guruh", "prof:class")],
       [btn(rTxt, "prof:rem_toggle"), btn(qTxt, "prof:qalert_toggle")],
+      [btn(anon ? "🕶 Reyting: ismim yashirin" : "👁 Reyting: ismim ko'rinadi", "prof:anon_toggle")],
       [btn("📜 Sertifikat (SVG)", "prof:cert")],
     ],
   };

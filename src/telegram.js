@@ -166,4 +166,25 @@ export class TelegramClient {
     const resp = await fetch(`${this.base}/sendDocument`, { method: "POST", body: form });
     return resp.json();
   }
+
+  // ===== v14: bot profili va inline rejim =====
+  async setMyCommands(commands, language_code = undefined) {
+    const payload = { commands };
+    if (language_code) payload.language_code = language_code;
+    return this.call("setMyCommands", payload);
+  }
+
+  async setMyDescription(description) {
+    return this.call("setMyDescription", { description: String(description).slice(0, 512) });
+  }
+
+  async setMyShortDescription(short_description) {
+    return this.call("setMyShortDescription", { short_description: String(short_description).slice(0, 120) });
+  }
+
+  async answerInlineQuery(inlineQueryId, results, extra = {}) {
+    try {
+      return await this.call("answerInlineQuery", { inline_query_id: inlineQueryId, results, cache_time: 60, is_personal: false, ...extra });
+    } catch {}
+  }
 }

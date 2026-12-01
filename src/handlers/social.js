@@ -46,9 +46,7 @@ function buildCertificateSvg(name, levelName, levelEmoji, points, tests, accurac
 export async function showRating(ctx, chatId, uid, period = "all", editMid = null) {
   let title, body;
   if (period === "points") {
-    const rows = await ctx.db.all(
-      "SELECT user_id, first_name, points, streak FROM users WHERE status != 'blocked' ORDER BY points DESC LIMIT 20"
-    );
+    const rows = await ctx.db.pointsBoard(20);
     title = "🏆 Umumiy XP ballar reytingi";
     body = rows.map((r, i) => {
       const m = i < 3 ? MEDALS[i] : `${i + 1}.`;
@@ -98,7 +96,8 @@ export async function showProfile(ctx, chatId, user, editMid = null) {
     `🤝 Taklif qilingan do'stlar: <b>${u?.invites || 0} ta</b>${examLine}`;
 
   const text = card(`👤 ${esc(ctx.displayName(user))}`, `ID: ${uid}`, body);
-  const kb = profileKb(Boolean(u?.reminders ?? 1), Boolean(u?.quiz_alerts ?? 0));
+  const prefs = await ctx.db.getPrefs(uid);
+  const kb = profileKb(Boolean(u?.reminders ?? 1), Boolean(u?.quiz_alerts ?? 0), Boolean(prefs.anon));
   if (editMid) await ctx.tg.editHtml(chatId, editMid, text, kb);
   else await ctx.tg.sendHtml(chatId, text, kb);
 }
@@ -146,6 +145,12 @@ export async function handleProfileCallback(ctx, cq, data) {
         "Do'stingiz shu havola orqali botga kirsa, ikkalangizga ham <b>+30 XP</b> beriladi!"
       )
     );
+    return true;
+  }
+  if (data === "prof:anon_toggle") {
+    const prefs = await ctx.db.getPrefs(uid);
+    await ctx.db.setAnon(uid, !prefs.anon);
+    await showProfile(ctx, chatId, cq.from, mid);
     return true;
   }
   if (data === "prof:rem_toggle") {

@@ -126,9 +126,12 @@ export class Database {
     }
     params.push(Number(limit));
     return this.all(
-      "SELECT r.user_id AS user_id, MAX(r.name) AS name, SUM(r.correct) AS correct, SUM(r.total) AS total, " +
+      "SELECT r.user_id AS user_id, " +
+      "CASE WHEN MAX(COALESCE(p.anon, 0)) = 1 THEN 'Yashirin ishtirokchi' ELSE MAX(r.name) END AS name, " +
+      "SUM(r.correct) AS correct, SUM(r.total) AS total, " +
       "COUNT(*) AS tests, SUM(r.duration) AS duration, MAX(u.points) AS points, MAX(u.streak) AS streak " +
       "FROM quiz_results r LEFT JOIN users u ON u.user_id = r.user_id " +
+      "LEFT JOIN user_prefs p ON p.user_id = r.user_id " +
       `${where} GROUP BY r.user_id ORDER BY SUM(r.correct) DESC, SUM(r.duration) ASC LIMIT ?`,
       params
     );
@@ -219,9 +222,12 @@ export class Database {
   }
 
   async kvIncr(key, by = 1) {
-    const n = Number((await this.kvGet(key, 0)) || 0) + by;
-    await this.kvSet(key, n);
-    return n;
+    // Atomik: bir vaqtda kelgan so'rovlar sonni yo'qotmaydi
+    await this.run(
+      "INSERT INTO kv (k, v) VALUES (?, ?) ON CONFLICT (k) DO UPDATE SET v = CAST(COALESCE(NULLIF(kv.v, ''), '0') AS INTEGER) + ?",
+      [key, String(by), Number(by)]
+    );
+    return Number((await this.kvGet(key, 0)) || 0);
   }
 
   async nextCounter(name) {
@@ -475,5 +481,106 @@ export class Database {
   async getPollChat(pollId) {
     const r = await this.one("SELECT chat_id FROM poll_map WHERE poll_id = ?", [String(pollId)]);
     return r ? r.chat_id : null;
+  }
+
+  // ===== v14: sozlamalar =====
+  async getPrefs(uid) {
+    return (await this.one("SELECT audience, anon FROM user_prefs WHERE user_id = ?", [Number(uid)])) || { audience: "", anon: 0 };
+  }
+
+  async setAudience(uid, audience) {
+    await this.run(
+      "INSERT INTO user_prefs (user_id, audience) VALUES (?, ?) ON CONFLICT (user_id) DO UPDATE SET audience = excluded.audience",
+      [Number(uid), String(audience).slice(0, 20)]
+    );
+  }
+
+  async setAnon(uid, on) {
+    await this.run(
+      "INSERT INTO user_prefs (user_id, anon) VALUES (?, ?) ON CONFLICT (user_id) DO UPDATE SET anon = excluded.anon",
+      [Number(uid), on ? 1 : 0]
+    );
+  }
+
+  /** Reyting ro'yxatida foydalanuvchi ismini yashirish/ko'rsatish uchun nom. */
+  async pointsBoard(limit = 20) {
+    return this.all(
+      "SELECT u.user_id AS user_id, CASE WHEN COALESCE(p.anon, 0) = 1 THEN 'Yashirin ishtirokchi' ELSE u.first_name END AS first_name, " +
+      "u.points AS points, u.streak AS streak FROM users u LEFT JOIN user_prefs p ON p.user_id = u.user_id " +
+      "WHERE u.status != 'blocked' ORDER BY u.points DESC LIMIT ?",
+      [Number(limit)]
+    );
+  }
+
+  // ===== v14: ommaviy statistika =====
+  async publicCounts() {
+    const total = Number((await this.one("SELECT COUNT(*) AS n FROM users WHERE status != 'blocked'"))?.n || 0);
+    const week = Number((await this.one("SELECT COUNT(*) AS n FROM users WHERE last_active >= ? AND status != 'blocked'", [tashkentDate(-6)]))?.n || 0);
+    const t = await this.one("SELECT COUNT(*) AS n, COALESCE(SUM(total), 0) AS q FROM quiz_results");
+    return { users: total, weekly: week, tests: Number(t?.n || 0), answers: Number(t?.q || 0) };
+  }
+
+  // ===== v14: foydalanuvchi ma'lumotlarini o'chirish (/ochirish) =====
+  async deleteUserData(uid) {
+    const id = Number(uid);
+    const stmts = [
+      ["DELETE FROM quiz_results WHERE user_id = ?", [id]],
+      ["DELETE FROM mistakes WHERE user_id = ?", [id]],
+      ["DELETE FROM badges WHERE user_id = ?", [id]],
+      ["DELETE FROM user_states WHERE user_id = ?", [id]],
+      ["DELETE FROM class_members WHERE user_id = ?", [id]],
+      ["DELETE FROM class_results WHERE user_id = ?", [id]],
+      ["DELETE FROM channel_results WHERE user_id = ?", [id]],
+      ["DELETE FROM user_prefs WHERE user_id = ?", [id]],
+      // Blok/ogohlantirish yozuvlari saqlanadi (o'chirish orqali jazodan qochib bo'lmasin)
+      ["DELETE FROM kv WHERE (k LIKE ? OR k LIKE ?) AND k NOT LIKE 'block:%' AND k NOT LIKE 'strikes:%'", [`%:${id}`, `%:${id}:%`]],
+      ["UPDATE users SET referred_by = NULL WHERE referred_by = ?", [id]],
+      ["DELETE FROM users WHERE user_id = ?", [id]],
+    ];
+    await this.db.batch(stmts.map(([sql, p]) => this.db.prepare(sql).bind(...p)));
+  }
+
+  // ===== v14: ommaviy xabar navbati =====
+  async createJob(kind, payload, notifyChat = null) {
+    const r = await this.db
+      .prepare("INSERT INTO jobs (kind, payload, notify_chat, created_at) VALUES (?, ?, ?, ?)")
+      .bind(kind, JSON.stringify(payload), notifyChat, Math.floor(Date.now() / 1000))
+      .run();
+    return r.meta?.last_row_id || null;
+  }
+
+  async nextJob() {
+    return this.one("SELECT * FROM jobs WHERE status = 'pending' ORDER BY id LIMIT 1");
+  }
+
+  async updateJob(id, cursor, sent, failed, status = "pending") {
+    await this.run("UPDATE jobs SET cursor = ?, sent = ?, failed = ?, status = ? WHERE id = ?", [cursor, sent, failed, status, id]);
+  }
+
+  async userIdsAfter(cursor, limit, filter = "all", dates = []) {
+    let where = "user_id > ? AND status != 'blocked'";
+    const params = [Number(cursor)];
+    if (filter === "quiz_alert") where += " AND COALESCE(quiz_alerts, 0) = 1";
+    if (filter === "reminder") {
+      where += " AND COALESCE(reminders, 1) = 1";
+      if (dates.length) {
+        where += ` AND last_active IN (${dates.map(() => "?").join(",")})`;
+        params.push(...dates);
+      }
+    }
+    params.push(Number(limit));
+    return this.all(`SELECT user_id, first_name, streak FROM users WHERE ${where} ORDER BY user_id LIMIT ?`, params);
+  }
+
+  /** Navbatdagi bo'lakni "egallash": faqat bitta ishchi bir xil bo'lakni yuboradi (takroriy xabarlardan himoya). */
+  async claimJobBatch(id, fromCursor, toCursor) {
+    const n = await this.run("UPDATE jobs SET cursor = ? WHERE id = ? AND cursor = ? AND status = 'pending'", [toCursor, id, fromCursor]);
+    return n > 0;
+  }
+
+  async blockMany(ids) {
+    if (!ids.length) return;
+    const marks = ids.map(() => "?").join(",");
+    await this.run(`UPDATE users SET status = 'blocked' WHERE user_id IN (${marks})`, ids.map(Number));
   }
 }

@@ -1,5 +1,6 @@
 import { esc, card } from "../textfmt.js";
 import { totalCount, searchTopicQuestions } from "../bank.js";
+import { enqueueBroadcast } from "../jobs.js";
 import { adminMenu, adminUsersNav, confirmKb, btn } from "../keyboards.js";
 
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
@@ -85,20 +86,13 @@ export async function handleAdminCallback(ctx, cq, data) {
     const text = st?.data?.text;
     await ctx.db.clearState(uid);
     if (!text) return true;
-    const ids = await ctx.db.allUserIds(true);
-    let ok = 0, fail = 0;
-    await ctx.tg.editHtml(chatId, mid, `⏳ Yuborilmoqda (0/${ids.length})...`);
-    for (const target of ids) {
-      try {
-        await ctx.tg.sendHtml(target, text);
-        ok++;
-      } catch (e) {
-        fail++;
-        if (e.code === 403) await ctx.db.setStatus(target, "blocked");
-      }
-      if ((ok + fail) % 25 === 0) await sleep(1000);
-    }
-    await ctx.tg.sendHtml(chatId, `✅ Xabar yuborish yakunlandi.\nYetkazildi: <b>${ok}</b> · Xato/blok: <b>${fail}</b>`);
+    const total = (await ctx.db.userCounts()).active;
+    await enqueueBroadcast(ctx, text, chatId);
+    await ctx.tg.editHtml(
+      chatId,
+      mid,
+      `📬 Xabar navbatga qo'yildi (~${total} ta foydalanuvchi).\nBepul tarif chegarasi uchun u daqiqasiga ~38 tadan bo'laklab yuboriladi; tugagach hisobot keladi.`
+    );
     return true;
   }
   if (sub === "ch_post") {

@@ -1,5 +1,5 @@
 import { dailyQuestion, totalCount, searchTopicQuestions } from "./bank.js";
-import { RULES_TEXT, CATEGORY_LABEL } from "./security.js";
+import { RULES_TEXT, CATEGORY_LABEL, BLOCKED_TEXT } from "./security.js";
 import { esc, card } from "./textfmt.js";
 import {
   mainMenu, MENU_BUTTONS, BTN_QUIZ, BTN_CERT, BTN_DAILY, BTN_MISTAKES,
@@ -16,10 +16,24 @@ import {
 import { showRating, showProfile, handleProfileCallback, handleClassCallback, createAiClassTest } from "./handlers/social.js";
 import { openAdminMenu, handleAdminCallback, handleAdminState, showAdminUserCard } from "./handlers/admin.js";
 import { handleGroupQuizCmd, handleGroupCallback, handlePollAnswer } from "./handlers/group.js";
+import { smartSampleQuestions } from "./bank.js";
+import { floodLimited } from "./guard.js";
+import { publicStats, socialProofLine, fmtNum } from "./stats.js";
+import { audienceKb, shareKb, deleteConfirmKb, AUDIENCES } from "./keyboards.js";
+import { PRIVACY_TEXT } from "./texts.js";
+import { handleInlineQuery } from "./inline.js";
 
 const LETTER = ["A", "B", "C", "D"];
 
 export async function handleUpdate(ctx, update) {
+  if (update.my_chat_member) {
+    await onMyChatMember(ctx, update.my_chat_member);
+    return;
+  }
+  if (update.inline_query) {
+    await handleInlineQuery(ctx, update.inline_query);
+    return;
+  }
   if (update.poll_answer) {
     await handlePollAnswer(ctx, update.poll_answer);
     return;
@@ -50,7 +64,27 @@ async function onPrivateMessage(ctx, msg) {
   const chatId = msg.chat.id;
   const text = (msg.text || msg.caption || "").trim();
 
+  if (floodLimited(uid) && !ctx.isAdmin(uid)) return; // tezkor spam — jim e'tiborsiz
+  if (await ctx.isBlocked(uid)) {
+    await ctx.tg.sendHtml(chatId, BLOCKED_TEXT);
+    return;
+  }
+
   await ctx.touchAndNotify(user, chatId);
+
+  // Maxfiylik va ma'lumotlarni boshqarish — kanalga a'zolikni talab qilmaydi
+  if (/^\/(maxfiylik|privacy)(@\w+)?$/i.test(text)) {
+    await ctx.tg.sendHtml(chatId, PRIVACY_TEXT, deleteConfirmKb(false));
+    return;
+  }
+  if (/^\/(ochirish|deleteme)(@\w+)?$/i.test(text)) {
+    await ctx.tg.sendHtml(
+      chatId,
+      "🗑 <b>Barcha ma'lumotlaringiz o'chiriladi</b>: ball, yutuqlar, reyting, xatolar banki va sinf a'zoligi.\nBu amalni qaytarib bo'lmaydi. Davom etasizmi?",
+      deleteConfirmKb(true)
+    );
+    return;
+  }
 
   if (text.startsWith("/start")) {
     await ctx.db.clearState(uid);
@@ -148,12 +182,26 @@ async function onPrivateMessage(ctx, msg) {
     return;
   }
 
-  if (text === "/help") {
+  if (/^\/(help|yordam)(@\w+)?$/i.test(text)) {
     await sendWelcome(ctx, chatId, user);
     return;
   }
 
+  if (/^\/(stats|statistika)(@\w+)?$/i.test(text)) {
+    await sendPublicStats(ctx, chatId);
+    return;
+  }
+
   if (!await ctx.ensureSub(uid, chatId, user)) return;
+
+  if (/^\/(test)(@\w+)?$/i.test(text)) {
+    const qs = await smartSampleQuestions(ctx.db, uid, null, 10);
+    return startQuiz(ctx, chatId, user, qs, "quick", "10 talik tezkor test", "q_quick");
+  }
+  if (/^\/(kun|daily)(@\w+)?$/i.test(text)) return openDailyQuestion(ctx, chatId, uid);
+  if (/^\/(top|reyting)(@\w+)?$/i.test(text)) return showRating(ctx, chatId, uid, "all");
+  if (/^\/(profil|profile)(@\w+)?$/i.test(text)) return showProfile(ctx, chatId, user);
+  if (/^\/(taklif|invite)(@\w+)?$/i.test(text)) return sendInvite(ctx, chatId, uid);
 
   if (MENU_BUTTONS.has(text)) {
     await ctx.db.clearState(uid);
@@ -287,8 +335,30 @@ async function onCallback(ctx, cq) {
     return;
   }
 
+  if (data === "del:ask") {
+    await ctx.tg.sendHtml(chatId, "🗑 <b>Barcha ma'lumotlaringiz o'chiriladi</b> (ball, yutuqlar, reyting, xatolar banki). Qaytarib bo'lmaydi. Davom etasizmi?", deleteConfirmKb(true));
+    return;
+  }
+  if (data === "del:yes") {
+    await ctx.db.deleteUserData(uid);
+    await ctx.tg.editHtml(chatId, cq.message.message_id, "✅ Ma'lumotlaringiz o'chirildi. Xohlasangiz, /start orqali qaytadan boshlashingiz mumkin.");
+    return;
+  }
+  if (data === "del:no") {
+    await ctx.tg.editHtml(chatId, cq.message.message_id, "👍 Bekor qilindi, ma'lumotlaringiz saqlanib qoladi.");
+    return;
+  }
+
   if (!await ctx.ensureSub(uid, chatId, cq.from)) return;
 
+  if (data.startsWith("aud:")) {
+    const key = data.slice(4);
+    if (AUDIENCES[key]) {
+      await ctx.db.setAudience(uid, key);
+      await ctx.tg.editHtml(chatId, cq.message.message_id, `✅ Ajoyib! Siz uchun <b>${AUDIENCES[key].label}</b> yo'nalishi tanlandi.\n\n${AUDIENCES[key].tip}`);
+    }
+    return;
+  }
   if (data === "cancel") {
     await ctx.db.clearState(uid);
     await ctx.tg.editHtml(chatId, cq.message.message_id, "❌ Bekor qilindi.");
@@ -334,17 +404,57 @@ async function onCallback(ctx, cq) {
 }
 
 async function sendWelcome(ctx, chatId, user) {
+  const st = await publicStats(ctx).catch(() => null);
+  const proof = socialProofLine(st);
   const txt = card(
-    "🎓 AI Tilshunos — O'zbek tili va adabiyoti akademiyasi",
+    "🎓 AI Tilshunos",
     `Xush kelibsiz, ${esc(user.first_name || "Do'st")}!`,
-    `• 🎯 <b>Test va viktorinalar</b> (${totalCount()} ta bazaviy savol, 10 talik, BMB 30, Attestatsiya)\n` +
-    "• 🎓 <b>Milliy sertifikat</b> (BMB 30, Attestatsiya 35, Mock 25, Til me'yorlari, Adabiyot)\n" +
-    "• ✍️ <b>Esse tayyorgarligi</b> (24 ballik mezon, namuna esselar, imlo tekshiruvi)\n" +
-    "• 🔤 <b>Alifbo o'girish</b> (Lotin ↔ Yangi alifbo Ö Ğ Ş Ç ↔ Kirill)\n" +
-    "• 🛠 <b>Til vositalari</b> (imlo tuzatish, fonetik tahlil, bo'g'in va qoidalar)\n\n" +
-    "<i>Quyidagi menyudan kerakli bo'limni tanlang!</i>"
+    (proof ? `${proof}\n\n` : "") +
+    `🎯 <b>Testlar</b> — ${totalCount()} ta savol: tezkor, BMB 30, Attestatsiya\n` +
+    "🎓 <b>Milliy sertifikat</b> tayyorgarligi\n" +
+    "✍️ <b>Esse</b> tekshirish va namunalar\n" +
+    "🔤 <b>Alifbo o'girish</b> — Lotin ↔ Kirill\n" +
+    "🛠 <b>Til vositalari</b> — imlo, bo'g'in, qoidalar\n" +
+    "🏆 <b>Reyting</b>, seriya va yutuqlar\n\n" +
+    "<i>Pastdagi menyudan boshlang yoki /test ni yuboring 👇</i>"
   );
   await ctx.tg.sendHtml(chatId, txt, mainMenu(ctx.isAdmin(user.id)));
+  const prefs = await ctx.db.getPrefs(user.id);
+  if (!prefs.audience) {
+    await ctx.tg.sendHtml(chatId, "🙋 <b>Siz kimsiz?</b> Shunga qarab maslahat beramiz:", audienceKb());
+  }
+}
+
+async function sendPublicStats(ctx, chatId) {
+  const st = await publicStats(ctx);
+  const lines = [
+    `👥 Foydalanuvchilar: <b>${fmtNum(st.users)}</b>`,
+    `📅 Oxirgi 7 kunda faol: <b>${fmtNum(st.weekly)}</b>`,
+  ];
+  if (st.channel) lines.push(`📢 Kanal a'zolari: <b>${fmtNum(st.channel)}</b>`);
+  lines.push(`📝 Yechilgan testlar: <b>${fmtNum(st.tests)}</b>`, `📚 Savollar bazasi: <b>${fmtNum(st.questions)}</b>`);
+  await ctx.tg.sendHtml(
+    chatId,
+    card("📊 AI Tilshunos statistikasi", "Hamma uchun ochiq", lines.join("\n")),
+    shareKb(ctx.cfg.BOT_USERNAME, 0)
+  );
+}
+
+async function sendInvite(ctx, chatId, uid) {
+  const link = `https://t.me/${ctx.cfg.BOT_USERNAME}?start=ref_${uid}`;
+  await ctx.tg.sendHtml(
+    chatId,
+    card("🤝 Do'stingizni taklif qiling", "Har bir yangi do'st uchun +30 XP", `Shaxsiy havolangiz:\n<code>${link}</code>`),
+    shareKb(ctx.cfg.BOT_USERNAME, uid)
+  );
+}
+
+/** Foydalanuvchi botni to'xtatdi yoki qayta yoqdi — a'zolar soni aniq bo'lishi uchun. */
+async function onMyChatMember(ctx, ev) {
+  if (ev.chat?.type !== "private") return;
+  const status = ev.new_chat_member?.status;
+  if (status === "kicked" || status === "left") await ctx.db.setStatus(ev.from.id, "blocked");
+  else if (status === "member") await ctx.db.setStatus(ev.from.id, "active");
 }
 
 async function openDailyQuestion(ctx, chatId, uid) {

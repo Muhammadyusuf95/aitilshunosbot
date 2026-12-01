@@ -280,7 +280,13 @@ export async function finishQuiz(ctx, chatId, uid, s) {
   await ctx.tg.sendHtml(
     chatId,
     card("🏁 Test yakunlandi", esc(s.title), body),
-    quizResultKb(s.retry_cb, mistakesLeft)
+    quizResultKb(
+      s.retry_cb,
+      mistakesLeft,
+      s.mode === "daily" ? "" :
+        `https://t.me/share/url?url=${encodeURIComponent(`https://t.me/${ctx.cfg.BOT_USERNAME}?start=ref_${uid}`)}` +
+        `&text=${encodeURIComponent(`🎯 «${s.title}» testida ${cor}/${total} (${pct}%) natija ko'rsatdim! Siz ham sinab ko'ring 👇`)}`
+    )
   );
 }
 

@@ -1,6 +1,6 @@
 {
   "source_title": "ONA TILI VA ADABIYOT TESTLAR BAZASI",
-  "total_questions": 60,
+  "total_questions": 101,
   "manbalar": [
     "MILLIY TEST SINOVI (Eshmurodov aprobatsiya)",
     "Asosiy @Onatilidanyordam_2.pdf",
@@ -12,216 +12,1691 @@
   ],
   "morfologiya_va_yasalish": {
     "ot_yasalishi": [
-      {"qo'shimcha": "-a", "asos_turkum": "Taqlid", "misollar": ["qahqaha", "do'mbira"]},
-      {"qo'shimcha": "-ak", "asos_turkum": "Taqlid", "misollar": ["pirpirak", "guldurak", "varrak", "qarsak", "xurrak"]},
-      {"qo'shimcha": "-archilik", "asos_turkum": "Sifat", "misollar": ["ocharchilik"]},
-      {"qo'shimcha": "-at", "asos_turkum": "Fe'l", "misollar": ["o'lat"]},
-      {"qo'shimcha": "-at", "asos_turkum": "Sifat", "misollar": ["ko'kat"]},
-      {"qo'shimcha": "-bin", "asos_turkum": "Ot", "misollar": ["folbin"]},
-      {"qo'shimcha": "-bon", "asos_turkum": "Ot", "misollar": ["darvozabon", "tarozibon", "bog'bon"]},
-      {"qo'shimcha": "-boz", "asos_turkum": "Ot", "misollar": ["dorboz", "masxaraboz", "qimorboz"]},
-      {"qo'shimcha": "-voy", "asos_turkum": "Ot", "misollar": ["nonvoy"]},
-      {"qo'shimcha": "-vchi / -uvchi", "asos_turkum": "Fe'l", "misollar": ["uchuvchi", "o'quvchi", "aniqlovchi", "yozuvchi"]},
-      {"qo'shimcha": "-gar / -kar", "asos_turkum": "Ot", "misollar": ["zargar", "da'vogar", "miskar"]},
-      {"qo'shimcha": "-garchilik", "asos_turkum": "Ot", "misollar": ["odamgarchilik", "yog'ingarchilik"]},
-      {"qo'shimcha": "-garchilik", "asos_turkum": "Sifat", "misollar": ["namgarchilik", "sharmandagarchilik"]},
-      {"qo'shimcha": "-gi / -ki / -qi / -g'i / -g'u", "asos_turkum": "Fe'l", "misollar": ["sevgi", "supurgi", "kulgulik", "turtki", "sanchqi", "tuyg'u", "tomizg'i"]},
-      {"qo'shimcha": "-gir", "asos_turkum": "Ot", "misollar": ["jahongir", "fazogir"]},
-      {"qo'shimcha": "-gich / -kich / -qich / -g'ich", "asos_turkum": "Fe'l", "misollar": ["kulgich", "ko'rsatkich", "tutqich", "chizg'ich", "keskich"]},
-      {"qo'shimcha": "-gin / -qin / -g'in / -gun / -qun", "asos_turkum": "Fe'l", "misollar": ["tizgin", "to'lqin", "quvg'in", "surgun"]},
-      {"qo'shimcha": "-goh", "asos_turkum": "Ot", "misollar": ["ziyoratgoh", "bazmgoh"]},
-      {"qo'shimcha": "-doq / -dak", "asos_turkum": "Fe'l", "misollar": ["qo'ndoq", "kekirdak", "yugurdak"]},
-      {"qo'shimcha": "-diq", "asos_turkum": "Ot", "misollar": ["o'rindiq"]},
-      {"qo'shimcha": "-diq", "asos_turkum": "Fe'l", "misollar": ["qoldiq", "hordiq"]},
-      {"qo'shimcha": "-don", "asos_turkum": "Ot", "misollar": ["kuldon", "qalamdon", "suxandon"]},
-      {"qo'shimcha": "-dor", "asos_turkum": "Ot", "misollar": ["muhrdor", "chorvador", "hukmdor"]},
-      {"qo'shimcha": "-dosh", "asos_turkum": "Ot", "misollar": ["sinfdosh", "sirdosh"]},
-      {"qo'shimcha": "-do'z", "asos_turkum": "Ot", "misollar": ["kashtado'z", "do'ppido'z"]},
-      {"qo'shimcha": "-zor", "asos_turkum": "Ot", "misollar": ["gulzor", "bug'doyzor"]},
-      {"qo'shimcha": "-ik", "asos_turkum": "Fe'l", "misollar": ["ko'rik", "kekirik", "bitik"]},
-      {"qo'shimcha": "-ildoq", "asos_turkum": "Taqlid", "misollar": ["hiqildoq"]},
-      {"qo'shimcha": "-imlik", "asos_turkum": "Fe'l", "misollar": ["o'simlik", "ichimlik"]},
-      {"qo'shimcha": "-in", "asos_turkum": "Fe'l", "misollar": ["yig'in", "ekin"]},
-      {"qo'shimcha": "-(i)ndi / -undi", "asos_turkum": "Fe'l", "misollar": ["chiqindi", "chirindi", "kuyundi"]},
-      {"qo'shimcha": "-iston", "asos_turkum": "Ot", "misollar": ["guliston", "O'zbekiston", "qabriston"]},
-      {"qo'shimcha": "-it", "asos_turkum": "Fe'l", "misollar": ["chiqit"]},
-      {"qo'shimcha": "-iq / -uq", "asos_turkum": "Fe'l", "misollar": ["kesatiq", "buyruq", "tortiq"]},
-      {"qo'shimcha": "-k", "asos_turkum": "Fe'l", "misollar": ["ko'rk", "kurak", "elak"]},
-      {"qo'shimcha": "-kash", "asos_turkum": "Ot", "misollar": ["qalamkash", "aravakash"]},
-      {"qo'shimcha": "-kilik / -gilik", "asos_turkum": "Fe'l", "misollar": ["ichkilik", "ko'rgilik"]},
-      {"qo'shimcha": "-kor", "asos_turkum": "Ot", "misollar": ["sholikor", "san'atkor", "paxtakor"]},
-      {"qo'shimcha": "-kov", "asos_turkum": "Ot", "misollar": ["go'rkov"]},
-      {"qo'shimcha": "-lik / -liq", "asos_turkum": "Ot", "misollar": ["bolalik", "boshliq", "otliq"]},
-      {"qo'shimcha": "-lik", "asos_turkum": "Sifat", "misollar": ["yaxshilik", "ezgulik", "donolik"]},
-      {"qo'shimcha": "-lik", "asos_turkum": "Son", "misollar": ["birlik", "to'rtlik"]},
-      {"qo'shimcha": "-lik", "asos_turkum": "Olmosh", "misollar": ["o'zlik", "menlik"]},
-      {"qo'shimcha": "-lik", "asos_turkum": "Ravish", "misollar": ["tezlik", "birgalik"]},
-      {"qo'shimcha": "-lik / -liq", "asos_turkum": "Modal", "misollar": ["borliq", "yo'qlik"]},
-      {"qo'shimcha": "-loq", "asos_turkum": "Ot", "misollar": ["o'tloq", "toshloq"]}
+      {
+        "qo'shimcha": "-a",
+        "asos_turkum": "Taqlid",
+        "misollar": [
+          "qahqaha",
+          "do'mbira"
+        ]
+      },
+      {
+        "qo'shimcha": "-ak",
+        "asos_turkum": "Taqlid",
+        "misollar": [
+          "pirpirak",
+          "guldurak",
+          "varrak",
+          "qarsak",
+          "xurrak"
+        ]
+      },
+      {
+        "qo'shimcha": "-archilik",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "ocharchilik"
+        ]
+      },
+      {
+        "qo'shimcha": "-at",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "o'lat"
+        ]
+      },
+      {
+        "qo'shimcha": "-at",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "ko'kat"
+        ]
+      },
+      {
+        "qo'shimcha": "-bin",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "folbin"
+        ]
+      },
+      {
+        "qo'shimcha": "-bon",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "darvozabon",
+          "tarozibon",
+          "bog'bon"
+        ]
+      },
+      {
+        "qo'shimcha": "-boz",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "dorboz",
+          "masxaraboz",
+          "qimorboz"
+        ]
+      },
+      {
+        "qo'shimcha": "-voy",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "nonvoy"
+        ]
+      },
+      {
+        "qo'shimcha": "-vchi / -uvchi",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "uchuvchi",
+          "o'quvchi",
+          "aniqlovchi",
+          "yozuvchi"
+        ]
+      },
+      {
+        "qo'shimcha": "-gar / -kar",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "zargar",
+          "da'vogar",
+          "miskar"
+        ]
+      },
+      {
+        "qo'shimcha": "-garchilik",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "odamgarchilik",
+          "yog'ingarchilik"
+        ]
+      },
+      {
+        "qo'shimcha": "-garchilik",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "namgarchilik",
+          "sharmandagarchilik"
+        ]
+      },
+      {
+        "qo'shimcha": "-gi / -ki / -qi / -g'i / -g'u",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "sevgi",
+          "supurgi",
+          "kulgulik",
+          "turtki",
+          "sanchqi",
+          "tuyg'u",
+          "tomizg'i"
+        ]
+      },
+      {
+        "qo'shimcha": "-gir",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "jahongir",
+          "fazogir"
+        ]
+      },
+      {
+        "qo'shimcha": "-gich / -kich / -qich / -g'ich",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "kulgich",
+          "ko'rsatkich",
+          "tutqich",
+          "chizg'ich",
+          "keskich"
+        ]
+      },
+      {
+        "qo'shimcha": "-gin / -qin / -g'in / -gun / -qun",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "tizgin",
+          "to'lqin",
+          "quvg'in",
+          "surgun"
+        ]
+      },
+      {
+        "qo'shimcha": "-goh",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "ziyoratgoh",
+          "bazmgoh"
+        ]
+      },
+      {
+        "qo'shimcha": "-doq / -dak",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "qo'ndoq",
+          "kekirdak",
+          "yugurdak"
+        ]
+      },
+      {
+        "qo'shimcha": "-diq",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "o'rindiq"
+        ]
+      },
+      {
+        "qo'shimcha": "-diq",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "qoldiq",
+          "hordiq"
+        ]
+      },
+      {
+        "qo'shimcha": "-don",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "kuldon",
+          "qalamdon",
+          "suxandon"
+        ]
+      },
+      {
+        "qo'shimcha": "-dor",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "muhrdor",
+          "chorvador",
+          "hukmdor"
+        ]
+      },
+      {
+        "qo'shimcha": "-dosh",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "sinfdosh",
+          "sirdosh"
+        ]
+      },
+      {
+        "qo'shimcha": "-do'z",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "kashtado'z",
+          "do'ppido'z"
+        ]
+      },
+      {
+        "qo'shimcha": "-zor",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "gulzor",
+          "bug'doyzor"
+        ]
+      },
+      {
+        "qo'shimcha": "-ik",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "ko'rik",
+          "kekirik",
+          "bitik"
+        ]
+      },
+      {
+        "qo'shimcha": "-ildoq",
+        "asos_turkum": "Taqlid",
+        "misollar": [
+          "hiqildoq"
+        ]
+      },
+      {
+        "qo'shimcha": "-imlik",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "o'simlik",
+          "ichimlik"
+        ]
+      },
+      {
+        "qo'shimcha": "-in",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "yig'in",
+          "ekin"
+        ]
+      },
+      {
+        "qo'shimcha": "-(i)ndi / -undi",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "chiqindi",
+          "chirindi",
+          "kuyundi"
+        ]
+      },
+      {
+        "qo'shimcha": "-iston",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "guliston",
+          "O'zbekiston",
+          "qabriston"
+        ]
+      },
+      {
+        "qo'shimcha": "-it",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "chiqit"
+        ]
+      },
+      {
+        "qo'shimcha": "-iq / -uq",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "kesatiq",
+          "buyruq",
+          "tortiq"
+        ]
+      },
+      {
+        "qo'shimcha": "-k",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "ko'rk",
+          "kurak",
+          "elak"
+        ]
+      },
+      {
+        "qo'shimcha": "-kash",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "qalamkash",
+          "aravakash"
+        ]
+      },
+      {
+        "qo'shimcha": "-kilik / -gilik",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "ichkilik",
+          "ko'rgilik"
+        ]
+      },
+      {
+        "qo'shimcha": "-kor",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "sholikor",
+          "san'atkor",
+          "paxtakor"
+        ]
+      },
+      {
+        "qo'shimcha": "-kov",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "go'rkov"
+        ]
+      },
+      {
+        "qo'shimcha": "-lik / -liq",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "bolalik",
+          "boshliq",
+          "otliq"
+        ]
+      },
+      {
+        "qo'shimcha": "-lik",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "yaxshilik",
+          "ezgulik",
+          "donolik"
+        ]
+      },
+      {
+        "qo'shimcha": "-lik",
+        "asos_turkum": "Son",
+        "misollar": [
+          "birlik",
+          "to'rtlik"
+        ]
+      },
+      {
+        "qo'shimcha": "-lik",
+        "asos_turkum": "Olmosh",
+        "misollar": [
+          "o'zlik",
+          "menlik"
+        ]
+      },
+      {
+        "qo'shimcha": "-lik",
+        "asos_turkum": "Ravish",
+        "misollar": [
+          "tezlik",
+          "birgalik"
+        ]
+      },
+      {
+        "qo'shimcha": "-lik / -liq",
+        "asos_turkum": "Modal",
+        "misollar": [
+          "borliq",
+          "yo'qlik"
+        ]
+      },
+      {
+        "qo'shimcha": "-loq",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "o'tloq",
+          "toshloq"
+        ]
+      }
     ],
     "sifat_yasalishi": [
-      {"qo'shimcha": "-a", "asos_turkum": "Fe'l", "misollar": ["to'la", "ko'tara (savdo)"]},
-      {"qo'shimcha": "-avon", "asos_turkum": "Sifat", "misollar": ["zo'ravon"]},
-      {"qo'shimcha": "-aki", "asos_turkum": "Ot", "misollar": ["og'zaki", "yuzaki"]},
-      {"qo'shimcha": "-aki", "asos_turkum": "Taqlid", "misollar": ["shartaki"]},
-      {"qo'shimcha": "-ag'on", "asos_turkum": "Fe'l", "misollar": ["bilag'on", "chopag'on"]},
-      {"qo'shimcha": "ba- / bo-", "asos_turkum": "Ot", "misollar": ["baodob", "boobro'", "badavlat"]},
-      {"qo'shimcha": "bad-", "asos_turkum": "Ot", "misollar": ["badbaxt", "badnafs", "badfe'l"]},
-      {"qo'shimcha": "bar-", "asos_turkum": "Ot", "misollar": ["barqaror", "bardavom"]},
-      {"qo'shimcha": "be-", "asos_turkum": "Ot", "misollar": ["bedavo", "beor", "beg'ubor", "behayo"]},
-      {"qo'shimcha": "-bin", "asos_turkum": "Sifat", "misollar": ["kaltabin", "nekbin"]},
-      {"qo'shimcha": "-boz", "asos_turkum": "Ot", "misollar": ["safsataboz", "xotinboz", "va'daboz"]},
-      {"qo'shimcha": "-bon", "asos_turkum": "Ot", "misollar": ["mehribon"]},
-      {"qo'shimcha": "-vash", "asos_turkum": "Ot", "misollar": ["devonavash", "parivash"]},
-      {"qo'shimcha": "-vor", "asos_turkum": "Sifat", "misollar": ["ulug'vor"]},
-      {"qo'shimcha": "-vor", "asos_turkum": "Ot", "misollar": ["umidvor"]},
-      {"qo'shimcha": "-vuch / -ovuch", "asos_turkum": "Fe'l", "misollar": ["iskovuch", "hurkovuch"]},
-      {"qo'shimcha": "-gay / -kay", "asos_turkum": "Ot", "misollar": ["kungay"]},
-      {"qo'shimcha": "-kay", "asos_turkum": "Sifat", "misollar": ["terskay"]},
-      {"qo'shimcha": "-gar", "asos_turkum": "Ot", "misollar": ["ig'vogar", "hiylagar"]},
-      {"qo'shimcha": "-gi / -ki / -qi", "asos_turkum": "Ot", "misollar": ["kuzgi", "sirtqi", "ichki", "tashqi"]},
-      {"qo'shimcha": "-gi", "asos_turkum": "Ravish", "misollar": ["avvalgi", "ertalabgi"]},
-      {"qo'shimcha": "-gir / -kir / -qir / -g'ir / -qur", "asos_turkum": "Fe'l", "misollar": ["sezgir", "keskir", "topqir", "olg'ir", "uchqur"]},
-      {"qo'shimcha": "-gin / -gun", "asos_turkum": "Ot", "misollar": ["g'amgin", "gulgun"]},
-      {"qo'shimcha": "-go'y", "asos_turkum": "Ot", "misollar": ["xushomadgo'y", "rostgo'y"]},
-      {"qo'shimcha": "-diq", "asos_turkum": "Fe'l", "misollar": ["tashlandiq"]},
-      {"qo'shimcha": "-don", "asos_turkum": "Ot", "misollar": ["qadrdon", "gapdon"]},
-      {"qo'shimcha": "-dor", "asos_turkum": "Ot", "misollar": ["aybdor", "daxldor", "hosildor"]},
-      {"qo'shimcha": "-dosh", "asos_turkum": "Ot", "misollar": ["ohangdosh", "sirdosh"]},
-      {"qo'shimcha": "-zada", "asos_turkum": "Ot", "misollar": ["alamzada", "yurakzada"]},
-      {"qo'shimcha": "-i", "asos_turkum": "Ot", "misollar": ["qozoqi", "qishloqi", "bozori", "jannati"]},
-      {"qo'shimcha": "-iv", "asos_turkum": "Ot", "misollar": ["obyektiv", "subyektiv"]},
-      {"qo'shimcha": "-iy / -viy", "asos_turkum": "Ot", "misollar": ["ilmiy", "shaxsiy", "moliyaviy", "diniy", "devoriy"]},
-      {"qo'shimcha": "-iy", "asos_turkum": "Modal", "misollar": ["zaruriy"]},
-      {"qo'shimcha": "-ik", "asos_turkum": "Ot", "misollar": ["geologik", "realistik"]},
-      {"qo'shimcha": "-ik", "asos_turkum": "Fe'l", "misollar": ["egik", "bukik", "teshik"]},
-      {"qo'shimcha": "-ildoq", "asos_turkum": "Taqlid", "misollar": ["akildoq", "chiyildoq", "liqqildoq"]},
-      {"qo'shimcha": "-imli", "asos_turkum": "Fe'l", "misollar": ["yoqimli", "sevimli", "to'yimli"]},
-      {"qo'shimcha": "-in", "asos_turkum": "Fe'l", "misollar": ["to'lin", "to'kin"]},
-      {"qo'shimcha": "-in", "asos_turkum": "Ot", "misollar": ["erkin", "rangin", "g'ishtin"]},
-      {"qo'shimcha": "-inki", "asos_turkum": "Fe'l", "misollar": ["ko'tarinki"]},
-      {"qo'shimcha": "-inch", "asos_turkum": "Fe'l", "misollar": ["shoshilinch", "tiqilinch"]},
-      {"qo'shimcha": "-k / -q / -uq / -g' / -iq", "asos_turkum": "Fe'l", "misollar": ["chirik", "buzuq", "ochiq", "quruq", "issiq", "yorug'"]},
-      {"qo'shimcha": "-kash", "asos_turkum": "Ot", "misollar": ["zahmatkash", "jafokash"]},
-      {"qo'shimcha": "-qin / -g'in / -kun / -g'un", "asos_turkum": "Fe'l", "misollar": ["tushkun", "jo'shqin", "so'lg'in", "turg'un", "sotqin"]},
-      {"qo'shimcha": "-kor", "asos_turkum": "Ot", "misollar": ["zulmkor", "isyonkor", "fidokor"]},
-      {"qo'shimcha": "-l", "asos_turkum": "Fe'l", "misollar": ["tugal"]},
-      {"qo'shimcha": "-li", "asos_turkum": "Ot", "misollar": ["kuchli", "odobli", "aqlli"]},
-      {"qo'shimcha": "-li", "asos_turkum": "Modal", "misollar": ["kerakli"]},
-      {"qo'shimcha": "-lik", "asos_turkum": "Ot", "misollar": ["yozlik", "ko'rpalik", "bayramlik", "qishlik"]},
-      {"qo'shimcha": "-lom", "asos_turkum": "Sifat", "misollar": ["sog'lom"]},
-      {"qo'shimcha": "-m", "asos_turkum": "Fe'l", "misollar": ["qaram"]},
-      {"qo'shimcha": "-ma", "asos_turkum": "Fe'l", "misollar": ["qaynatma", "ko'chma", "qo'shma", "terma", "tug'ma"]},
-      {"qo'shimcha": "-mand", "asos_turkum": "Ot", "misollar": ["ayolmand", "davlatmand", "dardmand"]},
-      {"qo'shimcha": "-mon", "asos_turkum": "Fe'l", "misollar": ["toparmon-tutarmon", "ustabuzarmon"]},
-      {"qo'shimcha": "-msiq / -imsiq", "asos_turkum": "Fe'l", "misollar": ["qarimsiq", "achimsiq"]},
-      {"qo'shimcha": "-namo", "asos_turkum": "Ot", "misollar": ["darveshnamo", "olimnamo"]},
-      {"qo'shimcha": "-namo", "asos_turkum": "Sifat", "misollar": ["tentaknamo"]},
-      {"qo'shimcha": "no-", "asos_turkum": "Ot", "misollar": ["noinsof", "noumid"]},
-      {"qo'shimcha": "no-", "asos_turkum": "Sifat", "misollar": ["noto'g'ri", "nomard", "noma'lum"]},
-      {"qo'shimcha": "-nok", "asos_turkum": "Ot", "misollar": ["alamnok", "g'amnok"]},
-      {"qo'shimcha": "-ndi", "asos_turkum": "Fe'l", "misollar": ["asrandi"]},
-      {"qo'shimcha": "-on / -an", "asos_turkum": "Ot", "misollar": ["za'faron"]},
-      {"qo'shimcha": "-os", "asos_turkum": "Taqlid", "misollar": ["gulduros"]},
-      {"qo'shimcha": "-omuz", "asos_turkum": "Ot", "misollar": ["kinoyaomuz", "hayratomuz"]},
-      {"qo'shimcha": "-ong'ich / -ng'ich", "asos_turkum": "Fe'l", "misollar": ["tepong'ich", "tishlong'ich"]},
-      {"qo'shimcha": "-oq", "asos_turkum": "Fe'l", "misollar": ["qo'rqoq", "baqiroq"]},
-      {"qo'shimcha": "-parast", "asos_turkum": "Ot", "misollar": ["mansabparast", "xayolparast"]},
-      {"qo'shimcha": "-parvar", "asos_turkum": "Ot", "misollar": ["adolatparvar", "xalqparvar"]},
-      {"qo'shimcha": "-rli / -arli", "asos_turkum": "Fe'l", "misollar": ["arzirli", "zerikarli"]},
-      {"qo'shimcha": "-saro", "asos_turkum": "Ot", "misollar": ["motamsaro"]},
-      {"qo'shimcha": "ser-", "asos_turkum": "Ot", "misollar": ["serhosil", "sershovqin", "sergap"]},
-      {"qo'shimcha": "-siz", "asos_turkum": "Ot", "misollar": ["sanoqsiz", "tuzsiz", "o'rinsiz"]},
-      {"qo'shimcha": "-simon", "asos_turkum": "Ot", "misollar": ["sharsimon", "naysimon", "oysimon"]},
-      {"qo'shimcha": "-xo'r", "asos_turkum": "Sifat", "misollar": ["tekinxo'r"]},
-      {"qo'shimcha": "-xo'r", "asos_turkum": "Ot", "misollar": ["poraxo'r"]},
-      {"qo'shimcha": "-ch", "asos_turkum": "Fe'l", "misollar": ["tinch", "jirkanch"]},
-      {"qo'shimcha": "-cha", "asos_turkum": "Ot", "misollar": ["farg'onacha"]},
-      {"qo'shimcha": "-chak / -choq / -chiq", "asos_turkum": "Fe'l", "misollar": ["kuyunchak", "tortinchoq", "qizg'anchiq"]},
-      {"qo'shimcha": "-chan", "asos_turkum": "Ot", "misollar": ["talabchan", "harakatchan"]},
-      {"qo'shimcha": "-chan", "asos_turkum": "Harakat nomi", "misollar": ["yashovchan", "o'suvchan"]},
-      {"qo'shimcha": "-chi", "asos_turkum": "Fe'l", "misollar": ["ayirmachi"]},
-      {"qo'shimcha": "-chi", "asos_turkum": "Sifat", "misollar": ["a'lochi", "bekorchi"]},
-      {"qo'shimcha": "-chil", "asos_turkum": "Ot", "misollar": ["dardchil", "izchil"]},
-      {"qo'shimcha": "-chil", "asos_turkum": "Ravish", "misollar": ["kamchil"]},
-      {"qo'shimcha": "-shta", "asos_turkum": "Fe'l", "misollar": ["sinashta"]},
-      {"qo'shimcha": "-shumul", "asos_turkum": "Ot", "misollar": ["olamshumul"]},
-      {"qo'shimcha": "-qa", "asos_turkum": "Fe'l", "misollar": ["qisqa"]},
-      {"qo'shimcha": "-qa", "asos_turkum": "Ot", "misollar": ["loyqa"]},
-      {"qo'shimcha": "-qi", "asos_turkum": "Fe'l", "misollar": ["vaysaqi", "sayroqi"]},
-      {"qo'shimcha": "-qoq", "asos_turkum": "Fe'l", "misollar": ["urishqoq", "qochqoq"]}
+      {
+        "qo'shimcha": "-a",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "to'la",
+          "ko'tara (savdo)"
+        ]
+      },
+      {
+        "qo'shimcha": "-avon",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "zo'ravon"
+        ]
+      },
+      {
+        "qo'shimcha": "-aki",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "og'zaki",
+          "yuzaki"
+        ]
+      },
+      {
+        "qo'shimcha": "-aki",
+        "asos_turkum": "Taqlid",
+        "misollar": [
+          "shartaki"
+        ]
+      },
+      {
+        "qo'shimcha": "-ag'on",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "bilag'on",
+          "chopag'on"
+        ]
+      },
+      {
+        "qo'shimcha": "ba- / bo-",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "baodob",
+          "boobro'",
+          "badavlat"
+        ]
+      },
+      {
+        "qo'shimcha": "bad-",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "badbaxt",
+          "badnafs",
+          "badfe'l"
+        ]
+      },
+      {
+        "qo'shimcha": "bar-",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "barqaror",
+          "bardavom"
+        ]
+      },
+      {
+        "qo'shimcha": "be-",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "bedavo",
+          "beor",
+          "beg'ubor",
+          "behayo"
+        ]
+      },
+      {
+        "qo'shimcha": "-bin",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "kaltabin",
+          "nekbin"
+        ]
+      },
+      {
+        "qo'shimcha": "-boz",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "safsataboz",
+          "xotinboz",
+          "va'daboz"
+        ]
+      },
+      {
+        "qo'shimcha": "-bon",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "mehribon"
+        ]
+      },
+      {
+        "qo'shimcha": "-vash",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "devonavash",
+          "parivash"
+        ]
+      },
+      {
+        "qo'shimcha": "-vor",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "ulug'vor"
+        ]
+      },
+      {
+        "qo'shimcha": "-vor",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "umidvor"
+        ]
+      },
+      {
+        "qo'shimcha": "-vuch / -ovuch",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "iskovuch",
+          "hurkovuch"
+        ]
+      },
+      {
+        "qo'shimcha": "-gay / -kay",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "kungay"
+        ]
+      },
+      {
+        "qo'shimcha": "-kay",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "terskay"
+        ]
+      },
+      {
+        "qo'shimcha": "-gar",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "ig'vogar",
+          "hiylagar"
+        ]
+      },
+      {
+        "qo'shimcha": "-gi / -ki / -qi",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "kuzgi",
+          "sirtqi",
+          "ichki",
+          "tashqi"
+        ]
+      },
+      {
+        "qo'shimcha": "-gi",
+        "asos_turkum": "Ravish",
+        "misollar": [
+          "avvalgi",
+          "ertalabgi"
+        ]
+      },
+      {
+        "qo'shimcha": "-gir / -kir / -qir / -g'ir / -qur",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "sezgir",
+          "keskir",
+          "topqir",
+          "olg'ir",
+          "uchqur"
+        ]
+      },
+      {
+        "qo'shimcha": "-gin / -gun",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "g'amgin",
+          "gulgun"
+        ]
+      },
+      {
+        "qo'shimcha": "-go'y",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "xushomadgo'y",
+          "rostgo'y"
+        ]
+      },
+      {
+        "qo'shimcha": "-diq",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "tashlandiq"
+        ]
+      },
+      {
+        "qo'shimcha": "-don",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "qadrdon",
+          "gapdon"
+        ]
+      },
+      {
+        "qo'shimcha": "-dor",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "aybdor",
+          "daxldor",
+          "hosildor"
+        ]
+      },
+      {
+        "qo'shimcha": "-dosh",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "ohangdosh",
+          "sirdosh"
+        ]
+      },
+      {
+        "qo'shimcha": "-zada",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "alamzada",
+          "yurakzada"
+        ]
+      },
+      {
+        "qo'shimcha": "-i",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "qozoqi",
+          "qishloqi",
+          "bozori",
+          "jannati"
+        ]
+      },
+      {
+        "qo'shimcha": "-iv",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "obyektiv",
+          "subyektiv"
+        ]
+      },
+      {
+        "qo'shimcha": "-iy / -viy",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "ilmiy",
+          "shaxsiy",
+          "moliyaviy",
+          "diniy",
+          "devoriy"
+        ]
+      },
+      {
+        "qo'shimcha": "-iy",
+        "asos_turkum": "Modal",
+        "misollar": [
+          "zaruriy"
+        ]
+      },
+      {
+        "qo'shimcha": "-ik",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "geologik",
+          "realistik"
+        ]
+      },
+      {
+        "qo'shimcha": "-ik",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "egik",
+          "bukik",
+          "teshik"
+        ]
+      },
+      {
+        "qo'shimcha": "-ildoq",
+        "asos_turkum": "Taqlid",
+        "misollar": [
+          "akildoq",
+          "chiyildoq",
+          "liqqildoq"
+        ]
+      },
+      {
+        "qo'shimcha": "-imli",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "yoqimli",
+          "sevimli",
+          "to'yimli"
+        ]
+      },
+      {
+        "qo'shimcha": "-in",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "to'lin",
+          "to'kin"
+        ]
+      },
+      {
+        "qo'shimcha": "-in",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "erkin",
+          "rangin",
+          "g'ishtin"
+        ]
+      },
+      {
+        "qo'shimcha": "-inki",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "ko'tarinki"
+        ]
+      },
+      {
+        "qo'shimcha": "-inch",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "shoshilinch",
+          "tiqilinch"
+        ]
+      },
+      {
+        "qo'shimcha": "-k / -q / -uq / -g' / -iq",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "chirik",
+          "buzuq",
+          "ochiq",
+          "quruq",
+          "issiq",
+          "yorug'"
+        ]
+      },
+      {
+        "qo'shimcha": "-kash",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "zahmatkash",
+          "jafokash"
+        ]
+      },
+      {
+        "qo'shimcha": "-qin / -g'in / -kun / -g'un",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "tushkun",
+          "jo'shqin",
+          "so'lg'in",
+          "turg'un",
+          "sotqin"
+        ]
+      },
+      {
+        "qo'shimcha": "-kor",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "zulmkor",
+          "isyonkor",
+          "fidokor"
+        ]
+      },
+      {
+        "qo'shimcha": "-l",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "tugal"
+        ]
+      },
+      {
+        "qo'shimcha": "-li",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "kuchli",
+          "odobli",
+          "aqlli"
+        ]
+      },
+      {
+        "qo'shimcha": "-li",
+        "asos_turkum": "Modal",
+        "misollar": [
+          "kerakli"
+        ]
+      },
+      {
+        "qo'shimcha": "-lik",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "yozlik",
+          "ko'rpalik",
+          "bayramlik",
+          "qishlik"
+        ]
+      },
+      {
+        "qo'shimcha": "-lom",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "sog'lom"
+        ]
+      },
+      {
+        "qo'shimcha": "-m",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "qaram"
+        ]
+      },
+      {
+        "qo'shimcha": "-ma",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "qaynatma",
+          "ko'chma",
+          "qo'shma",
+          "terma",
+          "tug'ma"
+        ]
+      },
+      {
+        "qo'shimcha": "-mand",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "ayolmand",
+          "davlatmand",
+          "dardmand"
+        ]
+      },
+      {
+        "qo'shimcha": "-mon",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "toparmon-tutarmon",
+          "ustabuzarmon"
+        ]
+      },
+      {
+        "qo'shimcha": "-msiq / -imsiq",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "qarimsiq",
+          "achimsiq"
+        ]
+      },
+      {
+        "qo'shimcha": "-namo",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "darveshnamo",
+          "olimnamo"
+        ]
+      },
+      {
+        "qo'shimcha": "-namo",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "tentaknamo"
+        ]
+      },
+      {
+        "qo'shimcha": "no-",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "noinsof",
+          "noumid"
+        ]
+      },
+      {
+        "qo'shimcha": "no-",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "noto'g'ri",
+          "nomard",
+          "noma'lum"
+        ]
+      },
+      {
+        "qo'shimcha": "-nok",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "alamnok",
+          "g'amnok"
+        ]
+      },
+      {
+        "qo'shimcha": "-ndi",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "asrandi"
+        ]
+      },
+      {
+        "qo'shimcha": "-on / -an",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "za'faron"
+        ]
+      },
+      {
+        "qo'shimcha": "-os",
+        "asos_turkum": "Taqlid",
+        "misollar": [
+          "gulduros"
+        ]
+      },
+      {
+        "qo'shimcha": "-omuz",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "kinoyaomuz",
+          "hayratomuz"
+        ]
+      },
+      {
+        "qo'shimcha": "-ong'ich / -ng'ich",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "tepong'ich",
+          "tishlong'ich"
+        ]
+      },
+      {
+        "qo'shimcha": "-oq",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "qo'rqoq",
+          "baqiroq"
+        ]
+      },
+      {
+        "qo'shimcha": "-parast",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "mansabparast",
+          "xayolparast"
+        ]
+      },
+      {
+        "qo'shimcha": "-parvar",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "adolatparvar",
+          "xalqparvar"
+        ]
+      },
+      {
+        "qo'shimcha": "-rli / -arli",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "arzirli",
+          "zerikarli"
+        ]
+      },
+      {
+        "qo'shimcha": "-saro",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "motamsaro"
+        ]
+      },
+      {
+        "qo'shimcha": "ser-",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "serhosil",
+          "sershovqin",
+          "sergap"
+        ]
+      },
+      {
+        "qo'shimcha": "-siz",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "sanoqsiz",
+          "tuzsiz",
+          "o'rinsiz"
+        ]
+      },
+      {
+        "qo'shimcha": "-simon",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "sharsimon",
+          "naysimon",
+          "oysimon"
+        ]
+      },
+      {
+        "qo'shimcha": "-xo'r",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "tekinxo'r"
+        ]
+      },
+      {
+        "qo'shimcha": "-xo'r",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "poraxo'r"
+        ]
+      },
+      {
+        "qo'shimcha": "-ch",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "tinch",
+          "jirkanch"
+        ]
+      },
+      {
+        "qo'shimcha": "-cha",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "farg'onacha"
+        ]
+      },
+      {
+        "qo'shimcha": "-chak / -choq / -chiq",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "kuyunchak",
+          "tortinchoq",
+          "qizg'anchiq"
+        ]
+      },
+      {
+        "qo'shimcha": "-chan",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "talabchan",
+          "harakatchan"
+        ]
+      },
+      {
+        "qo'shimcha": "-chan",
+        "asos_turkum": "Harakat nomi",
+        "misollar": [
+          "yashovchan",
+          "o'suvchan"
+        ]
+      },
+      {
+        "qo'shimcha": "-chi",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "ayirmachi"
+        ]
+      },
+      {
+        "qo'shimcha": "-chi",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "a'lochi",
+          "bekorchi"
+        ]
+      },
+      {
+        "qo'shimcha": "-chil",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "dardchil",
+          "izchil"
+        ]
+      },
+      {
+        "qo'shimcha": "-chil",
+        "asos_turkum": "Ravish",
+        "misollar": [
+          "kamchil"
+        ]
+      },
+      {
+        "qo'shimcha": "-shta",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "sinashta"
+        ]
+      },
+      {
+        "qo'shimcha": "-shumul",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "olamshumul"
+        ]
+      },
+      {
+        "qo'shimcha": "-qa",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "qisqa"
+        ]
+      },
+      {
+        "qo'shimcha": "-qa",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "loyqa"
+        ]
+      },
+      {
+        "qo'shimcha": "-qi",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "vaysaqi",
+          "sayroqi"
+        ]
+      },
+      {
+        "qo'shimcha": "-qoq",
+        "asos_turkum": "Fe'l",
+        "misollar": [
+          "urishqoq",
+          "qochqoq"
+        ]
+      }
     ],
     "ravish_yasalishi": [
-      {"qo'shimcha": "-an", "asos_turkum": "Ot", "misollar": ["tasodifan", "fikran", "xayolan", "vijdonan"]},
-      {"qo'shimcha": "-an", "asos_turkum": "Sifat", "misollar": ["qat'iyan"]},
-      {"qo'shimcha": "-an", "asos_turkum": "Modal", "misollar": ["majburan"]},
-      {"qo'shimcha": "bar-", "asos_turkum": "Ot", "misollar": ["barvaqt"]},
-      {"qo'shimcha": "be-", "asos_turkum": "Ot", "misollar": ["beijozat", "bevosita", "betinim", "bemalol", "beomon"]},
-      {"qo'shimcha": "-iga / -siga", "asos_turkum": "Ot", "misollar": ["surunkasiga", "nomiga", "asronchasiga"]},
-      {"qo'shimcha": "-iga", "asos_turkum": "Sifat", "misollar": ["ko'ndalangiga", "chinakamiga"]},
-      {"qo'shimcha": "-siga", "asos_turkum": "Olmosh", "misollar": ["yalpisiga", "shunaqasiga"]},
-      {"qo'shimcha": "-lab", "asos_turkum": "Ot", "misollar": ["oylab", "donalab", "bo'g'inlab"]},
-      {"qo'shimcha": "-lab", "asos_turkum": "Sifat", "misollar": ["yaxshilab"]},
-      {"qo'shimcha": "-lab", "asos_turkum": "Son", "misollar": ["bittalab"]},
-      {"qo'shimcha": "-lay / -layin", "asos_turkum": "Sifat", "misollar": ["tiriklayin", "yoshlayin"]},
-      {"qo'shimcha": "-lay", "asos_turkum": "Olmosh", "misollar": ["butunlay"]},
-      {"qo'shimcha": "-larcha", "asos_turkum": "Ot", "misollar": ["qahramonlarcha", "otalarcha", "do'stlarcha"]},
-      {"qo'shimcha": "-larcha", "asos_turkum": "Sifat", "misollar": ["vahshiylarcha", "telbalarcha", "mardlarcha"]},
-      {"qo'shimcha": "-ligicha", "asos_turkum": "Sifat", "misollar": ["yangiligicha", "xomligicha", "butunligicha"]},
-      {"qo'shimcha": "-namo", "asos_turkum": "Ot", "misollar": ["hazilnamo"]},
-      {"qo'shimcha": "-namo", "asos_turkum": "Sifat", "misollar": ["oliftanamo"]},
-      {"qo'shimcha": "-namo", "asos_turkum": "Sifatdosh", "misollar": ["uyalgannamo"]},
-      {"qo'shimcha": "-n / -in", "asos_turkum": "Ot", "misollar": ["yozin-qishin"]},
-      {"qo'shimcha": "-in", "asos_turkum": "Sifat", "misollar": ["ochin-to'qin"]},
-      {"qo'shimcha": "-n / -in", "asos_turkum": "Ravish", "misollar": ["ertan-kechin", "ostin-ustun"]},
-      {"qo'shimcha": "-ona", "asos_turkum": "Ot", "misollar": ["do'stona"]},
-      {"qo'shimcha": "-ona", "asos_turkum": "Sifat", "misollar": ["mardona", "oqilona", "fidokorona"]},
-      {"qo'shimcha": "-cha", "asos_turkum": "Ot", "misollar": ["o'zbekcha", "yigitcha"]},
-      {"qo'shimcha": "-cha", "asos_turkum": "Olmosh", "misollar": ["o'zicha"]},
-      {"qo'shimcha": "-siz", "asos_turkum": "Ot", "misollar": ["to'xtovsiz"]}
+      {
+        "qo'shimcha": "-an",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "tasodifan",
+          "fikran",
+          "xayolan",
+          "vijdonan"
+        ]
+      },
+      {
+        "qo'shimcha": "-an",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "qat'iyan"
+        ]
+      },
+      {
+        "qo'shimcha": "-an",
+        "asos_turkum": "Modal",
+        "misollar": [
+          "majburan"
+        ]
+      },
+      {
+        "qo'shimcha": "bar-",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "barvaqt"
+        ]
+      },
+      {
+        "qo'shimcha": "be-",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "beijozat",
+          "bevosita",
+          "betinim",
+          "bemalol",
+          "beomon"
+        ]
+      },
+      {
+        "qo'shimcha": "-iga / -siga",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "surunkasiga",
+          "nomiga",
+          "asronchasiga"
+        ]
+      },
+      {
+        "qo'shimcha": "-iga",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "ko'ndalangiga",
+          "chinakamiga"
+        ]
+      },
+      {
+        "qo'shimcha": "-siga",
+        "asos_turkum": "Olmosh",
+        "misollar": [
+          "yalpisiga",
+          "shunaqasiga"
+        ]
+      },
+      {
+        "qo'shimcha": "-lab",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "oylab",
+          "donalab",
+          "bo'g'inlab"
+        ]
+      },
+      {
+        "qo'shimcha": "-lab",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "yaxshilab"
+        ]
+      },
+      {
+        "qo'shimcha": "-lab",
+        "asos_turkum": "Son",
+        "misollar": [
+          "bittalab"
+        ]
+      },
+      {
+        "qo'shimcha": "-lay / -layin",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "tiriklayin",
+          "yoshlayin"
+        ]
+      },
+      {
+        "qo'shimcha": "-lay",
+        "asos_turkum": "Olmosh",
+        "misollar": [
+          "butunlay"
+        ]
+      },
+      {
+        "qo'shimcha": "-larcha",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "qahramonlarcha",
+          "otalarcha",
+          "do'stlarcha"
+        ]
+      },
+      {
+        "qo'shimcha": "-larcha",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "vahshiylarcha",
+          "telbalarcha",
+          "mardlarcha"
+        ]
+      },
+      {
+        "qo'shimcha": "-ligicha",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "yangiligicha",
+          "xomligicha",
+          "butunligicha"
+        ]
+      },
+      {
+        "qo'shimcha": "-namo",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "hazilnamo"
+        ]
+      },
+      {
+        "qo'shimcha": "-namo",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "oliftanamo"
+        ]
+      },
+      {
+        "qo'shimcha": "-namo",
+        "asos_turkum": "Sifatdosh",
+        "misollar": [
+          "uyalgannamo"
+        ]
+      },
+      {
+        "qo'shimcha": "-n / -in",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "yozin-qishin"
+        ]
+      },
+      {
+        "qo'shimcha": "-in",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "ochin-to'qin"
+        ]
+      },
+      {
+        "qo'shimcha": "-n / -in",
+        "asos_turkum": "Ravish",
+        "misollar": [
+          "ertan-kechin",
+          "ostin-ustun"
+        ]
+      },
+      {
+        "qo'shimcha": "-ona",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "do'stona"
+        ]
+      },
+      {
+        "qo'shimcha": "-ona",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "mardona",
+          "oqilona",
+          "fidokorona"
+        ]
+      },
+      {
+        "qo'shimcha": "-cha",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "o'zbekcha",
+          "yigitcha"
+        ]
+      },
+      {
+        "qo'shimcha": "-cha",
+        "asos_turkum": "Olmosh",
+        "misollar": [
+          "o'zicha"
+        ]
+      },
+      {
+        "qo'shimcha": "-siz",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "to'xtovsiz"
+        ]
+      }
     ],
     "fel_yasalishi": [
-      {"qo'shimcha": "-a", "asos_turkum": "Ot", "misollar": ["sana", "tuna", "yasha", "o'yna"]},
-      {"qo'shimcha": "-a", "asos_turkum": "Sifat", "misollar": ["bo'sha", "qiyna"]},
-      {"qo'shimcha": "-a", "asos_turkum": "Taqlid", "misollar": ["shildira", "guldura"]},
-      {"qo'shimcha": "-an", "asos_turkum": "Ot", "misollar": ["kuchan"]},
-      {"qo'shimcha": "-i", "asos_turkum": "Ot", "misollar": ["ranji", "changi", "avji"]},
-      {"qo'shimcha": "-i", "asos_turkum": "Sifat", "misollar": ["tinchi", "boyi"]},
-      {"qo'shimcha": "-illa", "asos_turkum": "Taqlid", "misollar": ["chirqilla", "guvulla", "zirilla", "shovulla", "taqilla"]},
-      {"qo'shimcha": "-ik", "asos_turkum": "Ot", "misollar": ["ko'zik"]},
-      {"qo'shimcha": "-ik", "asos_turkum": "Son", "misollar": ["birik"]},
-      {"qo'shimcha": "-ik", "asos_turkum": "Ravish", "misollar": ["kechik"]},
-      {"qo'shimcha": "-ir", "asos_turkum": "Ot", "misollar": ["gapir", "ko'pir"]},
-      {"qo'shimcha": "-ira", "asos_turkum": "Taqlid", "misollar": ["miltira", "yaltira", "zirqira", "yarqira", "qaltira"]},
-      {"qo'shimcha": "-y / -ay", "asos_turkum": "Ot", "misollar": ["kuchay"]},
-      {"qo'shimcha": "-ay", "asos_turkum": "Sifat", "misollar": ["ulg'ay", "pasay", "susay", "qoray", "yoshar"]},
-      {"qo'shimcha": "-ay", "asos_turkum": "Ravish", "misollar": ["kamay", "ozay", "ko'pay"]},
-      {"qo'shimcha": "-ka", "asos_turkum": "Ot", "misollar": ["iska"]},
-      {"qo'shimcha": "-la", "asos_turkum": "Ot", "misollar": ["egovla", "moyla", "bolala", "gulla", "yog'la", "ishla"]},
-      {"qo'shimcha": "-la", "asos_turkum": "Sifat", "misollar": ["maydala", "tozala", "yaxshila", "tikla", "tekisla"]},
-      {"qo'shimcha": "-la", "asos_turkum": "Olmosh", "misollar": ["sizla", "senla"]},
-      {"qo'shimcha": "-la", "asos_turkum": "Ravish", "misollar": ["tezla", "sekinla"]},
-      {"qo'shimcha": "-la", "asos_turkum": "Undov", "misollar": ["dodla", "chuhla", "ohla"]},
-      {"qo'shimcha": "-la", "asos_turkum": "Taqlid", "misollar": ["gumburla", "shivirla", "shitirla"]},
-      {"qo'shimcha": "-la", "asos_turkum": "Modal", "misollar": ["yo'qla"]},
-      {"qo'shimcha": "-lan", "asos_turkum": "Ot", "misollar": ["faxrlan", "gavdalan", "lazzatlan", "zavqlan", "jonlan"]},
-      {"qo'shimcha": "-lan", "asos_turkum": "Sifat", "misollar": ["shodlan", "achchiqlan", "sergaklan"]},
-      {"qo'shimcha": "-lan", "asos_turkum": "Son", "misollar": ["ikkilan"]},
-      {"qo'shimcha": "-lash", "asos_turkum": "Ot", "misollar": ["do'stlash", "suhbatlash", "ahdlash", "bahslash", "dardlash"]},
-      {"qo'shimcha": "-lash", "asos_turkum": "Sifat", "misollar": ["yiriklash", "osonlash", "asabiylash", "oydinlash"]},
-      {"qo'shimcha": "-lash", "asos_turkum": "Son", "misollar": ["birlash"]},
-      {"qo'shimcha": "-lash", "asos_turkum": "Ravish", "misollar": ["birgalash"]},
-      {"qo'shimcha": "-lat", "asos_turkum": "Sifat", "misollar": ["qoyillat"]},
-      {"qo'shimcha": "-ol", "asos_turkum": "Modal", "misollar": ["yo'qol"]},
-      {"qo'shimcha": "-r / -ar", "asos_turkum": "Sifat", "misollar": ["oqar", "ko'kar", "qisqar", "eskir"]},
-      {"qo'shimcha": "-ra", "asos_turkum": "Taqlid", "misollar": ["ho'ngra", "mara", "ingra"]},
-      {"qo'shimcha": "-si", "asos_turkum": "Olmosh", "misollar": ["mensi"]},
-      {"qo'shimcha": "-si", "asos_turkum": "Sifat", "misollar": ["garangsi"]},
-      {"qo'shimcha": "-sin", "asos_turkum": "Sifat", "misollar": ["qiziqsin", "yotsin"]},
-      {"qo'shimcha": "-sit", "asos_turkum": "Sifat", "misollar": ["kamsit"]},
-      {"qo'shimcha": "-sira", "asos_turkum": "Ot", "misollar": ["uyqusira", "suvsira"]},
-      {"qo'shimcha": "-sira", "asos_turkum": "Sifat", "misollar": ["begonasira", "yotsira"]},
-      {"qo'shimcha": "-sira", "asos_turkum": "Olmosh", "misollar": ["sensira"]}
+      {
+        "qo'shimcha": "-a",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "sana",
+          "tuna",
+          "yasha",
+          "o'yna"
+        ]
+      },
+      {
+        "qo'shimcha": "-a",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "bo'sha",
+          "qiyna"
+        ]
+      },
+      {
+        "qo'shimcha": "-a",
+        "asos_turkum": "Taqlid",
+        "misollar": [
+          "shildira",
+          "guldura"
+        ]
+      },
+      {
+        "qo'shimcha": "-an",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "kuchan"
+        ]
+      },
+      {
+        "qo'shimcha": "-i",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "ranji",
+          "changi",
+          "avji"
+        ]
+      },
+      {
+        "qo'shimcha": "-i",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "tinchi",
+          "boyi"
+        ]
+      },
+      {
+        "qo'shimcha": "-illa",
+        "asos_turkum": "Taqlid",
+        "misollar": [
+          "chirqilla",
+          "guvulla",
+          "zirilla",
+          "shovulla",
+          "taqilla"
+        ]
+      },
+      {
+        "qo'shimcha": "-ik",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "ko'zik"
+        ]
+      },
+      {
+        "qo'shimcha": "-ik",
+        "asos_turkum": "Son",
+        "misollar": [
+          "birik"
+        ]
+      },
+      {
+        "qo'shimcha": "-ik",
+        "asos_turkum": "Ravish",
+        "misollar": [
+          "kechik"
+        ]
+      },
+      {
+        "qo'shimcha": "-ir",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "gapir",
+          "ko'pir"
+        ]
+      },
+      {
+        "qo'shimcha": "-ira",
+        "asos_turkum": "Taqlid",
+        "misollar": [
+          "miltira",
+          "yaltira",
+          "zirqira",
+          "yarqira",
+          "qaltira"
+        ]
+      },
+      {
+        "qo'shimcha": "-y / -ay",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "kuchay"
+        ]
+      },
+      {
+        "qo'shimcha": "-ay",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "ulg'ay",
+          "pasay",
+          "susay",
+          "qoray",
+          "yoshar"
+        ]
+      },
+      {
+        "qo'shimcha": "-ay",
+        "asos_turkum": "Ravish",
+        "misollar": [
+          "kamay",
+          "ozay",
+          "ko'pay"
+        ]
+      },
+      {
+        "qo'shimcha": "-ka",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "iska"
+        ]
+      },
+      {
+        "qo'shimcha": "-la",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "egovla",
+          "moyla",
+          "bolala",
+          "gulla",
+          "yog'la",
+          "ishla"
+        ]
+      },
+      {
+        "qo'shimcha": "-la",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "maydala",
+          "tozala",
+          "yaxshila",
+          "tikla",
+          "tekisla"
+        ]
+      },
+      {
+        "qo'shimcha": "-la",
+        "asos_turkum": "Olmosh",
+        "misollar": [
+          "sizla",
+          "senla"
+        ]
+      },
+      {
+        "qo'shimcha": "-la",
+        "asos_turkum": "Ravish",
+        "misollar": [
+          "tezla",
+          "sekinla"
+        ]
+      },
+      {
+        "qo'shimcha": "-la",
+        "asos_turkum": "Undov",
+        "misollar": [
+          "dodla",
+          "chuhla",
+          "ohla"
+        ]
+      },
+      {
+        "qo'shimcha": "-la",
+        "asos_turkum": "Taqlid",
+        "misollar": [
+          "gumburla",
+          "shivirla",
+          "shitirla"
+        ]
+      },
+      {
+        "qo'shimcha": "-la",
+        "asos_turkum": "Modal",
+        "misollar": [
+          "yo'qla"
+        ]
+      },
+      {
+        "qo'shimcha": "-lan",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "faxrlan",
+          "gavdalan",
+          "lazzatlan",
+          "zavqlan",
+          "jonlan"
+        ]
+      },
+      {
+        "qo'shimcha": "-lan",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "shodlan",
+          "achchiqlan",
+          "sergaklan"
+        ]
+      },
+      {
+        "qo'shimcha": "-lan",
+        "asos_turkum": "Son",
+        "misollar": [
+          "ikkilan"
+        ]
+      },
+      {
+        "qo'shimcha": "-lash",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "do'stlash",
+          "suhbatlash",
+          "ahdlash",
+          "bahslash",
+          "dardlash"
+        ]
+      },
+      {
+        "qo'shimcha": "-lash",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "yiriklash",
+          "osonlash",
+          "asabiylash",
+          "oydinlash"
+        ]
+      },
+      {
+        "qo'shimcha": "-lash",
+        "asos_turkum": "Son",
+        "misollar": [
+          "birlash"
+        ]
+      },
+      {
+        "qo'shimcha": "-lash",
+        "asos_turkum": "Ravish",
+        "misollar": [
+          "birgalash"
+        ]
+      },
+      {
+        "qo'shimcha": "-lat",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "qoyillat"
+        ]
+      },
+      {
+        "qo'shimcha": "-ol",
+        "asos_turkum": "Modal",
+        "misollar": [
+          "yo'qol"
+        ]
+      },
+      {
+        "qo'shimcha": "-r / -ar",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "oqar",
+          "ko'kar",
+          "qisqar",
+          "eskir"
+        ]
+      },
+      {
+        "qo'shimcha": "-ra",
+        "asos_turkum": "Taqlid",
+        "misollar": [
+          "ho'ngra",
+          "mara",
+          "ingra"
+        ]
+      },
+      {
+        "qo'shimcha": "-si",
+        "asos_turkum": "Olmosh",
+        "misollar": [
+          "mensi"
+        ]
+      },
+      {
+        "qo'shimcha": "-si",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "garangsi"
+        ]
+      },
+      {
+        "qo'shimcha": "-sin",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "qiziqsin",
+          "yotsin"
+        ]
+      },
+      {
+        "qo'shimcha": "-sit",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "kamsit"
+        ]
+      },
+      {
+        "qo'shimcha": "-sira",
+        "asos_turkum": "Ot",
+        "misollar": [
+          "uyqusira",
+          "suvsira"
+        ]
+      },
+      {
+        "qo'shimcha": "-sira",
+        "asos_turkum": "Sifat",
+        "misollar": [
+          "begonasira",
+          "yotsira"
+        ]
+      },
+      {
+        "qo'shimcha": "-sira",
+        "asos_turkum": "Olmosh",
+        "misollar": [
+          "sensira"
+        ]
+      }
     ]
   },
   "tests": [
@@ -1134,6 +2609,510 @@
       ],
       "correct_option_id": 1,
       "explanation": "-ib qo'shimchali o'tgan zamon eshitilganlik, gumon kabi ma'nolarni anglatadi."
+    },
+    {
+      "id": "mts_21",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Undov so'z mavjud gapni aniqlang.",
+      "options": [
+        "Dupur-dupur ot keldi.",
+        "O'h-ho', muncha muzdek?",
+        "Darhaqiqat, siz to'g'ri ish qildingiz.",
+        "Siz emas, balki u haqdir."
+      ],
+      "correct_option_id": 1,
+      "explanation": "B javob to'g'ri. «O'h-ho'» — his-hayajon bildiruvchi undov so'z. «Dupur-dupur» taqlid, «darhaqiqat» modal so'z."
+    },
+    {
+      "id": "mts_22",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Qo'y, yig'lama, ey baxshi.\nMazkur gapda ey undovidan so'ng qanday tinish belgi qo'yilishi kerak?",
+      "options": [
+        "vergul",
+        "chiziqcha",
+        "tinish belgi qo'yilmaydi",
+        "undov"
+      ],
+      "correct_option_id": 2,
+      "explanation": "C javob to'g'ri. Undalma oldidan kelgan undov so'zdan keyin vergul qo'yilmaydi: «ey baxshi»."
+    },
+    {
+      "id": "mts_23",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Undov so'z mavjud gapni aniqlang.",
+      "options": [
+        "Chiroq lip-lip etdi.",
+        "Afsuski, rejadagi ishlar ko'ngildagidek bajarilmadi.",
+        "Iya, bularni nima qilasan?",
+        "\"Kel\" degani buyruqdan tashqari, o'zi tomonga chorlash ma'nosini ifodalasa, \"ket\" deganda uzoqlashtirish ma'nosi bildirilgan."
+      ],
+      "correct_option_id": 2,
+      "explanation": "C javob to'g'ri. «Iya» — hayrat bildiruvchi undov so'z. «Lip-lip» taqlid, «afsuski» modal so'z."
+    },
+    {
+      "id": "mts_24",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Taqlid so'z ishtirok etgan gapni aniqlang.",
+      "options": [
+        "Namoz g'azabi oshib, dag'-dag' qaltiray boshladi.",
+        "– Shoshma, Qorako'z, shoshma. ... Drr! Ana bo'ldi, ketdik, – Chu, birodar.",
+        "Kanizak aftidan shuni aytmoqchi edi, shekilli, noiloj \"ha\" dedi.",
+        "Shu o'rinda ta'kidlab o'tish lozimki, eng qadimgi turkiy so'z qisqa, lo'nda, bir bo'g'inli bo'lgan: bosh, qosh, ko'z, qo'l, kul, bor, yot, o't va hokazo."
+      ],
+      "correct_option_id": 0,
+      "explanation": "A javob to'g'ri. «Dag'-dag'» — holatga taqlid so'z. «Drr», «chu» undov, «shekilli» modal so'z."
+    },
+    {
+      "id": "mts_25",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Undov so'zlarda tinish belgilari qanday qo'llanadi?\n1) undov so'zlardan keyin vergul qo'yiladi\n2) undalmalardan oldin kelganda esa undan keyin vergul qo'yilmaydi.\n3) undov so'zlardan oldin vergul qo'yiladi.\n4) gap boshida kelsa undan keyin, gap o'rtasida kelsa ikki tomonidan, gap oxirida kelsa undan oldin vergul qo'yiladi",
+      "options": [
+        "1, 2, 3",
+        "2, 3, 4",
+        "1, 2",
+        "1, 2, 3, 4"
+      ],
+      "correct_option_id": 3,
+      "explanation": "D javob to'g'ri. Undov so'zlar gapdagi o'rniga qarab vergul bilan ajratiladi; undalma oldidan kelganda vergul qo'yilmaydi."
+    },
+    {
+      "id": "mts_26",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Undovlarning ma'nosiga ko'ra guruhi berilgan qatorni toping.",
+      "options": [
+        "xitob undovlari va buyruq undovlari",
+        "shart va aniqlov undovlari",
+        "his-hayajon va buyruq-xitob undovlari",
+        "kuchaytiruv-ta'kid va so'roq-taajjub undovlari"
+      ],
+      "correct_option_id": 2,
+      "explanation": "C javob to'g'ri. Ma'nosiga ko'ra undovlar his-hayajon undovlari va buyruq-xitob undovlariga bo'linadi."
+    },
+    {
+      "id": "mts_27",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Undov so'z mavjud gapni aniqlang.",
+      "options": [
+        "Namiqqan shuvoqlar oldin to'xtab yaxshi yonmasa ham, keyinroq chars-chars uchqun sochdi-da, axiyri gurullab ketdi.",
+        "Dastlab ular Umidjonni ko'rganda pisandsiz: \"E, bu mishiqi bola-ku\", – deyishar, biroq uning ertaklarini eshitgach, \"Yo'q, bu bola emas, dunyo ko'rgan chol ekan\", – deya tan berib ketisharkan.",
+        "Xayriyat, daraning oxiriga yaqinlashgan sayin asov soy sayozlashib, muz tobora yupqalashib bordi-yu, nihoyat qoyatoshlar chekinib, yaylov ko'rindi.",
+        "La'nati urush kattalargamas, begunoh norasidalarga ham changalini soldi."
+      ],
+      "correct_option_id": 1,
+      "explanation": "B javob to'g'ri. «E» — undov so'z. «Chars-chars» taqlid, «xayriyat» modal so'z."
+    },
+    {
+      "id": "mts_28",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Tasdiq so'z ishtirok etgan gapni aniqlang.",
+      "options": [
+        "Kattasi ham uyg'onib ketdi, shekilli, qo'shilishib yig'lashga tushdi.",
+        "Boshidagi toji yal-yal yonarmish.",
+        "– Xo'sh, ishlar yaxshiyam, Hotamjon? – so'radi Mirsidiq aravacha yonida bitta-bitta odim borishar ekan.",
+        "– Siz shu maktabda o'qiysizmi? – Ha."
+      ],
+      "correct_option_id": 3,
+      "explanation": "D javob to'g'ri. «Ha» — tasdiq so'z. «Shekilli» modal so'z, «yal-yal» taqlid."
+    },
+    {
+      "id": "mts_29",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Undov so'z ishtirok etgan gapni aniqlang.",
+      "options": [
+        "Oh, bolaginam, bolaginam.",
+        "– Sakkizinchi sinfdami? – Yo'q, yettinchi sinfda.",
+        "Ehtimol, ertalab o'ziga isitib berish uchun shunaqa deyayotgandir.",
+        "Shoikrom onasining barmoqlari tars-tars yorilib ketganini endi payqadi."
+      ],
+      "correct_option_id": 0,
+      "explanation": "A javob to'g'ri. «Oh» — undov so'z. «Yo'q» inkor so'z, «ehtimol» modal so'z, «tars-tars» taqlid."
+    },
+    {
+      "id": "mts_30",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Tasdiq so'z ishtirok etgan gapni aniqlang.",
+      "options": [
+        "– Muzqaymoq yemaysizmi? – Mayli.",
+        "Birovning oldiga borib \"vov-vov\" qilib hursa, podshoh gunohkorni yetmish ikki darra urdirar ekan.",
+        "Voy, shoshmang, diydorginasiga bir to'yolay.",
+        "To'g'ri, qishloq tomonga bir-ikki qadam bosdim. Lekin, chamasi, kursdoshlar orasida yolg'izlanib qolib, ming bir ta'nalarni eshitishdan ham qo'rqdim."
+      ],
+      "correct_option_id": 0,
+      "explanation": "A javob to'g'ri. «Mayli» — tasdiq so'z. «Vov-vov» taqlid, «voy» undov, «chamasi» modal so'z."
+    },
+    {
+      "id": "mts_31",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Modal so'z ishtirok etgan gapni aniqlang.",
+      "options": [
+        "Oh, insonning qalbi go'zal bo'lmog'i kerak.",
+        "– Yuring, salqinga o'tamiz. – Xo'p.",
+        "To'rtta savag'ich bilan tap-tap urib, par singari titiladi.",
+        "– Hay, shoshma, – debdi Zebi."
+      ],
+      "correct_option_id": 0,
+      "explanation": "A javob to'g'ri. «Kerak» — zarurlik ma'nosini bildirgan modal so'z. «Xo'p» tasdiq, «tap-tap» taqlid, «hay» undov."
+    },
+    {
+      "id": "mts_32",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Modal so'z ishtirok etgan gapni aniqlang.",
+      "options": [
+        "Yetti qaroqchi yulduzi tik kelganda g'o'ng'ir-g'o'ng'ir ovozdan uyg'onib ketdim.",
+        "Ularga qarshi kurashish hammamizning burchimiz, albatta.",
+        "Voy, nimalarni o'ylayapman men?",
+        "– Sizlarga uy topib bersam, qiroatxona ochmaysizlarmi? – Ha, ochamiz."
+      ],
+      "correct_option_id": 1,
+      "explanation": "B javob to'g'ri. «Albatta» — ishonch bildiruvchi modal so'z."
+    },
+    {
+      "id": "mts_33",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Jigarim otashga tegardi jiz-jiz,\nSochlarim oqargan shunda, ehtimol.\nMazkur gapda mustaqil so'z turkumlaridan tashqari yana qaysi so'z turkumlari mavjud?",
+      "options": [
+        "taqlid, undov",
+        "tasdiq, taqlid",
+        "modal, tasdiq",
+        "modal, taqlid"
+      ],
+      "correct_option_id": 3,
+      "explanation": "D javob to'g'ri. «Jiz-jiz» — taqlid so'z, «ehtimol» — modal so'z."
+    },
+    {
+      "id": "mts_34",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Shunday bo'lsa ham, vujudini tutgan qalt-qalt titroqni bosib hozirlomuz qichqirdi.\nMazkur gapda mustaqil so'z turkumlaridan tashqari yana qaysi so'z turkumlari mavjud?",
+      "options": [
+        "taqlid, yuklama",
+        "undov, ko'makchi",
+        "tasdiq, ko'makchi",
+        "modal, yuklama"
+      ],
+      "correct_option_id": 0,
+      "explanation": "A javob to'g'ri. «Qalt-qalt» — taqlid so'z, «ham» — yuklama."
+    },
+    {
+      "id": "mts_35",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Allakim ship-ship qadam bosib, ayvon labiga kelayotganday bo'lardi.\nMazkur gapda mustaqil so'z turkumlaridan tashqari yana qaysi so'z turkumlari mavjud?",
+      "options": [
+        "undov, taqlid",
+        "tasdiq, ko'makchi",
+        "taqlid, yuklama",
+        "ko'makchi, taqlid"
+      ],
+      "correct_option_id": 3,
+      "explanation": "D javob to'g'ri. «Ship-ship» — taqlid so'z, «-day» — o'xshatish ma'nosidagi ko'makchi vazifasidagi element."
+    },
+    {
+      "id": "mts_36",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Qo'qqisdan o'rmon kaptarlari g'uv-g'uvlab qolishibdi: g'uv, g'uv, g'uv.\nMazkur gapda mustaqil so'z turkumlaridan tashqari yana qaysi so'z turkumlari mavjud?",
+      "options": [
+        "undov so'zlar",
+        "tasdiq so'zlar",
+        "taqlid so'zlar",
+        "ko'makchilar"
+      ],
+      "correct_option_id": 2,
+      "explanation": "C javob to'g'ri. «G'uv-g'uv», «g'uv» — tovushga taqlid so'zlar."
+    },
+    {
+      "id": "mts_37",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Yum-yumaloq qosqonim Baka-baka-bum.\nBo'ynimda mis marjonim Baka-baka-bum.\nMazkur gapda ostiga chizilgan so'zlarning turkumi haqida to'g'ri xulosa berilgan qatorni toping.",
+      "options": [
+        "undov so'z",
+        "tasdiq so'z",
+        "taqlid so'z",
+        "ko'makchi"
+      ],
+      "correct_option_id": 2,
+      "explanation": "C javob to'g'ri. «Baka-baka-bum» — tovushga taqlid so'z."
+    },
+    {
+      "id": "mts_38",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Narsalarning tovushiga va holatiga taqlidni bildirgan so'zlarga nima deyiladi?",
+      "options": [
+        "undov so'zlar",
+        "taqlid so'zlar",
+        "modal so'zlar",
+        "tasdiq-inkor so'zlar"
+      ],
+      "correct_option_id": 1,
+      "explanation": "B javob to'g'ri. Narsalarning tovushi va holatiga taqlidni bildiruvchi so'zlar taqlid so'zlar deyiladi."
+    },
+    {
+      "id": "mts_39",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Taqlid so'zlar nimaga taqlidni bildirishiga ko'ra qanday turlarga bo'linadi?",
+      "options": [
+        "buyruq-xitob, his-hayajonga taqlid so'zlar",
+        "ishonch, tasdiq, gumonga taqlid so'zlar",
+        "tovushga va holatga taqlid so'zlar",
+        "harakatga va tovushga taqlid so'zlar"
+      ],
+      "correct_option_id": 2,
+      "explanation": "C javob to'g'ri. Taqlid so'zlar tovushga taqlid va holatga taqlid so'zlarga bo'linadi."
+    },
+    {
+      "id": "mts_40",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Taqlid so'zlar necha turga bo'linadi?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct_option_id": 0,
+      "explanation": "A javob to'g'ri. Taqlid so'zlar 2 turga bo'linadi: tovushga taqlid va holatga taqlid so'zlar."
+    },
+    {
+      "id": "mts_41",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Narsalarning ovoziga taqlidni bildiruvchi so'zlar...",
+      "options": [
+        "holatga taqlid so'zlar",
+        "buyruq-xitobga taqlid so'zlar",
+        "tovushga taqlid so'zlar",
+        "his-tuyg'uga taqlid so'zlar"
+      ],
+      "correct_option_id": 2,
+      "explanation": "C javob to'g'ri. Narsalarning ovoziga taqlidni bildiruvchi so'zlar tovushga taqlid so'zlar deyiladi."
+    },
+    {
+      "id": "mts_42",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Taqlid so'zlarning qay biri chiroq holatini anglatadi?",
+      "options": [
+        "g'a-g'a",
+        "jimir-jimir",
+        "lip-lip",
+        "dit-dit"
+      ],
+      "correct_option_id": 2,
+      "explanation": "C javob to'g'ri. «Lip-lip» — chiroqning yonib-o'chish holatiga taqlid."
+    },
+    {
+      "id": "mts_43",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Holatga taqlid so'zlar berilgan qatorni aniqlang.\n1) Namoz g'azabi oshib dag'-dag' qaltiray boshladi.\n2) Namiqqan shuvoqlar oldin to'xtab yaxshi yonmasa ham, keyinroq chars-chars uchqun sochdi-da, axiyri gurullab ketdi.\n3) Endi, ehtimol, dag'-dag' qaltiragan bolalar yuk ko'tarishga yaramas edi, yaxshiyam, Qo'chqor bor ekan, kutilmaganda ajoyib bir ish qildi.",
+      "options": [
+        "1, 2, 3",
+        "faqat 1",
+        "2, 3",
+        "1, 3"
+      ],
+      "correct_option_id": 3,
+      "explanation": "D javob to'g'ri. «Dag'-dag'» — holatga taqlid; «chars-chars» esa tovushga taqlid."
+    },
+    {
+      "id": "mts_44",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Holatga taqlid so'zlar berilmagan qatorni aniqlang.",
+      "options": [
+        "Dupur-dupur ot keldi,\nKo'chaga qarang, kim keldi.",
+        "Chiroq lip-lip etdi.",
+        "Boshidagi toj yal-yal yonarmish.",
+        "Bog'larda mevalar hil-hil pishgan."
+      ],
+      "correct_option_id": 0,
+      "explanation": "A javob to'g'ri. «Dupur-dupur» — tovushga taqlid; qolganlari («lip-lip», «yal-yal», «hil-hil») holatga taqlid."
+    },
+    {
+      "id": "mts_45",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Tovushga taqlid so'zlar berilgan qatorni aniqlang.",
+      "options": [
+        "Shoikrom onasining barmoqlari tars-tars yorilib ketganini endi payqadi.",
+        "Birovning oldiga borib \"vov-vov\" qilib hursa, podshoh gunohkorni yetmish ikki darra urdirar ekan.",
+        "Albatta, yo'l yaxshi bo'lib, jadalroq yurishsa, sovuq uncha bilinmas, quloq-burunlarni \"jaz-jaz\" chaqmas edi, lekin iz tushmagan yo'ldan yurish mumkin.",
+        "Bu ham Nodir buvaning soqolini selkillatib kulishiga sababchi bo'ldi."
+      ],
+      "correct_option_id": 1,
+      "explanation": "B javob to'g'ri. «Vov-vov» — itning ovoziga taqlid. «Tars-tars» va «jaz-jaz» holatga taqlid."
+    },
+    {
+      "id": "mts_46",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Holatga taqlid so'zlar berilgan qatorni aniqlang.",
+      "options": [
+        "To'rtta savag'ich bilan tap-tap urib, par singari titibdi.",
+        "Yetti qaroqchi yulduzi tik kelganda g'o'ng'ir-g'o'ng'ir ovozdan uyg'onib ketdim.",
+        "Jigarim otashga tegardi jiz-jiz.\nSochlarim oqargan shunda, ehtimol.",
+        "Do'sting quvonsa, quvon, qayg'ursa, qayg'ur."
+      ],
+      "correct_option_id": 2,
+      "explanation": "C javob to'g'ri. «Jiz-jiz» — holatga taqlid. «Tap-tap», «g'o'ng'ir-g'o'ng'ir» tovushga taqlid."
+    },
+    {
+      "id": "mts_47",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Holatga taqlid so'zlar berilgan qatorni aniqlang.",
+      "options": [
+        "Allakim ship-ship qadam bosib, ayvon labiga kelayotganday bo'lardi.",
+        "Dildorning yuragi duk-duk urardi.",
+        "Apil-tapil chaynadi u, Loy ekan, vuy, tfu-tfu.",
+        "To'liq pishmagan mevalarni yemangiz, issiq vaqtlarda yog'li narsalar yemakdin saqlaningizlar."
+      ],
+      "correct_option_id": 2,
+      "explanation": "C javob to'g'ri. «Apil-tapil» — harakat holatiga taqlid. «Ship-ship», «duk-duk» tovushga taqlid."
+    },
+    {
+      "id": "mts_48",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Tovushga taqlid so'zlar berilmagan qatorni aniqlang.",
+      "options": [
+        "Sayroqilik qaytadan boshlandi: va-vaq, va-vaq, bit-bil-diq, bit-bil-diq.",
+        "Paq-puq otdim, yiqil, – deb,\nDushman tan olmas: – O'qing,\nQiyshiq ketdi, – deb nuqul.",
+        "Sherg'ozi uydan xitoy qog'oz olib chiqdi. Uning shig'ir-shig'iri odamga yoqmas ekan.",
+        "Bay-bay-bay! Bunday ajoyib gulni kim parvarishlab o'stirdi-yu, kim sovg'a qildi senga?"
+      ],
+      "correct_option_id": 3,
+      "explanation": "D javob to'g'ri. «Bay-bay-bay» — undov so'z; qolgan qatorlarda tovushga taqlid so'zlar bor."
+    },
+    {
+      "id": "mts_49",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Asos qismining aynan takrorlanishidan hosil bo'lgan taqlid so'zlar qanday taqlid so'zlar sanaladi?",
+      "options": [
+        "holatga taqlid",
+        "takror taqlid so'zlar",
+        "tovushga taqlid",
+        "sodda taqlid"
+      ],
+      "correct_option_id": 1,
+      "explanation": "B javob to'g'ri. Asosning aynan takrorlanishidan hosil bo'lgan taqlid so'zlar takror taqlid so'zlar deyiladi (lip-lip)."
+    },
+    {
+      "id": "mts_50",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Takror taqlid so'zlarning qismlari qanday yoziladi?",
+      "options": [
+        "chiziqcha bilan ajratib yoziladi",
+        "ajratib yoziladi",
+        "qo'shib yoziladi",
+        "ba'zida ajratib, ba'zida qo'shib yoziladi"
+      ],
+      "correct_option_id": 0,
+      "explanation": "A javob to'g'ri. Takror taqlid so'zlarning qismlari chiziqcha bilan ajratib yoziladi."
+    },
+    {
+      "id": "mts_51",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Sodda taqlid so'zlar berilgan qatorni aniqlang.",
+      "options": [
+        "Ship-ship, yarq-yurq, yilt-yilt, tars-turs",
+        "Gumbur-gumbur, gurs-gurs, chars-chars, taq-tuq, yarq-yurq",
+        "ship, yarq, yilt, tars",
+        "voy, ey, eh, hoy, uf, eh"
+      ],
+      "correct_option_id": 2,
+      "explanation": "C javob to'g'ri. Sodda taqlid so'zlar bitta o'zakdan iborat: ship, yarq, yilt, tars."
+    },
+    {
+      "id": "mts_52",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Tovushga taqlid so'zlar berilgan qatorni aniqlang.\n1) lip, yarq-yurq, yilt, ship\n2) g'iyq, shildir-shildir, miyov\n3) qah-qah, mo', piq-piq\n4) voy-bo', eh-he, e-ha, chuh",
+      "options": [
+        "1, 2, 3",
+        "2, 3",
+        "1, 3, 4",
+        "2, 4"
+      ],
+      "correct_option_id": 1,
+      "explanation": "B javob to'g'ri. 2- va 3-qatorlardagi so'zlar tovushga taqlid; 1-qator holatga taqlid, 4-qator undov so'zlar."
+    },
+    {
+      "id": "mts_53",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Sodda taqlid so'zlar berilgan qatorni aniqlang.",
+      "options": [
+        "shildir-shildir, qah-qah, piq-piq.",
+        "g'iyq, miyov, mo', lip.",
+        "albatta, ehtimol, balki",
+        "eh, voy, iya, hay"
+      ],
+      "correct_option_id": 1,
+      "explanation": "B javob to'g'ri. Sodda taqlid so'zlar bitta o'zakdan iborat: g'iyq, miyov, mo', lip."
+    },
+    {
+      "id": "mts_54",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Ifodalanayotgan fikrga so'zlovchining munosabatini (ishonch, gumon, achinish kabi) bildirgan so'zlarga nima deyiladi?",
+      "options": [
+        "taqlid so'zlar",
+        "modal so'zlar",
+        "tasdiq-inkor so'zlar",
+        "undov so'zlar"
+      ],
+      "correct_option_id": 1,
+      "explanation": "B javob to'g'ri. Fikrga so'zlovchining munosabatini bildiruvchi so'zlar modal so'zlar deyiladi."
+    },
+    {
+      "id": "mts_55",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Modal so'zlarda tinish belgilari qanday ishlatiladi?",
+      "options": [
+        "modal so'zdan oldin vergul",
+        "modal so'zdan keyin vergul",
+        "gap tarkibida boshqa so'zlardan vergul bilan ajratiladi",
+        "tinish belgisi qo'yilmaydi"
+      ],
+      "correct_option_id": 2,
+      "explanation": "C javob to'g'ri. Modal so'zlar gap tarkibida boshqa so'zlardan vergul bilan ajratiladi."
+    },
+    {
+      "id": "mts_56",
+      "type": "quiz",
+      "bolim": "Taqlid, undov, tasdiq va modal so'zlar",
+      "question": "Qanday so'zlar fikr bayon qilinayotganda so'zlovchining ishonch, afsuslanish munosabatlari yoki fikrning tartibi, xulosasini bildiradi?",
+      "options": [
+        "taqlid so'zlar",
+        "modal so'zlar",
+        "tasdiq-inkor so'zlar",
+        "undov so'zlar"
+      ],
+      "correct_option_id": 1,
+      "explanation": "B javob to'g'ri. Bunday vazifani modal so'zlar bajaradi."
     }
   ],
   "open_tasks": [

@@ -5,16 +5,11 @@ export function getConfig(env) {
   };
   return {
     TELEGRAM_TOKEN: env.TELEGRAM_TOKEN || env.BOT_TOKEN || "",
-    GEMINI_API_KEY: env.GEMINI_API_KEY || "",
-    ADMIN_ID: String(env.ADMIN_ID || "5423849679"),
+    ADMIN_ID: String(env.ADMIN_ID || ""),
     CHANNEL_USERNAME: env.CHANNEL_USERNAME || "@onatilidanyordam",
     CHANNEL_URL: env.CHANNEL_URL || "https://t.me/onatilidanyordam",
     BOT_USERNAME: env.BOT_USERNAME || "aitilshunosbot",
     PUBLIC_URL: (env.PUBLIC_URL || "").replace(/\/+$/, ""),
-    GEMINI_MODELS: (env.GEMINI_MODELS || "gemini-2.5-flash,gemini-2.5-flash-lite")
-      .split(",")
-      .map(s => s.trim())
-      .filter(Boolean),
     AI_COOLDOWN_SEC: num(env.AI_COOLDOWN_SEC, 4),
     AI_DAILY_LIMIT: num(env.AI_DAILY_LIMIT, 60),
     MIN_PLAYERS: num(env.MIN_PLAYERS, 2),
@@ -22,7 +17,7 @@ export function getConfig(env) {
     QUIZ_PAUSE_MAX_MIN: num(env.QUIZ_PAUSE_MAX_MIN, 60),
     LAST_LOBBY_MIN: num(env.LAST_LOBBY_MIN, 60),
     BOT_TZ: env.BOT_TZ || "Asia/Tashkent",
-    BOT_VERSION: env.BOT_VERSION || "v13.0-cf",
+    BOT_VERSION: env.BOT_VERSION || "v14.0-cf",
     WEEKLY_PRIZE: env.WEEKLY_PRIZE || "",
   };
 }

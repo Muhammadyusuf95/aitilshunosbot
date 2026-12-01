@@ -59,6 +59,29 @@ export class BotContext {
   }
 
   /** AI mavzudan tashqari deb rad etdi: kutish xabarini o'chiradi, ball yozadi. */
+  /** Cheklangan (blok) foydalanuvchimi? */
+  async isBlocked(uid) {
+    if (this.isAdmin(uid)) return false;
+    const until = Number((await this.db.kvGet(`block:${uid}`, 0)) || 0);
+    return Math.floor(Date.now() / 1000) < until;
+  }
+
+  /** Kutilmagan xatoni adminga qisqa xabar qilib yuboradi (5 daqiqada bir marta). */
+  async reportError(err, update) {
+    const now = Math.floor(Date.now() / 1000);
+    const last = Number((await this.db.kvGet("err:last", 0)) || 0);
+    const chatId = update?.message?.chat?.id || update?.callback_query?.message?.chat?.id;
+    if (chatId && update?.message?.chat?.type === "private") {
+      try { await this.tg.sendHtml(chatId, "😔 Kutilmagan xatolik yuz berdi. Iltimos, birozdan so'ng qayta urinib ko'ring."); } catch {}
+    }
+    if (this.cfg.ADMIN_ID && now - last > 300) {
+      await this.db.kvSet("err:last", now);
+      try {
+        await this.tg.sendHtml(this.cfg.ADMIN_ID, `⚠️ <b>Xatolik</b>: <code>${esc(String(err?.message || err).slice(0, 300))}</code>`);
+      } catch {}
+    }
+  }
+
   async refuse(chatId, waitMsgId, uid) {
     try { if (waitMsgId) await this.tg.deleteMessage(chatId, waitMsgId); } catch {}
     await this.violation(uid, chatId, "offtopic");
