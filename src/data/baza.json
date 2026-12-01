@@ -7452,6 +7452,692 @@
       ],
       "correct_option_id": 3,
       "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_01",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Soʻzlarning eng kichik ma’noli qismlarini oʻrganuvchi tilshunoslik boʻlimini aniqlang.",
+      "options": [
+        "morfemika",
+        "morfologiya",
+        "sintaksis",
+        "frazeologiya"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_02",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Odobli va adolatli insonning qalami baxt-saodat uchun xizmat qiladi, odamlarni yaqinlashtiradi, doʻstlikni mustahkamlaydi.\nBerilgan gapdagi yasama soʻzlar miqdorini aniqlang.",
+      "options": [
+        "7 ta",
+        "6 ta",
+        "5 ta",
+        "4 ta"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_03",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Tepada choʻziq oshqovoqlar quyoshning soʻnggi shu’lalari bilan oltinlanar edi.\nGapdagi sodda yasama soʻzlarning asosi qaysi turkumlarga mansub?",
+      "options": [
+        "ot, sifat, fe’l",
+        "ot, ravish, fe’l",
+        "sifat, ot, ravish",
+        "fe’l, ravish, sifat"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_04",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda tarkibida fonetik oʻzgarish boʻlgan sodda yasama soʻz qoʻllangan?",
+      "options": [
+        "Koʻklam. Butun mavjudot qaytadan yasharmoqda.",
+        "Izgʻirindan koʻzlar yoshlandi.",
+        "Bir-birimiz bilan eski qadrdonlardek suhbatlashdik.",
+        "Dalada mashinalar koʻpaymoqda."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_05",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Hindubek turkiy va forsiy tillarni mukammal oʻrgangan ilmli, ma’rifatli, dilkash kishi ekani uchun Boburning eng yaqin beklari qatoriga kirgan edi.\nGapda qoʻllangan yasama soʻzlar miqdorini toping.",
+      "options": [
+        "5 ta",
+        "4 ta",
+        "3 ta",
+        "2 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_06",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Soʻz tarkibini oʻrganuvchi tilshunoslik boʻlimini aniqlang.",
+      "options": [
+        "fonetika",
+        "morfemika",
+        "grafika",
+        "leksika"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_07",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Asos haqida aytilgan qaysi fikr toʻgʻri emas?",
+      "options": [
+        "Soʻzning eng kichik ma’noli qismi asos deyiladi.",
+        "Asos soʻzning asosiy ma’nosini ifodalaydi.",
+        "Asos mustaqil holda qoʻllana oladi.",
+        "Asos soʻz yasovchi qoʻshimchalar qoʻshilgan sayin kengayib boradi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_08",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi fikr barcha qoʻshimchalar haqida bildirilgan hukm sanaladi?",
+      "options": [
+        "soʻzga yangi ma’no yuklaydi.",
+        "soʻzga qoʻshimcha ma’no yuklaydi.",
+        "mustaqil holda qoʻllana olmaydi.",
+        "soʻzlarni bir-biriga bogʻlaydi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_09",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda qoʻshimchalarning qoʻllanish oʻrniga koʻra ikki turi qoʻllangan?",
+      "options": [
+        "sergaplik, noqonuniy",
+        "dehqonchilik, temirchilik",
+        "kitobxonlar, iliqroq",
+        "aqlli—aqlsiz, paxtakor—itoatkor"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_10",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda qoʻshimchalarning vazifasiga koʻra ikki turi qoʻllangan?",
+      "options": [
+        "sergaplik, noqonuniy",
+        "dehqonchilik, temirchilik",
+        "kitobxonlar, iliqroq",
+        "aqlli—aqlsiz, paxtakor—itoatkor"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_11",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda qoʻshimchalarning tuzilishiga koʻra ikki turi qoʻllangan?",
+      "options": [
+        "sergaplik, noqonuniy",
+        "dehqonchilik, temirchilik",
+        "kitobxonlar, iliqroq",
+        "aqlli—aqlsiz, paxtakor—itoatkor"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_12",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda qoʻshimchalarning shakl va ma’no munosabatiga koʻra ikki turi qoʻllangan?",
+      "options": [
+        "sergaplik, noqonuniy",
+        "dehqonchilik, temirchilik",
+        "kitobxonlar, iliqroq",
+        "aqlli—aqlsiz, paxtakor—itoatkor"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_13",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda soʻz yasovchi qoʻshimchalar koʻrsatilgan?",
+      "options": [
+        "–dosh, -ona, -lan",
+        "–ala, -qiz, -mtir",
+        "–yap, -sin, -dan",
+        "–cha, -lab, -ay"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_14",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda lugʻaviy shakl yasovchi qoʻshimchalar koʻrsatilgan?",
+      "options": [
+        "–dosh, -ona, -lan",
+        "–ala, -qiz, -mtir",
+        "–yap, -sin, -dan",
+        "–cha, -lab, -ay"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_15",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda sintaktik shakl yasovchi qoʻshimchalar koʻrsatilgan?",
+      "options": [
+        "–dosh, -ona, -lan",
+        "–ala, -qiz, -mtir",
+        "–yap, -sin, -dan",
+        "–cha, -lab, -ay"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_16",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda soʻz yasovchi va shakl yasovchi shakldosh qoʻshimchalar koʻrsatilgan?",
+      "options": [
+        "–dosh, -ona, -lan",
+        "–ala, -qiz, -mtir",
+        "–yap, -sin, -dan",
+        "–cha, -lab, -ay"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_17",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Ayirmoq va qayirmoq fe’llariga qanday qoʻshimcha qoʻshilishi natijasida tovush tushishi sodir boʻladi?",
+      "options": [
+        "zamon qoʻshimchasi",
+        "nisbat qoʻshimchasi",
+        "mayl qoʻshimchasi",
+        "shaxs-son qoʻshimchasi"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_18",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Fe’llarning munosabat shakllari toʻgʻri koʻrsatilgan javobni toping.\n1) zamon qoʻshimchalari\n2) shaxs-son qoʻshimchalari\n3) nisbat qoʻshimchalari\n4) mayl qoʻshimchalari\n5) boʻlishsizlik qoʻshimchalari",
+      "options": [
+        "1,2,3,4,5",
+        "1,2,4",
+        "1,2,3",
+        "2,4,5"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_19",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Ismlarning munosabat shakllari toʻgʻri koʻrsatilgan javobni toping.\n1) egalik qoʻshimchalari\n2) kelishik qoʻshimchalari\n3) erkalash qoʻshimchalari\n4) kichraytirish qoʻshimchalari\n5) bogʻlamalar",
+      "options": [
+        "1,2,3,4,5",
+        "1,2,4",
+        "1,2,5",
+        "2,3,5"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_20",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Nimani eksang, shuni oʻrasan.\nUshbu maqolda qoʻllangan sintaktik shakl yasovchi qoʻshimchalar miqdorini aniqlang.",
+      "options": [
+        "6 ta",
+        "4 ta",
+        "3 ta",
+        "2 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_21",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Toʻqlikda ochlikni oʻyla, boyiganda muhtojlikni oʻyla.\nUshbu maqolda qoʻllangan soʻz yasovchi qoʻshimchalar miqdorini aniqlang.",
+      "options": [
+        "6 ta",
+        "5 ta",
+        "4 ta",
+        "3 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_22",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Lipillab yonayotgan shamning qizgʻish shu’lasida Olimxonning iztirob qalqigan kulcha yuzi qorayib koʻrinmoqda edi.\nUshbu gapda qoʻllangan lugʻaviy shakl yasovchi qoʻshimchalar miqdorini aniqlang.",
+      "options": [
+        "6 ta",
+        "5 ta",
+        "4 ta",
+        "3 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_23",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi qoʻshimchalar uch xil talaffuz qilinadi va uch xil yoziladi?",
+      "options": [
+        "–gina, -gan",
+        "–day, choq",
+        "–boz, -bon",
+        "–illa, -indi"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_24",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda ma’nodosh qoʻshimchalar berilmagan?",
+      "options": [
+        "–chi/-shunos",
+        "–li/-kor",
+        "–ona/-larcha",
+        "–kor/-dosh"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_25",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda zid ma’noli qoʻshimchalar berilmagan?",
+      "options": [
+        "–li/-siz",
+        "ser-/-mand",
+        "bo-/be-",
+        "no-/-li"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_26",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda shakldosh qoʻshimchalar berilmagan?",
+      "options": [
+        "–in, -oq, -ma",
+        "–ay, -ar, -sa",
+        "–gan, -ta, -jon",
+        "–im, -dir, -ar"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_28",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Ma’lumki, odatdagi tartib boʻyicha soʻzning ma’noli qismlari asos+soʻz yasovchi+lugʻaviy shakl yasovchi+sintaktik shakl yasovchi shaklida oʻrinlashadi. Qaysi javobda morfemalari ushbu tartib asosida joylashgan soʻz berilgan?",
+      "options": [
+        "isitkichlarni",
+        "anglamadi",
+        "hamkasblarimga",
+        "isitmalamoq"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_29",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda asosdosh soʻzlar berilgan?",
+      "options": [
+        "bordi, borsa, boray",
+        "gulning, guldir, gulim",
+        "sargʻish, sargʻimtir, sariqroq",
+        "suvsa, suvchi, sersuv"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_30",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda tub soʻz berilgan?",
+      "options": [
+        "koʻchki",
+        "turtki",
+        "tulki",
+        "tepki"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_31",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda yasama soʻz berilgan?",
+      "options": [
+        "siyosiy",
+        "axloqiy",
+        "ijtimoiy",
+        "madaniy"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_32",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Oyimga koʻmaklashdim.\nAjratib koʻrsatilgan soʻz nechta morfema(ma’noli qism)dan tashkil topgan?",
+      "options": [
+        "2 ta",
+        "3 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_33",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Musobaqa sizsiz oʻtmaydi.\nMusobaqaning gʻolibi sizsiz.\nBerilgan gaplarda –siz qanday qoʻshimcha sanaladi?",
+      "options": [
+        "soʻz yasovchi va shakl yasovchi qoʻshimcha",
+        "shakl yasovchi va soʻz yasovchi qoʻshimcha",
+        "har ikkisi soʻz yasovchi qoʻshimcha",
+        "har ikkisi shakl yasovchi qoʻshimcha"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_34",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Bolaning xoʻrsinib gapirganini koʻrgan doʻsti uning bu uyda qiynalib yashaganini darrov angladi. Berilgan gapda qoʻllangan yasama soʻzlar miqdorini aniqlang.",
+      "options": [
+        "5 ta",
+        "4 ta",
+        "3 ta",
+        "2 ta"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_35",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda morfemalarga boʻlinmaydigan soʻz berilgan?",
+      "options": [
+        "yutuq",
+        "huquq",
+        "buyruq",
+        "uzuq"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_36",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Xatosi oʻziga ayon boʻlgach, gapira olmay gʻuldirab javob berdi.\nBerilgan gapdagi yasama soʻzlar miqdorini aniqlang.",
+      "options": [
+        "2 ta",
+        "3 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_37",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda soʻz yasovchi va shakl yasovchi shakldosh qoʻshimchalar juftligi berilgan?",
+      "options": [
+        "oʻroq—qoʻrqoq",
+        "opam—yozdim",
+        "qizgʻish—yozish",
+        "suvsa—yozsa"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_38",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Tuyalar suvsizlikka chidamliligi bilan boshqa choʻl hayvonlaridan farqlanib turadi.\nBerilgan gapdagi soʻz yasovchi qoʻshimchalar miqdorini aniqlang.",
+      "options": [
+        "6 ta",
+        "5 ta",
+        "4 ta",
+        "3 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_39",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Oybek domla nihoyatda ziyraklik bilan , koʻpchilik nomdor insonlarda uchraydigan samimiyat va bolalarcha begʻuborlik bilan opaning gaplarini tasdiq etdi.\nGapda qoʻllangan yasama soʻzlar va soʻz yasovchi qoʻshimchalar miqdorini toping.",
+      "options": [
+        "7 ta/7 ta",
+        "5 ta/7 ta",
+        "6 ta/5 ta",
+        "5 ta/5 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_40",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Vahobjon boyagi qiz koʻrsatgan uy eshigining tugmasini bosdi.\nGapdagi yangi ma’no hosil qiluvchi, soʻzning lugʻaviy ma’nosini yangilovchi qoʻshimchalar miqdorini toping.",
+      "options": [
+        "2 ta",
+        "3 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_41",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Vahobjon boyagi qiz koʻrsatgan uy eshigining tugmasini bosdi.\nGapdagi soʻzning ma’nosiga qoʻshimcha ma’no yuklaydigan, soʻzning ma’nosini biroz oʻzgartiradigan qoʻshimchalar miqdorini toping.",
+      "options": [
+        "2 ta",
+        "3 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_42",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Vahobjon boyagi qiz koʻrsatgan uy eshigining tugmasini bosdi.\nGapdagi oʻzi qoʻshilgan soʻzni boshqa soʻzga bogʻlaydigan qoʻshimchalar miqdorini toping.",
+      "options": [
+        "2 ta",
+        "3 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_43",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda bir yetakchi va uch koʻmakchi morfemadan tashkil topgan leksema berilgan?",
+      "options": [
+        "terimchilik",
+        "temirchilik",
+        "dehqonchilik",
+        "kulolchilik"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_44",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi javobda ikki asosli soʻz berilmagan?",
+      "options": [
+        "darsxona",
+        "xushfe’l",
+        "kasbdosh",
+        "belbogʻ"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_45",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Asosi va yasalish asosi farqlanmaydigan soʻzni toping.",
+      "options": [
+        "boʻyoqchi",
+        "suvoqchi",
+        "tinchlik",
+        "doʻstlik"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_46",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "–ay qoʻshimchasi yordamida qanday soʻzlardan fe’l yasash mumkin?\n1) ot 2) sifat 3) ravish 4) fe’l",
+      "options": [
+        "1,2,3,4",
+        "1,2,3",
+        "1,2,4",
+        "1,3"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_47",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Sonning ma’no turlarini hosil qiluvchi qoʻshimchalar vazifasiga koʻra qanday qoʻshimchalar sirasiga mansub?",
+      "options": [
+        "soʻz yasovchi qoʻshimchalar",
+        "shakl yasovchi qoʻshimchalar",
+        "old qoʻshimchalar",
+        "ort qoʻshimchalar"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_48",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Ozaytirma va qiyosiy daraja qoʻshimchalari qoʻllanish oʻrniga koʻra qanday qoʻshimchalar sirasiga mansub?",
+      "options": [
+        "soʻz yasovchi qoʻshimchalar",
+        "shakl yasovchi qoʻshimchalar",
+        "old qoʻshimchalar",
+        "ort qoʻshimchalar"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_49",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Quyida qayd etilgan qoʻshimchalarning fe’llarga qoʻshilish ketma-ketligini aniqlang.\n1) zamon qoʻshimchalari;\n2) shaxs-son qoʻshimchalari;\n3) nisbat qoʻshimchalari;\n4) boʻlishsizlik qoʻshimchalari.",
+      "options": [
+        "1,2,3,4",
+        "3,4,1,2",
+        "4,3,2,1",
+        "4,2,3,1"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "turon_morfemika_50",
+      "type": "quiz",
+      "bolim": "Morfemika",
+      "question": "Qaysi gapda sodda yasama fe’l qoʻllanmagan?",
+      "options": [
+        "Yuragim hayajondan gupullab urar edi.",
+        "Pastda esa odamni oqizadigan katta suv shovullab oqyapti.",
+        "Hamma yoq jim. Faqat pashsha gʻingʻillaydi, bemor inqillaydi.",
+        "Goho otning tuyogʻi silliq toshda sirgʻalib ketadi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
     }
   ],
   "open_tasks": [
