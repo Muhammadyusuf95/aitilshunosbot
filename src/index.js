@@ -97,3 +97,5 @@ export default {
     execCtx.waitUntil(runScheduled(ctx, event.cron).catch(err => console.error("Cron error:", err)));
   },
 };
+
+export { ContestRunner } from "./contest.runner.js";
