@@ -62,7 +62,6 @@ export function validateQuestion(q) {
     .filter(Boolean);
 
   if (options.length < 2) return null;
-  while (options.length < 4) options.push("—");
 
   const rawAns =
     q.correct_option_id ?? q.correct ?? q.answer ?? q.javob ?? q.ans ?? q.togri_javob ?? q.right ?? 0;
@@ -85,6 +84,8 @@ export function validateQuestion(q) {
     }
   }
 
+  if (correct < 0 || correct >= options.length) correct = 0;
+
   return {
     question,
     options,
@@ -97,10 +98,15 @@ export function validateQuestion(q) {
 const RAW = extractRawList(BAZA);
 const ALL = [];
 const BY_SEC = {};
+const SEEN_KEYS = new Set();
 
 for (const q of RAW) {
   const v = validateQuestion(q);
   if (v) {
+    // Bir xil savol matni ikki marta kirib qolmasin (bazada takrorlar bor)
+    const key = questionKey(v);
+    if (SEEN_KEYS.has(key)) continue;
+    SEEN_KEYS.add(key);
     ALL.push(v);
     if (!BY_SEC[v.bolim]) BY_SEC[v.bolim] = [];
     BY_SEC[v.bolim].push(v);
@@ -191,7 +197,7 @@ export async function sampleBmb30(db, uid) {
   return pickNonRepeating(db, uid, ALL, 30);
 }
 
-export async function sampleAttestatsiya(db, uid, count = 35) {
+export async function sampleAttestatsiya(db, uid, count = 40) {
   return pickNonRepeating(db, uid, ALL, count);
 }
 
@@ -240,7 +246,10 @@ export function dailyQuestion(today = null) {
     h ^= today.charCodeAt(i);
     h = Math.imul(h, 16777619);
   }
-  return ALL[(h >>> 0) % ALL.length];
+  // Kun savoli kanalga quiz-poll bo'lib ketadi — shuning uchun poll chegarasiga sig'adigan savollardan tanlanadi
+  const pool = ALL.filter(isPollSafe);
+  const src = pool.length ? pool : ALL;
+  return src[(h >>> 0) % src.length];
 }
 
 export function questionKey(q) {
@@ -254,4 +263,65 @@ export function questionKey(q) {
   h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
   h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
   return ((h2 >>> 0).toString(16).padStart(8, "0") + (h1 >>> 0).toString(16).padStart(8, "0")).slice(0, 12);
+}
+
+
+// ===== v15: umumiy yordamchilar (musobaqa, kanal viktorinasi, aralashtirish xavfsizligi) =====
+
+/** Telegram quiz-poll cheklovlari: savol <= 300 (prefiks uchun 8 belgi zaxira), variant <= 100, 2-4 ta, takrorsiz. */
+export function isPollSafe(q) {
+  if (!q || !q.question || q.question.length > 292) return false;
+  if (!Array.isArray(q.options) || q.options.length < 2 || q.options.length > 10) return false;
+  if (q.options.some(o => !o || o.length > 100)) return false;
+  const low = q.options.map(o => o.trim().toLowerCase());
+  return new Set(low).size === low.length;
+}
+
+const POSITIONAL_RE = /barcha|hammasi|ikkalasi|ikkisi|yuqoridagi|quyidagi|hech\s*biri|\b[a-dA-D]\s*(?:va|,|-)\s*[a-dA-D]\b|javob\s+yo['ʻ’`]q/i;
+
+/** "Barchasi", "A va B" kabi variantlar joyi o'zgarsa ma'nosini yo'qotadi — bunday savollarda tartib saqlanadi. */
+export function safeToShuffle(q) {
+  return !q.options.some(o => POSITIONAL_RE.test(o));
+}
+
+/** Variantlarni (mumkin bo'lsa) aralashtiradi. { options, correct } qaytaradi. */
+export function shuffleOptions(q, rng = Math.random) {
+  const idx = q.options.map((_, i) => i);
+  if (safeToShuffle(q)) {
+    for (let i = idx.length - 1; i > 0; i--) {
+      const j = Math.floor(rng() * (i + 1));
+      [idx[i], idx[j]] = [idx[j], idx[i]];
+    }
+  }
+  return { options: idx.map(i => q.options[i]), correct: idx.indexOf(q.correct_option_id) };
+}
+
+export function allQuestions() { return ALL; }
+export function questionsOfSection(name) { return BY_SEC[name] || []; }
+export function pollEligible() { return ALL.filter(isPollSafe); }
+
+/** Deterministik tasodifiy sonlar generatori (bir kun uchun hamma uchun bir xil savollar). */
+export function seededRng(seedStr) {
+  let h = 1779033703 ^ String(seedStr).length;
+  for (let i = 0; i < seedStr.length; i++) {
+    h = Math.imul(h ^ String(seedStr).charCodeAt(i), 3432918353);
+    h = (h << 13) | (h >>> 19);
+  }
+  let a = h >>> 0;
+  return function () {
+    a = (a + 0x6D2B79F5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+export function seededShuffle(arr, rng) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
 }
