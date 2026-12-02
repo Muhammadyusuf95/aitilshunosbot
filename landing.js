@@ -29,7 +29,7 @@ ul{padding-left:20px;color:var(--mu)}footer{margin-top:40px;color:var(--mu);font
 ${stat(st.users, "foydalanuvchi")}${st.channel ? stat(st.channel, "kanal a'zosi") : ""}${stat(st.tests, "yechilgan test")}${stat(st.questions, "savollar bazasi")}
 </div>
 <a class="cta" href="https://t.me/${bot}">🚀 Botni ochish</a>${cfg.CHANNEL_URL ? `<a class="sec" href="${esc(cfg.CHANNEL_URL)}">📢 Kanal</a>` : ""}
-<ul><li>🎯 Tezkor testlar, BMB 30, Attestatsiya</li><li>✍️ Esse tekshirish va imlo</li><li>🔤 Lotin ↔ Kirill alifbo o'girish</li><li>🏆 Reyting, seriya va yutuqlar</li></ul>
+<ul><li>🎯 Tezkor testlar, BMB 30, Attestatsiya 40</li><li>🏆 Kunlik musobaqalar va oylik reyting</li><li>📚 Online darslar · ✍️ Esse tekshirish</li><li>🔤 Lotin ↔ Kirill alifbo o'girish</li></ul>
 <footer>v${esc(cfg.BOT_VERSION)} · Statistika har 10 daqiqada yangilanadi</footer>
 </main></body></html>`;
 }

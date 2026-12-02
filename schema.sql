@@ -156,3 +156,55 @@ CREATE INDEX IF NOT EXISTS idx_jobs_status ON jobs(status);
 
 CREATE INDEX IF NOT EXISTS idx_users_status ON users(status);
 CREATE INDEX IF NOT EXISTS idx_users_last_active ON users(last_active);
+
+-- ===== v15: kunlik musobaqalar, oylik reyting, darslar (qayta ishga tushirish xavfsiz) =====
+
+-- Oylik umumiy reyting: har oy uchun alohida qator (oy almashganda reyting o'z-o'zidan 0 dan boshlanadi, hech narsa o'chirilmaydi)
+CREATE TABLE IF NOT EXISTS monthly_points (
+    month TEXT NOT NULL,
+    user_id INTEGER NOT NULL,
+    points INTEGER DEFAULT 0,
+    PRIMARY KEY (month, user_id)
+);
+CREATE INDEX IF NOT EXISTS idx_mp_rank ON monthly_points(month, points DESC);
+
+-- Oylik takliflar (oy yakunida "Oy elchisi" e'lon qilinadi)
+CREATE TABLE IF NOT EXISTS monthly_invites (
+    month TEXT NOT NULL,
+    user_id INTEGER NOT NULL,
+    n INTEGER DEFAULT 0,
+    PRIMARY KEY (month, user_id)
+);
+
+-- Kunlik musobaqa savollari: hamma uchun bir xil to'plam (kun + tur bo'yicha bitta qator)
+CREATE TABLE IF NOT EXISTS contests (
+    day TEXT NOT NULL,
+    kind TEXT NOT NULL,
+    title TEXT,
+    questions TEXT NOT NULL,
+    created_at INTEGER NOT NULL,
+    PRIMARY KEY (day, kind)
+);
+
+-- Musobaqa natijalari: har bir foydalanuvchi har kuni har bir turdan bitta reytingli urinish
+CREATE TABLE IF NOT EXISTS contest_results (
+    day TEXT NOT NULL,
+    kind TEXT NOT NULL,
+    user_id INTEGER NOT NULL,
+    name TEXT,
+    correct INTEGER DEFAULT 0,
+    total INTEGER DEFAULT 0,
+    score REAL DEFAULT 0,
+    duration REAL DEFAULT 0,
+    created_at TEXT,
+    PRIMARY KEY (day, kind, user_id)
+);
+CREATE INDEX IF NOT EXISTS idx_cr_rank ON contest_results(day, kind, score DESC, duration ASC);
+
+-- Online darslar: ko'rilgan darslar (jarayon)
+CREATE TABLE IF NOT EXISTS lesson_views (
+    user_id INTEGER NOT NULL,
+    lesson_id TEXT NOT NULL,
+    viewed_at TEXT,
+    PRIMARY KEY (user_id, lesson_id)
+);

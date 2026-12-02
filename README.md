@@ -1,75 +1,83 @@
-# AI Tilshunos v13.0
+# AI Tilshunos — Telegram bot (Cloudflare Workers + D1 + Durable Objects)
 
-Ona tili va adabiyot bo'yicha Telegram bot: abituriyent, o'qituvchi, talaba va tadqiqotchilar uchun.
+Bot **100% offline baza** asosida ishlaydi: hech qanday sun'iy intellekt yoki tashqi API'ga bog'liq emas. Savollar `src/data/baza.json` dan olinadi.
 
-## Ishga tushirish
-1. `pip install -r requirements.txt`
-2. `.env.example` ni `.env` ga nusxalab to'ldiring (yoki hosting "Environment" bo'limiga kiriting). **Majburiy:** `TELEGRAM_TOKEN`, `GEMINI_API_KEY`.
-3. `python main.py`
+## Nima o'zgardi (v15)
 
-`DATABASE_URL` (Neon/Postgres) bo'lmasa, bot avtomatik SQLite bilan ishlaydi. Eski `users` jadvali saqlanadi, yangi ustunlar o'zi qo'shiladi.
-Bot kanalda (`CHANNEL_USERNAME`) **admin** bo'lishi kerak (obunani tekshirish va avto-post uchun).
+- Barcha AI'ga bog'liq qismlar olib tashlandi (`ai.js`, AI limitlari, «Ilmiy tadqiqot» generatori).
+- **Kunlik musobaqalar** va **kanal dasturi** (pastda).
+- **Oylik umumiy reyting** (har oy 0 dan, oy oxirida kanalda e'lon) + har test bo'yicha alohida reyting.
+- **📚 Online dars** bo'limi (siz joylaydigan baza, offline).
+- **🎓 Milliy sertifikat** ichida: ✍️ Esse tekshirish (offline) va 📂 Materiallar (siz joylaydigan baza).
+- Menyu ixchamlashtirildi (10 ta tugma), attestatsiya 40 savolga o'tkazildi.
+- Xatolar tuzatildi: bazadagi takroriy savollar (27 ta), «Barchasi/A va B» variantlari aralashganda ma'nosini yo'qotishi, 3 variantli savollarda «—» tugmasi, bo'g'in sanashda `ʻ` belgisi unli deb hisoblanishi, imlo tekshiruvidagi yolg'on xabarlar, esse uchun cheksiz XP.
 
-## Tuzilma
+## Kunlik jadval (Toshkent vaqti)
+
+| Vaqt | Kanalda | Botda |
+|---|---|---|
+| 07:30 | Kun savoli — quiz-poll | `/start daily` |
+| 19:00–19:09 | Aralash test: 10 ta quiz-poll, har biri 30 soniya (har daqiqada bittadan), to'g'ri javob ko'rinadi | — |
+| ~19:10 | Kreativ post: 3 ta testga havola tugmalari | — |
+| 19:30 | «BMB testi boshlandi» posti | BMB 30 savol, har biriga 30 soniya |
+| 20:00 | «Mavzulashtirilgan test» posti (kun mavzusi bilan) | 30 savol, bitta mavzu, 30 soniya |
+| 21:00 | «Attestatsiya testi» posti | 40 savol, 30 soniya |
+| 23:10 | Kun natijalari (TOP-5), TOP-3 ga bonus XP | — |
+| Oyning oxirgi kuni 23:30 | Oylik reyting e'loni (TOP-10 + «Oy elchilari») | — |
+
+- Musobaqa har kuni **bitta reytingli urinish**; yangi urinish **22:45** gacha boshlanadi. Savollar hamma uchun bir xil, bir kunda takrorlanmaydi.
+- Har savolga 30 soniya **aniq** (Durable Object alarmi). Vaqt tugasa, savol o'zi o'tkaziladi. Ketma-ket 2 savolga javob bo'lmasa, test to'xtatiladi.
+- Ball: BMB — 1.1/2.1/3.1 mezon (max 63.0), Attestatsiya — 100 ballik, Mavzu — to'g'ri javoblar soni. Teng ballda tezroq tugatgan oldinda.
+- Natijadan keyin ikkita reyting alohida ko'rsatiladi: **shu testdagi o'rin** va **oylik umumiy reytingdagi o'rin**. 🏆 Reyting bo'limida: BMB / Mavzu / Attestatsiya (bugun), Oylik, O'tgan oy, Jami XP.
+- Oylik reyting `monthly_points` jadvalida oy kaliti bilan saqlanadi — oy almashganda avtomatik 0 dan boshlanadi, hech narsa o'chirilmaydi.
+
+## O'rnatish (GitHub → Cloudflare)
+
+1. Zipni oching, GitHub'ga yuklang. Cloudflare (Workers Builds) deploy qiladi.
+2. **D1 jadvallarini yangilang** (xavfsiz, mavjud ma'lumot o'chmaydi):  
+   `npx wrangler d1 execute aitilshunos-db --remote --file=./schema.sql`  
+   (yoki Cloudflare Dashboard → D1 → Console'ga `schema.sql` mazmunini qo'ying)
+3. Secrets (Worker → Settings → Variables): `TELEGRAM_TOKEN`, `WEBHOOK_SECRET`.
+4. Webhook (bir marta, buyruqlar va bot tavsifi ham yangilanadi): brauzerda `https://<worker-domeni>/set-webhook?secret=<WEBHOOK_SECRET>` ni oching.
+5. Botni kanalda **administrator** qiling: xabar yuborish, xabarni mahkamlash, kanal ma'lumotlarini o'zgartirish huquqlari bilan.
+6. Botda `/admin` → **📌 Kanal qo'llanmasi (pin)** — jadval posti joylanadi va pin qilinadi.
+7. Triggerlar `wrangler.toml` da e'lon qilingan (2 ta cron). Ikkinchisi (`* 14 * * *`) `src/cron.js` dagi `POLL_CRON` bilan bir xil bo'lishi shart.
+
+> Free rejada: 5 tagacha cron, Durable Objects (SQLite) bor — barchasi sig'adi. Foydalanuvchilar ko'payganda (10 000+) ommaviy xabar yuborish daqiqasiga 30 ta bilan cheklangani sababli Workers Paid rejasi tavsiya etiladi.
+
+## Online dars bazasini joylash
+
+Fayl: `src/data/darslar.json`. Namuna: `docs/darslar.namuna.json`.
+
+```json
+{ "bolimlar": [ { "nom": "Morfologiya", "emoji": "📘",
+  "darslar": [ { "nom": "Ot so'z turkumi", "matn": "…", "test_bolim": "Ot" } ] } ] }
 ```
-main.py            kirish nuqtasi
-app/config.py      sozlamalar (faqat muhit o'zgaruvchilari)
-app/db.py          Postgres/SQLite qatlami
-app/ai.py          Gemini (zaxira modellar, JSON, rasm)
-app/questions.py   savollar: baza.json + AI aralash
-app/practice.py    yakka mashq mantiqi
-app/textfmt.py     Markdown→HTML, uzun matnni bo'lish
-app/handlers/      core, tools, essays, tests, group, profile, admin, inline
-app/web.py         Mini-App reyting + /health
-app/scheduler.py   kunlik avto-post
-data/              baza.json, namunaviy esselar
-tests/             pytest (soxta Telegram bilan)
+
+- `nom`, va `matn` / `havola` / `fayl` dan kamida bittasi majburiy.
+- `matn` — oddiy matn (abzatslar bo'sh qator bilan). Uzun matn sahifalarga bo'linadi.
+- `test_bolim` (ixtiyoriy) — dars oxirida «🎯 Shu mavzuda test» tugmasi, savollar bazadan olinadi (bo'lim yoki kalit so'z).
+- `fayl` (ixtiyoriy) — Telegram `file_id` yoki https havola. **file_id olish:** admin sifatida botga hujjat/video/audio yuboring — bot file_id ni qaytaradi.
+- Yangi dars ochilganda +3 XP, ko'rilgan darslar ✅ bilan belgilanadi.
+- Fayl bo'sh bo'lsa, bo'lim «Darslar tez orada joylanadi» deb ko'rinadi.
+
+## Milliy sertifikat materiallari
+
+Fayl: `src/data/sertifikat.json`. Namuna: `docs/sertifikat.namuna.json`. Maydonlar: `nom`, `bolim` (guruhlash), `matn`, `havola`, `fayl`. Esse namunalari — `src/data/essays.json`.
+
+## Esse tekshirish (offline)
+
+Ball qo'ymaydi (mazmunni qoidalar bilan baholab bo'lmaydi); hajm, abzatslar, gap uzunligi, bosh harf, takrorlangan so'zlar, leksik xilma-xillik, h/x, oʻ/gʻ, tinish belgilarini tekshiradi. Kuniga 3 ta tekshiruv uchun +15 XP.
+
+## Savollar bazasini yangilash
+
+`src/data/baza.json` → `tests` ro'yxati. Har savol: `question`, `options` (2–4 ta), `correct_option_id`, `explanation`, `bolim`. Kanal poll'lari uchun savol ≤ 292 belgi, variant ≤ 100 belgi bo'lsin (uzunlari avtomatik chetlab o'tiladi). Mavzulashtirilgan test uchun bo'limda kamida 30 savol bo'lishi kerak.
+
+## Mahalliy tekshiruv
+
 ```
-Testlar: `python -m pytest tests -q`
-
-## Kanal jadvali (Toshkent vaqti, `BOT_TZ` bilan o'zgaradi)
-07:30 Kun savoli · 19:30 Tezkor 10 talik · 20:00 Mavzulashtirilgan 30 talik · 20:30 BMB 30 talik · 21:00 Attestatsiya 40 talik.
-Bot kanalda **admin** bo'lib, post va so'rovnoma yuborish huquqiga ega bo'lishi shart. Kanal so'rovnomalari anonim (Telegram cheklovi).
-
-## Mavzu himoyasi (v13)
-Bot faqat til, adabiyot va filologik ilmiy tadqiqot bo'yicha javob beradi. Taqiqlangan: din, siyosat, davlat/rahbar/amaldorni maqtash yoki tanqid, qonunchilik, ekstremizm, haqorat, behayo mazmun, tibbiyot/huquq/moliya va boshqa sohalar.
-Qatlamlar (`app/security.py`, `app/ai.py`):
-1. **Kirish filtri** — toifalarga ajratadi (`classify`): qat'iy (ekstremizm, haqorat, behayo, injection — 2 ball) va mavzudan tashqari (1 ball). Kirill→lotin, apostrof, leet (`h@qorat`), harf oralig'i (`s i y o s a t`), cho'zilgan harflar, rus va ingliz o'zaklari hisobga olinadi.
-2. **Noaniq so'zlar** («vazir», «hokim», «imom», «sud», «dori»…) faqat til/adabiyot konteksti bo'lmaganda to'siladi; kontekst bo'lsa, qaror AI'ga qoldiriladi. Ro'yxatlar `security.py` boshida — `SOFT` ga ko'chirsangiz yumshaydi, `RELIGION`/`POLITICS` ga qo'shsangiz qattiqlashadi.
-3. **Prompt-injection himoyasi** — foydalanuvchi matni `<<<MATN … MATN>>>` ichida «faqat ma'lumot» sifatida beriladi; «ko'rsatmani unut», «system prompt» kabi urinishlar 2 ball.
-4. **Gemini safety settings** (nafrat, ta'qib, behayo, xavfli mazmun) + `OFFTOPIC_REFUSED`.
-5. **Chiqish filtri** — AI javobi va AI yaratgan test savollari ham tekshiriladi.
-6. **O'ziga zarar** haqida yozilsa — jazo emas, g'amxo'r javob (ball yozilmaydi).
-7. **Ogohlantirishlar:** 24 soatda 3 ball → 24 soat AI cheklovi (bazada saqlanadi, qayta ishga tushsa ham yo'qolmaydi). Admin: `/unblock ID`, `/xavfsizlik` (hisobot). Foydalanuvchilar uchun: `/qoidalar`.
-
-## Cloudflare / konteyner
-`Dockerfile` tayyor (`python main.py`, `/health` tekshiruvi, 8080-port). Bot **long-polling** va fon oqimlari bilan ishlaydi, shuning uchun oddiy Cloudflare Workers'da emas, **doimiy ishlaydigan konteynerda** (Cloudflare Containers yoki VPS) turishi kerak. Konteyner diski vaqtinchalik — **`DATABASE_URL` (Neon/Postgres) ni albatta o'rnating**, aks holda reyting, seriya va cheklovlar qayta ishga tushganda yo'qoladi. `KEEP_ALIVE` faqat Render kabi uxlab qoladigan hostingda kerak (standart: o'chiq).
-
-
-## v12.1 — o'sish funksiyalari
-- 🔗 Kanal → bot: kanal postlari/yakuniy xabarlarda botga o'tish tugmalari (`?start=daily|quick`)
-- 🔔 Eslatmalar: kuniga 18:00 da (seriya uzilishi arafasida / 3 kun kirmaganlarga), `/eslatma` bilan o'chirish
-- 🏆 Haftalik g'oliblar: yakshanba 19:00, TOP-3 kanalga + XP + nishon. Sovrin matni: `WEEKLY_PRIZE` env
-- 📅 Imtihon sanog'i va kunlik reja (➕ Yana → Imtihon sanasi)
-- 🖼 Natija kartochkasi (PNG, Pillow) — test yakunida
-- ⚔️ Do'st bilan bellashuv (`?start=duel_ID`)
-- 🏫 Sinf rejimi: o'qituvchi sinf kodi, topshiriq, natijalar; o'quvchi `?start=cls_KOD`
-Soddalashtirish: Aqliy mashq olib tashlandi, Qadimgi turkiy → etimologiyaga qo'shildi, Tadqiqotchi → Til asboblari ichida, asosiy menyu qisqartirildi.
-
-
-## v12.2 — quiz testlarining yangi tartibi
-- ✋ **Lobby:** har bir guruh/kanal testi kamida **2 kishi** «Men tayyorman»ni bosgach boshlanadi (`MIN_PLAYERS`). Bir kishi ikki marta bossa hisoblanmaydi; «Hozir boshlash» olib tashlandi.
-- ⏸ **Pauza:** ketma-ket 2 ta savolga hech kim javob bermasa, test to'xtaydi va kamida bir kishi «▶️ Davom etish»ni bosgach davom etadi. `QUIZ_PAUSE_MAX_MIN` (standart 60) daqiqa ichida bosilmasa, test yakunlanadi.
-- 🕒 **Jadval:** kanaldagi asosiy vaqtlar saqlanadi. Faqat pauza davomiyligi shu kungi keyingi testlarga qo'shiladi (kv: `sched_shift:SANA`). Lobby keyingi test vaqtiga ulguradigan qilib yopiladi, shuning uchun ishtirokchi kutish jadvalni surmaydi; oxirgi test lobbisi `LAST_LOBBY_MIN` daqiqa ochiq.
-- 📝 **Ochiq savollar:** so'rovnomalar endi yopilmaydi (`open_period` yo'q). Test tugagach kirgan odam avval o'z variantini belgilaydi, shundan so'ng to'g'ri javob va izohni ko'radi; javob belgilamaganga savol ishlanmagandek ko'rinadi. Reytingga faqat savol vaqti ichidagi javoblar kiradi.
-- 📅 `/jadval` — bugungi kanal jadvali (surilgan vaqtlar bilan); 🔔 `/testxabar` — lobby ochilganda xabar olish (faqat foydalanuvchi o'zi yoqsa; 20 daqiqada ko'pi bilan 1 ta xabar).
-- 📣 Lobbida «Do'stni chaqirish» tugmasi, yakuniy xabarda «Test boshiga o'tish» havolasi.
-- Kanal so'rovnomalaridagi ovozlarni bilish uchun bot `poll` yangilanishlarini ham qabul qiladi (`allowed_updates`).
-
-## v12.3 — kanal testi reytingi botda
-- 🏆 Kanal testi yakunlangach, kanal postidagi «Test reytingi (botda)» tugmasi botdagi shu testning reytingini ochadi.
-- Kanal so'rovnomalari anonim bo'lgani uchun, kanal ovozlari reytingga kirmaydi. Test savollari saqlanadi (`channel_tests`) va foydalanuvchi uni botda «📝 Testni botda ishlash» orqali ishlaydi.
-- Har bir test o'z reytingiga ega (`channel_results`): to'g'ri javoblar soni, teng bo'lsa — tezlik. Har kishi uchun faqat birinchi urinish hisobga olinadi. Ishtirokchilar ko'paygani sari o'rinlar o'zgaradi («🔄 Yangilash»).
-- Botda ishlangan natija umumiy reytingga ham qo'shiladi (XP va haftalik TOP).
-- `/testlar` — so'nggi kanal testlari ro'yxati va ularning reytingi.
-- Havola: `?start=ct_ID`.
+npm install
+npm test                 # 122 ta avtomatik test
+cp dev.vars.example .dev.vars
+npm run db:init:local && npm run dev
+```

@@ -2,6 +2,8 @@ import { esc, card } from "../textfmt.js";
 import { totalCount, searchTopicQuestions } from "../bank.js";
 import { enqueueBroadcast } from "../jobs.js";
 import { adminMenu, adminUsersNav, confirmKb, btn } from "../keyboards.js";
+import { tashkentDate, tashkentMonth } from "../config.js";
+import { postMonthlyRanking, postDailyResults, channelGuideText, channelGuideKb, channelDescription } from "../channel.js";
 
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 
@@ -10,7 +12,7 @@ export async function openAdminMenu(ctx, chatId, editMid = null) {
   const s = await ctx.db.summaryCounts();
   const txt = card(
     "🛡 Admin boshqaruv paneli",
-    `Cloudflare Workers · ${ctx.cfg.BOT_VERSION} (Avtonom)`,
+    `Cloudflare Workers · ${ctx.cfg.BOT_VERSION}`,
     `👥 Jami foydalanuvchilar: <b>${c.total}</b> (faol: ${c.active}, blok: ${c.blocked})\n` +
     `📅 Bugun faol: <b>${c.today}</b> · Haftada: <b>${c.week}</b>\n` +
     `📝 Yechilgan testlar: <b>${s.tests}</b> (${s.participants} qatnashchi)\n` +
@@ -109,17 +111,25 @@ export async function handleAdminCallback(ctx, cq, data) {
     return true;
   }
   if (sub === "ch_board") {
-    const rows = await ctx.db.leaderboard("week", 10);
-    const medals = ["🥇", "🥈", "🥉"];
-    const lines = rows.map((r, i) => `${i < 3 ? medals[i] : `${i + 1}.`} <b>${esc(r.name)}</b> — ${r.correct}/${r.total}`);
-    const post = card(
-      "🏆 Haftalik bilimdonlar reytingi",
-      `@${ctx.cfg.BOT_USERNAME}`,
-      (lines.join("\n") || "Hali natijalar yo'q") +
-      `\n\n🎯 Siz ham bilimingizni sinang: @${ctx.cfg.BOT_USERNAME}`
-    );
-    await ctx.tg.sendHtml(ctx.cfg.CHANNEL_USERNAME, post);
-    await ctx.tg.sendHtml(chatId, "✅ Haftalik reyting kanalga joylandi!");
+    const ok = await postMonthlyRanking(ctx, tashkentMonth(), { final: false });
+    await ctx.tg.sendHtml(chatId, ok ? "✅ Oylik reyting kanalga joylandi!" : "ℹ️ Bu oy hali reyting ma'lumotlari yo'q.");
+    return true;
+  }
+  if (sub === "ch_day") {
+    const ok = await postDailyResults(ctx, tashkentDate());
+    await ctx.tg.sendHtml(chatId, ok ? "✅ Bugungi natijalar kanalga joylandi (TOP-3 ga bonus berildi)." : "ℹ️ Bugun hali musobaqa natijalari yo'q.");
+    return true;
+  }
+  if (sub === "ch_guide") {
+    try {
+      const m = await ctx.tg.sendHtml(ctx.cfg.CHANNEL_USERNAME, channelGuideText(ctx.cfg), channelGuideKb(ctx.cfg));
+      const notes = [];
+      try { await ctx.tg.pinChatMessage(ctx.cfg.CHANNEL_USERNAME, m.message_id); notes.push("📌 postni pin qildim"); } catch { notes.push("⚠️ pin qilish uchun botga «Xabarlarni mahkamlash» huquqi kerak"); }
+      try { await ctx.tg.setChatDescription(ctx.cfg.CHANNEL_USERNAME, channelDescription()); notes.push("📝 kanal tavsifi yangilandi"); } catch { notes.push("⚠️ tavsifni o'zgartirish uchun botga «Kanal ma'lumotlarini o'zgartirish» huquqi kerak"); }
+      await ctx.tg.sendHtml(chatId, `✅ Kanal qo'llanmasi joylandi.\n${notes.join("\n")}`);
+    } catch (e) {
+      await ctx.tg.sendHtml(chatId, `⚠️ Kanalga yuborib bo'lmadi: ${esc(e.message)}\nBot kanalda admin va xabar yuborish huquqiga ega ekanini tekshiring.`);
+    }
     return true;
   }
   if (sub === "export") {
@@ -148,7 +158,7 @@ export async function handleAdminCallback(ctx, cq, data) {
         `• Runtime: <b>Cloudflare Workers (Edge)</b>\n` +
         `• D1 Database: <b>OK (${dbMs} ms)</b>\n` +
         `• Durable Objects (Guruh viktorina): <b>Faol</b>\n` +
-        `• Ishlash rejimi: <b>100% Avtonom baza (${totalCount()} savol) ✅</b>`
+        `• Ishlash rejimi: <b>Offline baza (${totalCount()} savol) ✅</b>`
       )
     );
     return true;

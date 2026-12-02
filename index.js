@@ -9,6 +9,7 @@ import { publicStats } from "./stats.js";
 import { landingHtml } from "./landing.js";
 import { COMMANDS, DESCRIPTION } from "./profile.js";
 export { QuizRoom } from "./quiz_room.js";
+export { ContestRunner } from "./contest_runner.js";
 
 const MAX_BODY = 256 * 1024; // webhook tanasi uchun yuqori chegara
 

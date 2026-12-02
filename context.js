@@ -1,6 +1,5 @@
-import { tashkentDate } from "./config.js";
 import { esc } from "./textfmt.js";
-import { classify, isHard, warningFor, BLOCKED_TEXT, SELFHARM_TEXT, STRIKE_LIMIT, STRIKE_WINDOW } from "./security.js";
+import { isHard, warningFor, BLOCKED_TEXT, SELFHARM_TEXT, STRIKE_LIMIT, STRIKE_WINDOW } from "./security.js";
 import { subscribeKb } from "./keyboards.js";
 
 export class BotContext {
@@ -58,7 +57,6 @@ export class BotContext {
     }
   }
 
-  /** AI mavzudan tashqari deb rad etdi: kutish xabarini o'chiradi, ball yozadi. */
   /** Cheklangan (blok) foydalanuvchimi? */
   async isBlocked(uid) {
     if (this.isAdmin(uid)) return false;
@@ -85,46 +83,6 @@ export class BotContext {
   async refuse(chatId, waitMsgId, uid) {
     try { if (waitMsgId) await this.tg.deleteMessage(chatId, waitMsgId); } catch {}
     await this.violation(uid, chatId, "offtopic");
-  }
-
-  async checkAiGuard(uid, chatId, text = "") {
-    if (this.isAdmin(uid)) return true;
-
-    const now = Math.floor(Date.now() / 1000);
-    const blockedUntil = Number((await this.db.kvGet(`block:${uid}`, 0)) || 0);
-    if (now < blockedUntil) {
-      await this.tg.sendHtml(chatId, BLOCKED_TEXT);
-      return false;
-    }
-
-    const category = text ? classify(text) : null;
-    if (category) {
-      await this.violation(uid, chatId, category);
-      return false;
-    }
-
-    const lastAi = Number((await this.db.kvGet(`last_ai:${uid}`, 0)) || 0);
-    const wait = this.cfg.AI_COOLDOWN_SEC - (now - lastAi);
-    if (wait > 0) {
-      await this.tg.sendHtml(chatId, `⏳ Biroz kuting — yana <b>${Math.ceil(wait)} soniyadan</b> so'ng urinib ko'ring.`);
-      return false;
-    }
-
-    const today = tashkentDate();
-    const dKey = `ai_daily:${uid}:${today}`;
-    const used = Number((await this.db.kvGet(dKey, 0)) || 0);
-    if (used >= this.cfg.AI_DAILY_LIMIT) {
-      await this.tg.sendHtml(
-        chatId,
-        `📊 Bugungi AI so'rovlar limiti (<b>${this.cfg.AI_DAILY_LIMIT} ta</b>) tugadi. ` +
-        "Bazadagi testlar, kun savoli va alifbo o'girish cheklovsiz ishlaydi!"
-      );
-      return false;
-    }
-
-    await this.db.kvSet(`last_ai:${uid}`, now);
-    await this.db.kvSet(dKey, used + 1);
-    return true;
   }
 
   async ensureSub(uid, chatId, user = null, cbId = null) {

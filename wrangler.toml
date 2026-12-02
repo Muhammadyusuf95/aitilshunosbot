@@ -11,28 +11,37 @@ database_id = "bc4fb011-93e5-466f-8226-fd8ea29a358c"
 name = "QUIZ_ROOM"
 class_name = "QuizRoom"
 
+[[durable_objects.bindings]]
+name = "CONTEST_RUNNER"
+class_name = "ContestRunner"
+
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["QuizRoom"]
 
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["ContestRunner"]
+
 [triggers]
-# Bitta trigger yetarli: kod ichida Toshkent vaqti bo'yicha jadval yuritiladi
-crons = ["* * * * *"]
+# 1) Har daqiqa: ommaviy xabar navbati + kunlik jadval (Toshkent vaqti kod ichida: 07:30, 18:00, 19:30, 20:00, 21:00, 23:10, oy oxiri)
+# 2) "* 14 * * *" (UTC) = Toshkent 19:00-19:59: kechki aralash testning har daqiqadagi quiz-poll'i.
+#    Bu qiymat src/cron.js dagi POLL_CRON bilan AYNAN bir xil bo'lishi shart.
+crons = ["* * * * *", "* 14 * * *"]
 
 [vars]
-BOT_VERSION = "v14.0-cf"
+BOT_VERSION = "v15.0-cf"
 ADMIN_ID = "5423849679"
 CHANNEL_USERNAME = "@onatilidanyordam"
 CHANNEL_URL = "https://t.me/onatilidanyordam"
 BOT_USERNAME = "aitilshunosbot"
-AI_COOLDOWN_SEC = "4"
-AI_DAILY_LIMIT = "60"
 MIN_PLAYERS = "2"
 LOBBY_TTL_SEC = "900"
 QUIZ_PAUSE_MAX_MIN = "60"
 LAST_LOBBY_MIN = "60"
 BOT_TZ = "Asia/Tashkent"
 WEEKLY_PRIZE = ""
+
 [observability]
 enabled = true
 head_sampling_rate = 1

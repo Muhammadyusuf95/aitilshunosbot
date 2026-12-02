@@ -1,0 +1,13 @@
+{
+  "_izoh": "NAMUNA. Haqiqiy materiallaringizni src/data/sertifikat.json fayliga shu tuzilishda yozing.",
+  "materiallar": [
+    {
+      "id": "esse-reja",
+      "bolim": "Esse yozish",
+      "nom": "Esse rejasi (NAMUNA)",
+      "matn": "Kirish — tezis.\nAsosiy qism — 2-3 dalil.\nXulosa — yakuniy fikr.",
+      "havola": "https://example.com",
+      "fayl": ""
+    }
+  ]
+}
