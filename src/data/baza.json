@@ -53064,6 +53064,5007 @@
       ],
       "correct_option_id": 0,
       "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_1",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Undov soʻz mavjud gapni aniqlang.",
+      "options": [
+        "Dupur-dupur ot keldi.",
+        "Oʻh-hoʻ, muncha muzdek?",
+        "Darhaqiqat, siz toʻgʻri ish qildingiz.",
+        "Siz emas, balki u haqdir."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_2",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Qoʻy, yigʻlama, ey baxshi. Mazkur gapda ey undovidan soʻng qanday tinish belgi qoʻyilishi kerak?",
+      "options": [
+        "vergul",
+        "chiziqcha",
+        "tinish belgi qoʻyilmaydi",
+        "undov"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_3",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Undov soʻz mavjud gapni aniqlang.",
+      "options": [
+        "Chiroq lip-lip etdi.",
+        "Afsuski, rejadagi ishlar koʻngildagidek bajarilmadi.",
+        "Iya, bularni nima qilasan?",
+        "“Kel” degani buyruqdan tashqari, oʻzi tomonga chorlash maʼnosini ifodalasa, “ket” deganda uzoqlashtirish maʼnosi bildirilgan."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_6",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Undovlarning maʼnosiga koʻra guruhi berilgan qator...",
+      "options": [
+        "xitob undovlari va buyruq undovlari",
+        "shart va aniqlov undovlari",
+        "his-hayajon va buyruq-xitob undovlari",
+        "kuchaytiruv-taʼkid va soʻroq-taajjub undovlari"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_7",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Undov soʻz mavjud gapni aniqlang.",
+      "options": [
+        "Namiqqan shuvoqlar oldin toʻxtab yaxshi yonmasa ham, keyinroq chars-churs uchqun sochdi-da, axiyri gurullab ketdi.",
+        "Dastlab ular Umidjonni koʻrganda pisandsiz: “E, bu mishiqi bola-ku”, – deyishar, biroq uning ertaklarini eshitgach, “Yoʻq, bu bola emas, dunyo koʻrgan chol ekan”, – deya tan berib ketisharkan.",
+        "Xayriyat, daraning oxiriga yaqinlashgan sayin asov soy sayozlashib, muz tobora yupqalashib bordi-yu, nihoyat qoyatoshlar chekinib, yaylov koʻrindi.",
+        "Laʼnati urush kattalargamas, begunoh norasidalarga ham changalini soldi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_8",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Tasdiq soʻz ishtirok etgan gapni aniqlang.",
+      "options": [
+        "Kattasi ham uygʻonib ketdi, shekilli, qoʻshilishib yigʻlashga tushdi.",
+        "Boshidagi toji yal-yal yonarmish.",
+        "– Xoʻsh, ishlar yaxshimi, Hotamjon? – soʻradi Mirsidiq aravacha yonida bitta-bitta odim borishar ekan.",
+        "– Siz shu maktabda oʻqiysizmi? – Ha."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_9",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Undov soʻz ishtirok etgan gapni aniqlang.",
+      "options": [
+        "Oh, bolaginam, bolaginam.",
+        "– Sakkizinchi sinfdami? – Yoʻq, yettinchi sinfda.",
+        "Ehtimol, ertalab oʻziga isitib berish uchun shunaqa deyayotgandir.",
+        "Shoikrom onasining barmoqlari tars-tars yorilib ketganini endi payqadi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_11",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Modal soʻz ishtirok etgan gapni aniqlang.",
+      "options": [
+        "Avvalo, insonning qalbi goʻzal boʻlmogʻi kerak.",
+        "– Yuring, salqinga oʻtamiz. – Xoʻp.",
+        "Toʻrtta savagʻich bilan tap-tap urib, par singari titiladi.",
+        "– Hay, shoshma, – debdi Zebi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_12",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Modal soʻz ishtirok etgan gapni aniqlang.",
+      "options": [
+        "Yetti qaroqchi yulduzi tik kelganda gʻoʻngʻir-gʻoʻngʻir ovozdan uygʻonib ketdim.",
+        "Ularga qarshi kurashish hammamizning burchimiz, albatta.",
+        "Voy, nimalarni oʻylayapman men?",
+        "– Sizlarga uy topib bersam, qiroatxona ochmaysizlarmi? – Ha, ochamiz."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_13",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Jigarim otashga tegardi jiz-jiz, / Sochlarim oqargan shunda, ehtimol. Mazkur gapda mustaqil soʻz turkumlaridan tashqari yana qaysi soʻz turkumlari mavjud?",
+      "options": [
+        "taqlid, undov",
+        "tasdiq, taqlid",
+        "modal, tasdiq",
+        "modal, taqlid"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_14",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Shunday boʻlsa ham, vujudini tutgan qalt-qalt titroqni bosib hazilomuz qichqirdi. Mazkur gapda mustaqil soʻz turkumlaridan tashqari yana qaysi soʻz turkumlari mavjud?",
+      "options": [
+        "taqlid, yuklama",
+        "undov, koʻmakchi",
+        "tasdiq, koʻmakchi",
+        "modal, yuklama"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_16",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Qoʻqqisdan oʻrmon kaptarlari gʻuv-gʻuvlab qolishibdi: gʻuv, gʻuv, gʻuv. Mazkur gapda mustaqil soʻz turkumlaridan tashqari yana qaysi soʻz turkumlari mavjud?",
+      "options": [
+        "undov soʻzlar",
+        "tasdiq soʻzlar",
+        "taqlid soʻzlar",
+        "koʻmakchilar"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_17",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Yum-yumaloq qosqonim Baka-baka-bum. Boʻynimda mis marjonim Baka-baka-bum. Gapdagi “Baka-baka-bum” soʻzlarining turkumi haqida toʻgʻri xulosa berilgan qatorni toping.",
+      "options": [
+        "undov soʻz",
+        "tasdiq soʻz",
+        "taqlid soʻz",
+        "koʻmakchi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_18",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Narsalarning tovushiga va holatiga taqlidni bildirgan soʻzlarga nima deyiladi?",
+      "options": [
+        "undov soʻzlar",
+        "taqlid soʻzlar",
+        "modal soʻzlar",
+        "tasdiq-inkor soʻzlar"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_19",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Taqlid soʻzlar nimaga taqlidni bildirishiga koʻra qanday turlarga boʻlinadi?",
+      "options": [
+        "buyruq-xitob, his-hayajonga taqlid soʻzlar",
+        "ishonch, tasdiq, gumonga taqlid soʻzlar",
+        "tovushga va holatga taqlid soʻzlar",
+        "harakatga va tovushga taqlid soʻzlar"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_20",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Taqlid soʻzlar necha turga boʻlinadi?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_21",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Narsalarning ovoziga taqlidni bildiruvchi soʻzlar...",
+      "options": [
+        "holatga taqlid soʻzlar",
+        "buyruq-xitobga taqlid soʻzlar",
+        "tovushga taqlid soʻzlar",
+        "his-tuygʻuga taqlid soʻzlar"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_22",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Taqlid soʻzlarning qay biri chiroq holatini anglatadi?",
+      "options": [
+        "gʻa-gʻa",
+        "jimir-jimir",
+        "lip-lip",
+        "dit-dit"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_23",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Holatga taqlid soʻzlar berilgan qatorni aniqlang. 1) Namoz gʻazabi oshib dagʻ-dagʻ qaltiray boshladi. 2) Namiqqan shuvoqlar oldin toʻxtab yaxshi yonmasa ham, keyinroq chars-churs uchqun sochdi-da, axiyri gurullab ketdi. 3) Endi, ehtimol, dagʻ-dagʻ qaltiragan bolalar yuk koʻtarishga yaramas edi, yaxshiyam, Qoʻchqor bor ekan, kutilmaganda ajoyib bir ish qildi.",
+      "options": [
+        "1, 2, 3",
+        "faqat 1",
+        "2, 3",
+        "1, 3"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_24",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Holatga taqlid soʻzlar berilmagan qatorni aniqlang.",
+      "options": [
+        "Dupur-dupur ot keldi, Koʻchaga qarang, kim keldi.",
+        "Chiroq lip-lip etdi.",
+        "Boshidagi toji yal-yal yonarmish.",
+        "Bogʻlarda mevalar hil-hil pishgan."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_28",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Tovushga taqlid soʻzlar berilmagan qatorni aniqlang.",
+      "options": [
+        "Sayroqilik qaytadan boshlandi: va-vaq, va-vaq, bit-bil-diq, bit-bil-diq.",
+        "Paq-puq otdim, yiqil, – deb, Dushman tan olmas: – Oʻqing Qiyshiq ketdi, – deb nuqul.",
+        "Shergʻozi uydan xitoy qogʻoz olib chiqdi. Uning shigʻir-shigʻiri odamga yoqmas ekan.",
+        "Bay-bay-bay! Bunday ajoyib gulni kim parvarishlab oʻstirdi-yu, kim sovgʻa qildi senga?"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_29",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Asos qismining aynan takrorlanishidan hosil boʻlgan taqlid soʻzlar qanday taqlid soʻzlar sanaladi?",
+      "options": [
+        "holatga taqlid",
+        "takror taqlid soʻzlar",
+        "tovushga taqlid soʻzlar",
+        "sodda taqlid soʻzlar"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_30",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Takror taqlid soʻzlarning qismlari qanday yoziladi?",
+      "options": [
+        "chiziqcha bilan ajratib yoziladi",
+        "ajratib yoziladi",
+        "qoʻshib yoziladi",
+        "baʼzida ajratib, baʼzida qoʻshib yoziladi"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_31",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Sodda taqlid soʻzlar berilgan qatorni aniqlang.",
+      "options": [
+        "Ship-ship, yarq-yurq, yilt-yilt, tars-turs",
+        "gumbur-gumbur, gurs-gurs, chars-churs, taq-tuq, yarq-yurq",
+        "ship, yarq, yilt, tars",
+        "voy, ey, eh, hoy, uf, eh"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_32",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Tovushga taqlid soʻzlar berilgan qatorni aniqlang. 1) lip, yarq-yurq, yilt, ship 2) gʻiyq, shildir-shildir, miyov 3) qah-qah, moʻ, piq-piq 4) voy-boʻ, eh-he, e-ha, chuh",
+      "options": [
+        "1, 2, 3",
+        "2, 3",
+        "1, 3, 4",
+        "2, 4"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_33",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Sodda taqlid soʻzlar berilgan qatorni aniqlang.",
+      "options": [
+        "shildir-shildir, qah-qah, piq-piq",
+        "gʻiyq, miyov, moʻ, lip",
+        "albatta, ehtimol, balki",
+        "eh, voy, iya, hay"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_34",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Ifodalanayotgan fikrga soʻzlovchining munosabatini (ishonch, gumon, achinish kabi) bildirgan soʻzlarga nima deyiladi?",
+      "options": [
+        "taqlid soʻzlar",
+        "modal soʻzlar",
+        "tasdiq-inkor soʻzlar",
+        "undov soʻzlar"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_35",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Modal soʻzlarda tinish belgilari qanday ishlatiladi?",
+      "options": [
+        "modal soʻzdan oldin vergul",
+        "modal soʻzdan keyin vergul",
+        "gap tarkibida boshqa soʻzlardan vergul bilan ajratiladi",
+        "tinish belgisi qoʻyilmaydi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_36",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Qanday soʻzlar fikr bayon qilinayotganda soʻzlovchining ishonch, gumon, quvonch, afsuslanish munosabatlari yoki fikrning tartibi, xulosasini bildiradi?",
+      "options": [
+        "taqlid soʻzlar",
+        "modal soʻzlar",
+        "tasdiq-inkor soʻzlar",
+        "undov soʻzlar"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_4",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Taqlid soʻz ishtirok etgan gapni aniqlang.",
+      "options": [
+        "Namoz gʻazabi oshib, dagʻ-dagʻ qaltiray boshladi.",
+        "– Shoshma, Qorakoʻz, shoshma. … Drr! Ana boʻldi, ketdik, – Chu, birodar.",
+        "Kanizak aftidan shuni aytmoqchi edi, shekilli, noiloj “ha” dedi.",
+        "Shu oʻrinda taʼkidlab oʻtish lozimki, eng qadimgi turkiy soʻz qisqa, loʻnda, bir boʻgʻinli boʻlgan: bosh, qosh, koʻz, qoʻl, kul, bor, yot, oʻt va hokazo."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_5",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Undov soʻzlarda tinish belgilari qanday qoʻllanadi? 1) undov soʻzlardan keyin vergul qoʻyiladi 2) undalmalardan oldin kelganda esa undan keyin vergul qoʻyilmaydi. 3) undov soʻzlardan oldin vergul qoʻyiladi. 4) gap boshida kelsa undan keyin, gap oʻrtasida kelsa ikki tomonidan, gap oxirida kelsa undan oldin vergul qoʻyiladi",
+      "options": [
+        "1, 2, 3",
+        "2, 3, 4",
+        "1, 2",
+        "1, 2, 3, 4"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_10",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Tasdiq soʻz ishtirok etgan gapni aniqlang.",
+      "options": [
+        "– Muzqaymoq yemaysizmi? – Mayli.",
+        "Birovning oldiga borib “vov-vov” qilib hursa, podshoh gunohkorni yetmish ikki darra urdirar ekan.",
+        "Voy, shoshmang, diydorginasiga bir toʻyvolay.",
+        "Toʻgʻri, qishloq tomonga bir-ikki qadam bosdim. Lekin, chamasi, kursdoshlar orasida yolgʻizlanib qolish, ming bir taʼnalarni eshitishdan ham qoʻrqdim."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_15",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Allakim ship-ship qadam bosib, ayvon labiga kelayotganday boʻlardi. Mazkur gapda mustaqil soʻz turkumlaridan tashqari yana qaysi soʻz turkumlari mavjud?",
+      "options": [
+        "undov, taqlid",
+        "tasdiq, koʻmakchi",
+        "taqlid, yuklama",
+        "koʻmakchi, taqlid"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_25",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Tovushga taqlid soʻzlar berilgan qatorni aniqlang.",
+      "options": [
+        "Shoikrom onasining barmoqlari tars-tars yorilib ketganini endi payqadi.",
+        "Birovning oldiga borib “vov-vov” qilib hursa, podshoh gunohkorni yetmish ikki darra urdirar ekan.",
+        "Albatta, yoʻl yaxshi boʻlib, jadalroq yurishsa, sovuq uncha bilinmas, quloq-burunlarni “jaz-jaz” chaqmas edi, lekin iz tushmagan yoʻldan yurish mumkin.",
+        "Bu ham Nodir buvaning soqolini selkillatib kulishiga sababchi boʻldi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_26",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Holatga taqlid soʻzlar berilgan qatorni aniqlang.",
+      "options": [
+        "Toʻrtta savagʻich bilan tap-tap urib, par singari titibdi.",
+        "Yetti qaroqchi yulduzi tik kelganda gʻoʻngʻir-gʻoʻngʻir ovozdan uygʻonib ketdim.",
+        "Jigarim otashga tegardi jiz-jiz. Sochlarim oqargan shunda, ehtimol.",
+        "Doʻsting quvonsa, quvon, qaygʻursa, qaygʻur."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "alohida_sozlar1_27",
+      "type": "quiz",
+      "bolim": "Alohida soʻzlar",
+      "question": "Holatga taqlid soʻzlar berilgan qatorni aniqlang.",
+      "options": [
+        "Allakim ship-ship qadam bosib, ayvon labiga kelayotganday boʻlardi.",
+        "Dildorning yuragi duk-duk urardi.",
+        "Apil-tapil chaynadi u, Loy ekan, vuy, tfu-tfu.",
+        "Toʻliq pishmagan mevalarni yemangiz, issiq vaqtlarda yogʻli narsalar yemakdin saqlaningizlar."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_1",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Barcha maqtanchoqlarning birdan-bir qismati shuki, ular ertami, kechmi pand yeyishadi. Ushbu gapda ergash gap bosh gap tarkibidagi olmosh bilan ifodalangan qaysi gap boʻlagini izohlab kelgan?",
+      "options": [
+        "egani",
+        "kesimni",
+        "toʻldiruvchini",
+        "aniqlovchini"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_2",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Nisbiy soʻz yordamida birikkan toʻldiruvchi ergash gapli qoʻshma gap berilgan qatorni aniqlang.",
+      "options": [
+        "Shuni bilingki, hech bir yangilik bexosiyat boʻlmaydi.",
+        "Unga kim yaxshi gapirsa, oʻsha yaxshi odam boʻlib koʻrinardi.",
+        "Kim odamlarga yaxshilik qilsa, yaxshi inson deyishadi.",
+        "Kimning koʻngli togʻ boʻlsa, uning yoʻli ham toʻgʻri boʻladi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_3",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergashgan qoʻshma gaplarning qaysi turida shart mayli qoʻshimchasi gaplarni bogʻlovchi vosita sifatida ishtirok etishi mumkin? 1) kesim ergash gapli qoʻshma gap; 2) ega ergash gapli qoʻshma gap; 3) toʻldiruvchi ergash gapli qoʻshma gap; 4) aniqlovchi ergash gapli qoʻshma gap; 5) hol ergash gapli qoʻshma gap",
+      "options": [
+        "1, 2, 3, 4, 5",
+        "2, 3, 4, 5",
+        "3, 4, 5",
+        "1, 3, 4, 5"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_4",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergashgan qoʻshma gaplarning qaysi turida ergash gapning kesimi shart mayli shaklidagi feʼllar bilan ifodalanadi ?",
+      "options": [
+        "koʻmakchili qurilmalar yordamida ergashgan qoʻshma gaplarda",
+        "deb soʻzi yordamida ergashgan qoʻshma gaplarda",
+        "koʻrsatish olmoshili ergashgan qoʻshma gaplarda",
+        "nisbiy soʻzli ergashgan qoʻshma gaplarda"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_5",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi bogʻlovchilar bilan bogʻlangan qoʻshma gap qismlarida ifodalangan voqea-hodisalarning faqat bittasi yuzaga chiqishi taʼkidlanishi mumkin?",
+      "options": [
+        "zidlov bogʻlovchilari yordamida bogʻlangan qoʻshma gaplarda",
+        "ayiruv bogʻlovchilari yordamida bogʻlangan qoʻshma gaplarda",
+        "boʻlsa, esa soʻzlari yordamida bogʻlangan qoʻshma gaplarda",
+        "ergashtiruvchi bogʻlovchilar yordamida bogʻlangan qoʻshma gaplarda"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_6",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Mabodo bogʻlovchisi yordamida bogʻlangan ergashgan qoʻshma gap qanday maʼno ifodalaydi?",
+      "options": [
+        "sabab",
+        "shart",
+        "maqsad",
+        "qiyoslash-chogʻishtiruv"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_7",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gapning sabab-natija munosabatlarida boʻlgan qismlarini qaysi bogʻlovchilar bogʻlab keladi?",
+      "options": [
+        "biriktiruv bogʻlovchilar",
+        "zidlov bogʻlovchilar",
+        "ayiruv bogʻlovchilar",
+        "ergashtiruvchi bogʻlovchilar"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_8",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gapning payt munosabatida boʻlgan qismlarini qaysi bogʻlovchilar bogʻlab keladi?",
+      "options": [
+        "biriktiruv bogʻlovchilar",
+        "zidlov bogʻlovchilar",
+        "ayiruv bogʻlovchilar",
+        "ergashtiruvchi bogʻlovchilar"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_9",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Mashhur qora qashqa aygʻirining chilvirini xirmondagi bolalarga tutqazdi-da, dabdurustdan chollar bilan gaplashib turgan Komilaga yuzlandi. Mazkur qoʻshma gap qismlari orasida qanday munosabat ifodalangan?",
+      "options": [
+        "sabab-natija munosabati",
+        "payt munosabati",
+        "zidlik munosabati",
+        "qiyoslash munosabati"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_10",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlovchi vositalardan qaysi biri qoʻshma gap qismlarini bogʻlash bilan birga, ular orasida qiyoslash munosabati mavjudligini ifodalaydi?",
+      "options": [
+        "boʻlsa, esa soʻzlari",
+        "nisbiy soʻzlar",
+        "biriktiruvchi bogʻlovchilar",
+        "ayiruv bogʻlovchilar"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_11",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Doʻstlikdan oʻtadigan hech narsa yoʻq, shuning uchun doʻst orttirish imkoniyatlarini sira qoʻldan boy berma. Ushbu qoʻshma gap qismlari oʻzaro qaysi bogʻlovchi vositasida bogʻlangan?",
+      "options": [
+        "ergashtiruvchi bogʻlovchi",
+        "nisbiy soʻzlar",
+        "koʻmakchili qurilma",
+        "ohang"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_12",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi bogʻlovchilar ergash gap boshida keladi?",
+      "options": [
+        "koʻmakchili qurilmalar",
+        "shart bogʻlovchilari",
+        "-ki yuklamasi",
+        "deb soʻzi"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_13",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi ergashtiruvchi bogʻlovchilar yordamida bogʻlangan ergashgan qoʻshma gaplarda ergash gaplar bosh gapdan oldin keladi? 1) sabab ergashtiruvchi bogʻlovchilari bilan bogʻlanganda; 2) maqsad ergashtiruvchi bogʻlovchilari bilan bogʻlanganda; 3) shart ergashtiruvchi bogʻlovchilari bilan bogʻlanganda; 4) qiyoslash-chogʻishtiruv ergashtiruvchi bogʻlovchilari bilan bogʻlanganda.",
+      "options": [
+        "1, 2, 3, 4",
+        "1, 2",
+        "3, 4",
+        "3"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_14",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi ergashtiruvchi bogʻlovchilar yordamida bogʻlangan ergashgan qoʻshma gaplarda ergash gaplar bosh gapdan oldin keladi?",
+      "options": [
+        "chunki, negaki",
+        "toki",
+        "goʻyoki, xuddi",
+        "basharti, mabodo"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_15",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi ergashtiruvchi bogʻlovchilar yordamida bogʻlangan ergashgan qoʻshma gaplarda ergash gaplar bosh gapdan soʻng keladi? 1) sabab ergashtiruvchi bogʻlovchilari bilan bogʻlanganda; 2) maqsad ergashtiruvchi bogʻlovchilari bilan bogʻlanganda; 3) shart ergashtiruvchi bogʻlovchilari bilan bogʻlanganda; 4) qiyoslash-chogʻishtiruv ergashtiruvchi bogʻlovchilari bilan bogʻlanganda.",
+      "options": [
+        "1, 2, 3, 4",
+        "1, 2, 4",
+        "2, 3",
+        "3, 4"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_16",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi ergashtiruvchi bogʻlovchilar yordamida bogʻlangan ergashgan qoʻshma gaplarda ergash gaplar bosh gapdan soʻng keladi?",
+      "options": [
+        "toki",
+        "agarda",
+        "basharti",
+        "mabodo"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_17",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qismlari bogʻlovchi vazifasidagi boʻlsa soʻzi yordamida bogʻlangan qoʻshma gapni aniqlang.",
+      "options": [
+        "Ilm bir daraxt boʻlsa, odob uning mevasidir.",
+        "Kitob bir bogʻ boʻlsa, yozuvlar uning gullaridir.",
+        "Aql eskirmas kiyim, bilim boʻlsa tuganmas buloqdir.",
+        "barcha javoblar toʻgʻri"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_18",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "1. Aql qancha oz boʻlsa, shuhratparastlik shuncha kuchayadi. 2. Kimda aql oz boʻlsa, undagi shuhratparastlik shunchalik kuchayadi. 3. Kimda aql oz boʻlsa, unda shuhratparastlik shuncha kuchayadi. Berilgan ergashgan qoʻshma gaplar qaysi turga mansub?",
+      "options": [
+        "1, 2, 3 - miqdor-daraja ergash gapli qoʻshma gaplar",
+        "1 - miqdor-daraja, 2, 3 -toʻldiruvchi ergash gapli qoʻshma gaplar",
+        "1 - miqdor-daraja, 2 -aniqlovchi, 3-toʻldiruvchi ergash gapli qoʻshma gap",
+        "1, 2 - miqdor-daraja, 3 -toʻldiruvchi ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_19",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Nisbiy soʻzlar ishtirokida qanday qoʻshma gaplar hosil boʻladi? 1) bogʻlangan qoʻshma gaplar; 2) ergashgan qoʻshma gaplar; 3) bogʻlovchisiz qoʻshma gaplar",
+      "options": [
+        "1, 3",
+        "2",
+        "3",
+        "1, 2"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_20",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Quyidagi vositalardan qaysi biri ergash gapni bosh gapga bogʻlovchi vosita hisoblanmaydi?",
+      "options": [
+        "ergashtiruvchi bogʻlovchilar",
+        "nisbiy soʻzlar",
+        "yuklamalar",
+        "teng bogʻlovchilar"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_21",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bosh gap tarkibidagi koʻrsatish olmoshi maʼnosini izohlash uchun qoʻllangan ergash gaplar bosh gapga qanday vosita yordamida bogʻlanadi?",
+      "options": [
+        "-ki yuklamasi",
+        "shart mayli qoʻshimchasi",
+        "teng bogʻlovchilar",
+        "koʻmakchili qurilma"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_22",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Sevgi shunday navbahorki, u tikondan gul qilur. Bosh gap tarkibidagi aniqlovchi qaysi boʻlakka tobelangan?",
+      "options": [
+        "egaga",
+        "feʼl-kesimga",
+        "ot-kesimga",
+        "toʻldiruvchiga"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_23",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Vijdonni asrangiz har nedan ortiq, Bobo-lardan qolgan noyob bu tortiq, Toki avlodlarga yetolsin omon. Ushbu ergash gapning qanday maʼno ifodalayotganini aniqlang.",
+      "options": [
+        "sabab maʼnosi",
+        "shart maʼnosi",
+        "maqsad maʼnosi",
+        "qiyoslash-chogʻishtiruv maʼnosi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_24",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlovchisiz qoʻshma gaplar quyidagi murakkab qoʻshma gaplarning qaysi turida ishtirok etishi mumkin? 1. Bir necha ergash gapli murakkab qoʻshma gaplarda 2. Bir necha bosh gapli murakkab qoʻshma gaplarda 3. Aralash murakkab qoʻshma gaplarda",
+      "options": [
+        "1, 2, 3",
+        "2, 3",
+        "2",
+        "3"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_25",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatordagi gap ikki grammatik asosga ega?",
+      "options": [
+        "Ahillik bor yerda temir ham suvga choʻkmaydi.",
+        "Kampirning koʻzlari allanechuk olayib ketdi, yuzining suyakka yopishgan chandir terisi oqardi.",
+        "Bu shaharda tanish-bilish yoʻqligi Mirzayevga shu bugun bilindi.",
+        "Men sinfga kirgach, deraza oldida turgan Shahnozani koʻrdim."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_26",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qoʻshma gap berilgan qatorni toping.",
+      "options": [
+        "Bahrom kanizagiga koʻz tashlaydi, ammo uning hayratlanmaganligi Bahromni dargʻazab etadi.",
+        "Bir kuni sarkarda ovdan qaytayotib, Bahromni oʻz oromgohiga taklif qiladi.",
+        "Haqiqatan, bu kelajakka dadil intilayotgan qalbning oʻz hayotidan mamnunligi, xolos.",
+        "Har bir inson fikr yuritish qobiliyatiga ega."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_27",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Hosilimiz moʻl boʻlsa, uyimiz donga toʻlsa, turmish boʻlar farovon. Berilgan gapdagi birinchi va ikkinchi gaplar qanday gaplar hisoblanadi?",
+      "options": [
+        "aniqlovchi ergash gap",
+        "toʻldiruvchi ergash gap",
+        "hol ergash gap",
+        "bosh gap"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_28",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Quyidagi qoʻshma gap qismlari qanday munosabatni ifodalayapti? Shu payt boshimiz ustida chaqmoq yarq etdi va momaqaldiroq gumburladi.",
+      "options": [
+        "payt munosabatini",
+        "sabab-natija munosabatini",
+        "zidlik munosabatini",
+        "birinchi gap mazmuni ikkinchi gap orqali izohlanmoqda"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_29",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda -sa shart mayli qoʻshimchasi orqali ifodalangan mustaqil kesim shakli berilgan?",
+      "options": [
+        "Qalb salomat boʻlsa, aql ham, fikr ham salomat boʻladi.",
+        "Qani til boʻlsa-yu, u bilan suhbatlasha qolsa.",
+        "Sen yigʻlasang, men ham qoʻshilib yigʻlab yuboraman.",
+        "Berilgan gaplarning barchasida -sa shart mayli nomustaqil kesim shaklini yuzaga keltiryapti."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_30",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Zidlik munosabati qanday gaplar bilan ifodalanishi mumkin?",
+      "options": [
+        "bogʻlovchisiz va bogʻlangan qoʻshma gaplar bilan",
+        "bogʻlovchisiz, bogʻlangan va ergash gapli qoʻshma gaplar bilan",
+        "faqat zidlov bogʻlovchisi bilan bogʻlangan qoʻshma gaplar bilan",
+        "faqat bogʻlangan qoʻshma gaplar bilan"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_31",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Sabab munosabati qanday gaplar bilan ifodalanishi mumkin?",
+      "options": [
+        "bogʻlovchisiz va bogʻlangan qoʻshma gaplar bilan",
+        "bogʻlovchisiz, bogʻlangan va ergash gapli qoʻshma gaplar bilan",
+        "faqat sabab bogʻlovchisi bilan bogʻlangan ergash gapli qoʻshma gaplar bilan",
+        "faqat sabab ergash gapli qoʻshma gaplar bilan"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_32",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Shart munosabati qanday gaplar bilan ifodalanishi mumkin?",
+      "options": [
+        "bogʻlovchisiz va bogʻlangan qoʻshma gaplar bilan.",
+        "bogʻlovchisiz, bogʻlangan va ergash gapli qoʻshma gaplar bilan.",
+        "faqat shart ergash gapli qoʻshma gaplar bilan.",
+        "faqat kesimi -sa shaklli ergash gapli qoʻshma gaplar bilan."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_33",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Payt munosabati qanday gaplar bilan ifodalanishi mumkin?",
+      "options": [
+        "bogʻlovchisiz va ergash gapli qoʻshma gaplar bilan",
+        "bogʻlovchisiz, bogʻlangan va ergash gapli qoʻshma gaplar bilan",
+        "faqat payt ergash gapli qoʻshma gaplar bilan",
+        "kesimi payt ravishdoshi shaklini olgan ergash gapli qoʻshma gaplar bilan"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_34",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi vosita yordamida bosh gapga bogʻlangan ergash gapning kesimi III shaxs buyruq mayli shaklidagi feʼllar bilan ifodalanadi?",
+      "options": [
+        "deb soʻzi yordamida ergashgan qoʻshma gaplarda",
+        "koʻmakchili qurilmalar yordamida ergashgan qoʻshma gaplarda",
+        "nisbiy soʻzli ergashgan qoʻshma gaplarda",
+        "shart mayli vositasida ergashgan qoʻshma gaplarda"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_35",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Shuni bilingki, kitob bolani ham aqlan, ham maʼnan boyitadi. Istiqlol davri bolalari gʻayratli va shijoatlidir. Biz mana shu shijoat va shiddatni toʻgʻri yoʻlga yoʻnaltira olishimiz kerak. Shundagina oʻz maqsadimizga erishamiz va farovon hayot bizga muyassar boʻladi. Ushbu matnda gapning qanday turlari bor? 1) sodda gap; 2) bogʻlangan qoʻshma gap; 3) ergashgan qoʻshma gap; 4) bogʻlovchisiz qoʻshma gap; 5) murakkab qoʻshma gap",
+      "options": [
+        "1, 2, 3, 4",
+        "1, 2, 3, 5",
+        "1, 2, 3",
+        "2, 3, 4"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_36",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Boʻyim barobar oltin-kumush menga ortiqchadir, ammo agar bir xazinangizdan toʻla foydalanishga ruxsat boʻlsa, bu men uchun katta mukofot boʻladi. Ushbu gap – …",
+      "options": [
+        "zidlov bogʻlovchisi yordamida bogʻlangan qoʻshma gap.",
+        "shart mayli vositasida ergashgan qoʻshma gap.",
+        "bir necha bosh gapli murakkab qoʻshma gap.",
+        "aralash murakkab qoʻshma gap."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_37",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bu ayyomda gina-kuduratlar va araz unutiladi, xalqlar, insonlar murosaga keladi, ahillik, birdamlik, mehribonlik qaror topadi. (I.Karimov) Ushbu gap …",
+      "options": [
+        "uyushiq boʻlakli sodda gap",
+        "qismlari uyushgan murakkab qoʻshma gap",
+        "uyushiq kesimli sodda gap",
+        "yoyiq sodda gap"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_38",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bilingki, jim turib salomat boʻlish gapirib malomatga qolishdan afzal. Ushbu gapning turini aniqlang.",
+      "options": [
+        "kirish soʻzli sodda gap",
+        "ega ergash gapli qoʻshma gap",
+        "kesim ergash gapli qoʻshma gap",
+        "toʻldiruvchi ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_39",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergash gapli qoʻshma gaplarning qaysi turida ergash gap bosh gapdan oldin yoki keyin kelishi mumkin? 1) kesim ergash gap; 2) ega ergash gap; 3) toʻldiruvchi ergash gap; 4) aniqlovchi ergash gap",
+      "options": [
+        "1, 2, 3, 4",
+        "2, 3, 4",
+        "3, 4",
+        "1, 2"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_40",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gap berilgan qatorni toping.",
+      "options": [
+        "Yaxshilik qilmoqlik ulugʻ fazilatdir, uning qadriga yetmaslik esa illatdir.",
+        "Shamol qay tarafga essa, maysa ham oʻsha tomonga egiladi.",
+        "Daryo shovullab oqar, uning muzdek shamoli menga zavq bagʻishlardi.",
+        "Kim birovlarga yaxshilik qilsa, uning obroʻyi baland boʻladi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_41",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Aralash murakkab qoʻshma gap berilgan qatorni toping.",
+      "options": [
+        "Yigitlar daraxtlarning ostini yumshatdilar, qizlar maktab hovlisini va uning atrofini supurdilar, oʻqituvchilar barcha ishlarga bosh- qosh boʻldilar.",
+        "Kun shu qadar isidiki, chumchuqlarning ham ovozi chiqmay qoldi, hamma oʻzini salqinga oldi.",
+        "Kimki umid bilan daraxt oʻtqazsa, bir kuni kelib bu daraxt shigʻil meva beradi, uni ekkan egasiga olqish- u rahmatlar yogʻdiradi.",
+        "Akang armiyadan kelsa, issiqxonani ishga solamiz, sen esa akangga yordamchilik qilasan."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_42",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Dutor chalib oʻtirsam, tori uzilib ketdi. Ushbu qoʻshma gapning turini aniqlang.",
+      "options": [
+        "kesim ergash gapli qoʻshma gap",
+        "toʻldiruvchi ergash gapli qoʻshma gap",
+        "aniqlovchi ergash gapli qoʻshma gap",
+        "hol ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_43",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Dutor chalib oʻtirsam, tori uzilib ketdi. Ushbu gap hol ergash gapning qaysi turiga mansub?",
+      "options": [
+        "payt ergash gap",
+        "oʻrin ergash gap",
+        "sabab ergash gap",
+        "maqsad ergash gap"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_44",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergash gapning qaysi turi bosh gapga koʻmakchili qurilmalar vositasida bogʻlanadi?",
+      "options": [
+        "toʻldiruvchi ergash gap",
+        "sabab ergash gap",
+        "maqsad ergash gap",
+        "miqdor-daraja ergash gap"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_45",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ayiruv bogʻlovchilari yordamida bogʻlangan qoʻshma gap berilgan qatorni toping. 1. Baʼzan qurbaqalarning qurillashi quloqqa chalinib, kishiga rohat beradi. 2. Kurashda goh unisi, goh bunisi yutadi. 3. Dasturxon ustida dam oʻzbek kuylari, dam hind qoʻshiqlari ijro qilinardi. 4. Mahsulot aynigan yoki agrotexnika qoidalari buzilgan.",
+      "options": [
+        "3 va 4",
+        "faqat 4",
+        "1 va 3",
+        "1, 2, 3, 4"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_46",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Rejadagi zarur ishlarni amalga oshirishga vaqt yetkaza olmayapman, sen boʻlsa faqat dam olaylik deysan. Ushbu gap qoʻshma gaplarning qaysi turiga mansub?",
+      "options": [
+        "bogʻlangan qoʻshma gap",
+        "ergashgan qoʻshma gap",
+        "bogʻlovchisiz qoʻshma gap",
+        "murakkab qoʻshma gap"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_47",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda bogʻlangan qoʻshma gap berilgan?",
+      "options": [
+        "Dono aybni oʻzidan axtaradi, ahmoq boʻlsa doʻstini ayblaydi.",
+        "Gʻayratlining yuragi qaynar, Gʻayratsizning yuragi oʻynar.",
+        "Soʻzning yumshogʻi gʻazabni soʻndiradi, Soʻzning qattigʻi odamni oʻldiradi.",
+        "Berilgan barcha gaplar bogʻlovchisiz qoʻshma gap hisoblanadi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_48",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergash gapni bosh gapga bogʻlash uchun xizmat qiladigan vositalarning qaysilari bosh gap tarkibida boʻladi? 1) chunki; 2) shuning uchun; 3) goʻyo; 4) negaki; 5) -ki; 6) toki.",
+      "options": [
+        "1, 2",
+        "4, 5, 6",
+        "3, 5, 6",
+        "2, 5"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_49",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergash gapni bosh gapga bogʻlash uchun xizmat qiladigan quyidagi vositalarning qaysilari bosh gap boshida keladi?",
+      "options": [
+        "chunki, negaki",
+        "shuning uchun, shu bois",
+        "goʻyo, bamisoli",
+        "-ki, toki"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_50",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Quyidagi vositalarning qaysi biri bilan bogʻlanganda qoʻshma gap “ergash gap + bosh gap” shaklida boʻladi? 1) chunki; 2) shuning uchun; 3) negaki; 4) deb; 5) mabodo; 6) -ki",
+      "options": [
+        "2, 4, 5",
+        "1, 2, 3",
+        "4, 5, 6",
+        "4, 6"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_51",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Quyidagi vositalarning qaysi biri bilan bogʻlanganda qoʻshma gap ”bosh gap + ergash gap” shaklida boʻladi? 1) maqsad bogʻlovchilari; 2)sabab bogʻlovchilari; 3) koʻmakchili qurilmalar; 4) deb yordamchi soʻzi; 5) nisbiy soʻzlar; 6) -ki yuklamasi",
+      "options": [
+        "1, 2, 6",
+        "3, 4, 5",
+        "faqat 6",
+        "1, 2, 3, 4"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_52",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergashtiruvchi bogʻlovchili ergashgan qoʻshma gap qaysi qatorda berilgan? 1. Vijdonni asrangiz har nedan ortiq, Bobolardan qolgan noyob bu tortiq Toki avlodlarga yetolsin omon. 2. Misralarda soʻzlar gavhar kabi yonadi, goʻyo yangi ranglar, yangi jilvalar bilan porlaydi. 3. Mabodo boshingga qilich kelsa ham, toʻgʻri gapir. 4. Siz Hindistonda neniki koʻrgan boʻlsangiz, shularning hammasini jam etib bir kitob yozmoq darkor.",
+      "options": [
+        "1, 2",
+        "2, 3, 4",
+        "1, 2, 3",
+        "1, 2, 3, 4"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_53",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Koʻmakchili qurilmalar yordamida ergashgan qoʻshma gap qaysi javobda berilgan?",
+      "options": [
+        "Shu moʻjaz uyimda yonsin deb chiroq, Ne aziz zotlarga yondashdim gohi.",
+        "Odobli odam tabibga oʻxshaydi, chunki u bilan suhbatlashish koʻngildagi gʻamni quvadi.",
+        "Ilmsiz inson - mevasiz daraxt, shuning uchun har vaqt ilm olish ilinjida boʻl.",
+        "Ishonchim komilki, qasd qilganlar, albatta past boʻladi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_54",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi vositalar bilan bogʻlanganda ergash gap bosh gapda ifodalangan mazmunning maqsadi yoki sababini bildiradi?",
+      "options": [
+        "shuning uchun, shu sababli koʻmakchili qurilmalar yordamida",
+        "chunki, negaki sabab bogʻlovchilari yordamida",
+        "deb bogʻlovchi vazifasidagi soʻz yordamida",
+        "toki maqsad bogʻlovchisi yordamida"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_55",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi vosita bilan bogʻlanganda ergash gap bosh gap tarkibidagi koʻrsatish olmoshi maʼnosini izohlab keladi?",
+      "options": [
+        "-sa shart mayli qoʻshimchasi yordamida",
+        "-ki yuklamasi yordamida",
+        "deb bogʻlovchi vazifasidagi soʻz yordamida",
+        "shu bois koʻmakchili qurilma yordamida"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_56",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Nisbiy soʻzli ergashgan qoʻshma gap qaysi qatorda berilgan?",
+      "options": [
+        "Shunday odamlar borki, ular bilan gaplashib bahra olasan.",
+        "Shuni angladimki, inson qobiliyati cheksiz ekan.",
+        "Kimning koʻngli ochiq boʻlsa, uning el oʻrtasidagi martabasi ulugʻ boʻladi.",
+        "Berilgan gaplarning barchasi nisbiy soʻzli ergashgan qoʻshma gap sanaladi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_57",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi javobda ergashgan qoʻshma gaplarning sodda gap bilan maʼnodoshligi toʻgʻri berilgan?",
+      "options": [
+        "Shuni bilingki, kengga keng dunyo, torga tor dunyo. - Dunyo kengga keng, torga tordir.",
+        "Shunga xursandmizki, bolalar oʻz yoʻlini topib ketishdi. - Bolalarning oʻz yoʻlini topib ketishgani yaxshi boʻldi.",
+        "Shuni sezdimki, oila aʼzolari bir-biri bilan juda ittifoq ekan. – Oila aʼzolarining birbiri bilan juda ittifoq ekanligini sezdim.",
+        "Barcha gaplarda ergashgan qoʻshma gaplarning sodda gap bilan maʼnodoshligi toʻgʻri berilgan."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_58",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Masalaning mohiyati shu ekanki, bosh vrach qabulxonasiga kichkina telefonogramma tushibdi. Berilgan qoʻshma gapning turini aniqlang.",
+      "options": [
+        "ega ergash gapli qoʻshma gap",
+        "kesim ergash gapli qoʻshma gap",
+        "toʻldiruvchi ergash gapli qoʻshma gap",
+        "hol ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_59",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Buning natijasi shu boʻldiki, Toʻlaganning qanshariga musht tushdi. Ushbu gap ergash gapli qoʻshma gapning qaysi turiga mansub?",
+      "options": [
+        "ega ergash gapli qoʻshma gap",
+        "kesim ergash gapli qoʻshma gap",
+        "natija (hol) ergash gapli qoʻshma gap",
+        "aniqlovchi ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_60",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Kim birovga yaxshilik qilsa, … Ushbu ergash gapga bosh gapni qoʻshish orqali ergash gapli qoʻshma gapning qaysi turini hosil qilish mumkin? 1) ega ergash gapli qoʻshma gap; 2) aniqlovchi ergash gapli qoʻshma gap; 3) toʻldiruvchi ergash gapli qoʻshma gap",
+      "options": [
+        "faqat 1",
+        "1, 2",
+        "2, 3",
+        "1, 2, 3"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_61",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Nisbiy soʻzlar yordamida bogʻlangan hol ergash gapli qoʻshma gap berilgan javobni toping.",
+      "options": [
+        "Har kim oʻz ogʻzining qorovuli boʻlsa, uning nafasi hech qachon boʻgʻilmaydi.",
+        "Soy qanchalik tez oqsa, u shunchalik sayoz boʻladi.",
+        "Odamlar ishdan qolmasin deb, marosimni soat beshga tayin qilganmiz.",
+        "Nima roʻzgʻorga kerak boʻlsa, dadam oʻshani bozordan keltiraverar edi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_62",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi javobda faqat hol ergash gapli qoʻshma gaplar berilgan?",
+      "options": [
+        "Yodingizda saqlangki, birovga yolgʻon gapirish eng katta gunohdir. Kechqurun osh suzsak, bir nasiba kam.",
+        "Hali Onaxonning bilmaganlari shu qadar koʻp ediki, soʻrab oxiriga yetolmasday koʻrindi. Anvarga shunisi qiziq tuyuldiki, bu yerda hamma daraxtlar bir chiziq ustida saf turganday koʻrinardi.",
+        "Boshingga tashvish tushmasa, qaytib kelmasding. Oyna opa xatni oxirigacha oʻqiy olmadi, chunki hovlining eshigini kimdir taqillata boshladi.",
+        "Qayerda ahillik boʻlsa, oʻsha yerda qutbaraka boʻladi. Qalbingiz nimani buyursa, siz menga shuni buyuring."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_63",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bu suvni ichgandan soʻng kim yolgʻon gapirsa, qulogʻi oʻsib ketarmish. Ushbu qoʻshma gap turi qaysi qatorda toʻgʻri izohlangan?",
+      "options": [
+        "payt ergash gapli qoʻshma gap",
+        "hol ergash gapli qoʻshma gap",
+        "ega ergash gapli qoʻshma gap",
+        "aniqlovchi ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_64",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bir necha ergash gapli murakkab qoʻshma gaplar toʻgʻri koʻrsatilgan javobni belgilang. 1. Xalqimiz shuni istaydiki, yurtimiz tinch boʻlsin, turmushimiz farovon boʻlsin, mustaqilligimiz barqaror boʻlsin. 2. Tol ekdir suv boʻyiga, Soya-salqin boʻlsin deb, Gʻayrat qilgan botirlar Yotib damin olsin deb. 3. Gʻanim kelsa, xonumoni kul boʻlur, Oʻz yurtida pachaqlash maʼqul boʻlur.",
+      "options": [
+        "faqat 1",
+        "1, 2",
+        "2, 3",
+        "1, 2, 3"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_65",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Odam yurakdan qaynab kulsa, sogʻligi yaxshilanadi, ruhi tetiklashadi, ishtahasi ochiladi, umri uzayadi. Ushbu murakkab qoʻshma gap turini aniqlang.",
+      "options": [
+        "bir necha ergash gapli murakkab qoʻshma gap",
+        "bir necha bosh gapli murakkab qoʻshma gap",
+        "aralash murakkab qoʻshma gap",
+        "qismlari uyushgan murakkab qoʻshma gap"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_66",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Quvishga quvdim-u, hali ham ichim achiydi, bola bechora nima gunoh qilibdi. Ushbu qoʻshma gap turini aniqlang.",
+      "options": [
+        "zidlov bogʻlovchilari yordamida bogʻlangan qoʻshma gap",
+        "bogʻlovchisiz qoʻshma gap",
+        "aralash murakkab qoʻshma gap",
+        "qismlari uyushgan murakkab qoʻshma gap"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_67",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Oʻzbekning kurashi hamisha halol, Unda yoʻqdir gʻirrom, yoʻqdir yomonlik, Doimo doʻstlarga tilaydi kamol, Tilaydi barchaga doʻstlik, omonlik. Ushbu sheʼriy parcha nechta sodda gapdan tashkil topgan?",
+      "options": [
+        "3 ta",
+        "4 ta",
+        "5 ta",
+        "6 ta"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_68",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Avliyolar bosgan tuproq aziz derlar, Qat-qatidan chiqaverar ekan sirlar, Har tuproqdan har kun oʻtmas axir pirlar, Koʻkragimni hayrat tiklar, Temur bobo. Ushbu sheʼriy parcha murakkab qoʻshma gaplarning qaysi turiga mansub?",
+      "options": [
+        "bir necha ergash gapli qoʻshma gap",
+        "bir necha bosh gapli qoʻshma gap",
+        "aralash murakkab qoʻshma gap",
+        "qismlari uyushgan murakkab qoʻshma gap"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_69",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Oʻzbek yoshlarining peshonasi shuning uchun ham yorugʻ, iqboli balandki, ularning Oʻzbekistondek jannatmonand yurti bor. Murakkab qoʻshma gapning turini aniqlang.",
+      "options": [
+        "aralash murakkab qoʻshma gap",
+        "bir necha ergash gapli qoʻshma gap",
+        "qismlari uyushgan murakkab qoʻshma gap",
+        "bir necha bosh gapli murakkab qoʻshma gap"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_70",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ega ergash gapli qoʻshma gap berilgan qatorni aniqlang. 1. Kim koʻp oʻqisa, dunyoqarashi keng boʻladi. 2. Kim alam chekmaydi umrida bir bor, U meni anglamas, anglamas aslo. 3. Kimki boʻlsa dilozor, undan el-u yurt bezor. 4. Kimki qasd etsa anga, kiysin pushaymondin kafan.",
+      "options": [
+        "faqat 2",
+        "2, 4",
+        "1, 2, 4",
+        "1, 2, 3, 4"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_71",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Oʻrin ergash gapli qoʻshma gap berilgan qatorni aniqlang. 1. Katta arava qaysi yoʻldan yursa, kichik arava ham xuddi shu yoʻldan yuradi. 2. Qayerda ish toʻgʻri yoʻlga qoʻyilgan boʻlsa, oʻsha yerda rivojlanish boʻladi. 3. Qayerda ahillik boʻlsa, oʻsha yerda qutbaraka boʻladi. 4. Ahillik bor yerda temir suvga choʻkmaydi.",
+      "options": [
+        "2, 3",
+        "2, 3, 4",
+        "1, 2, 3",
+        "1, 2, 3, 4"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_72",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Kesim ergash gapli qoʻshma gap berilgan qatorni aniqlang. 1. Buning natijasi shu boʻldiki, Toʻlaganning qanshariga musht tushdi. 2. Donolarning oʻgiti shundayki, soʻzning lazzati gapirishda emas, balki eshitishdadir. 3. Qizigʻi shundaki, shu koʻrinishiga ovozi muloyim edi. 4. Umidim uldurkim, soʻzim martabasi avjdan quyi inmagay.",
+      "options": [
+        "3, 4",
+        "1, 2, 3",
+        "1, 3, 4",
+        "1, 2, 3, 4"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_73",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Aniqlovchi ergash gapli qoʻshma gap berilgan qatorni aniqlang. 1. Saxiylikni odat qilgan boʻlsa kim, Qoʻlidan davlati ketmasin uning. 2. Bu suvni ichgandan soʻng kim yolgʻon gapirsa, qulogʻi oʻsib ketarmish. 3. Haqiqat shunday jonki, pardoz uning husnini buzadi. 4. Vaziyat shundayki, hamma ogʻirlik bizga tushgan.",
+      "options": [
+        "1, 2, 3",
+        "1, 3, 4",
+        "2, 3, 4",
+        "1, 2, 3, 4"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_74",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "-sa shart mayli qoʻshimchasi yordamida bosh gapga bogʻlangan ergash gapli qoʻshma gaplar qaysi javobda toʻgʻri koʻrsatilgan? 1. Oʻsimlikni qancha parvarish qilsang, shuncha moʻl hosil olasan. 2. Oqsoqol qayerda boʻlsa, oʻsha joyda ish bir tartibda boradi. 3. Boshingga tashvish tushmasa, qaytib kelmasding. 4. Kechqurun osh suzsak, bir nasiba kam.",
+      "options": [
+        "1 va 2",
+        "3 va 4",
+        "1, 2, 3",
+        "1, 2, 3, 4"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_75",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "”Oltin makre . kamyob baliqlarning biri, - dedi Edigey, - u dengiz tubida yashaydi, jussasi xiylagina katta, lekin uning xosiyati goʻzalligida: boshidan to dumining uchigacha oltin singari tovlanib turadi, shuning uchun ham uni oltin makre deb aytishadi.” Ushbu murakkab qoʻshma gap tarkibida nechta sodda gap bor?",
+      "options": [
+        "5 ta",
+        "6 ta",
+        "7 ta",
+        "8 ta"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_76",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Saxiylikni odat qilgan boʻlsa kim, Qoʻlidan davlati ketmasin uning. Ushbu qoʻshma gap qismlarini bogʻlash uchun xizmat qilayotgan vositani koʻrsating.",
+      "options": [
+        "bogʻlovchi vazifasidagi boʻlsa soʻzi yordamida",
+        "nisbiy soʻzlar yordamida",
+        "-sa shart mayli qoʻshimchasi yordamida",
+        "grammatik vositalarsiz, ohang yordamida"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_77",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qiyoslash-zidlash munosabatli bogʻlangan qoʻshma gap berilgan qatorni toping.",
+      "options": [
+        "Yigitning soʻzi singuncha, hoʻkizning shoxi sinsin.",
+        "Yaxshilik qilmoqlik ulugʻ fazilatdir, buning qadriga yetmaslik esa illatdir.",
+        "Kasalning kelishi oson, lekin ketishi ancha qiyindir.",
+        "Yaxshidan bogʻ qolar, yomondan dogʻ qolar."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_78",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gap berilgan qatorni toping.",
+      "options": [
+        "Aql - eskirmas kiyim, bilim boʻlsa tuganmas buloqdir.",
+        "Manzuraning yuziga dam issiq, dam oqshom shabadasi uriladi.",
+        "Dugonalar ish bilan band boʻlishdi, suhbat negadir qovushmadi.",
+        "Vali yana ertasiga saharlab uygʻonganda, Gʻulomjon hujrasida yoʻq edi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_79",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatordagi ergashgan qoʻshma gap tarkibida bosh gap ergash gapdan oldin qoʻllangan?",
+      "options": [
+        "Kamtar boʻl, chunki kamtarlik insonni kamolotga boshlaydi.",
+        "Men bilgan yovuz kishilar u yerda bor, shuning uchun men bormayman.",
+        "Olim boʻlsang, olam seniki.",
+        "Qoʻrqoq keta turib maqtansa, jasur qaytib kelib maqtanadi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_80",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergashtiruvchi bogʻlovchili ergashgan qoʻshma gap berilgan qatorni toping.",
+      "options": [
+        "Shunday yaxshi odatlarimiz borki, ularga hurmat bilan qarash lozim.",
+        "Shamol qay tarafga essa, maysalar ham oʻsha tomonga egiladi.",
+        "Misralarda soʻzlar gavhar kabi yonadi, goʻyo yangi ranglar, yangi jilvalar bilan porlaydi.",
+        "Kimda aql oz boʻlsa, undagi shuhratparastlik shunchalar kuchayar."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_81",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Maqsad bogʻlovchisi qoʻllangan ergashgan qoʻshma gapni toping.",
+      "options": [
+        "Odamlar yaxshi yashasin deb, mahallamizni obod qildik.",
+        "Ona yerimizni asrang, toki bu meros avlodlarga sogʻ-omon yeta olsin.",
+        "Hosil moʻl boʻlishi uchun, bahordan ter toʻkdik.",
+        "Ular mening aytganimni qilishadi, chunki men oilamizning kenjatoyiman."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_82",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergash gap bosh gapga deb soʻzi yordamida birikkanda qanday qoʻshma gap hosil boʻladi?",
+      "options": [
+        "maqsad ergash gapli qoʻshma gap",
+        "sabab ergash gapli qoʻshma gap",
+        "toʻldiruvchi ergash gapli qoʻshma gap",
+        "barcha javoblar toʻgʻri"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_83",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Koʻrsatish olmoshili ergashgan qoʻshma gap berilgan qatorni toping.",
+      "options": [
+        "Shuni doimo yodingda tutki, biz hammamiz seni yaxshi koʻramiz.",
+        "Kim harakat qilsa, u baraka topadi.",
+        "Nima roʻzgʻorga kerak boʻlsa, dadam oʻshani bozordan keltiraverar edi.",
+        "Odamlarga qanchalik yaxshilik qilsang, el seni shunchalik eʼzozlaydi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_84",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda ergashgan qoʻshma gapning sodda gap bilan maʼnodoshligi notoʻgʻri berilgan?",
+      "options": [
+        "Shuni bilingki, kengga keng dunyo, torga tor dunyo. - Dunyoning kengga keng, torga torligini bilib oling.",
+        "Kimki mustaqil fikr yuritmasa, uni boshqalar oson egib oladi. – Mustaqilfikrlamagan odamning egilishi oson boʻladi.",
+        "Saxiylikni odat qilgan boʻlsa, qoʻlidan davlati ketmasin uning. - Saxiylikni odat qilgan odamning qoʻlidan davlati ketmasin.",
+        "Shunday oilalar borki, tarbiyaga eʼtibor berishmaydi. - Tarbiyaga eʼtibor bermaydigan oilalar bor."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_85",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qizigʻi shundaki, shu koʻrinishiga ovozi muloyim edi. Ushbu gap …",
+      "options": [
+        "kesim ergash gapli qoʻshma gap",
+        "toʻldiruvchi ergash gapli qoʻshma gap",
+        "ega ergash gapli qoʻshma gap",
+        "kiritma gapli sodda gap"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_86",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Nisbiy soʻz yordamida birikkan ega ergash gapli qoʻshma gapni toping.",
+      "options": [
+        "Shunisi qiziqki, uyquda ham miya oʻz faoliyatini toʻxtatmaydi.",
+        "Kimki ilm urugʻini sepsa, u ulugʻlik mevasini teradi.",
+        "Bu savollardan maʼlum boʻldiki, aybnoma uydirma emas.",
+        "Eng yaxshi yoʻl shuki, yaxshi doʻst yor diyordan ayrilishni ixtiyor etmaydi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_87",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Kim nisbiy soʻzi qaysi ergashgan qoʻshma gap tarkibida qoʻllanishi mumkin?",
+      "options": [
+        "ega ergash gapli qoʻshma gap",
+        "aniqlovchi ergash gapli qoʻshma gap",
+        "toʻldiruvchi ergash gapli qoʻshma gap",
+        "barcha javoblar toʻgʻri"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_88",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bu gap kutilmagan boʻlsa ham, Mirhamidxoʻjaning yoshiga munosib ravishda tarang va tiniq yuzi oqardi, oq oralagan choʻqqi soqoli xiyol titradi. Ushbu gap …",
+      "options": [
+        "bir necha bosh gapli murakkab qoʻshma gap",
+        "bir necha ergash gapli murakkab qoʻshma gap",
+        "aralash murakkab qoʻshma gap",
+        "qismlari uyushgan murakkab qoʻshma gap"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_89",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Koʻlga yetib kelsak, birdaniga miltiq gumburladi va suv yuzida titrayotgan ikki-uchta oʻrdak koʻrindi. Ushbu gap …",
+      "options": [
+        "bir necha bosh gapli murakkab qoʻshma gap",
+        "bir necha ergash gapli murakkab qoʻshma gap",
+        "aralash murakkab qoʻshma gap",
+        "qismlari uyushgan murakkab qoʻshma gap"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_90",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bir necha bosh gapli qoʻshma gap berilgan qatorni toping.",
+      "options": [
+        "Kimning qalbi pok boʻlsa, uning ishlari oʻzoʻzidan yurishib ketaveradi, hamma unga madadkor boʻladi.",
+        "Shuni unutmangki, siz kelajagimizsiz va butun umidimiz sizlardan.",
+        "Shunday boʻlmogʻiga barcha asoslar bor edi, chunki ular bir qishloqda oʻsib ulgʻaygan edilar, bunisining asrori unisiga besh qoʻlday ayon edi.",
+        "barcha javoblar toʻgʻri"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_91",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qismlari oʻrtasida qiyoslash va zidlash munosabati boʻlgan qoʻshma gap qaysi javobda keltirilgan?",
+      "options": [
+        "Agar qiz boʻlsang, otingni Kimsanoy qoʻyaman, agar oʻgʻil boʻlsang, Kimsanboy qoʻyaman.",
+        "Aql koʻpga yetkazadi, hunar boʻlsa insonni koʻkka koʻtaradi.",
+        "Toʻgʻri soʻz tosh yoradi, egri soʻz esa bosh yoradi.",
+        "Oy tunda kerak, aql esa kunda kerak."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_92",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qismlari oʻrtasida zidlash munosabati boʻlmagan qoʻshma gap qaysi javobda berilgan?",
+      "options": [
+        "Yaxshidan bogʻ qoladi, yomondan esa dogʻ qoladi.",
+        "Oy tunda kerak, aql esa kunda kerak.",
+        "Jahl - dushman, aql esa doʻstdir.",
+        "Egrilik insonni qabohatga yetaklaydi, toʻgʻrilik boʻlsa insonni saodatga boshlaydi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_93",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Odam borki, odamlarning naqshidir. Ushbu gap qoʻshma gapning qaysi turiga kiradi?",
+      "options": [
+        "kesim ergash gapli qoʻshma gap",
+        "shart ergash gapli qoʻshma gap",
+        "aniqlovchi ergash gapli qoʻshma gap",
+        "oʻxshatish ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_94",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Shunday boʻlmogʻiga barcha asoslar bor edi, chunki ular bir qishloqda oʻsib-ulgʻaygan edilar, bunisining asrori unisiga besh qoʻlday ayon edi. Berilgan gap qaysi javobda toʻgʻri izohlangan?",
+      "options": [
+        "bir necha bosh gapli murakkab qoʻshma gap",
+        "natija ergash gapli qoʻshma gap",
+        "bir necha ergash gapli murakkab qoʻshma gap",
+        "bir necha ergash gapli aralash murakkab qoʻshma gap"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_95",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Har kimning zari boʻlmasa-da, ammo hunari boʻlsa, dunyoda hech bir xavf-u xatar boʻlmaydi, shuning uchun kishi hunar ziynati bilan bezanmogʻi lozim. Berilgan gapda qanday bogʻlovchi vositalardan foydalanilgan?",
+      "options": [
+        "ohang, feʼlning shart mayli shakli, boʻlsa bogʻlovchisi, teng bogʻlovchi, koʻmakchili qurilma",
+        "ohang, yuklama, boʻlsa bogʻlovchisi, koʻmakchili qurilma, teng bogʻlovchi",
+        "ohang, feʼlning shart mayli shakli, yuklama, koʻmakchili qurilma, teng bogʻlovchi",
+        "yuklama, ohang, zidlov bogʻlovchisi, koʻmakchili qurilma, boʻlsa bogʻlovchisi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_96",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gapning payt, sabab-natija munosabati ifodalangan qismlarini qaysi bogʻlovchilar bogʻlab keladi?",
+      "options": [
+        "biriktiruv bogʻlovchisi",
+        "zidlov bogʻlovchisi",
+        "ayiruv bogʻlovchisi",
+        "inkor bogʻlovchisi"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_97",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bosh gapda ifodalangan mazmunning qaysi belgisini bildiruvchi ergash gaplar bosh gapga koʻmakchili qurilmalar vositasida bogʻlanadi?",
+      "options": [
+        "maqsadini",
+        "shartini",
+        "natijasini",
+        "sababini"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_98",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi gapda ergash gap bosh gapdan oldin kelgan?",
+      "options": [
+        "Shuni doimo yodda tutish kerakki, nodon kishining gapi koʻp boʻladi.",
+        "Saxiylikni odat qilgan boʻlsa kim, Qoʻlidan davlati ketmasin uning.",
+        "Bobolardan qolgan noyob bu tortiq, Toki avlodlarga yetolsin omon.",
+        "Kitob mening doʻstim, chunki u – bilim manbai."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_99",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi ergashgan qoʻshma gapdagi bosh gap ergash gapga ergashtiruvchi bogʻlovchi bilan bogʻlanmagan?",
+      "options": [
+        "Misralarda soʻzlar gavhar kabi yonadi, yangi ranglar, yangi jilvalar bilan porlaydi.",
+        "Bu masalani sinfda keng muhokama qilamiz, toki boshqa qaytarilmasin.",
+        "Soliqni bermangiz deyman, chunki sizning itoatingiz menga bundogʻ toʻnlar berar.",
+        "Ikkovi ham men bilan qadrdonlardek soʻ- rashdi, shuning uchun darrov suhbatimizga jon kirdi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_100",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Kim chaqqon va tez harakat qilsa, yutuq oʻshaniki boʻladi. Ushbu gap ergashgan qoʻshma gapning qaysi turi?",
+      "options": [
+        "ega ergash gapli qoʻshma gap",
+        "kesim ergash gapli qoʻshma gap",
+        "toʻldiruvchi ergash gapli qoʻshma gap",
+        "hol ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_101",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Odamlarimizning huquqiy ongi yuksak boʻlsa, har kim oʻz haqini tanisa va oʻz-oʻzini himoya qilishni bilsa, demokratik jamiyatga erishgan boʻlamiz. Ushbu gap murakkab qoʻshma gapning qaysi turi?",
+      "options": [
+        "bir necha bosh gapli qoʻshma gap",
+        "bir necha ergash gapli qoʻshma gap",
+        "qismlari uyushgan qoʻshma gap",
+        "aralash murakkab qoʻshma gap"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_102",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Teng bogʻlovchi qaysi gapda qoʻshma gaplarni bogʻlamagan?",
+      "options": [
+        "Sobir nafaqat oʻqishda, balki sportda ham eng faol oʻquvchi.",
+        "U rostini gapirib bergani uchun onasi urishmadi, balki yolgʻon gapirish odobli bolaning ishi emasligini aytdi.",
+        "Oy goh eshik tirqishidan moʻralar, goh bulutlar orasida gʻoyib boʻlardi.",
+        "U chiroqni oʻchirib sandal chetiga yotdi-yu, koʻnglidagi gʻulgʻula kuchayib ketaverdi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_103",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Aniqlovchi ergash gapli qoʻshma gap berilgan qatorni aniqlang. 1. Kimning quroli bilim boʻlsa, uni porloq kelajak kutadi. 2. Kimning koʻngli toʻgʻri boʻlsa, yoʻli ham toʻgʻri boʻladi. 3. Hayot shundayki, uning sinovlaridan hamma ham muvaffaqiyatli oʻtolmaydi. 4. Sevgi shunday navbahorki, u tikandan gul qilur.",
+      "options": [
+        "1, 2",
+        "2, 4",
+        "2, 3, 4",
+        "1, 2, 3, 4"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_104",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Sarpardaning chap tomonida, baland qilib toʻshalgan oq kigizlar ustida, egniga uzun qora chakmon kiygan bir odam (Yo Rab!-Bu odam Gʻaznaviy edi!) uzala tushib yotar edi. Ushbu gap haqida berilgan toʻgʻri hukmni aniqlang. 1) qoʻshma gap; 2) murakkab qoʻshma gap; 3) ajratilgan boʻlak qatnashgan sodda gap ; 4) kiritma gap qatnashgan sodda gap.",
+      "options": [
+        "1 va 2",
+        "1 va4",
+        "3 va 4",
+        "faqat 1"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_105",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Berilgan gaplarning qaysi biri havola boʻlakli qoʻshma gap sanaladi? 1. Shunday odamlar borki, odamlarning naqshidir. 2. Toleim shulki, Vatanda bir guliston tanladim. 3. Kimning himmati baland boʻlsa, uning qadrqimmati ham baland boʻladi. 4. Har kimki hayotga xoʻmrayib boqsa, hayot ham unga zarda bilan boqadi.",
+      "options": [
+        "1 va 2",
+        "3 va 4",
+        "1, 2, 3",
+        "1, 2, 3, 4"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_106",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Kishi dardiga kim hamdard emasdir, Kishi nazdida ul mard emasdir. Ushbu gap…",
+      "options": [
+        "bogʻlovchisiz qoʻshma gap.",
+        "natija ergash gapli qoʻshma gap.",
+        "ega ergash gapli qoʻshma gap.",
+        "shart ergash gapli qoʻshma gap."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_107",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Odami ersang, demagil odami, Onikim, yoʻq xalq gʻamidin gʻami. Navoiyning ushbu mashhur bayti qoʻshma gapning qaysi turi sanaladi?",
+      "options": [
+        "ega ergash gapli qoʻshma gap",
+        "toʻldiruvchi ergash gapli qoʻshma gap",
+        "aniqlovchi ergash gapli qoʻshma gap",
+        "kesim ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_108",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Umidim uldurkim, soʻzim martabasi avjdin quyi inmagay. Navoiy qalamiga mansub ushbu satrlar qoʻshma gapning qaysi turi sanaladi?",
+      "options": [
+        "ega ergash gapli qoʻshma gap",
+        "toʻldiruvchi ergash gapli qoʻshma gap",
+        "aniqlovchi ergash gapli qoʻshma gap",
+        "kesim ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_109",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Kimki bir tovoq osh-chun qul ersa, kerakdir yuziga qozon qarosi. Ushbu gap qoʻshma gapning qaysi turi sanaladi?",
+      "options": [
+        "ega ergash gapli qoʻshma gap",
+        "toʻldiruvchi ergash gapli qoʻshma gap",
+        "aniqlovchi ergash gapli qoʻshma gap",
+        "hol ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_110",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "1. Alam qiladigan joyi shundaki, uning yurak dardlarini hech kim tinglagisi kelmasdi. 2. Shunisi borki, biz mahallalarni obod qilishga oʻz hissamizni qoʻshishimiz kerak. 3. Kimki hayotga xoʻmrayib boqsa, hayot ham unga zarda bilan qaraydi. Ushbu gaplar qoʻshma gapning qaysi turiga mansub?",
+      "options": [
+        "1, 2, 3-toʻldiruvchi ergash gapli qoʻshma gaplar",
+        "1, 3-toʻldiruvchi, 2-ega ergash gapli qoʻshma gap",
+        "1-kesim, 2, 3-ega ergash gapli qoʻshma gap",
+        "1-kesim, 2-ega, 3-toʻldiruvchi ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_111",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Berilgan gaplarning qaysi biri toʻldiruvchi ergash gapli qoʻshma gap emas?",
+      "options": [
+        "Shunisi muhimki, biz kelajagi buyuk davlat farzandlarimiz.",
+        "Shuni bilingki, yalqovlik muhtojlik eshigidir.",
+        "Shuni unutmasligingiz kerakki, Vatanning istiqboli sizning qoʻlingizda.",
+        "barchasi toʻldiruvchi ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_112",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Dadam roʻzgʻorga nima kerak boʻlsa, bozordan keltiraverar edi. Ushbu gap ergashgan qoʻshma gapning qaysi turiga mansub?",
+      "options": [
+        "Ega ergash gapli qoʻshma gap",
+        "Kesim ergash gapli qoʻshma gap",
+        "Toʻldiruvchi ergash gapli qoʻshma gap",
+        "Aniqlovchi ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_113",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Quyidagi vositalardan qaysi birlari faqat hol ergash gapni bosh gapga bogʻlashga xizmat qiladi? 1) chunki; 2) agar; 3) deb; 4) shuning uchun; 5) –ki; 6) nisbiy soʻz;",
+      "options": [
+        "1;2;4;6;.",
+        "1;2;3;4.",
+        "2;3;4;5;6.",
+        "2;3;4;5."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_114",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bu Vatanni jon bilan saqlashga , Choʻlpon, hozir oʻl, Kimki qasd qilsa anga, Kiysin pushaymondin kafan! Ushbu gap ergashgan qoʻshma gapning qaysi turiga mansub qanday bogʻlovchi vosita yordamida bogʻlangan?",
+      "options": [
+        "Ega ergash gapli qoʻshma gap, nisbiy soʻz yordamida bogʻlangan.",
+        "Kesim ergash gapli qoʻshma gap, shart mayli shakli yordamida bogʻlangan.",
+        "Toʻldiruvchi ergash gapli qoʻshma gap, shart mayli shakli yordamida bogʻlangan.",
+        "Aniqlovchi ergash gapli qoʻshma gap, nisbiy soʻz yordamida bogʻlangan."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_115",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergash gapni bosh gapga bogʻlovchi quyidagi vositalarning qaysi biri bosh gap tarkibida keladi? 1) shart mayli shaklidagi feʼl 2) koʻmakchili qurilmalar; 3) nisbiy soʻzlarga mansub boʻlgan soʻroq olmoshlari; 4) nisbiy soʻzlarga mansub koʻrsatish olmoshlari va -ki yuklamasi.",
+      "options": [
+        "1, 2, 3, 4",
+        "2, 3, 4",
+        "3, 4",
+        "2, 4"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_116",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Murakkab qoʻshma gaplar necha guruhga boʻlinadi?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_117",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Kuz quruq keldi, hosil butun yigʻildi, yerlar shudgor qilindi. Berilgan gap murakkab qoʻshma gapning qaysi turiga mansub?",
+      "options": [
+        "bir necha ergash gapli murakkab qoʻshma gap",
+        "bir necha bosh gapli murakkab qoʻshma gap",
+        "aralash murakkab qoʻshma gap",
+        "qismlari uyushgan murakkab qoʻshma gap"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_118",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bir necha ergash gapli murakkab qoʻshma gap berilgan qatorni toping.",
+      "options": [
+        "Tovus oʻzining chiroyli patlarini ehtiyot qiladi,vijdonli odam esa oʻzining sharaf-u shonini saqlaydi va oʻziga hech qachon gard yuqtirmaydi.",
+        "Donolarning oʻgiti shundaki, soʻzning lazzati gapirishda emas, balki eshitishdadir.",
+        "Har kimning zari boʻlmasa-da, ammo hunari boʻlsa, dunyoda hech bir xavf-u xatar boʻlmaydi, shuning uchun kishi hunar ziynati bilan bezanmogʻi lozim.",
+        "Kimning bilagida kuchi boʻlsa, kim ishning havosini olsa, kim qilayotgan ishidan bir nima chiqishiga ishonsa, oʻsha zarbdor boʻladi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_119",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Koʻmakchili qurilmalar bosh gapda ifodalangan qanday mazmunni bildiruvchi ergash gaplarni bosh gapga bogʻlaydi?",
+      "options": [
+        "mazmunning sababini",
+        "mazmunning sababini va shartini",
+        "mazmunning sababini, shartini, maqsadini",
+        "mazmunning sababini, shartini, maqsadini yoki qiyosini"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_122",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Vijdonni asrangiz har nedan ortiq, Bobolardan qolgan noyob bu tortiq Toki avlodlarga yetolsin omon. Ushbu gapda ergash gapning qanday maʼno ifodalayotganligini aniqlang.",
+      "options": [
+        "sabab",
+        "maqsad",
+        "shart",
+        "qiyoslash –chogʻishtiruv"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_127",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Agar siringni saqlasang, u sening asiringdir, agar oshkor boʻlsa, sen siringning asiri boʻlib qolasan. Ushbu gap murakkab qoʻshma gapning qaysi turi hisoblanadi?",
+      "options": [
+        "bir necha ergash gapli murakkab qoʻshma gap",
+        "bir necha bosh gapli murakkab qoʻshma gap",
+        "aralash murakkab qoʻshma gap",
+        "berilgan gap murakkab qoʻshma gap hisoblanmaydi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_128",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Shuni unutmaginki, gʻalvirda suv turmas. Ushbu gap haqidagi toʻgʻri hukmni belgilang.",
+      "options": [
+        "toʻldiruvchi ergash gapli qoʻshma gap, ergash gap bosh gapga koʻrsatish olmoshi vositasida bogʻlangan",
+        "toʻldiruvchi ergash gapli qoʻshma gap, ergash gap bosh gapga yuklama yordamida bogʻlangan",
+        "bogʻlovchisiz qoʻshma gap, sodda gaplar ohang yordamida bogʻlangan",
+        "bogʻlangan qoʻshma gap, sodda gaplar yuklama yordamida bogʻlangan"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_129",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qizigʻi shundaki, shu koʻrinishiga ovozi muloyim edi. Ergash gapning kesimini aniqlang.",
+      "options": [
+        "shundaki",
+        "muloyim",
+        "muloyim edi",
+        "edi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_130",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Hol ergash gaplar bosh gapga qanday vositalar yordamida bogʻlanadi? 1) nisbiy soʻzlar; 2) shart mayli shakli; 3) sabab, maqsad, shart bogʻlovchilari; 4) ohang; 5) deb soʻzi.",
+      "options": [
+        "1, 2, 3, 4, 5",
+        "1, 2, 3, 5",
+        "1, 3, 5",
+        "1, 3, 4, 5"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_131",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Koʻmakchili qurilmalar haqidagi qaysi hukm toʻgʻri?",
+      "options": [
+        "Koʻmakchili qurilma bosh gap tarkibida qoʻllanadi.",
+        "Koʻmakchili qurilma ergash gap tarkibida qoʻllanadi.",
+        "Koʻmakchili qurilma bosh gap tarkibida ham, ergash gap tarkibida ham qoʻllanadi.",
+        "Koʻmakchili qurilma ergashgan qoʻshma gap qismlarini bogʻlovchi vosita emas."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_132",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi gapda ergashgan qoʻshma gap sodda gapga notoʻgʻri aylantirilgan?",
+      "options": [
+        "Kim koʻp bilsa, u kamgap boʻladi. – Koʻp bilgan kamgap boʻladi.",
+        "Shunday xursandmizki, bolalar oʻz yoʻlini topib ketishdi. – Bolalar oʻz yoʻlini topib ketishganiga xursandmiz.",
+        "Siz kimga ishonch bildirsangiz, men uni sherik qilib olishim mumkin. – Men sherik qilib olishim uchun siz ishonch bildiring.",
+        "barcha qoʻshma gaplar sodda gapga toʻgʻri aylantirilgan"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_133",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Shunisi qiziqarli ediki, koʻm-koʻk bahor osmoni bolalar uchirgan anvoyi rang varraklarga toʻlib ketardi. Ushbu gap – …",
+      "options": [
+        "aniqlovchi ergash gapli qoʻshma gap.",
+        "toʻldiruvchi ergash gapli qoʻshma gap.",
+        "kesim ergash gapli qoʻshma gap.",
+        "ega ergash gapli qoʻshma gap."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_134",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergash gapli qoʻshma gapning qaysi turida ergash gap bosh gapga nisbiy soʻzlar, shart mayli shakli, sabab, maqsad, shart bogʻlovchilari, deb soʻzi yordamida bogʻlanadi?",
+      "options": [
+        "aniqlovchi ergash gapli qoʻshma gap",
+        "toʻldiruvchi ergash gapli qoʻshma gap",
+        "hol ergash gapli qoʻshma gap",
+        "ega ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_135",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Saxovatsiz kishi mevasiz daraxtdir, shuning uchun mevasiz daraxtni kesib yondirgin. Qoʻshma gapning turini va bogʻlovchi vositasini aniqlang.",
+      "options": [
+        "bogʻlangan qoʻshma gap, teng bogʻlovchi",
+        "bogʻlovchisiz qoʻshma gap, ohang",
+        "ergashgan qoʻshma gap, koʻmakchili qurilma",
+        "murakkab qoʻshma gap, teng bogʻlovchi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_136",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda aniqlovchi ergash gapli qoʻshma gap keltirilgan?",
+      "options": [
+        "Aminmanki, loyihamiz barcha tomonidan yaxshi kutib olinadi.",
+        "Shuni bilingki, u bolani ham aqlan, ham maʼnaviy jihatdan boyitadi.",
+        "Kim birovlarga yaxshilik qilsa, obroʻyi baland boʻladi.",
+        "Katta arava qayerdan yursa, kichik arava ham shu yerdan yuradi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_138",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda qismlari uyushgan murakkab qoʻshma gap keltirilgan?",
+      "options": [
+        "Oʻsha yillar… mashoq terar edik, mol boqardik, gʻoʻza joʻyakka kultivatsiya yurgizardik.",
+        "Hosilimiz moʻl boʻlsa, uyimiz donga toʻlsa, turmush boʻlar farovon.",
+        "Uni tanib olish qiyin edi, chunki yelkalari kengaygandi, qiyofasi ancha keskinlashgandi va koʻzlari dumaloq shakl olgandi.",
+        "Birov sening aybingni yuzingga aytsa, soʻzini qaytarma, chunki u sening uchun koʻzgudir."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_139",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Koʻmakchi qurilmalar yordamida ergashgan qoʻshma gaplarni sodda gapga aylantirilsa, qanday oʻzgarish roʻy beradi?",
+      "options": [
+        "koʻmakchili qurilma tushiriladi, ergashgan gap kengaygan birikmali sabab holiga aylantiriladi",
+        "koʻmakchili qurilma saqlanadi va ergash gap bir boʻlak boʻlib qoladi",
+        "koʻmakchi qurilmalar yordamida ergashgan qoʻshma gaplarni sodda gapga aylantirib boʻlmaydi",
+        "ergash gapning egasi tushiriladi va bosh gap kengaygan birikmaga aylantiriladi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_140",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Shubha yoʻqki, inson qaysi millat, dinga, qaysi xalq – u elatga mansub boʻlmasin, u, avvalambor, tabiat farzandidir. (I.Karimov) Ushbu gap haqidagi qaysi hukm toʻgʻri?",
+      "options": [
+        "kiritma qatnashgan sodda gap",
+        "bir necha ergash gapli murakkab qoʻshma gap",
+        "toʻldiruvchi ergash gapli qoʻshma gap",
+        "aralash murakkab qoʻshma gap"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_141",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Javoblarning qaysi birida qoʻshma gap berilgan?",
+      "options": [
+        "Onaning horgʻin nigohida goh xushnudlikni, goh qaygʻu-alamni koʻrish mumkin edi.",
+        "Yoʻlchi mehmonlardan uzoqda, qoʻrgʻon ichidan oqib chiqayotgan ariq labida, daraxtga suyanib choʻqqaydi.",
+        "U otning jilovini Ortiqqa beridi-da, xirmon tomon ketdi.",
+        "Hozir uning koʻksi goh ogʻrituvchi, goh yupantiruvchi kechinmalar bilan toʻla edi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_142",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Javoblarning qaysi birida qoʻshma gap berilgan?",
+      "options": [
+        "Shundan soʻng ikki oʻquvchining, Avaz va Shuhratning ijodiy ishlari haqida bahs boshlandi.",
+        "Unutmaki, bu xalq sira oʻlmaydi.",
+        "Ona bilan bola - gul bilan lola.",
+        "Ostonada past boʻyli, ozgʻin, uvada toʻnli, oyogʻiga eski kalish kiyib olgan, oq surp ishtoni tizzasidan pastroqqa tushib turgan bir chol turardi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_143",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda qoʻshma gap berilgan?",
+      "options": [
+        "Taram-taram olmalar, asl nashvatilarni, poʻsti yupqa luchchak shaftolilarni aytmaysizmi.",
+        "Oʻlmas na domladan, na uning xotinlaridan shirin soʻz eshitar edi.",
+        "Undan na xat bor, na xabar.",
+        "Tunov kuni yigitlar dashtga ketayotganlarida, Gulchehra uni uylariga boshlab bordi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_144",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Berilgan gaplardan qaysi biri qoʻshma gap emas?",
+      "options": [
+        "Bir oz qor yogʻdi—sovuq boʻlmadi.",
+        "Mehnatsevarlik—kishining eng yaxshi fazilati.",
+        "Doston aytdim—kitob boʻldi.",
+        "Vaqting ketdi—baxting ketdi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_145",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Grammatik vositalar bilan qoʻshma gaplarning qaysi turlari hosil qilinadi?",
+      "options": [
+        "Faqat bogʻlangan qoʻshma gaplar.",
+        "Faqat ergashgan qoʻshma gaplar.",
+        "Bogʻlangan, bogʻlovchisiz va ergashgan qoʻshma gaplar.",
+        "Bogʻlangan va ergashgan qoʻshma gaplar."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_146",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qoʻshma gap tarkibidagi sodda gaplarni oʻzaro biriktiruvchi vositalar qaysi javobda toʻliqroq aks etgan?",
+      "options": [
+        "Bogʻlovchilar",
+        "Yuklamalar",
+        "Feʼlning shart mayli, ravishdosh, sifatdosh, harakat nomi shakllari",
+        "Bogʻlovchilar, feʼlning shart mayli shakli, yuklamalar, ayrim soʻzlar, ohang"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_147",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qoʻshma gap tarkibidagi sodda gaplar oʻzaro qanday bogʻlanadi?",
+      "options": [
+        "Bogʻlovchilar orqali",
+        "Yuklamalar orqali",
+        "Ayrim feʼl shakllari bilan",
+        "barchasi toʻgʻri."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_148",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Quyidagi gap grammatik jihatdan qaysi qatorda toʻgʻri tahlil qilingan? Koʻp oʻqigan kishi koʻp biladi.",
+      "options": [
+        "Qoʻshma gap",
+        "Ergash gapli qoʻshma gap",
+        "Bogʻlangan qoʻshma gap",
+        "Sodda gap"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_149",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qoʻshma gap berilgan qatorni toping.",
+      "options": [
+        "Oʻktam mashina olgani kelganini va buning uchun kimga murojaat etmoq lozimligini soʻradi.",
+        "Biz u yerga borishimiz va voqeani koʻrishimiz kerak.",
+        "Aytmoqchi, Qoʻchqorning oʻgʻlidan xatxabar bormi?",
+        "Istaymanki, shoirning orzulari, umidlari haqiqatga aylansin."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_150",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Quyidagi gap qoʻshma gapning qaysi turiga mansub? Oftob soʻndi-yu, ufqda qip-qizil shafaq yondi.",
+      "options": [
+        "Sodda yoyiq gap",
+        "Bogʻlangan qoʻshma gap",
+        "Bogʻlovchisiz qoʻshma gap",
+        "Ergashgan qoʻshma gap",
+        "Ajratilgan boʻlakli sodda gap"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_151",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ayiruv bogʻlovchili bogʻlangan qoʻshma gapni aniqlang.",
+      "options": [
+        "U koʻp oʻtmay yo muhandis, yo oʻqituvchi boʻladi.",
+        "Yoʻqolgan moddiy boylikning oʻrnini toʻldirish mumkin, lekin maʼnaviy boylikdan judo boʻlish—katta fojia.",
+        "Odam faqat bilmagan narsasidan qoʻrqadi, bilim esa har qanday qoʻrquvni yengadi.",
+        "Baʼzan havo juda isib ketadi, baʼzan orombaxsh shabada esadi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_152",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ayiruv munosabatli bogʻlangan qoʻshma gapni toping.",
+      "options": [
+        "Narsalarga qiziqish yoʻqolsa, xotirangdan ham ayrilasan.",
+        "Beʼmani fikrlar har kimda ham boʻladi, faqat aqlli kishigina uni ishlatmaydi.",
+        "Baʼzan shoʻx musiqa yangraydi, baʼzan zoʻr qahqaha olamni buzadi.",
+        "Goʻzallik—kishi uchun katta baxt, ammo mehnatsevarlik ziynatdir."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_153",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Zidlov bogʻlovchili qoʻshma gapni toping.",
+      "options": [
+        "Koʻrib turibsizki, ijodni kulgili asarlar yozishdan boshlanganman.",
+        "Yuklarni mashinadan tushirayotganda, Qurbonboy bir gap aytib qoldi.",
+        "Bir mahal qarasa, Qurbonboy itni yetaklab yuribdi.",
+        "Chaqirsa, it qaradi-yu, Qurbonboy qaramadi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_154",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Biriktiruvchi bogʻlovchi bogʻlagan qoʻshma gap qaysi javobda berilgan?",
+      "options": [
+        "Otning yoliga yopishib qorniga tepdi va ot uni qirga tomon olib ketdi.",
+        "Sobir Oʻktamni qolishga qistadi, lekin u unamadi.",
+        "Goh boʻrilarning uvillashlari, goh choʻponlarning baqirgani eshitilar edi.",
+        "Yelga tupurma, betingga qaytadi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_155",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Misollar ichidan biriktiruv bogʻlovchili bogʻlangan qoʻshma gapni toping.",
+      "options": [
+        "Biz kitobni sevishimiz va qadrlashimiz kerak.",
+        "Men uyalib yerga qarayman, ammo Turgʻun pisand qilmaydi.",
+        "Goh musiqa chalinadi, goh qoʻshiq yangraydi.",
+        "Havo sovidi hamda yerlar muzladi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_156",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Eshik sekin ochildi-yu, Arslonbek Qalandarovning ozgʻin yuzi koʻrindi. Ushbu gap bogʻlangan qoʻshma gapning qaysi turiga kiradi?",
+      "options": [
+        "Biriktiruv munosabatli bogʻlangan qoʻshma gap",
+        "Zidlov munosabatli bogʻlangan qoʻshma gap",
+        "Ayiruv munosabatli bogʻlangan qoʻshma gap",
+        "Inkor munosabatli bogʻlangan qoʻshma gap"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_157",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gapni aniqlang.",
+      "options": [
+        "Mashrab shuni yaxshi biladiki, oʻrtogʻi uni aldamaydi.",
+        "Yo yerning kuchi yoʻq, yo urugʻ yaxshi emas.",
+        "Kim ichkilikdan madad istasa, oʻsha goʻr atrofida boʻladi.",
+        "Kun issiq edi, shuning uchun u choʻmilgani ketdi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_158",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Biriktiruv munosabatli bogʻlangan qoʻshma gap qatorini toping.",
+      "options": [
+        "Mahkam salomlashib oʻtib ketmoqchi boʻldi, biroq Mirsaid toʻxtatdi.",
+        "Havo sovudi hamda yerlar muzladi.",
+        "Dunyoda biz bormiz - tinchlik buzilmas.",
+        "Baʼzan havo juda isib ketadi, baʼzan orombaxsh shabada esadi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_159",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Yomgʻir tindi-yu, shamol toʻxtamadi. Ushbu gap haqidagi qaysi hukm toʻgʻri?",
+      "options": [
+        "biriktiruv munosabatli bogʻlangan qoʻshma gap",
+        "ayiruv munosabatli bogʻlangan qoʻshma gap",
+        "zidlov munosabatli bogʻlangan qoʻshma gap",
+        "sabab ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_160",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Rustam supaga joy qilib berdi-da, oʻzi qayoqqadir ketdi. Ushbu qoʻshma gapning qismlari oʻzaro qaysi vosita yordamida bogʻlangan?",
+      "options": [
+        "biriktiruv bogʻlovchisi yordamida",
+        "faqat ohang yordamida",
+        "bogʻlovchi vazifasidagi yuklama yordamida",
+        "zidlov bogʻlovchisi yordamida"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_161",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gaplar mazmun munosabatlariga koʻra qanday turlarga ajratiladi?",
+      "options": [
+        "Barcha javoblar toʻgri",
+        "Biriktiruv munosabatli bogʻlangan qoʻshma gaplar",
+        "Zidlov munosabatli bogʻlangan qoʻshma gaplar",
+        "Ayiruv munosabatli bogʻlangan qoʻshma gaplar"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_162",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qanday bogʻlangan qoʻshma gaplar biriktiruv munosabatli bogʻlangan qoʻshma gap boʻladi?",
+      "options": [
+        "Ammo, lekin, biroq bogʻlovchilari bilan bogʻlanadigan gaplar",
+        "Takrorlanib qoʻllanadigan baʼzan, goh, yoki, yo bogʻlovchilari yordamida bogʻlangan qoʻshma gaplar",
+        "Tarkibidagi sodda gaplar oʻzaro va, hamda bogʻlovchilari, biriktiruv bogʻlovchisi vazifasida qoʻllanadigan -u (-yu), -da yuklamalari bilan bogʻlanadigan qoʻshma gaplar",
+        "Faqat mazmun va tenglanish ohangi bilan bogʻlanadigan qoʻshma gaplar"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_163",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qanday gaplar ayiruv munosabatli bogʻlangan qoʻshma gap boʻladi?",
+      "options": [
+        "Tarkibidagi sodda gaplari yo, yoki, goho ... goho ..., goh ... goh ..., baʼzan ... baʼzan ..., dam ... dam ... bogʻlovchilari yordamida bogʻlanadigan gaplar",
+        "Ayiruv munosabatli bogʻlangan qoʻshma gaplar voqea-hodisalarning galma-gal boʻlishini yoki ulardan biri boʻlishini ifodalaydi.",
+        "Bir-biriga zid voqea-hodisalarni ifodalaydi.",
+        "A, B javoblar toʻgri"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_164",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qanday gaplar zidlov munosabatli bogʻlangan qoʻshma gaplar boʻladi?",
+      "options": [
+        "Zidlov munosabatli bogʻlangan qoʻshma gaplar bir paytda yoki ketma-ket roʻy bergan voqea-hodisalarni ifodalaydi.",
+        "Zidlov munosabatli bogʻlangan qoʻshma gaplar tarkibidagi sodda gaplar zidlovchi bogʻlovchilar, zidlov bogʻlovchisi vazifasidagi -u (-yu) yuklamasi bilan bogʻlanadigan qoʻshma gaplar",
+        "Tarkibidagi sodda gaplar faqat ammo, lekin, biroq bogʻlovchilari yordamida bogʻlanadigan gaplar.",
+        "Tarkibidagi sodda gaplar va, hamda bogʻlovchilari yordamida bogʻlanadigan qoʻshma gaplar"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_165",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gapga berilgan toʻgʻri va toʻliq taʼrifni aniqlang.",
+      "options": [
+        "Teng munosabatdagi sodda gaplarning bogʻlovchilar yordamida bogʻlanishidan tuzilgan qoʻshma gap bogʻlangan qoʻshma gap deyiladi.",
+        "Ikki yoki undan ortiq sodda gaplarning va, hamda, lekin, ammo bogʻlovchilari yordami bilan bogʻlanishidan tuzilgan qoʻshma gap bogʻlangan qoʻshma gap deyiladi.",
+        "Sodda gaplarning oʻzaro teng bogʻlovchilar yordami bilan bogʻlanishidan tuzilgan qoʻshma gap bogʻlangan qoʻshma gap deyiladi.",
+        "Barcha javoblar toʻgʻri."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_166",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gapni toping.",
+      "options": [
+        "Kunlar isidi, yigʻim-terim ishlari surʼati yana ortdi.",
+        "Sogʻligʻim yaxshi, oʻrtoqlarim hammasi mehribon.",
+        "Sertuproq yoʻllar, olisdagi uylarning tomlari oydinda yiltiraydi.",
+        "Odam qoʻli tegdi-yu, tashlandiq yerlar obod boʻlib ketdi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_167",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Biriktiruv munosabatli bogʻlangan qoʻshma gapni aniqlang.",
+      "options": [
+        "Tashqarida yomgʻir tingan, lekin osmon bulut.",
+        "Kuchli boʻron daraxtlarning shoxlarini tebratdi va koʻkdan bahorning marvarid tomchilari toma boshladi.",
+        "Tiniq osmonda yulduzlar charaqlar, ammo oy koʻrinmasdi.",
+        "Saida goh afsuslanib, goh kuyib, goh kulib gapirib berdi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_168",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Biriktiruv munosabatli bogʻlangan qoʻshma gapni aniqlang.",
+      "options": [
+        "Mashina katta jar yoqasiga kelib qoldi-yu, shofyor toʻxtadi.",
+        "Kechasi qalin qor yogʻdi-yu, lekin havo unchalik sovimadi.",
+        "Havo ochildi-yu, quyoshning harorati sezilmadi.",
+        "Qattiq izgʻirin koʻtarildi-da, hech kim uydan chiqmay qoʻydi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_169",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Quyosh chiqdi ... borliq nurga toʻldi. Nuqtalar oʻrniga qanday qoʻshimcha qoʻyiladi?",
+      "options": [
+        "Zidlov bogʻlovchilaridan biri",
+        "Zidlov bogʻlovchisi vazifasida qoʻllanadigan –u (-yu) yuklamalaridan biri",
+        "Biriktiruv bogʻlovchilaridan biri yoki shu bogʻlovchilar vazifasida qoʻllanuvchi -u, - yu, -da yuklamalaridan biri",
+        "Yo, yoki bogʻlovchilaridan biri"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_170",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bostirmaga uchib kirdim ... eski sandiq ustidan dasturxonga oʻralgan patirni oldim. Nuqtalar oʻrniga qaysi qatordagi bogʻlovchilarni qoʻyish mumkin?",
+      "options": [
+        "Ammo, lekin",
+        "va, hamda",
+        "Yoki, yo",
+        "Dam ... dam ..., goh ... goh"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_171",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Zidlov munosabatli bogʻlangan qoʻshma gapni aniqlang.",
+      "options": [
+        "Quyosh chiqdi ... borliq nurga toʻldi.",
+        "Kunlar isidi ... oʻrik, bodomlar oppoq boʻlib gulladi.",
+        "Tong hali yorishmagan ... osmonda yulduzlar ancha siyraklashgan edi.",
+        "Hayronman, yo hushingiz joyida emas, ... oʻzingizni ovsar qilib koʻrsatyapsiz."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_172",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Daraxt shoxlarini shitirlatib uzguday yoqqan yomgʻirning tinganiga ancha boʻldi ... osmon pardasi ochilmadi. Nuqtalar oʻrniga qaysi qatordagi barcha bogʻlovchilarni ishlatish mumkin?",
+      "options": [
+        "Zidlov bogʻlovchilari, shu bogʻlovchilar vazifasida qoʻllanuvchi -u (-yu) yuklamalarini.",
+        "Biriktiruv bogʻlovchilari, shu bogʻlovchilar oʻrnida qoʻllanadigan -u (-yu) yuklamalarini",
+        "Zidlov bogʻlovchilari hamda biriktiruv bogʻlovchisi vazifasida qoʻllanadigan -u (-yu) yuklamalarini",
+        "Faqat ammo, lekin, biroq bogʻlovchilarini"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_173",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi gapdagi nuqtalar oʻrniga zidlov bogʻlovchisini yoki biriktiruv bogʻlovchisini qoʻyish mumkin?",
+      "options": [
+        "Mashgʻulotlar tugadi ... hamma oʻz uyiga tarqaldi.",
+        "Suvga kuchli gidrostansiya qurildi ... uning energiyasi suvni jardan motorlar bilan tepaga, choʻlga koʻtardi.",
+        "Gʻiyosiddin kichkina oʻgʻlini sevar edi ... Alisherning yoshiga nomunosib darajada yetuk, idrokli boʻlishi uni tashvishga solardi.",
+        "Podsho goh kulib, ... jiddiy oʻy bilan quloq soldi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_174",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Zidlov munosatli bogʻlangan qoʻshma gapni aniqlang.",
+      "options": [
+        "Shu onda qattiq qarsak chalindi-yu, hamma oʻrnidan turdi.",
+        "U yozuv stoli yoniga borib stulga oʻtirdi-da, maktubni qoʻliga oldi.",
+        "Quyosh chiqdi-yu, borliq nurga toʻldi.",
+        "Kechasi qalin qor yogʻdi-yu, havo unchalik sovimadi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_175",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ayiruv munosabatli bogʻlangan qoʻshma gapni aniqlang.",
+      "options": [
+        "Kun sovuq, ammo osmon begʻubor, artilgan shishaday musaffo.",
+        "Oppoq daraxtlar xuddi tabassum qilganday ochilib ketdi-da, koʻcha va uylar nurga choʻmdi.",
+        "Oʻktam goh daraxtning qubba-qubba mevalariga, goh oftobda qordek chaqnagan uyum-uyum pillalarga qiziqib qaradi.",
+        "Ayiruv munosabatli bogʻlangan qoʻshma gap yoʻq."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_176",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Berilgan koʻchirma gapli qoʻshma gaplarning qaysi birida koʻchirma gap qismi ega ergash gapli qoʻshma gapga teng?",
+      "options": [
+        "Shunda podshoh jahl bilan debdi: ”Sen aytgan rost gapdan koʻra uning yolgʻoni menga koʻproq maʼqul tushdi, chunki uning yolgʻoni xayrixohlik yuzasidan aytilgan edi”.",
+        "Sofdil vazirlardan biri: ”Ey podshohi olam, har kim gʻazabini ichiga yutsa, u gunohkorning gunohidan oʻtadi ”, – debdi.",
+        "Ikkinchi vazir: ”Bu asir podshohni haqorat qildi va shaʼniga yomon gaplar aytdi”, - debdi.",
+        "Kimki ilm urugʻini sepsa, u ulugʻlik mevasini teradi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_177",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Berilgan koʻchirma gapli qoʻshma gap-larning qaysi birida koʻchirma gap qismi bogʻlangan qoʻshma gapga teng?",
+      "options": [
+        "Shunda podshoh jahl bilan debdi: ”Sen aytgan rost gapdan koʻra uning yolgʻoni menga koʻproq maʼqul tushdi, chunki uning yolgʻoni xayrixohlik yuzasidan aytilgan edi.”",
+        "Sofdil vazirlardan biri: ”Ey podshohi olam, har kim gʻazabini ichiga yutsa, u gunohkorning gunohidan oʻtadi ”, – debdi.",
+        "Ikkinchi vazir: ”Bu asir podshohni haqorat qildi va shaʼniga yomon gaplar aytdi”, - debdi.",
+        "Roʻparadagi togʻning qora bagʻridan tutun koʻtarildi va u yerdan yoʻtal tovushi eshitildi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_178",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Berilgan koʻchirma gapli qoʻshma gaplarning qaysi birida koʻchirma gap qismi sabab ergash gapli qoʻshma gapga teng?",
+      "options": [
+        "Shunda podshoh jahl bilan debdi: “Sen aytgan rost gapdan koʻra uning yolgʻoni menga koʻproq maʻqul tushdi, chunkiuning yolgʻoni xayrixohlik yuzasidan aytilgan edi”.",
+        "Sofdil vazirlardan biri: “Ey podshohi olam, har kim gʻazabini ichiga yutsa, u gunohkorning gunohidan oʻtadi”, - debdi.",
+        "Ikkinchi vazir: “Bu asir podshohni haqorat qildi va shaʻniga yomon gaplar aytdi”, - debdi.",
+        "Soliqni bermangiz demayman, chunki sizning itoatingiz menga bunday rohatlar bergay"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_179",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Alisher Navoiy qalamiga mansub boʻlgan hikmatli soʻzlarning qaysi biri sodda gap hisoblanadi?",
+      "options": [
+        "Tilingni oʻz ixtiyoringda asra , soʻzingni ehtiyot qil.",
+        "Vaqtida aytiladigan soʻzni asrama, aytmas soʻz tevaragiga yoʻlama.",
+        "Tiling bilan dilingni bir tut.",
+        "barchasi qoʻshma gap shaklida."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_180",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda qoʻshma gap berilmagan?",
+      "options": [
+        "Odamlar siz bilan dardini yoki quvonchini oʻrtoqlashsa, diqqat bilan tinglang.",
+        "Haqiqiy doʻstlarning sadoqati boshga ish tushganda bilinadi.",
+        "Dushman oʻz deb bilmaslik kerak, chunki koʻp oʻtinni ozgina oʻt kuydiradi.",
+        "Gʻayratlining yuragi qaynar, Gʻayratsizning yuragi oʻynar."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_181",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Odam borki, odamlarning naqshidir. Ushbu qoʻshma gap tarkibidagi sodda gaplar qaysi vosita yordamida bogʻlangan?",
+      "options": [
+        "ohang yordamida",
+        "yuklama yordamida",
+        "mayl yordamida",
+        "bogʻlovchi yordamida"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_182",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bitta kesimlik belgisiga , mazmuniy va ohang tugalligiga ega boʻlgan gap qanday gap sanaladi?",
+      "options": [
+        "sodda gap",
+        "qoʻshma gap",
+        "uyushiq boʻlakli qoʻshma gap",
+        "kiritma gap"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_183",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda kesim ergash gapli qoʻshma gap berilgan?",
+      "options": [
+        "Odam borki, fikr yuritish qobiliyatiga ega.",
+        "Temur va Bobur faoliyatida davlat tafakkuri ustunlik qilgan boʻlsa, Ulugʻbek faoliyatida ilmiy tafakkur yetakchi edi.",
+        "Quvonarlisi shundaki, Fitratning kitobi yangi milliy musiqashunosligimizga asos soldi.",
+        "Oʻzbekiston – ona diyor, bagʻri toʻla hikmatdir."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_184",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gap qaysi qatordagi javobda berilgan?",
+      "options": [
+        "Taʼlim faqat soʻz va oʻrgatish bilangina boʻladi.",
+        "Doʻstlikdan oʻtadigan hech narsa yoʻq, shuning uchun doʻst orttirish imkoniyatini sira qoʻldan boy berma.",
+        "Adab kichikinalar mehrini ulugʻlar koʻngliga soladi va u mehr kattalar koʻnglida adabiy qoladi.",
+        "Kimning qalbi pok boʻlsa, u toʻgʻri va baxtli hayot kechirishga haqli."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_185",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Kuz keldi, yigʻim – terim ishlari boshlandi. Ushbu gap qanday gap sanaladi?",
+      "options": [
+        "sodda gap",
+        "bogʻlangan qoʻshma gap",
+        "ergashgan qoʻshma gap",
+        "bogʻlovchisiz qoʻshma gap"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_186",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Sabab maʼnosi ifodalangan qoʻshma gap qaysi qatorda berilgan?",
+      "options": [
+        "Oʻz tilingni hurmat qil, u senga keng imkoniyatlar ochib beradi.",
+        "Oʻzingga doʻst tanla, chunki bir oʻzing baxtli boʻlolmaysan.",
+        "Yaxshi fikr tiniq uslubni talab qiladi, uslub esa fikr libosidir.",
+        "Guli yoʻq boʻstondan yaproq yaxshi, foydasi yoʻq yoʻldoshdan tayoq yaxshi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_187",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergashgan qoʻshma gap ergashtiruvchi bogʻlovchi yordamida bogʻlangan qoʻshma gapni toping?",
+      "options": [
+        "Qorongʻi kechada otilgan mushak ham goʻzal, quyoshga qarab xandon tashlab turgan gul ham goʻzal.",
+        "Oʻqishli kitob goʻzallikdir, lekin goʻzallikda ham goʻzallik bor.",
+        "Bu masalani sinfda keng muhokama qilamiz, toki boshqa qaytarilmasin.",
+        "Goh kechalari shamol boʻriday uvullab chiqar, goh sharros yomgʻir quyib qolardi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_188",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Biriktiruv bogʻlovchili bogʻlangan qoʻshma gap qaysi javobda berilgan?",
+      "options": [
+        "Hunar oʻrgan , chunki hunarda sir koʻp.",
+        "Jahonda hammdan toʻgʻrilik aʼlo, Egrilikda ortiq yoʻqdir hech balo.",
+        "Ogʻziga kelganini demoq nodon ishi va oldiga kelganini yemoq hayvon ishi.",
+        "Gʻuncha guldan ham goʻzalroq, chunki uning bagʻrida ikki hayot – oʻz hayoti va yana gul hayoti bor."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_189",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Oʻqil agar soʻz bila soʻzni yopar // Orif oʻshal soʻzda oʻzini topar. Berilgan gapda sodda gaplar orasiga qanday tinish belgisi qoʻyiladi ?",
+      "options": [
+        "ikki nuqta",
+        "vergul",
+        "nuqtali vergul",
+        "tire"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_190",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Shuni bilki, odamlar doʻstlik tufayli baxtiyordir. Ushbu gap qanday gap hisoblanadi?",
+      "options": [
+        "sodda gap",
+        "bogʻlovchisiz qoʻshma gap",
+        "aniqlovchi ergash gapli qoʻshma gap",
+        "toʻldiruvchi ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_191",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gap necha xil boʻladi?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_192",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Sof bogʻlovchi yordamida bogʻlangan qoʻshma gapni toping?",
+      "options": [
+        "Mana, sen ketding-u, boʻldim xayolkash.",
+        "Yoʻlovchining oʻzi ichkariga kirdi-yu, ikki koʻzi tashqarida qoldi.",
+        "Shu onda chiroq oʻchdi va birdaniga oʻq uzildi.",
+        "Sarbon shundogʻ dedi-da, quchogʻini ochib Abu Bakr tomon kela boshladi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_193",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Gapni choʻzma , chunki hayot qisqadir. Ushbu gap qanday qoʻshma gap hisoblanadi?",
+      "options": [
+        "ega",
+        "toʻldiruvchi",
+        "aniqlovchi",
+        "sabab"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_194",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi javobda biriktiruv bogʻlovchili bogʻlangan qoʻshma gap berilgan?",
+      "options": [
+        "Biz shahar havosidan qochib, tabiatda jon asragimiz keladi ,ammo tabiatning oʻzi bizdan bezillaydigan boʻlib qolgan.",
+        "Uning soʻzlari jonli chiqdi-yu, lekin savollar shoshirib qoʻydi.",
+        "Har bir narsa aqlga muhtoj, aql esa tajribaga muhtojdir.",
+        "Hujrasiga qaytdi-yu, oʻylay boshladi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_195",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Zidlov bogʻlovchili qoʻshma gap berilgan qatorni toping?",
+      "options": [
+        "Paxta terish bilan bandman, ammo butun diqqatim Muattarda.",
+        "Tong choʻqqidan oshdi va qishloq uzra quyuldi.",
+        "Toʻlagan roʻmolchasini choʻntagidan oldi va boshqatdan qatladi-da, yana choʻntagiga solib qoʻydi.",
+        "Toʻsatdan eshik sharaqlab ochildi va ostonada Ertoyev paydo boʻldi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_196",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Anor soʻzlar va Zaynab qalbi tol bargiday dir-dir qaltirar .Ushbu gap bogʻlangan qoʻshma gapning qaysi turiga mansubligini toping?",
+      "options": [
+        "biriktiruv",
+        "zidlov",
+        "boʻlsa, esa, soʻzli bogʻlangan qoʻshma gap",
+        "ayiruv"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_197",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "-u,-yu,-da vazifadosh bogʻlovchilari bogʻlangan qoʻshma gapning qaysi turidagi sodda gaplarni bogʻlashi mumkin?",
+      "options": [
+        "biriktiruv va ayiruv",
+        "faqat zidlov",
+        "biriktiruv va zidlov",
+        "faqat biriktiruv"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_198",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gapning qaysi turi payt, sabab-natija munosabatida boʻlgan qismlarni bogʻlash uchun xizmat qiladi?",
+      "options": [
+        "ayiruv",
+        "zidlov",
+        "biriktiruv",
+        "biriktiruv va zidlov"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_199",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda zidlov bogʻlovchili bogʻlangan qoʻshma gap berilgan?",
+      "options": [
+        "Gul toʻgʻrisida yozganini koʻrmadim, lekin paxta toʻgʻrisida koʻp yozdi.",
+        "Kechasi yana qor yoqqan, biroq havo unchalik sovuq emas edi.",
+        "Barcha gaplar zidlov bogʻlovchili bogʻlangan qoʻshma gap hisoblanadi.",
+        "Oy yoritadi, lekin isitmaydi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_200",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Vazifadosh bogʻlovchi yordamida bogʻlangan zidlov bogʻlovchili qoʻshma gapni toping?",
+      "options": [
+        "Mashhur qora qashqa aygʻirining chilvirini xirmondagi bolalarga tutqazdida, dabdurustdan chollar bilan koʻrisha ketdi.",
+        "Ular bir necha kun yurishdi, biroq hamon chegara koʻrinmasdi.",
+        "Bir oycha fizika, matematika fanlarini oʻqidi-yu, xayoli boshqa yoqda boʻlgani uchun kallasiga hech vaqo kirmadi.",
+        "Oʻylamoq yaxshi, biroq koʻp oʻylab xayolparast boʻlish zararlidir."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_201",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gap turlarining qaysi birida sodda gaplar vergul bilan ajratiladi?",
+      "options": [
+        "biriktiruv va zidlov",
+        "ayiruv va zidlov",
+        "biriktiruv, zidlov va ayiruv",
+        "boʻlsa, esa, soʻzli qoʻshma gap, zidlov va ayiruv bogʻlovchili"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_202",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi javobda zidlov bogʻlovchili qoʻshma gap berilmagan?",
+      "options": [
+        "Polvonlar epchillikda bir-biridan oʻtadi, goh unisi, goh bunisi yutadi.",
+        "Mashinaning nuqsoni boʻlsa, tuzatiladi yo yana yaxshirogʻi yasaladi.",
+        "Barchasida zidlov bogʻlovchili qoʻshma gap berilmagan.",
+        "Yo siz keling, yo men boray."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_203",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Faqat qiyoslash munosabati ifodalangan qoʻshma gapni toping?",
+      "options": [
+        "Sabrning boshi achchiq, oxiri esa shirindir.",
+        "Oy tunda kerak, aql boʻlsa kunda kerak.",
+        "Barcha gaplarda qiyoslash munosabati ifodalangan.",
+        "Jahl-dushman, aql esa doʻstdir."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_204",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Boʻlsa, esa soʻzlari bogʻlovchi vazifasida kelganda ular qaysi oʻrinda keladi ?",
+      "options": [
+        "zid soʻzdan keyin keladi",
+        "qiyoslanuvchi boʻlakdan oldin keladi",
+        "zid soʻzdan oldin keladi",
+        "qiyoslanuvchi boʻlakdan keyin keladi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_205",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gapning qaysi turi voqea-hodisalarning galma-gal yoki ularning bittasining yuzaga chiqishini taʼkidlaydi?",
+      "options": [
+        "biriktiruv",
+        "zidlov",
+        "ayiruv",
+        "boʻlsa, esa, soʻzli qoʻshma gap"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_206",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gapning qaysi turi qismlarni bogʻlash bilan birga ular oʻrtasidagi ketma-ketlik munosabati mavjudligini ham ifodalaydi?",
+      "options": [
+        "zidlov",
+        "biriktiruv",
+        "ayiruv",
+        "boʻlsa, esa soʻzli qoʻshma gap"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_207",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergashgan qoʻshma gap qaysi jihatdan soʻz birikmasiga oʻxshab ketadi?",
+      "options": [
+        "shakliga koʻra",
+        "bogʻlanishiga koʻra",
+        "tuzilishiga koʻra",
+        "ifodalanishiga koʻra"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_208",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Mazmuni izohlanayotgan gap qanday gap sanaladi?",
+      "options": [
+        "ergash gap",
+        "tobe gap",
+        "sodda gap",
+        "bosh gap"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_209",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergashgan qoʻshma gap necha qismdan iborat boʻladi?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_209b",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda ergashgan qoʻshma gap berilmagan?",
+      "options": [
+        "Topgan obroʻni yoʻqotmaslik kerak,chunki obroʻ koʻylak emaski, bozordan yangisini sotib olsang.",
+        "Fikr tiniq boʻlsa, nutq ravon va chiroyli boʻladi.",
+        "Ravshanlik tilning asosiy fazilatidir.",
+        "Shuni bilingki, bitta soʻzning tigʻi yuzta shanshirdan oʻtkirroqdir."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_210",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda ergash gapni bosh gapga bogʻlovchi vosita berilmagan?",
+      "options": [
+        "nisbiy soʻzlar",
+        "teng bogʻlovchilar",
+        "ergashtiruvchi bogʻlovchgilar",
+        "–ki yuklamasi"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_211",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bosh gap tarkibida keladigan vositani toping?",
+      "options": [
+        "ergashtiruvchi bogʻlovchilar",
+        "zidlov bogʻlovchilari",
+        "koʻmakchili qurilma",
+        "deb soʻzi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_212",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi ergashtiruvchi bogʻlovchilar ergash gapning boshida keladi?",
+      "options": [
+        "sabab bogʻlovchi",
+        "qiyoslashchogʻishtiruv bogʻlovchisi",
+        "maqsad bogʻlovchisi",
+        "barcha ergashtiruvchi bogʻlovchilar"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_213",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi ergashtiruvchi bogʻlovchi yordamida ergashgan qoʻshma gaplar bosh gapdan oldin keladi?",
+      "options": [
+        "sabab",
+        "maqsad",
+        "shart",
+        "qiyoslash-chogʻishtiruv"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_214",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Sabab maʼnosidagi ergashgan qoʻshma gapni toping?",
+      "options": [
+        "Kishida odob boʻlsa, ilm ham boʻlishi mumkin.",
+        "Ilm bir daraxt, odob esa uning mevasidir.",
+        "Hasanali bekning yechinib yotishini kutib turardi, chunki uni yotqizib yoqilgan shamni oʻzi bilan birga narigi hujraga olib chiqmoqchi edi.",
+        "Agar Alloh oldida javobgar boʻlsang, boshing, shaksiz, kesilgay."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_215",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bosh gapda ifodalangan mazmunning maqsadini , sababini bildiruvchi ergash gaplar bosh gapga qaysi bogʻlovchi yordamida bogʻlanadi?",
+      "options": [
+        "koʻmakchili qurilma",
+        "shart bogʻlovchisi",
+        "sabab bogʻlovchisi",
+        "deb soʻzi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_216",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergashgan qoʻshma gap tarkibidagi sodda gaplarni bogʻlovchi deb soʻzi qaysi koʻmakchi bilan erkin almashina oladi?",
+      "options": [
+        "bilan koʻmakchisi bilan",
+        "uchun koʻmakchisi bilan",
+        "tufayli koʻmakchisi bilan",
+        "orqali koʻmakchisi bilan"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_217",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Maqsad ergash gapli qoʻshma gapni toping?",
+      "options": [
+        "Dalalarga chiqing, bahri dilingiz ochilsa, quvvatga toʻlib ketasiz.",
+        "Ular mening aytganimni qilishadi, chunki men oilamizning kenjatoyiman.",
+        "Ikkovi ham men bilan qadrdonlardek soʻrashdi, shuning uchun darrov suhbatimizga jon kirdi.",
+        "Ukalarim bezovta boʻlmasin deb ,Toʻngʻich botir toʻqayning bir chekkasiga qochdi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_218",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi javobda qoʻshma gap berilmagan?",
+      "options": [
+        "Olim kishilar har yerda aziz hurmatlidir, shuning uchun har vaqt ilm olish ilinjida boʻl.",
+        "Maktabimizda sport klubi yaxshi faoliyat olib borayotganligi uchun klub aʼzolari turli musobaqalarda yaxshi natijalarni qoʻlga kiritmoqdalar.",
+        "Qogʻozga tushirilmagan ilm unutilib ketadi, shuning uchun bilganlaringni kelgusi avlodlarga yozib qoldirishga harakat qil.",
+        "Barcha javoblarda qoʻshma gaplar berilgan."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_219",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ega ergash gapli qoʻshma gapni toping?",
+      "options": [
+        "Qorakoʻzni yana supurgi bilan ursang, unga kosov otsang, ukalaringnikiga ketib qolaman.",
+        "Kasalni yashirsang, isitmasi oshkor qiladi.",
+        "Umidim shuki, sizlar baxtli boʻlinglar.",
+        "Kim koʻp oʻqisa , u bilimli boʻladi"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_220",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatordagi gapda avval bosh gap , keyin ergash gap joylashgan?",
+      "options": [
+        "Erta eksang, erta oʻrasan.",
+        "Qoʻrqoq keta turib maqtansa, jasur qaytib kelib maqtanadi.",
+        "Tilagim shuki, hamma bilan yaxshi muomalada boʻling.",
+        "Oy yoritadi, lekin isitmaydi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_221",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Olloyorning eng zoʻr sifati shuki, uning qoʻlida yigʻlayotgan chaqaloqlar birdan yupanadi-qoladi. Ushbu gap qanday qoʻshma gap hisoblanadi?",
+      "options": [
+        "biriktiruv bogʻlovchili bogʻlangan qoʻshma gap",
+        "zidlov bogʻlovchili bogʻlangan qoʻshma gap",
+        "kesim ergash gapli qoʻshma gap",
+        "aniqlovchi ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_222",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ayiruv bogʻlovchilari qaysi qoʻshma gap tarkibidagi sodda gaplarni bogʻlash uchun xizmat qiladi?",
+      "options": [
+        "ergashgan qoʻshma gap tarkibidagi sodda gaplarni bogʻlash uchun",
+        "bogʻlangan qoʻshma gap tarkibidagi sodda gaplarni bogʻlash uchun",
+        "bogʻlovchisiz qoʻshma gap tarkibidagi sodda gaplarni bogʻlash uchun",
+        "qoʻshma gap tarkibidagi sodda gaplarni bogʻlash uchun xizmat qilmaydi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_223",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda ega ergash gapli qoʻshma gap berilgan?",
+      "options": [
+        "Shuni bilingki, bitta soʻzning tigʻi yuzta shamshirdan oʻtkirroqdir.",
+        "Hamisha toʻgʻrilar yonida boʻlinglar, chunki ular hech qachon sizning notoʻgʻri yoʻlga boshlamaydilar.",
+        "Shunisi muhimki , terilgan paxta tolalaridan hamma mamnun",
+        "Javoblarda ega ergash gapli qoʻshma gap berilmagan."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_224",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergash gapli qoʻshma gaplar tarkibidagi sodda gaplarni bogʻlovchi qaysi vosita bosh gapda ifodalangan mazmunning yuzaga chiqish yoki chiqmaslik shartini , paytini bildiradi?",
+      "options": [
+        "shart mayli",
+        "shart bogʻlovchisi",
+        "sabab bogʻlovchisi",
+        "A va B javoblar"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_225",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergashtiruvchi bogʻlovchi yordamida bosh gap tarkibidagi mazmunning sababini ifodalagan qoʻshma gap qaysi qatorda berilgan?",
+      "options": [
+        "Oʻqishli kitob goʻzallikdir, lekin goʻzallikda ham goʻzallik bor.",
+        "Dunyo koʻrgan odam bilan hamsuhbat boʻlsang , bahri diling ochiladi.",
+        "Oʻzingga doʻst tanla, chunki bir oʻzing baxtli boʻlolmaysan.",
+        "Inson qanchalik kamtar boʻlsa, u shunchalik maqtovga loyiqdir."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_226",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Nisbiy soʻzli ergashgan qoʻshma gap qaysi qatordagi javobda berilgan?",
+      "options": [
+        "Ortiqcha gʻurur obroʻyingni yoʻq qilur, shuning uchun oʻzingni boshqalardan baland tutma.",
+        "Shuni unutmaginki, gʻalvirda suv turmas.",
+        "Kimda aql oz boʻlsa, undagi shuhratparastlik shunchalik kuchayar.",
+        "Agar arqondan qoʻllari chiqib ketsa, to tuman tarqalguncha yoʻl topolmay sarson boʻlib yuraveradilar."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_227",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Oraga shunday jimlik choʻkdiki, yuragi gupillab urayotgani aniq eshitila boshladi.Ushbu qanday ergash gapli qoʻshma gap hisoblanadi?",
+      "options": [
+        "toʻldiruvchi",
+        "aniqlovchi",
+        "hol",
+        "toʻgʻri javob yoʻq"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_228",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "1. Vatanimizning kelajagi shuning uchun ham buyukki, unda yashayotgan aholining katta qismini yoshlar tashkil qiladi. 2. Olim boʻlsang, olam seniki. 3. Kamtar boʻl , chunki kamtarlik insonni kamolotga boshlaydi. Ushbu qoʻshma gaplar haqidagi qaysi hukm toʻgʻri?",
+      "options": [
+        "1- aniqlovchi ergash gap, 2- shart ergash gap, 3- ega ergash gap",
+        "1- hol ergash gap, 2- shart ergash gap, 3-sabab ergash gap",
+        "1- sabab ergash gap, 2- aniqlovchi ergash gap, 3- hol ergash gap",
+        "1- payt ergash gap, 2-,3- aniqlovchi ergash gap"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_229",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatordagi bogʻlangan qoʻshma gap tarkibidagi sodda gaplar yordamchi soʻzlar bilan bogʻlanmagan?",
+      "options": [
+        "Ahmoqning yuragi ogʻzida , lekin aqlli odamning tili yuragida boʻladi.",
+        "Bulbul chamanni izlaydi, boyoʻgʻli esa doim xarobani koʻzlaydi.",
+        "Yo siz keling , yo men boray.",
+        "Kechasi yana qor yoqqan, biroq havo unchalik sovuq emas."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_230",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "1. Dam kun birdan qizib ketadi, dam bulut kelib jala quyadi. 2. Chin doʻst yurakdan soʻzlar, chunki u sening yomon boʻlishingni aslo xohlamaydi. 3. Tilagim shuki, togʻa, ayam bilan ukalarim kishilarga muhtoj boʻlmasin. Ushbu gaplar haqidagi toʻgʻri hukm qaysi qatorda berilgan?",
+      "options": [
+        "1-,2- gaplar bogʻlovchisiz qoʻshma gap, 3- aniqlovchi ergash gapli qoʻshma gap",
+        "1-biriktiruv bogʻlovchili bogʻlangan qoʻshma gap, 2-,3- ergash gapli qoʻshma gap",
+        "1- ayiruv bogʻlovchili bogʻlangan qoʻshma gap, 2-hol, 3- kesim ergash gap",
+        "barchasi ergash gapli qoʻshma gaplar"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_231",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda aniqlovchi ergash gapli qoʻshma gap berilgan?",
+      "options": [
+        "Kimki dushmani bilan olishganda ham insonparvarlikni unutmasa , u, albatta, yengadi",
+        "Shamol qay tarafga essa, maysa ham oʻsha tomonga egiladi.",
+        "Tilagim shuki, togʻa, ayam bilan ukalarim kishilatga muhtoj boʻlmasin.",
+        "Shunday yaxshi odatlarimiz borki, ularga hurmat bilan qarash lozim."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_232",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Odob shunday tojki, u aqlli, farosatli odamlar boshini bezaydi.Ushbu gap qanday ergash gapli qoʻshma gap hisoblanadi?",
+      "options": [
+        "ega ergash gapli",
+        "toʻldiruvchi ergash gapli",
+        "aniqlovchi ergash gapli",
+        "hol ergash gapli"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_233",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Kamtar boʻl , chunki kamtarlik insonni bezaydi. Ushbu gapda sabab bogʻlovchisi bosh gap tarkibidagi qanday mazmunni ifodalamoqda?",
+      "options": [
+        "shart",
+        "qiyoslash",
+        "sabab",
+        "payt"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_234",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda ergash gap, keyin bosh gap shaklidagi gap berilgan?",
+      "options": [
+        "Chin doʻst yurakdan soʻzlar, chunki u sening yomon boʻlishingni also xohlamaydi.",
+        "Olloyorning eng zoʻr sifati shuki, uning qoʻlida yigʻlayotgan chaqaloqlar ham yupanadi-qoladi.",
+        "Toʻgʻri soʻz qilichdan oʻtkir, shuning uchun hamisha rost soʻzlashga odatlan.",
+        "Bulbul chamanni izlaydi, boyoʻgʻli esa doim xarobani koʻzlaydi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_236",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Kimda aql oz boʻlsa, undagi shuhratparastlik shunchalik kuchayadi. Ushbu gapdagi sodda gaplar qaysi vositalar yordamida bogʻlangan?",
+      "options": [
+        "koʻmakchili qurilma",
+        "ergashtiruvchi bogʻlovchi",
+        "nisbiy soʻzlar",
+        "shart mayli yordamida."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_237",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Shunday yaxshi odatlarimiz borki, ularga hurmat bilan qarash lozim. Bosh gap tarkibidagi kesimni toping?",
+      "options": [
+        "lozim",
+        "borki",
+        "shunday",
+        "ularga"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_238",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatordagi qoʻshma gapni tashkil qilgan sodda gaplarning biri toʻliqsiz gap shaklida berilgan?",
+      "options": [
+        "Tilagim shuki, togʻa, ayam bilan ukalarim kishilarga muhtoj bolishmasin.",
+        "Shuni unutmaginki, gʻalvirda suv turmas.",
+        "Qoʻrqoq keta turib maqtansa, jasur qaytib kelib maqtanadi.",
+        "Yaxshi topib gapiradi, yomon - qopib."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_239",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatordagi qoʻshma gapning bosh gapida ot kesim qatnashgan?",
+      "options": [
+        "Shuni bilingki, bitta soʻzning tigʻi yuzta shamshirdan oʻtkirroqdir.",
+        "Hamisha toʻgʻrilar yonida boʻlinglar, chunki ular hech qachon sizni notoʻgʻri yoʻlga boshlamaydi.",
+        "Til tinch boʻlsa, bosh salomat boʻladi.",
+        "Birinchi qaldirgʻoch parvozini koʻrgan kishi qanday quvonsa, Avaz ham bundan shunday quvonadi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_240",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergashgan qoʻshma gapning bosh gapi uyushiq kesimdan boʻlgan javobni toping?",
+      "options": [
+        "Topgan obroʻni yoʻqotmaslik kerak, chunki obroʻ koʻylak emaski, yangisini bozordan sotib olsang.",
+        "Fikr tiniq boʻlsa, nutq ravon va chiroyli boʻladi.",
+        "Shuni bilingki, bunday odamlar koʻpincha maqtanchoq va yolgʻonchi boʻladi.",
+        "B hamda C javoblar toʻgri"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_241",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatordagi gapda ergash gapning kesimi koʻmakchi feʼlli soʻz qoʻshilmasidan tashkil topgan?",
+      "options": [
+        "Ortiqcha gʻurur obroʻyingni yoʻq qilur, shuning uchun oʻzingnni boshqalardan baland tutma.",
+        "Kimda aql oz boʻlsa, undagi shuhratparastlik shunchalik kuchayar.",
+        "Oraga shunday jimlik choʻkdiki, yuragi gupullab urayotgani oʻziga eshitila boshladi.",
+        "Inson qanchalik kamtar boʻlsa, u shunchalik maqtovga loyiqdir."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_242",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Nisbiy soʻzlar bilan shakllangan qoʻshma gapni toping?",
+      "options": [
+        "Hayotimda kim uchundir foydali inson boʻlsam , bu mening eng katta yutugʻimdir.",
+        "Ular mening aytganimni qilishadi, chunki men oilamizning kenjatoyiman.",
+        "Agar shu topshiriqni bajarmasa, obroʻyi bir pul boʻladi.",
+        "Shamol qay tarafga essa, maysa ham oʻsha tarafga egiladi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_243",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi bogʻlovchi bosh gap tarkibida qoʻllanadi?",
+      "options": [
+        "shart mayli",
+        "shart bogʻlovchisi",
+        "koʻmakchili qurilma",
+        "sabab bogʻlovchisi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_244",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda nisbiy soʻzlar berilgan?",
+      "options": [
+        "shu sababli",
+        "kim-oʻsha",
+        "deb",
+        "shu tufayli"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_245",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ikkovi ham men bilan qadrdonlardek soʻrashdi, shuning uchun darrov suhbatimizga jon kirdi. Ushbu gap ergashgan qoʻshma gapning qaysi turiga mansub?",
+      "options": [
+        "payt ergash ga",
+        "ravish ergash gap",
+        "shart ergash gap",
+        "sabab ergash gap"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_246",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qismlari goʻyo, goʻyoki bogʻlovchilari yordamida bogʻlangan qoʻshma gap qanday maʼnodagi ergash gapli qoʻshma gap hisoblanadi?",
+      "options": [
+        "oʻxshatish-qiyoslash ergash gap",
+        "sabab ergash gap",
+        "payt ergash gap",
+        "shart ergash gap"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_247",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Odob shunday tojki, u aqlli, farosatli odamlar boshini bezaydi. Ushbu gapda olmosh qanday ergash gapli qoʻshma gapni hosil qilmoqda?",
+      "options": [
+        "toʻldiruvchi",
+        "hol",
+        "aniqlovchi",
+        "ega"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_248",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda maqsad ergash gapli qoʻshma gap berilgan?",
+      "options": [
+        "Misralarda soʻzlar gavhar kabi yonadi, goʻyo yangi ranglar, yangi jilvalar bilan porlaydi.",
+        "Bu masalani sinfda keng muhokama qilamiz, toki boshqa qaytarilmasin.",
+        "Ozgina hovliqib turishsa ham , choʻchishsa ham mayliga , negaki keyin yelkalaridan yuk arigan mahali tuyadigan shodliklari ham shunga yarasha boʻladi.",
+        "Soliqni bermangiz demayman, chunki sizning itoatingiz menga bundogʻ toʻnlar berar."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_249",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Kiritma qoʻllangan qoʻshma gap qaysi qatorda berilgan?",
+      "options": [
+        "Tojixon safardan ikki kun kechikib qaytibdi, shuning uchun koʻngli tinchimayotgan ekan.",
+        "Amir Temur oʻgʻlining qilich tutgan qoʻli baquvvat boʻlsin deb, kecha-kunduz mashq qildirdi, yuragi qoʻrquv bilmasin deb,sher yuragini yedirdi, farosatli boʻlsin deb, kitobga oshna qildirdi.",
+        "Agar Alloh oldida javobgar boʻlsang, boshing , albatta, kesilgay.",
+        "Xayriyat, vaqtida yetib keldik."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_250",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergash gapning tarkibida sodda yasama soʻz qatnashgan qatorni toping?",
+      "options": [
+        "Ular mening aytganimni qilishadi, chunki men oilamizning kenjatoyiman.",
+        "Tilagim shuki, togʻa, ayam bilan ukalarim kishilarga muhtoj boʻlmasin.",
+        "Agar shu topshiriqni bajarmasa, obroʻyi bir pul boʻladi.",
+        "Bahri dilingiz ochilsa, quvvatga kirib ketasiz."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_251",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda qiyoslanuvchi soʻzdan keyin kelgan bogʻlovchi vosita mavjud?",
+      "options": [
+        "Tovus oʻzining chiroyli patlarini ehtiyot qiladi, vijdonli odam esa oʻzining sharaf-u shonini saqlaydi.",
+        "Yaxshilik qilmoqlik ulugʻ fazilatdir, Buning qadriga yetmaslik esa illatdir.",
+        "Barcha gaplarda qiyoslanuvchi soʻzdan keyin kelgan bogʻlovchi vosita mavjud.",
+        "Toʻgʻri til tosh yoradi, egri til esa bosh yoradi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_252",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ayiruv bogʻlovchili bogʻlangan qoʻshma gapni toping?",
+      "options": [
+        "Yo mehmon kelganini bilmaydi, yo bilsa ham oʻzini bilmaslikka oladi.",
+        "Yo zardoʻzi toʻning toʻzibmi qoldi, Yoki soʻkildimi suvsar telpaging.",
+        "Barcha gaplarda ayiruv bogʻlovchili bogʻlangan qoʻshma gap berilgan.",
+        "Goh osmonni tutib ashula yangraydi, goh allaqayerdan garmon tovushi eshitiladi."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_253",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Takror qoʻllanuvchi bogʻlovchilardan oldin vergul qoʻyiladi. Ushbu taʼrif qaysi qoʻshma gapga tegishli?",
+      "options": [
+        "Bogʻlovchisiz qoʻshma gap",
+        "B o g ʼlangan qoʻshma gap",
+        "Ergashgan qoʻshma gap",
+        "Murakkab qoʻshma gap"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_254",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bogʻlangan qoʻshma gap berilgan gap qaysi qatorda oʻz ifodasini topgan?",
+      "options": [
+        "Kamtar boʻl , chunki kamtarlik insonni kamolotga yetaklaydi.",
+        "Rejadagi zarur ishlarni amalga oshirishga vaqt yetkaza olmayapman , sen boʻlsa faqat dam olaylik deysan.",
+        "Ravshanlik tilning asosiy fazilatidir.",
+        "Bahor keldi, kunlar isiy boshladi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_255",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "1. Erta eksang, erta oʻrasan. 2. Birinchi qaldirgʻoch parvozini koʻrgan kishi qanday sevinsa, Avaz ham bundan shunday quvonadi. 3. Til tinch boʻlsa, bosh salomat boʻladi. 4. Ortiqcha gʻurur obroʻyingni yoʻq qilur,shuning uchun oʻzingni boshqalardan baland tutma. Berilgan gaplarning qaysi birlarida avval ergash gap , soʻngra bosh gap joylashgan?",
+      "options": [
+        "1,3",
+        "2, 3",
+        "1,3,4",
+        "barchasida"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_256",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Avval bosh gap , soʻngra ergash shaklida joylashgan qoʻshma gaplar qaysi javobda berilgan?",
+      "options": [
+        "Shuni bilingki, bitta soʻzning tigʻi, yuzta shamshirdan oʻtkirroqdir.",
+        "Hamisha toʻgʻrilar yonida boʻlinglar, chunki ular hech qachon sizni notoʻgʻri yoʻlga boshlamaydi.",
+        "Vijdonni asrangiz har nedan ortiq, Bobolardan qolgan noyob bu tortiq, Toki avlodlarga yetolsin omon.",
+        "Barcha gaplarda avval bosh gap , keyin ergash gap shaklida joylashgan."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_257",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Piyoladan bugʻ chiqib turmasa, choy ichganchalik boʻlmayman. Ushbu gap hol ergash gapning qaysi turning maʼnosini izohlab kelmoqda?",
+      "options": [
+        "shart",
+        "payt",
+        "sabab",
+        "natija"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_258",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda koʻmakchili qurilma bilan shakllangan ergashgan qoʻshma gap berilgan?",
+      "options": [
+        "Uning bunday odati yoʻq edi, shuning uchun yigit hayron boʻlib, biroz qarab turdi.",
+        "Ammo shu tobda hordiq chiqarishga fursat yoʻq edi, shu bois tagʻin jiddiy ishga kirishib ketdilar.",
+        "Saodat koʻpdan beri ashula aytmagan edi, shuning uchun ham u jaranglagan ovozlarga qoʻshilib ashula aytgisi keldi.",
+        "Barcha gaplarda koʻmakchili qurilmali ergashgan qoʻshma gaplar berilgan."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_259",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Deb soʻzi nechanchi shaxsdagi mayldan keyin keladi?",
+      "options": [
+        "I shaxs buyruq maylidan keyin keladi.",
+        "II shaxs buyruq maylidan keyin keladi.",
+        "III shaxs buyruq maylidan keyin keladi.",
+        "Barcha mayllardan keyin keladi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_260",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Sen otash ichida urasan javlon, Dushman qolmasin deb sevgan elimda. Ushbu gapdagi sodda gaplar qanday mazmunni ifodalamoqda?",
+      "options": [
+        "payt",
+        "shart",
+        "maqsad",
+        "natija"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_261",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatorda shart maʼnosida kelgan ergash gap berilmagan?",
+      "options": [
+        "Agar siringni saqlasang, u sening asiringdir.",
+        "Qaldirgʻoch pastlab uchsa, yogʻingarchilik boʻladi.",
+        "Kim koʻp oʻqisa , u bilimli boʻladi.",
+        "Barcha gaplarda shart maʼnosi ifodalangan."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_262",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatordagi gapda shart mayli vositasida ergashgan qoʻshma gap berilgan?",
+      "options": [
+        "Umidimiz shuki, sizlar baxtli boʻlinglar.",
+        "Bahor osmonida chaqnasa chaqin, Koʻksingdan otilar olovli nafas.",
+        "Uning bunday odati yoʻq edi, shuning uchun yigit hayron boʻlib, biroz qarab turdi.",
+        "Oraga shunday jimlik choʻkdiki, yuragi gupullab urayotgani aniq eshitila boshladi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_263",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Koʻrsatish olmoshili ergashgan qoʻshma gap qaysi qatorda berilmagan?",
+      "options": [
+        "Shuni bilingki, aql bilan odob – jism bilan jon.",
+        "Shunga amin boʻldimki, serjahl boshda aql boʻlmaydi.",
+        "Barcha gaplar koʻrsatish olmoshili ergashgan qoʻshma gap hisoblanadi.",
+        "Odam borki, odamlarning naqshidir."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_264",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi bogʻlovchi vositalar bosh gap tarkibida qoʻllanadi?",
+      "options": [
+        "- ki yuklamasi va sabab bogʻlovchisi",
+        "koʻmakchili qurilma va nisbiy soʻzlar bilan ifodalangan soʻroq olmoshlari",
+        "– ki yuklamasi hamda nisbiy soʻzlar bilan ifodalangan koʻrsatish olmoshlari",
+        "barchasi toʻgʻri."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_265",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatordagi ergashgan qoʻshma gaplar sodda gaplar bilan maʼnodoshligi notoʻgʻri berilgan?",
+      "options": [
+        "Shuni sezdimki, oila aʼzolari bir-biri bilan juda ittifoq ekan.— Oila aʼzolari bilan juda ittifoq ekanligini sezdim.",
+        "Kim oldin musht koʻtarsa , u ojiz boʻladi.— Oldin musht koʻtargan ojiz boʻladi.",
+        "Shuni bilinki, kengga keng, torga tor Dunyo.— Dunyoning kengga keng , torga torligini biling.",
+        "Barcha gaplarda toʻgʻri berilgan."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_266",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Kimning yuragida oʻt-olov boʻlsa , oʻsha odamning ishlarida tashabbus boʻladi. Ushbu gap ergashgan qoʻshma gapning qaysi turiga mansub?",
+      "options": [
+        "aniqlovchi",
+        "toʻldiruvchi",
+        "ega",
+        "toʻgʻri javob berilmagan."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_267",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatordagi qoʻshma gapda koʻrsatish olmoshi kesim vazifasida qoʻllangan?",
+      "options": [
+        "Biz shunday kutubxona bino qilaylikki, butun el qoshida manzur va moʻtabar boʻlsin.",
+        "Shuni bilingki, sinfdagi oʻquvchilarning hammasi bir –biri bilan juda ahil.",
+        "Barcha gaplarda koʻrsatish olmoshi kesim vazifasida qoʻllanmagan.",
+        "Baxtim shuki, seni uchratdim."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_268",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Kesim ergash gapli qoʻshma gapning ergash gapi tarkibida ot kesim qatnashgan?",
+      "options": [
+        "Buning natijasi shu boʻldiki, Toʻlaganning qanshariga musht tushdi.",
+        "Donolarning oʻgiti shundayki, soʻzning lazzati uni gapirishda emas, balki eshitishdadir.",
+        "Haqiqat shunday jonki, pardoz uning husnini buzadi.",
+        "Toleyim shulki, jahonda bir guliston tanladim."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_269",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Koʻrsatish olmoshi toʻldiruvchi boʻlib kelgan qatorni toping?",
+      "options": [
+        "Keragi shuki , ana shu miqqiyni ham boqish kerak.",
+        "Oʻtgan ota-bobolarning xulosasi shuki, shirin soʻz odamlarning qalbini bogʻlovchi zanjirdir.",
+        "Shuni bilinki, dunyoda tinchlikdan ulugʻroq neʼmat yoʻq.",
+        "Saxiylikni odat qilgan boʻlsa kim, Qoʻlidan davlati ketmasin uning."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_270",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bosh gap tarkibidagi kesim vazifasida qoʻllangan koʻrsatish olmoshining maʼnosini izohlab keluvchi ergash gapga …………ergash gap deyiladi?",
+      "options": [
+        "toʻldiruvchi",
+        "aniqlovchi",
+        "hol",
+        "kesim"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_271",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Bosh gap tarkibida qoʻllanmagan korsatish olmoshilini izohlagan aniqlovchi ergash gapli qoʻshma gapni toping?",
+      "options": [
+        "Kimki shoshilmay , aql-u tadbir bilan ish tutsa , u oʻz maqsadlariga oson erishadi.",
+        "Kimning ichi nogʻora singari boʻsh boʻlsa, behuda soʻzlari atrofdagilarning miyasini egovlaydi.",
+        "Nima kerak boʻlsa, dadam oʻshani bozordan keltiraverar edi.",
+        "Tilagimiz shuki, hammangiz el xizmatiga kamarbasta farzandlar boʻlinglar."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_272",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatordagi jovobda sodda gap berilgan?",
+      "options": [
+        "Bu yerda uzumzor va yongʻoqzorlar koʻp edi, ammo togʻ manzarasi ham oʻzgacha edi.",
+        "Pakana yigit uyning ustun va devorlarini chertib, deraza va eshiklarining boʻyogini hidlab koʻrar edi.",
+        "Barcha gaplarda qoʻshma gap berilgan.",
+        "Kitob bir bogʻ, yozuvlar esa uning gullaridir."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_274",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Shuni sezdimki, oila aʼzolari bir-biri bilan juda ahil ekan. Ushbu qoʻshma gap qaysi vosita yordamida bogʻlangan?",
+      "options": [
+        "ohang",
+        "nisbiy soʻz",
+        "–ki yuklamasi",
+        "koʻmakchili qurilma"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_276",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Tuzilishiga koʻra soʻz birikmasiga oʻxshaydigan qoʻshma gap qaysi qatorda berilgan?",
+      "options": [
+        "Bahor keldi, gullar ochildi.",
+        "Pakana yigit uyning ustun va devorlarini chertib, deraza va eshiklarning boʻyogʻini hidlab koʻrar edi.",
+        "Tovus oʻzining chiroyli patlarini ehtiyot qiladi, vijdonli odam esa oʻzining sharaf-u shonini saqlaydi.",
+        "Erta eksang , erta oʻrasan."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_277",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergashgan qoʻshma gaplarda faqat bosh gapning mazmunidagi sababni bildiradigan vositalar qaysi javobda beilgan?",
+      "options": [
+        "sabab bogʻlovchisi",
+        "koʻmakchili qurilma",
+        "A va B javoblar toʻgʻri",
+        "maqsad bogʻlovchisi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_278",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Qaysi qatordagi javobda qoʻshma gap sodda gapga toʻgʻri aylantirilgan?",
+      "options": [
+        "Maktabimizda sport klubi yaxshi faoliyat olib bormoqda, shuning uchun klub aʼzolari turli musobaqalarda yaxshi natijalarni qoʻlga kiritmoqdalar. – Maktabimizda sport klubi yaxshi faoliyat olib borayotganligi uchun klub aʼzolari turli musobaqalarda yaxshi natijalarni qoʻlga kiritmoqdalar.",
+        "Olim kishilar har yerda aziz va hurmatlidir, shuning uchun har vaqt ilm olish olish ilinjida boʻl. – Olim kishilar har yerda aziz va hurmatliligi uchun har vaqt ilm olish ilinjida boʻl.",
+        "barcha gaplarda togʻri aylantirilgan.",
+        "Barcha gaplarda notoʻgʻri aylantirilgan."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_279",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergashgan qoʻshma gaplarda III shaxs buyruq maylidan keyin kelib, qoʻshma gap qismlarini bogʻlovchi qaysiligini toping?",
+      "options": [
+        "nisbiy soʻzlar",
+        "–ki yuklamasi",
+        "deb soʻzi",
+        "koʻmakchili qurilma"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_280",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "Ergashgan qoʻshma gap tarkibidagi qismlarni bogʻlovchi qaysi vosita bosh gapda ifodalangan mazmunning yuzaga chiqish yoki chiqmaslik shartini bildiradi?",
+      "options": [
+        "sabab bogʻlovchisi",
+        "shart bogʻlovchisi",
+        "shart mayli",
+        "–ki yuklamasi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_gap3_281",
+      "type": "quiz",
+      "bolim": "Qoʻshma gap",
+      "question": "1. koʻmakchili qurilma; 2. deb soʻzi; 3. soʻroq olmoshlari bilan ifodalangan nisbiy soʻzlar; 4. –ki yuklamasi; 5. koʻrsatish olmoshlari bilan ifodalangan nisbiy soʻzlar; 6. shart bogʻlovchisi; 7. shart mayli; 8. sabab bogʻlovchisi; Berilgan birliklardan bosh gap tarkibida qoʻllanadiganlarini toping ?",
+      "options": [
+        "1,3,4",
+        "2,6,7",
+        "1,4,5",
+        "4,5,6"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_1",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Kim birovga yaxshilik qilsa,obroʻyi balad boʻladi. Ushbu qoʻshma gap tarkibidagi bosh gapda tushirib qoldirilgan koʻrsatish olmoshining sintaktik vazifasini aniqlang.",
+      "options": [
+        "sifatlovchi aniqlovchi",
+        "qaratqich aniqlovchi",
+        "vositasiz toʻldiruvchi",
+        "tushirilgan koʻrsatish olmoshi mavjud emas"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_2",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Soʻz bor // kongil yigʻlar zor-zor// Soʻz bor // kongil boʻlar begʻubor// // belgisi oʻrnida qoyiladigan tinish belgilar ketmaketligini toping.",
+      "options": [
+        "ikki nuqta, verul, ikki nuqta, nuqta",
+        "tire, verul, ikki nuqta, nuqta",
+        "nuqtali verul, verul, tire, nuqta",
+        "ikki nuqta, verul, tire, nuqta"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_3",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Suhbat nutqida matn ichida qoʻllanilib, biror boʻlagi tushirib qoldirilgan va nutq sharoitidan anglashib turadigan gaplar. . .",
+      "options": [
+        "Istak gaplar",
+        "Toʻliqsiz gaplar",
+        "Undov gaplar",
+        "Soʻz- gaplar"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_5",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Gapda uyushgan boʻlaklarni jamlovchi umumlashtiruvchi soʻz koʻpincha qanday soʻzlar bilan ifodalanadi?",
+      "options": [
+        "mustaqil soʻz turkumi bilan",
+        "barcha soʻz tukumlari bilan",
+        "ot, olmosh va otlashgan soʻzlar bilan",
+        "ot, olmosh, feʼl va ravish bilan",
+        "ot, olmosh, sifat va son bilan."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_6",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Ajratilgan izoh boʻlakli gapni toping.",
+      "options": [
+        "Bektemir koʻzlarini ochganda, yomgʻir tez va shiddat bilan yogʻmoqda edi.",
+        "Afsuski, yer yuzida urushsiz yashab boʻlmayapti.",
+        "Saʼva, mayna, bulbullar, qanot qoqib kelingalar.",
+        "Qobiljon Umaraliev, tasviriy sanʼat oʻqituvchisi, toʻgarak ishini yoʻlga qoʻyib yubordi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_7",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Qanday gaplar tarkibida bosh gaplar mavjud boʻladi?",
+      "options": [
+        "bogʻlangan qoʻshma gaplarda",
+        "ergashgan qoʻshma gaplarda",
+        "bogʻlovchisiz qoʻshma gaplarda",
+        "qoʻshma gaplarning barcha turlarida."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_8",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Tobe-hokim munosabatli qoʻshma gap qisimlarini bogʻlash uchun xizmat qiladigan bogʻlovchialr…",
+      "options": [
+        "ergashtiruvchi bogʻlovchilar deyiladi.",
+        "ayiruv bogʻlvochilari deyiladi",
+        "inkor bogʻlovchilar deyiladi",
+        "takrorlanuvchi bogʻlovchilar deyiladi"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_9",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Yozuvchining mahorati shundaki, butun bahorni atigi chigitdek keladigan gʻora ichiga qamab bera oladi. Bu gap qoʻshma gapning qaysi turiga mansub?",
+      "options": [
+        "bogʻlangan qoʻshma gap",
+        "bogʻlovchisiz qoʻshma gap",
+        "ega ergash gapli qoʻshma gap",
+        "kesim ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_10",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Bosh gapda qoʻllanmagan toʻldiruvchini izohlangan toʻldiruvchi ergash gap qaysi qatorda berilgan?",
+      "options": [
+        "Bilarmisan, sevgan kishiga sodiq boʻlmoq-oʻzi saodat.",
+        "Men shuni bilamanki, qafasdan boʻshagan qush oʻz ixtiyori bilan zinhor qafasga qaytib kirmaydi.",
+        "Kimki bugun qiladigan muhim bir ishni ertaga qoldirsa, barmogʻini tishlaydi.",
+        "Nur borki, soya bor."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_11",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Ega ergash gapli qoʻshma gapni toping.",
+      "options": [
+        "Inson nimagaki erisholmasa, oʻsha aziz tuyladi.",
+        "Hayotdan aslo nolimang, chunki uning oʻzi turli-tuman qashliklardan iborat.",
+        "Qissadan hissa shuki, aqlli odam ehtiyotni qoʻldan bermaydi.",
+        "Sevgi shunday navbohorki, u tikandin gul qilur…"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_12",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Odamlar borki, bisotidagi bir xovuch soʻzni aylantirib oyligini olaveradi. … Bu gapda ergash gapli qoʻshma gapning qaysi turi aks etgan?",
+      "options": [
+        "toʻldiruvchi ergash gapli qoʻshma gap",
+        "ega ergash gapli qoʻshma gap",
+        "kesim ergash gapli qoʻshma gap",
+        "aniqlovchi ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_13",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Quyidagi gap ergash gapning qaysi turiga mansub? Biz koʻp koʻyisak ham, unda hamon oʻsha fikr.",
+      "options": [
+        "ergash gapli qoʻshma gap",
+        "natija ergash gapli qoʻshma gap",
+        "sabab ergash gapli qoʻshma gap",
+        "toʻsiqsiz ergash gapli qoʻshma gap"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_14",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Toʻldiruvchi ergash gapli qoʻshma gapni aniqlang.",
+      "options": [
+        "U tarixchilar, shoirlar, odabiyotshunoslar, tabiblar, binokorlarni oʻz atrofiga yigʻdi.",
+        "Yigitlar yuzlarini berkitsalar ham, qumlar yuzlariga qadalardi.",
+        "Hayotxon bu gapni shunday gʻamgin tovush bilan aytdiki, Gʻulomjon behtiyor toʻxtadi.",
+        "Bilib qoʻyki, sening ulugʻ nomning bor."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_15",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Aniqlovchi ergash gapli qoʻshma gapni belgilang.",
+      "options": [
+        "Bilim shunday xazinaki, u sarflangan bilan tamom boʻlmaydi.",
+        "Biz istaymiz: barcha ellar bir-biriga yana yaqinroq boʻlsin.",
+        "Oq, pushti, sargʻish, qip-qizil gullarga qarab, dilimiz yayraydi.",
+        "U shunday odim tashlab ketdiki, natijada unga hech kim yetolmadi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_17",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Qaysi qatordagi gap oʻzlashtirma gap?",
+      "options": [
+        "Zaynab egachisi Xushroʻydan yetti yosh chamasi kichik edi.",
+        "Xushroʻy uzun boʻyli, qotmaroq qiz edi.",
+        "Maʼlum boʻldiki, rais qishloqqa joʻnabdi.",
+        "Oʻqituvchimiz maqtanchoq boʻlmaslikni, boshqalarni hurmat qilishni uqtirdi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_18",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Oʻzlashtirma gap qaysi qatorda?",
+      "options": [
+        "Ernazar akaning aytishicha, oʻsha yili saraton juda issiq boshlangan ekan.",
+        "–Jinoyat qilgan jazo tortadi-da, nahot mukofot olsa, -dedi qizlardan biri.",
+        "Siz oʻylab qarasam, shu ishga loyiq ekansiz.",
+        "Yozuvchi yolgʻiz soʻzdan olam bezor ekanligini aytgan edi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_19",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Uzoqdan, chayla tomondan,itning “Vov, vov, vov” degan ovozi eshitildi. Ushbu gap oʻzlashtirma gapga qay koʻrinishda aylantiriladi?",
+      "options": [
+        "Uzoqdan, chayla tomondan, it “vov, vov, vov” deb hurdi.",
+        "Uzoqdan, chayla tomondan, itning vovullagani eshitildi.",
+        "Itning: “Vov,vov, vov: deb vovullagani uzoqdan, chayla tomondan eshitildi.",
+        "Oʻzlashtirma gapga aylanmaydi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_20",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Koʻchirma gap bilan muallif gapining oʻrni qaysi javobda toʻgʻri koʻrsatilgan?",
+      "options": [
+        "Koʻchirma gap faqat muallif gapidan oldin keladi.",
+        "Koʻchirma gap faqat muallif gapdan keyin keladi.",
+        "Muallif gapi faqat koʻchirma gap orasida keladi.",
+        "Koʻchirma gap muallif gapidan oldin, keyin yoki uning ichida, muallif gapi esa koʻchirma gap orasida kelishi mumkin."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_23",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Ular oriq qoʻylarni parvarishiga alohida eʼtibor bermayotirlar. Ushbu gapda qanay uslubiy xato mavjud?",
+      "options": [
+        "soʻz qoʻllash bilan bogʻliq xato",
+        "kelishik qoʻshimchasi bilan bogʻliq xato",
+        "koʻplik qoʻshimchalari bilan bogʻliq xato",
+        "imlo bilan bogʻliq xato"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_24",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Berilgan javoblardan imloviy xatoga yoʻl qoʻyilmagan soʻzlar qatorini belgilang.",
+      "options": [
+        "hovirlanmoq, xoynahoy",
+        "oybaldoq, surinkali",
+        "tajavuzkor, xushsuxan",
+        "hoyhoylamoq, xushmuomala"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_26",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Quyidagi murakkab qoʻshma gaplarning qaysi turida bogʻlovchisiz qoʻshma gaplar ishtirok etishi mumkin? 1. Bir necha ergash gapli murakkab qoʻshma gaplarda; 2. Bir necha bosh gapli murakkab qoʻshma gaplarda; 3. Aralash murakkab qoʻshma gaplarda",
+      "options": [
+        "3",
+        "1, 2, 3",
+        "2, 3",
+        "2"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_27",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Qaysi bogʻlovchi tobe gap boshida keladi?",
+      "options": [
+        "–ki (-kim)",
+        "deb",
+        "agar",
+        "shuning uchun"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_28",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Qaysi oʻrinda balki soʻzi bogʻlovchi vazifasida kelgan?",
+      "options": [
+        "–Balki, u sen uchun butun dunyodan kechishga tayyordir? –Balki…",
+        "Balki, ertaga hammamiz teatrga borarmiz…",
+        "Gaplaringni oʻylab gapir, balki, adashayotgandirsan?!",
+        "Poʻlat ota nafaqat kattalarni, balki kichiklarni ham sizlab gapirardi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_29",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Kim nisbiy soʻzi ergash gap boshida kelgan boʻlsa,bu qoʻshma gapning turi qanday boʻladi?",
+      "options": [
+        "ega ergash gapli qoʻshma gap",
+        "toʻldiruvchi ergash gapli qoʻshma gap",
+        "aniqlovchi ergash gapli qoʻshma gap",
+        "ega, toʻldiruvchi yoki aniqlovchi ergash gapli qoʻshma gap boʻlishi mumkin"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_30",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Buyuk shoir Alisher Navoiyning “Xamsa” dostonlari qanday shaklda yozilgan?",
+      "options": [
+        "masnaviy",
+        "muxammas",
+        "musaddas",
+        "gʻazal"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_38",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "”Qutadgʻu bilig” mazmunan qanday asar?",
+      "options": [
+        "pandnoma",
+        "sarguzasht",
+        "tarixiy",
+        "ilmiy"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy1_45",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Qaysi qatorda yasama soʻzlar berilgan?",
+      "options": [
+        "qizgʻish, tuproq, samimiy",
+        "bogʻich, koʻkimtir, toychoq",
+        "sip-silliq, uycha, qizaloq",
+        "ishonch, bilim, oʻynatmoq"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_1",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Aytgin,doʻstim nima qildik Vatan uchun? Qoʻshma gap turini aniqlang.",
+      "options": [
+        "toʻldiruvchi ergash gapli qoʻshma gap",
+        "ega ergash gapli qoʻshma gap",
+        "bogʻlangan qoʻshma gap",
+        "bogʻlovchisiz qoʻshma gap"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_3",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Kim birovga chuqur qazisa, unga oʻzi tushadi. Ushbu gap ergash gapning qaysi turiga mansub?",
+      "options": [
+        "kesim ergash gap",
+        "toʻldirvuchi ergash gap",
+        "ega ergash gap",
+        "aniqlovchi ergash gap"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_4",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Kim sening kamchiliklaringni toʻgʻri aytsa, u sening haqiqiy doʻstingdir. Ushbu gap turiga koʻra qanday gap?",
+      "options": [
+        "kesim ergash gap",
+        "ega ergash gap",
+        "toʻldiruvchi ergash gap",
+        "aniqlovchi ergash gap"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_5",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Ega ergash gapli qoʻshma gapni koʻrsating.",
+      "options": [
+        "Darxtni yer koʻkartiradi, odamni el koʻkartiradi.",
+        "Agar seni aldasa hayot, seni noumid boʻlma hech qachon",
+        "Mirzakarimboy qishloqi jiyan bilan soʻzlashishidan toʻxtagan boʻlsa ham, fikr yigitni oʻrganish bilan mashgʻul edi.",
+        "Kimki birovlarga sitam qilaversa, oʻzi ham uzoq yashaydi.",
+        "Hamma gap shundaki, osonlik bilan erishilgan baxt beqadr boʻladi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_6",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Oʻzlashtirma gap qatnashgan qatorni aniqlang.",
+      "options": [
+        "Zamira oʻz sinfdoshlari haqida toʻlib-toshib gapirdi.",
+        "Oʻquvchilar gazeta va jurnallarga obuna boʻlmoqdalar.",
+        "Bolalar, koʻcha qoidalariga toʻliq rioya qiling.",
+        "Nasiba oyoqlari sovuqdan zirqirab ogʻriyotganini aytdi."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_8",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Omonim qoʻshimchalar qaysi qatorda mavjud?",
+      "options": [
+        "-ar, -i, -k",
+        "-la, -m, -ning",
+        "-im, -dor, -ni",
+        "-li, -mand, -ser"
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_9",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Otlashgan sifat bilan ifodalangan qaratqich aniqlovchi qaysi gap tarkibida mavjud?",
+      "options": [
+        "Har kimning qadrini davr koʻrsatadi.",
+        "Yaxshining ehsoniga baxilning boshi ogʻrir.",
+        "Kayfiyatsiz kishining ishi oʻngidan kelmaydi.",
+        "Ishlaganning yuzi yorugʻ."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_11",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Bogʻlovchilar vazifasiga koʻra qanday turlarga boʻlinadi?",
+      "options": [
+        "yakka va takroriy",
+        "teng va ergashtiruvchi",
+        "sof va vazifadosh",
+        "barcha javoblar toʻgʻri"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_12",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Qaysi gap tarkibida bir soʻzi ayiruv bogʻlovchisi vazifasida kelgan?",
+      "options": [
+        "Darsga bir Nodir kelmadi.",
+        "Sizni koʻchada bir kishi chaqiryapti.",
+        "Quyosh bir koʻrinadi, bir bulutlar orasiga yashirinadi.",
+        "Bir yomgʻir yogʻdi, bir yomgʻir yogʻdi, also qoʻyaver."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_14",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Yaxshidan ot qoladi, yomondan - dod. Ushbu gapning kesimini aniqlang.",
+      "options": [
+        "dod qoladi",
+        "qoladi",
+        "dod",
+        "ot qoladi"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_21",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Javoblarning qaysi birida Navoiy tomonidan “turkigoʻylarning mashohiri (mashhuri)” deya taʼriflangan ijokor nomi berilgan?",
+      "options": [
+        "Yassaviy",
+        "Atoiy",
+        "Gadoiy",
+        "Lutfiy"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_23",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Tuyuq va ruboiy janri quyida koʻrsatilgan aruz vaznining qaysi bahrlarida yoziladi?",
+      "options": [
+        "tuyuq – rajazi musammani solim, ruboiy – ramali musaddasi maqsur vaznida",
+        "tuyuq va ruboiy doim bir vaznda boʻlishi talab qilingan",
+        "tuyuq – ramali musaddasi mahzuf, ruboiy – hazaj bahrining axram yoki axrab shaxobchasida",
+        "tuyuq – mutaqoribi musammani solim, ruboiy – hazaji musaddasi mahzuf vaznida"
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_24",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Qaysi qatordagi gap tarkibida belgilash olmoshi ishtirok etgan?",
+      "options": [
+        "Har kim oʻz qilmishiga yarasha mukofot oladi.",
+        "Eshik orqasidan kimningdir xirgoyisi eshitilardi.",
+        "Hech bir his aqldan ustun boʻlolmaydi.",
+        "Hech qanday kuch bizni bu yoʻldan toʻxtata olmaydi."
+      ],
+      "correct_option_id": 0,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_25",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Anbiyolar hayotidan hikoya qiluvchi asar nomini aniqlang.",
+      "options": [
+        "“Qutadgʻu bilik”",
+        "“Devoni hikmat”",
+        "“Devoni lugʻotit-turk”",
+        "“Qisasi Rabgʻuziy”"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_26",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Ushbu toʻrtlik janrini va vaznini aniqlang. Men sening ilkingdin, ey dil, bandamen, a Voh, qachon yetkaymen ul dilbanda men. Bevafolargʻa meni qilding asir, Sen menga sultonsen, ey dil, banda men",
+      "options": [
+        "qitʼa, ramali musammani solim",
+        "tuyuq, ramali musaddasi mahzuf",
+        "ruboiy, hazaji musammani solim",
+        "gʻazal, mutaqoribi musammani mahzuf"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_27",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Otli birikma berilmagan qatorni toping.",
+      "options": [
+        "hammadan yaxshi",
+        "oʻquvchilarning hammasi",
+        "qushlarning chugʻur-chugʻuri",
+        "zavq bilan oʻqimoq"
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_32",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Shoir devon tuzish uchun qanday gʻazallar bitgan boʻlishi kerak?",
+      "options": [
+        "Turk alifbosidagi barcha harflar bilan tugaydigan gʻazallar bitgan boʻlishi kerak.",
+        "Arab alifbosidagi barcha harflar bilan tugaydigan gʻazallar bitgan boʻlishi kerak.",
+        "Turk alifbosidagi barcha harflar bilan boshlanadigan gʻazallar bitgan boʻlishi kerak.",
+        "Arab alifbosidagi barcha harflar bilan boshlanadigan gʻazallar bitgan boʻlishi"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_33",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Qaysi javobda tire toʻgʻri qoʻyilgan?",
+      "options": [
+        "Tilga ixtiyorsiz –elga eʼtiborsiz.",
+        "Orzum shul – oʻchmasin yongan chirogʻing.",
+        "Bu gullarning rangi – qizil.",
+        "Otasi bildi – oʻgʻlini urushish befoyda ekan."
+      ],
+      "correct_option_id": 2,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_39",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Zidlov munosabatli bogʻlangan qoʻshma gap … qaysi qatorda berilgan?",
+      "options": [
+        "Bolaning koʻnglini senlar ololmasang, xursand qiladigan onasi bor.",
+        "Yillar oʻtsa-da , yaxshilik urugʻi hosil beraveradi.",
+        "Hali oy chiqmagan , koʻchalar qorongʻi, jim-jit edi.",
+        "Onaning farzandiga muhabbati cheksiz , lekin bu koʻr-koʻrona sevgi emas."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_41",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Qoʻshtirnoq qaysi gapda toʻgʻri qoʻllangan?",
+      "options": [
+        "-“Sayohatga bugun boramizmi?” -“Yoʻq “, ertaga.",
+        "Dushmanlaringiz sizni rosa “duo” qilayotgandir.",
+        "Metallurglar toʻpni yana “raqibning” darvozasiga haydab ketdi.",
+        "U hali bunday “kulfatdan” bexabar eshitsa, xafa boʻladi."
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_42",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Quyidagi soʻzlar ishtirok etgan gaplarda Kesim qanday shaklda boʻladi? zinxor, sira, aslo, birorta ham",
+      "options": [
+        "tadiq shaklida",
+        "inkor shaklida",
+        "tasdiq va inkor shaklida",
+        "boʻlishli shaklida"
+      ],
+      "correct_option_id": 1,
+      "explanation": ""
+    },
+    {
+      "id": "qoshma_yakuniy2_43",
+      "type": "quiz",
+      "bolim": "Aralash test",
+      "question": "Boʻlishlilik maʼnosi ifodalangan gap qaysi qatordagi gapda oʻz ifodasini topgan?",
+      "options": [
+        "U na oʻqiydi, na yozadi.",
+        "Abdulla doʻkonga kirsa, novvot olma chiqmaydi.",
+        "Bugungi ishni ertaga qoʻyma.",
+        "Gapiradi-ya, gapiradi, gapirib boʻpti."
+      ],
+      "correct_option_id": 3,
+      "explanation": ""
     }
   ],
   "open_tasks": [
