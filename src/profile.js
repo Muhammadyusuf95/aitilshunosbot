@@ -7,6 +7,8 @@ export const COMMANDS = [
   { command: "profil", description: "👤 Mening profilim" },
   { command: "stats", description: "📊 Bot statistikasi" },
   { command: "taklif", description: "🤝 Do'st taklif qilish" },
+  { command: "musobaqa", description: "🏆 Kunlik musobaqalar" },
+  { command: "dars", description: "📚 Online dars" },
   { command: "qoidalar", description: "📜 Qoidalar" },
   { command: "maxfiylik", description: "🔒 Maxfiylik va ma'lumotlarim" },
   { command: "yordam", description: "❓ Yordam" },
@@ -14,5 +16,5 @@ export const COMMANDS = [
 
 export const DESCRIPTION =
   "🎓 AI Tilshunos — o'zbek tili va adabiyoti akademiyasi.\n\n" +
-  "🎯 Testlar, BMB va Attestatsiya\n✍️ Esse tekshirish\n🔤 Lotin ↔ Kirill\n🏆 Reyting va yutuqlar\n\n" +
+  "🎯 Testlar, BMB va Attestatsiya\n🏆 Kunlik musobaqalar (19:30, 20:00, 21:00)\n📚 Online dars · ✍️ Esse tekshirish\n🥇 Oylik reyting va yutuqlar\n\n" +
   "Bepul. Boshlash uchun «Start» ni bosing 👇";

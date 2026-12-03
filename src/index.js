@@ -9,6 +9,7 @@ import { publicStats } from "./stats.js";
 import { landingHtml } from "./landing.js";
 import { COMMANDS, DESCRIPTION } from "./profile.js";
 export { QuizRoom } from "./quiz_room.js";
+export { ContestRunner } from "./contest_runner.js";
 
 const MAX_BODY = 256 * 1024; // webhook tanasi uchun yuqori chegara
 
@@ -78,6 +79,7 @@ export default {
       if (update && typeof update === "object") {
         execCtx.waitUntil((async () => {
           try {
+            await ctx.db.ensureSchema().catch(e => console.error("ensureSchema:", e.message));
             if (!await claimUpdate(ctx.db, update.update_id)) return; // takroriy update
             await handleUpdate(ctx, update);
           } catch (err) {
@@ -97,5 +99,3 @@ export default {
     execCtx.waitUntil(runScheduled(ctx, event.cron).catch(err => console.error("Cron error:", err)));
   },
 };
-
-export { ContestRunner } from "./contest.runner.js";

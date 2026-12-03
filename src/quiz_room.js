@@ -3,6 +3,7 @@ import { Database } from "./db.js";
 import { getConfig } from "./config.js";
 import { esc, card } from "./textfmt.js";
 import { groupLobbyKb, groupQuizControl, groupPausedKb } from "./keyboards.js";
+import { shuffleOptions } from "./bank.js";
 
 const LOBBY_WARN_BEFORE = 120;
 const AUTO_PAUSE_SILENT = 3;
@@ -219,9 +220,9 @@ export class QuizRoom {
       return;
     }
     const q = s.questions[s.idx];
-    const order = shuffle([0, 1, 2, 3]);
-    const opts = order.map(i => q.options[i]);
-    const correctIdx = order.indexOf(q.correct_option_id);
+    const sh = shuffleOptions(q);
+    const opts = sh.options;
+    const correctIdx = sh.correct;
 
     const pollMsg = await this.tg.sendPoll(
       s.chat_id,

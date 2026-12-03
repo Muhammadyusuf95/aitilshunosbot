@@ -1,19 +1,20 @@
 import { MODES } from "./translit.js";
 
-export const BTN_QUIZ = "🎯 Test yechish";
+export const BTN_QUIZ = "🎯 Testlar";
+export const BTN_CONTEST = "🏆 Musobaqa";
 export const BTN_CERT = "🎓 Milliy sertifikat";
+export const BTN_LESSONS = "📚 Online dars";
 export const BTN_DAILY = "📅 Kun savoli";
 export const BTN_MISTAKES = "🔁 Xatolar ustida";
-export const BTN_ESSAY = "✍️ Esse tekshirish";
 export const BTN_RESEARCH = "📚 Ilmiy tadqiqot";
 export const BTN_TRANSLIT = "🔤 Alifbo o'girish";
 export const BTN_TOOLS = "🛠 Til vositalari";
-export const BTN_RATING = "🏆 Reyting";
+export const BTN_RATING = "🥇 Reyting";
 export const BTN_PROFILE = "👤 Profil va sinf";
 export const BTN_ADMIN = "🛡 Admin panel";
 
 export const MENU_BUTTONS = new Set([
-  BTN_QUIZ, BTN_CERT, BTN_DAILY, BTN_MISTAKES, BTN_ESSAY,
+  BTN_QUIZ, BTN_CONTEST, BTN_CERT, BTN_LESSONS, BTN_DAILY, BTN_MISTAKES,
   BTN_RESEARCH, BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE, BTN_ADMIN,
 ]);
 
@@ -22,17 +23,18 @@ export const urlBtn = (text, url) => ({ text, url });
 
 export function mainMenu(isAdmin = false) {
   const rows = [
-    [{ text: BTN_QUIZ }, { text: BTN_CERT }],
+    [{ text: BTN_QUIZ }, { text: BTN_CONTEST }],
+    [{ text: BTN_CERT }, { text: BTN_LESSONS }],
     [{ text: BTN_DAILY }, { text: BTN_MISTAKES }],
-    [{ text: BTN_ESSAY }, { text: BTN_RESEARCH }],
-    [{ text: BTN_TRANSLIT }, { text: BTN_TOOLS }],
-    [{ text: BTN_RATING }, { text: BTN_PROFILE }],
+    [{ text: BTN_RESEARCH }, { text: BTN_TRANSLIT }],
+    [{ text: BTN_TOOLS }, { text: BTN_RATING }],
+    [{ text: BTN_PROFILE }],
   ];
   if (isAdmin) rows.push([{ text: BTN_ADMIN }]);
   return {
     keyboard: rows,
     resize_keyboard: true,
-    input_field_placeholder: "Bo'limni tanlang yoki matn yuboring...",
+    input_field_placeholder: "Bo'limni tanlang yoki so'z yuboring...",
   };
 }
 
@@ -49,8 +51,9 @@ export function quizMenu() {
   return {
     inline_keyboard: [
       [btn("🎲 10 talik tezkor test", "q_quick")],
-      [btn("🏛 BMB 30 talik test", "q_bmb30"), btn("👩‍🏫 Attestatsiya (35)", "q_attest")],
+      [btn("🏛 BMB 30 talik test", "q_bmb30"), btn("👩‍🏫 Attestatsiya (40)", "q_attest")],
       [btn("📚 Bo'lim bo'yicha", "q_sections"), btn("⏱ Imtihon (25 savol)", "q_exam")],
+      [btn("⏱ 30 soniyali mashq (10 · 30 · 30 · 40)", "pr:menu")],
       [btn("⚔️ Do'st bilan bellashuv", "q_duel"), btn("👥 Guruhda quiz", "q_group_help")],
     ],
   };
@@ -96,9 +99,10 @@ export function certMenu() {
   return {
     inline_keyboard: [
       [btn("🏛 BMB 30 talik blok (63 ballik)", "cert:bmb30")],
-      [btn("👩‍🏫 Attestatsiya testi (35 savol)", "cert:attest")],
+      [btn("👩‍🏫 Attestatsiya testi (40 savol)", "cert:attest")],
       [btn("📋 Milliy sertifikat Mock (25 savol)", "cert:full")],
       [btn("📐 Til me'yorlari (15)", "cert:norms"), btn("📖 Adabiyot (15)", "cert:lit")],
+      [btn("✍️ Esse tekshirish", "essay:menu"), btn("📂 Materiallar", "cert:res")],
     ],
   };
 }
@@ -107,8 +111,8 @@ export function essayMenu() {
   return {
     inline_keyboard: [
       [btn("✍️ Esse tekshirish (matn)", "essay:send")],
-      [btn("🎲 Mavzu tanlash", "essay:topic"), btn("📖 Namuna esselar (5 ta)", "essay:samples")],
-      [btn("📋 24 ballik mezonlar", "essay:rubric")],
+      [btn("🎲 Mavzu tanlash", "essay:topic"), btn("📖 Namuna esselar", "essay:samples")],
+      [btn("📋 24 ballik mezonlar", "essay:rubric"), btn("🔙 Sertifikat", "cert:back")],
     ],
   };
 }
@@ -143,30 +147,17 @@ export function toolsMenu() {
   return {
     inline_keyboard: [
       [btn("✅ Imlo tekshiruvi", "tool:spell"), btn("📚 Bazadan qoida izlash", "tool:define")],
-      [btn("🧩 Fonetik / bo'g'in tahlil", "tool:morph"), btn("📜 She'r bo'g'in tahlili", "tool:poem")],
-    ],
-  };
-}
-
-export function ratingTabs(active = "all") {
-  const tabs = [
-    ["all", "Umumiy"],
-    ["week", "Haftalik"],
-    ["month", "Oylik"],
-    ["points", "Ballar"],
-  ];
-  return {
-    inline_keyboard: [
-      tabs.map(([k, title]) => btn(k === active ? `• ${title} •` : title, `rating:${k}`)),
+      [btn("🧩 Bo'g'in tahlili", "tool:morph"), btn("📜 She'r bo'g'in tahlili", "tool:poem")],
+      [btn("📖 OAK / GOST namunalari", "tool:refs")],
     ],
   };
 }
 
 export const AUDIENCES = {
-  abit: { label: "🎓 Abituriyent / sertifikat topshiruvchi", tip: "Tavsiya: avval <b>BMB 30</b> va <b>Milliy sertifikat</b> bo'limlarini sinab ko'ring, xatolar bankini muntazam ishlang." },
-  pupil: { label: "📘 O'quvchi", tip: "Tavsiya: har kuni <b>Kun savoli</b> va 10 talik tezkor testni yeching — seriya bonusi oshadi." },
+  abit: { label: "🎓 Abituriyent / sertifikat topshiruvchi", tip: "Tavsiya: avval <b>Musobaqa</b> va <b>Milliy sertifikat</b> bo'limlarini sinab ko'ring, xatolar bankini muntazam ishlang." },
+  pupil: { label: "📘 O'quvchi", tip: "Tavsiya: har kuni <b>Kun savoli</b> va kechki <b>Musobaqa</b>larda qatnashing — seriya bonusi oshadi." },
   teacher: { label: "👩‍🏫 O'qituvchi", tip: "Tavsiya: <b>Profil va sinf</b> bo'limida sinf oching va o'quvchilaringizga havola yuboring." },
-  student: { label: "🔬 Talaba / tadqiqotchi", tip: "Tavsiya: <b>Ilmiy tadqiqot</b> va <b>Til vositalari</b> bo'limlari sizga qulay." },
+  student: { label: "🔬 Talaba / tadqiqotchi", tip: "Tavsiya: <b>Online dars</b> va <b>Til vositalari</b> bo'limlari sizga qulay." },
   lover: { label: "❤️ O'zbek tili ixlosmandi", tip: "Tavsiya: <b>Alifbo o'girish</b>, <b>Kun savoli</b> va musobaqalarni sinab ko'ring." },
 };
 
@@ -220,8 +211,9 @@ export function adminMenu() {
       [btn("📊 Statistika", "adm:stats"), btn("👥 Foydalanuvchilar", "adm:users:0")],
       [btn("🔍 Foydalanuvchi qidirish", "adm:user_find"), btn("📥 CSV eksport", "adm:export")],
       [btn("📢 Hammaga xabar", "adm:broadcast"), btn("📣 Kanalga post", "adm:ch_post")],
-      [btn("📝 Kanalga test", "adm:ch_test"), btn("🏆 Kanalga reyting", "adm:ch_board")],
-      [btn("💚 Tizim holati", "adm:health")],
+      [btn("📝 Kanalga test", "adm:ch_test"), btn("🗓 Kanalga oylik reyting", "adm:ch_board")],
+      [btn("📌 Kanal qo'llanmasi (pin)", "adm:ch_guide"), btn("🏁 Bugungi natijalar", "adm:ch_day")],
+      [btn("🩺 Kanal diagnostikasi", "adm:diag"), btn("💚 Tizim holati", "adm:health")],
     ],
   };
 }

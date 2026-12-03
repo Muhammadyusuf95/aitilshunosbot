@@ -21,6 +21,8 @@ export const BADGES = {
   inviter: ["🤝", "Elchi", "Do'stingizni botga taklif qildingiz"],
   weekly_winner: ["🏆", "Hafta g'olibi", "Haftalik TOP-3 ga kirdingiz"],
   duelist: ["⚔️", "Bellashuvchi", "Do'st bilan bellashuvda g'alaba qozondingiz"],
+  contest_winner: ["🥇", "Kun g'olibi", "Kunlik musobaqada 1-o'rinni egalladingiz"],
+  month_winner: ["👑", "Oy g'olibi", "Oylik umumiy reytingda TOP-3 ga kirdingiz"],
   daily_7: ["📅", "Kun savoli ixlosmandi", "7 ta kun savoliga javob berdingiz"],
 };
 

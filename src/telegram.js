@@ -117,6 +117,14 @@ export class TelegramClient {
     });
   }
 
+  async pinChatMessage(chatId, messageId) {
+    return this.call("pinChatMessage", { chat_id: chatId, message_id: messageId, disable_notification: true });
+  }
+
+  async setChatDescription(chatId, description) {
+    return this.call("setChatDescription", { chat_id: chatId, description: String(description).slice(0, 255) });
+  }
+
   async getChat(chatId) {
     return this.call("getChat", { chat_id: chatId });
   }

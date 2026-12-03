@@ -29,7 +29,7 @@ new_sqlite_classes = ["ContestRunner"]
 crons = ["* * * * *"]
 
 [vars]
-BOT_VERSION = "v15.0-cf"
+BOT_VERSION = "v15.1-cf"
 ADMIN_ID = "5423849679"
 CHANNEL_USERNAME = "@onatilidanyordam"
 CHANNEL_URL = "https://t.me/onatilidanyordam"

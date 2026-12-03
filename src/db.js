@@ -1,4 +1,14 @@
-import { tashkentDate, utcNowStr } from "./config.js";
+import { tashkentDate, tashkentMonth, utcNowStr } from "./config.js";
+
+const V15_DDL = [
+  `CREATE TABLE IF NOT EXISTS monthly_points ( month TEXT NOT NULL, user_id INTEGER NOT NULL, points INTEGER DEFAULT 0, PRIMARY KEY (month, user_id) )`,
+  `CREATE INDEX IF NOT EXISTS idx_mp_rank ON monthly_points(month, points DESC)`,
+  `CREATE TABLE IF NOT EXISTS monthly_invites ( month TEXT NOT NULL, user_id INTEGER NOT NULL, n INTEGER DEFAULT 0, PRIMARY KEY (month, user_id) )`,
+  `CREATE TABLE IF NOT EXISTS contests ( day TEXT NOT NULL, kind TEXT NOT NULL, title TEXT, questions TEXT NOT NULL, created_at INTEGER NOT NULL, PRIMARY KEY (day, kind) )`,
+  `CREATE TABLE IF NOT EXISTS contest_results ( day TEXT NOT NULL, kind TEXT NOT NULL, user_id INTEGER NOT NULL, name TEXT, correct INTEGER DEFAULT 0, total INTEGER DEFAULT 0, score REAL DEFAULT 0, duration REAL DEFAULT 0, created_at TEXT, PRIMARY KEY (day, kind, user_id) )`,
+  `CREATE INDEX IF NOT EXISTS idx_cr_rank ON contest_results(day, kind, score DESC, duration ASC)`,
+  `CREATE TABLE IF NOT EXISTS lesson_views ( user_id INTEGER NOT NULL, lesson_id TEXT NOT NULL, viewed_at TEXT, PRIMARY KEY (user_id, lesson_id) )`,
+];
 
 export class Database {
   constructor(d1) {
@@ -20,6 +30,16 @@ export class Database {
     const stmt = this.db.prepare(sql).bind(...params);
     const res = await stmt.run();
     return res.meta?.changes || 0;
+  }
+
+  /**
+   * v15 jadvallari mavjud bo'lmasa o'zi yaratadi (schema.sql qo'lda ishga tushirilmagan bo'lsa ham bot ishlayveradi).
+   * Faqat CREATE TABLE/INDEX IF NOT EXISTS — mavjud ma'lumotga tegmaydi. Har bir Worker nusxasida bir marta bajariladi.
+   */
+  async ensureSchema(force = false) {
+    if (globalThis.__aitSchemaV15 && !force) return;
+    await this.db.batch(V15_DDL.map(sql => this.db.prepare(sql)));
+    globalThis.__aitSchemaV15 = true;
   }
 
   async getUser(uid) {
@@ -46,6 +66,7 @@ export class Database {
         "VALUES (?, ?, ?, 10, 1, 1, ?, 'active') ON CONFLICT (user_id) DO NOTHING",
         [Number(user.id), uname, fname, today]
       );
+      await this.addMonthly(user.id, 10);
       return { streak: 1, gained: 10, broken: false, new_day: true, is_new_user: true, prev_streak: 0, points: 10 };
     }
     const last = row.last_active || "";
@@ -76,13 +97,65 @@ export class Database {
       "last_active = ?, status = 'active' WHERE user_id = ?",
       [uname, fname, points, streak, best, today, Number(user.id)]
     );
+    await this.addMonthly(user.id, gained);
     return { streak, gained, broken, new_day: true, is_new_user: false, prev_streak: prev, points };
   }
 
   async addPoints(uid, n) {
     await this.run("UPDATE users SET points = COALESCE(points, 0) + ? WHERE user_id = ?", [Number(n), Number(uid)]);
+    await this.addMonthly(uid, n);
     const r = await this.one("SELECT points FROM users WHERE user_id = ?", [Number(uid)]);
     return Number(r?.points || 0);
+  }
+
+  /** Oylik reyting balli (jami XP bilan bir vaqtda to'planadi, lekin har oy 0 dan boshlanadi). */
+  async addMonthly(uid, n, month = null) {
+    const v = Math.round(Number(n) || 0);
+    if (!v) return;
+    await this.run(
+      "INSERT INTO monthly_points (month, user_id, points) VALUES (?, ?, ?) " +
+      "ON CONFLICT (month, user_id) DO UPDATE SET points = points + excluded.points",
+      [month || tashkentMonth(), Number(uid), v]
+    );
+  }
+
+  async monthlyBoard(month, limit = 10) {
+    return this.all(
+      "SELECT m.user_id AS user_id, " +
+      "CASE WHEN COALESCE(p.anon, 0) = 1 THEN 'Yashirin ishtirokchi' ELSE COALESCE(NULLIF(u.first_name, ''), 'Foydalanuvchi') END AS name, " +
+      "m.points AS points FROM monthly_points m " +
+      "JOIN users u ON u.user_id = m.user_id LEFT JOIN user_prefs p ON p.user_id = m.user_id " +
+      "WHERE m.month = ? AND m.points > 0 AND u.status != 'blocked' ORDER BY m.points DESC, m.user_id ASC LIMIT ?",
+      [month, Number(limit)]
+    );
+  }
+
+  /** { rank, total, points } — foydalanuvchining shu oydagi o'rni (ball bo'lmasa rank = null). */
+  async monthlyRank(uid, month) {
+    const me = await this.one("SELECT points FROM monthly_points WHERE month = ? AND user_id = ?", [month, Number(uid)]);
+    const total = Number((await this.one("SELECT COUNT(*) AS n FROM monthly_points WHERE month = ? AND points > 0", [month]))?.n || 0);
+    if (!me || Number(me.points) <= 0) return { rank: null, total, points: 0 };
+    const better = Number((await this.one(
+      "SELECT COUNT(*) AS n FROM monthly_points WHERE month = ? AND (points > ? OR (points = ? AND user_id < ?))",
+      [month, me.points, me.points, Number(uid)]
+    ))?.n || 0);
+    return { rank: better + 1, total, points: Number(me.points) };
+  }
+
+  async addMonthlyInvite(uid, month = null) {
+    await this.run(
+      "INSERT INTO monthly_invites (month, user_id, n) VALUES (?, ?, 1) ON CONFLICT (month, user_id) DO UPDATE SET n = n + 1",
+      [month || tashkentMonth(), Number(uid)]
+    );
+  }
+
+  async inviteBoard(month, limit = 3) {
+    return this.all(
+      "SELECT i.user_id AS user_id, COALESCE(NULLIF(u.first_name, ''), 'Foydalanuvchi') AS name, i.n AS n " +
+      "FROM monthly_invites i JOIN users u ON u.user_id = i.user_id WHERE i.month = ? AND i.n > 0 " +
+      "ORDER BY i.n DESC, i.user_id ASC LIMIT ?",
+      [month, Number(limit)]
+    );
   }
 
   async setStatus(uid, status) {
@@ -99,6 +172,8 @@ export class Database {
       "UPDATE users SET invites = COALESCE(invites, 0) + 1, points = COALESCE(points, 0) + ? WHERE user_id = ?",
       [bonus, Number(inviterUid)]
     );
+    await this.addMonthly(inviterUid, bonus);
+    await this.addMonthlyInvite(inviterUid);
     await this.addPoints(newUid, bonus);
     return true;
   }
@@ -531,6 +606,10 @@ export class Database {
       ["DELETE FROM class_members WHERE user_id = ?", [id]],
       ["DELETE FROM class_results WHERE user_id = ?", [id]],
       ["DELETE FROM channel_results WHERE user_id = ?", [id]],
+      ["DELETE FROM contest_results WHERE user_id = ?", [id]],
+      ["DELETE FROM monthly_points WHERE user_id = ?", [id]],
+      ["DELETE FROM monthly_invites WHERE user_id = ?", [id]],
+      ["DELETE FROM lesson_views WHERE user_id = ?", [id]],
       ["DELETE FROM user_prefs WHERE user_id = ?", [id]],
       // Blok/ogohlantirish yozuvlari saqlanadi (o'chirish orqali jazodan qochib bo'lmasin)
       ["DELETE FROM kv WHERE (k LIKE ? OR k LIKE ?) AND k NOT LIKE 'block:%' AND k NOT LIKE 'strikes:%'", [`%:${id}`, `%:${id}:%`]],
@@ -582,5 +661,85 @@ export class Database {
     if (!ids.length) return;
     const marks = ids.map(() => "?").join(",");
     await this.run(`UPDATE users SET status = 'blocked' WHERE user_id IN (${marks})`, ids.map(Number));
+  }
+
+  // ===== v15: kunlik musobaqalar =====
+  async getContest(day, kind) {
+    const r = await this.one("SELECT day, kind, title, questions FROM contests WHERE day = ? AND kind = ?", [day, kind]);
+    if (!r) return null;
+    try { r.questions = JSON.parse(r.questions); } catch { return null; }
+    return r;
+  }
+
+  /** Savollar to'plamini bir marta yozadi (parallel so'rovlarda ham bir xil to'plam qoladi). */
+  async saveContest(day, kind, title, questions) {
+    await this.run(
+      "INSERT INTO contests (day, kind, title, questions, created_at) VALUES (?, ?, ?, ?, ?) ON CONFLICT (day, kind) DO NOTHING",
+      [day, kind, String(title || "").slice(0, 120), JSON.stringify(questions), Math.floor(Date.now() / 1000)]
+    );
+  }
+
+  async contestKeysUsed(day) {
+    const rows = await this.all("SELECT questions FROM contests WHERE day = ?", [day]);
+    const out = [];
+    for (const r of rows) {
+      try { for (const q of JSON.parse(r.questions)) out.push(q.question); } catch {}
+    }
+    return out;
+  }
+
+  async getContestResult(day, kind, uid) {
+    return this.one(
+      "SELECT correct, total, score, duration FROM contest_results WHERE day = ? AND kind = ? AND user_id = ?",
+      [day, kind, Number(uid)]
+    );
+  }
+
+  /** true = yangi natija yozildi; false = bu kun uchun allaqachon bor. */
+  async saveContestResult(day, kind, uid, name, correct, total, score, duration) {
+    return (await this.run(
+      "INSERT INTO contest_results (day, kind, user_id, name, correct, total, score, duration, created_at) " +
+      "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT (day, kind, user_id) DO NOTHING",
+      [day, kind, Number(uid), String(name || "").slice(0, 60), Number(correct), Number(total), Number(score), Number(duration), utcNowStr()]
+    )) > 0;
+  }
+
+  async contestBoard(day, kind, limit = 10) {
+    return this.all(
+      "SELECT r.user_id AS user_id, " +
+      "CASE WHEN COALESCE(p.anon, 0) = 1 THEN 'Yashirin ishtirokchi' ELSE COALESCE(NULLIF(r.name, ''), 'Foydalanuvchi') END AS name, " +
+      "r.correct AS correct, r.total AS total, r.score AS score, r.duration AS duration " +
+      "FROM contest_results r LEFT JOIN user_prefs p ON p.user_id = r.user_id " +
+      "WHERE r.day = ? AND r.kind = ? ORDER BY r.score DESC, r.duration ASC, r.user_id ASC LIMIT ?",
+      [day, kind, Number(limit)]
+    );
+  }
+
+  async contestCount(day, kind) {
+    return Number((await this.one("SELECT COUNT(*) AS n FROM contest_results WHERE day = ? AND kind = ?", [day, kind]))?.n || 0);
+  }
+
+  async contestRank(day, kind, uid) {
+    const me = await this.getContestResult(day, kind, uid);
+    if (!me) return null;
+    const better = Number((await this.one(
+      "SELECT COUNT(*) AS n FROM contest_results WHERE day = ? AND kind = ? AND (score > ? OR (score = ? AND duration < ?))",
+      [day, kind, me.score, me.score, me.duration]
+    ))?.n || 0);
+    return { rank: better + 1, score: Number(me.score), correct: Number(me.correct), total: Number(me.total), duration: Number(me.duration) };
+  }
+
+  // ===== v15: online darslar =====
+  /** true = bu dars birinchi marta ochildi. */
+  async markLessonViewed(uid, lessonId) {
+    return (await this.run(
+      "INSERT INTO lesson_views (user_id, lesson_id, viewed_at) VALUES (?, ?, ?) ON CONFLICT (user_id, lesson_id) DO NOTHING",
+      [Number(uid), String(lessonId).slice(0, 80), utcNowStr()]
+    )) > 0;
+  }
+
+  async lessonsViewed(uid) {
+    const rows = await this.all("SELECT lesson_id FROM lesson_views WHERE user_id = ?", [Number(uid)]);
+    return new Set(rows.map(r => r.lesson_id));
   }
 }

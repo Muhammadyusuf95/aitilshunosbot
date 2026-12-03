@@ -1,7 +1,8 @@
 import {
   smartSampleQuestions, sampleBmb30, sampleAttestatsiya,
-  SECTIONS, sectionCounts, totalCount, questionKey, dailyQuestion,
+  SECTIONS, sectionCounts, totalCount, questionKey, dailyQuestion, shuffleOptions,
 } from "../bank.js";
+import { certMenuText } from "./cert.js";
 import { esc, card, bar } from "../textfmt.js";
 import { badgeTitle } from "../levels.js";
 import { quizMenu, sectionsKb, countKb, quizControl, quizResultKb, certMenu, btn } from "../keyboards.js";
@@ -19,15 +20,16 @@ function shuffle(arr) {
 
 export async function openQuizMenu(ctx, chatId, editMid = null) {
   const txt = card(
-    "🎯 Test va Viktorina (Avtonom baza)",
+    "🎯 Testlar (mashq rejimi)",
     `Tayyor savollar fondi: ${totalCount()} ta`,
     "Rejimni tanlang:\n" +
     "• <b>10 talik tezkor test</b> — aralash savollar\n" +
     "• <b>BMB 30 talik test</b> — DTM standarti (63.0 ballik tizim)\n" +
-    "• <b>Attestatsiya testi</b> — 35 savol (toifa ballari tahlili)\n" +
+    "• <b>Attestatsiya testi</b> — 40 savol (toifa ballari tahlili)\n" +
     "• <b>Bo'lim bo'yicha</b> — 5 tadan 30 tagacha tanlash\n" +
     "• <b>Imtihon rejimi</b> — 25 savol · 20 daqiqa\n" +
-    "• <b>Do'st bilan bellashuv</b> va <b>Guruhda quiz</b>"
+    "• <b>Do'st bilan bellashuv</b> va <b>Guruhda quiz</b>\n\n" +
+    "<i>Reytingga yoziladigan kunlik testlar — «🏆 Musobaqa» bo'limida.</i>"
   );
   if (editMid) await ctx.tg.editHtml(chatId, editMid, txt, quizMenu());
   else await ctx.tg.sendHtml(chatId, txt, quizMenu());
@@ -68,9 +70,9 @@ export async function sendQuestion(ctx, chatId, uid, s) {
   }
 
   const q = s.questions[s.idx];
-  const order = shuffle([0, 1, 2, 3]);
-  s.cur_opts = order.map(i => q.options[i]);
-  s.cur_correct = order.indexOf(q.correct_option_id);
+  const sh = shuffleOptions(q);
+  s.cur_opts = sh.options;
+  s.cur_correct = sh.correct;
 
   let timerNote = "";
   if (s.time_limit) {
@@ -85,7 +87,7 @@ export async function sendQuestion(ctx, chatId, uid, s) {
     `<i>${esc(s.title)}${secTag}</i>\n\n` +
     `${esc(q.question)}\n\n${optsText}`;
 
-  const ansRow = LETTER.map((ltr, i) => btn(ltr, `q_ans:${s.mode}:${s.idx}:${i}`));
+  const ansRow = s.cur_opts.map((_, i) => btn(LETTER[i], `q_ans:${s.mode}:${s.idx}:${i}`));
   const ctrl = quizControl(s.mode, s.idx, s.questions.length);
   const markup = { inline_keyboard: [ansRow, ...ctrl.inline_keyboard] };
 
@@ -346,8 +348,8 @@ export async function handleQuizCallback(ctx, cq, data) {
     return true;
   }
   if (data === "q_attest") {
-    const qs = await sampleAttestatsiya(ctx.db, uid, 35);
-    await startQuiz(ctx, chatId, cq.from, qs, "attest", "Attestatsiya testi (35 savol)", "q_attest", 45 * 60);
+    const qs = await sampleAttestatsiya(ctx.db, uid, 40);
+    await startQuiz(ctx, chatId, cq.from, qs, "attest", "Attestatsiya testi (40 savol)", "q_attest", 50 * 60);
     return true;
   }
   if (data === "q_exam") {
@@ -410,7 +412,7 @@ export async function handleQuizCallback(ctx, cq, data) {
     await ctx.tg.sendHtml(
       chatId,
       card(
-        "👥 Guruhda viktorina (Avtonom)",
+        "👥 Guruhda viktorina",
         "Jonli ko'p o'yinchili musobaqa",
         "1. Botni Telegram guruhingizga qo'shing\n" +
         "2. Guruhda <code>/quiz</code> (aralash 10 savol) yoki <code>/quiz 20</code> yuboring\n" +
@@ -459,15 +461,7 @@ export async function handleQuizCallback(ctx, cq, data) {
 }
 
 export async function openCertMenu(ctx, chatId, editMid = null) {
-  const txt = card(
-    "🎓 Milliy sertifikat, BMB va Attestatsiya",
-    "100% avtonom baza asosidagi imtihon simulyatorlari",
-    "• <b>BMB 30 talik blok</b> — 1.1 / 2.1 / 3.1 ballik mezon (63.0 ball)\n" +
-    "• <b>Attestatsiya testi</b> — 35 savol, toifa darajasi tahlili\n" +
-    "• <b>Milliy sertifikat Mock</b> — 25 savol · 30 daqiqa\n" +
-    "• <b>Til me'yorlari</b> — imlo, punktuatsiya, morfologiya, sintaksis\n" +
-    "• <b>Adabiyot</b> — 5–11-sinf darsliklari asosida"
-  );
+  const txt = certMenuText(totalCount());
   if (editMid) await ctx.tg.editHtml(chatId, editMid, txt, certMenu());
   else await ctx.tg.sendHtml(chatId, txt, certMenu());
 }
@@ -477,14 +471,18 @@ export async function handleCertCallback(ctx, cq, data) {
   const chatId = cq.message.chat.id;
   const kind = data.split(":")[1];
 
+  if (kind === "back") {
+    await openCertMenu(ctx, chatId, cq.message.message_id);
+    return true;
+  }
   if (kind === "bmb30") {
     const qs = await sampleBmb30(ctx.db, uid);
     await startQuiz(ctx, chatId, cq.from, qs, "bmb30", "BMB 30 talik blok test", "cert:bmb30", 40 * 60);
     return true;
   }
   if (kind === "attest") {
-    const qs = await sampleAttestatsiya(ctx.db, uid, 35);
-    await startQuiz(ctx, chatId, cq.from, qs, "attest", "Attestatsiya testi (35 savol)", "cert:attest", 45 * 60);
+    const qs = await sampleAttestatsiya(ctx.db, uid, 40);
+    await startQuiz(ctx, chatId, cq.from, qs, "attest", "Attestatsiya testi (40 savol)", "cert:attest", 50 * 60);
     return true;
   }
   if (kind === "full") {

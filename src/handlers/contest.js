@@ -3,8 +3,11 @@ import { tashkentDate, tashkentMonth, nowHHMM, fmtDay, monthLabel } from "../con
 import { esc, card } from "../textfmt.js";
 import { btn } from "../keyboards.js";
 import {
-  CONTESTS, CONTEST_KINDS, contestPhase, START_DEADLINE, getOrCreateContest, scoreText, topicOfDay,
+  CONTESTS, CONTEST_KINDS, MIX, contestPhase, START_DEADLINE, getOrCreateContest, scoreText, topicOfDay,
+  practiceTopics, selectPractice, kindDef,
 } from "../contest.js";
+import { questionsOfSection } from "../bank.js";
+import { openQuizMenu } from "./quiz.js";
 
 const MEDALS = ["🥇", "🥈", "🥉"];
 
@@ -131,7 +134,8 @@ export function ratingTabsKb(active = "m") {
   return {
     inline_keyboard: [
       [mark("c:bmb", "🏛 BMB"), mark("c:topic", "📚 Mavzu"), mark("c:attest", "👩‍🏫 Attest.")],
-      [mark("m", "🗓 Oylik"), mark("pm", "⏮ O'tgan oy"), mark("all", "🌟 Jami XP")],
+      [mark("m", "🗓 Oylik umumiy"), mark("pm", "⏮ O'tgan oy")],
+      [mark("all", "Umumiy"), mark("week", "Haftalik"), mark("month", "30 kun"), mark("points", "Ballar")],
     ],
   };
 }
@@ -191,6 +195,73 @@ export async function handleContestCallback(ctx, cq, data) {
   }
   if (p[1] === "x") {
     await runnerStub(ctx.env, uid).fetch("https://runner/stop", { method: "POST", body: JSON.stringify({ run: p[2] }) });
+    return true;
+  }
+  return false;
+}
+
+
+// ===== ⏱ Mashq rejimi: musobaqa shakllari, istalgan vaqtda, bazadan tayyorlanadi (reytingga yozilmaydi) =====
+
+export async function openPracticeMenu(ctx, chatId, editMid = null) {
+  const txt = card(
+    "⏱ 30 soniyali mashq",
+    "Musobaqa shakllari — istalgan vaqtda, bazadan tasodifiy tanlanadi",
+    `${MIX.emoji} <b>Aralash test</b> — ${MIX.count} savol\n` +
+    `${CONTESTS.bmb.emoji} <b>BMB testi</b> — ${CONTESTS.bmb.count} savol (1.1 / 2.1 / 3.1 ballik)\n` +
+    `${CONTESTS.topic.emoji} <b>Mavzulashtirilgan test</b> — ${CONTESTS.topic.count} savol (mavzuni o'zingiz tanlaysiz)\n` +
+    `${CONTESTS.attest.emoji} <b>Attestatsiya testi</b> — ${CONTESTS.attest.count} savol\n\n` +
+    "⏱ Har bir savolga <b>30 soniya</b>.\n<i>Mashq natijasi reytingga yozilmaydi, XP esa (yarmi) beriladi.</i>"
+  );
+  const kb = {
+    inline_keyboard: [
+      [btn(`${MIX.emoji} Aralash · ${MIX.count}`, "pr:go:mix"), btn(`${CONTESTS.bmb.emoji} BMB · ${CONTESTS.bmb.count}`, "pr:go:bmb")],
+      [btn(`${CONTESTS.topic.emoji} Mavzulashtirilgan · ${CONTESTS.topic.count}`, "pr:topics")],
+      [btn(`${CONTESTS.attest.emoji} Attestatsiya · ${CONTESTS.attest.count}`, "pr:go:attest")],
+      [btn("🔙 Testlar", "pr:back")],
+    ],
+  };
+  if (editMid) await ctx.tg.editHtml(chatId, editMid, txt, kb);
+  else await ctx.tg.sendHtml(chatId, txt, kb);
+}
+
+export async function startPractice(ctx, chatId, user, kind, topic = null) {
+  const def = kindDef(kind);
+  if (!def) return;
+  const { title, questions } = selectPractice(kind, topic);
+  if (!questions.length) {
+    await ctx.tg.sendHtml(chatId, "⚠️ Bu test uchun bazada yetarli savol topilmadi.");
+    return;
+  }
+  const res = await runnerStub(ctx.env, user.id).fetch("https://runner/start", {
+    method: "POST",
+    body: JSON.stringify({
+      uid: user.id, chat: chatId, name: ctx.displayName(user), day: tashkentDate(), kind, title: `Mashq · ${title}`, questions, practice: true,
+    }),
+  });
+  const out = await res.json().catch(() => ({ ok: false }));
+  if (!out.ok && out.msg) await ctx.tg.sendHtml(chatId, `⚠️ ${esc(out.msg)}`);
+}
+
+export async function handlePracticeCallback(ctx, cq, data) {
+  const chatId = cq.message.chat.id;
+  const mid = cq.message.message_id;
+  const p = data.split(":");
+
+  if (p[1] === "menu") { await openPracticeMenu(ctx, chatId, mid); return true; }
+  if (p[1] === "back") { await openQuizMenu(ctx, chatId, mid); return true; }
+  if (p[1] === "go" && ["mix", "bmb", "attest"].includes(p[2])) { await startPractice(ctx, chatId, cq.from, p[2]); return true; }
+  if (p[1] === "topics") {
+    const topics = practiceTopics();
+    const kb = topics.map((t, i) => [btn(`📌 ${t} (${questionsOfSection(t).length})`.slice(0, 60), `pr:t:${i}`)]);
+    kb.push([btn("🔙 Mashq", "pr:menu")]);
+    await ctx.tg.editHtml(chatId, mid, card("📚 Mavzulashtirilgan mashq", "30 savol · har biriga 30 soniya", "Mavzuni tanlang:"), { inline_keyboard: kb });
+    return true;
+  }
+  if (p[1] === "t") {
+    const topic = practiceTopics()[Number(p[2])];
+    if (!topic) { await openPracticeMenu(ctx, chatId, mid); return true; }
+    await startPractice(ctx, chatId, cq.from, "topic", topic);
     return true;
   }
   return false;

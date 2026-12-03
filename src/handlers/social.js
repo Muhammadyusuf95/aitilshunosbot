@@ -1,9 +1,10 @@
-import { tashkentDate } from "../config.js";
+import { tashkentDate, tashkentMonth } from "../config.js";
 import { esc, card } from "../textfmt.js";
 import { BADGES, levelFor, levelLine } from "../levels.js";
 import { smartSampleQuestions, sampleBmb30, searchTopicQuestions } from "../bank.js";
 import { startQuiz } from "./quiz.js";
-import { ratingTabs, profileKb, classMenu, btn } from "../keyboards.js";
+import { profileKb, classMenu, btn } from "../keyboards.js";
+import { ratingTabsKb, contestBoardView, monthlyView } from "./contest.js";
 
 const MEDALS = ["🥇", "🥈", "🥉"];
 
@@ -43,32 +44,41 @@ function buildCertificateSvg(name, levelName, levelEmoji, points, tests, accurac
 </svg>`;
 }
 
-export async function showRating(ctx, chatId, uid, period = "all", editMid = null) {
-  let title, body;
-  if (period === "points") {
+/** view: "m" (oylik) | "pm" (o'tgan oy) | "all" (jami XP) | "c:<tur>:<kun>" (musobaqa reytingi) */
+export async function showRating(ctx, chatId, uid, view = "m", editMid = null) {
+  let out;
+  if (view === "points") {
     const rows = await ctx.db.pointsBoard(20);
-    title = "🏆 Umumiy XP ballar reytingi";
-    body = rows.map((r, i) => {
+    const body = rows.map((r, i) => {
       const m = i < 3 ? MEDALS[i] : `${i + 1}.`;
       const me = Number(r.user_id) === Number(uid) ? " ◀️" : "";
       return `${m} <b>${esc(r.first_name || "Foydalanuvchi")}</b> — <b>${r.points} XP</b> (🔥${r.streak || 0})${me}`;
     }).join("\n") || "<i>Hali ma'lumot yo'q</i>";
-  } else {
+    out = { text: card("🏆 Umumiy XP ballar reytingi", "Bot ochilgandan beri to'plangan ballar", body), active: "points" };
+  } else if (view === "all" || view === "week" || view === "month") {
     const labels = { all: "Umumiy", week: "Haftalik (7 kun)", month: "Oylik (30 kun)" };
-    title = `🏆 Reyting · ${labels[period] || "Umumiy"}`;
-    const rows = await ctx.db.leaderboard(period, 20);
-    const [myRank, totalP] = await ctx.db.userRank(uid, period);
+    const rows = await ctx.db.leaderboard(view, 20);
+    const [myRank, totalP] = await ctx.db.userRank(uid, view);
     const lines = rows.map((r, i) => {
       const m = i < 3 ? MEDALS[i] : `${i + 1}.`;
       const me = Number(r.user_id) === Number(uid) ? " ◀️" : "";
       return `${m} <b>${esc(r.name || "Foydalanuvchi")}</b> — <b>${r.correct}/${r.total}</b> (${r.tests} test)${me}`;
     });
     const myLine = myRank ? `\n\n📍 Sizning o'rningiz: <b>${myRank}/${totalP}</b>` : "";
-    body = (lines.join("\n") || "<i>Hali test natijalari yo'q</i>") + myLine;
+    out = {
+      text: card(`🏆 Reyting · ${labels[view]}`, "To'g'ri javoblar soni bo'yicha", (lines.join("\n") || "<i>Hali test natijalari yo'q</i>") + myLine),
+      active: view,
+    };
+  } else if (view.startsWith("c:")) {
+    const [, kind, day] = view.split(":");
+    out = await contestBoardView(ctx, uid, kind, day || tashkentDate());
+  } else if (view === "pm") {
+    out = await monthlyView(ctx, uid, tashkentMonth(-1), "pm");
+  } else {
+    out = await monthlyView(ctx, uid, tashkentMonth(), "m");
   }
-  const text = card(title, "Eng faol va bilimdon tilshunoslar", body);
-  if (editMid) await ctx.tg.editHtml(chatId, editMid, text, ratingTabs(period));
-  else await ctx.tg.sendHtml(chatId, text, ratingTabs(period));
+  if (editMid) await ctx.tg.editHtml(chatId, editMid, out.text, ratingTabsKb(out.active));
+  else await ctx.tg.sendHtml(chatId, out.text, ratingTabsKb(out.active));
 }
 
 export async function showProfile(ctx, chatId, user, editMid = null) {
@@ -336,7 +346,7 @@ export async function handleClassCallback(ctx, cq, data) {
   return false;
 }
 
-export async function createAiClassTest(ctx, chatId, uid, code, topic) {
+export async function createClassTest(ctx, chatId, uid, code, topic) {
   const { questions, matchedLabel } = searchTopicQuestions(topic, 10);
   if (!questions.length) {
     await ctx.tg.sendHtml(chatId, "⚠️ Bazada savollar topilmadi.");

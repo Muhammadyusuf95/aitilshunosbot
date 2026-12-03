@@ -3,8 +3,9 @@
 // xabarlar har daqiqada BATCH tadan bo'laklab yuboriladi (cron har daqiqa ishlaydi).
 import { esc } from "./textfmt.js";
 import { btn } from "./keyboards.js";
+import { CONTESTS } from "./contest.js";
 
-export const BATCH = 38;
+export const BATCH = 30;
 
 export async function enqueueBroadcast(ctx, html, notifyChat = null, markup = null) {
   return ctx.db.createJob("broadcast", { text: html, markup }, notifyChat);
@@ -14,8 +15,8 @@ export async function enqueueReminder(ctx, dates) {
   return ctx.db.createJob("reminder", { dates }, null);
 }
 
-export async function enqueueQuizAlert(ctx, hhmm) {
-  return ctx.db.createJob("quiz_alert", { hhmm }, null);
+export async function enqueueQuizAlert(ctx, kind, hhmm = "") {
+  return ctx.db.createJob("quiz_alert", { kind, hhmm }, null);
 }
 
 function messageFor(kind, payload, user) {
@@ -28,10 +29,18 @@ function messageFor(kind, payload, user) {
       : `👋 Salom, <b>${name}</b>! Bugungi <b>Kun savoli</b> sizni kutmoqda (+20 XP).`;
     return { text, markup: { inline_keyboard: [[btn("📅 Kun savoli", "daily_start")]] } };
   }
-  if (kind === "quiz_alert") {
+  if (kind === "quiz_alert" && !payload.kind) {
     return {
       text: `⏰ <b>Kechki mashq vaqti (${esc(payload.hhmm || "")})!</b>\nBilimingizni mustahkamlash uchun 10 savollik tezkor testni boshlang:`,
       markup: { inline_keyboard: [[btn("🎲 Tezkor test (10 savol)", "q_quick")]] },
+    };
+  }
+  if (kind === "quiz_alert") {
+    const def = CONTESTS[payload.kind];
+    if (!def) return null;
+    return {
+      text: `⏰ <b>${def.emoji} ${esc(def.label)} boshlandi!</b>\n${def.count} savol · har biriga ${def.per} soniya. Natijangiz reytingga yoziladi:`,
+      markup: { inline_keyboard: [[btn(`▶️ ${def.label}ni boshlash`, `ct:go:${def.kind}`)]] },
     };
   }
   return null;

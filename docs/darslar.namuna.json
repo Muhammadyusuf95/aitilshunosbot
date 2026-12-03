@@ -1,0 +1,20 @@
+{
+  "_izoh": "NAMUNA. Haqiqiy darslaringizni src/data/darslar.json fayliga shu tuzilishda yozing.",
+  "bolimlar": [
+    {
+      "id": "morfologiya",
+      "nom": "Morfologiya",
+      "emoji": "📘",
+      "darslar": [
+        {
+          "id": "ot-1",
+          "nom": "Ot so'z turkumi (NAMUNA)",
+          "matn": "Birinchi abzats matni.\n\nIkkinchi abzats matni. Uzun matn avtomatik sahifalarga bo'linadi.",
+          "test_bolim": "Ot",
+          "havola": "https://example.com/qoshimcha-material",
+          "fayl": "BQACAgIAAxkBAAI... (admin botga hujjat yuborsa, bot file_id ni qaytaradi)"
+        }
+      ]
+    }
+  ]
+}

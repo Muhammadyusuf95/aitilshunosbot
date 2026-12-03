@@ -25,6 +25,46 @@ export function contestDef(kind) {
   return CONTESTS[kind] || null;
 }
 
+/** Musobaqa va aralash (mix) turlari uchun umumiy ta'rif. */
+export function kindDef(kind) {
+  return kind === "mix" ? MIX : CONTESTS[kind] || null;
+}
+
+// ===== Mashq rejimi: o'sha test shakllari, istalgan vaqtda, bazadan tasodifiy tanlab beriladi (reytingga yozilmaydi) =====
+
+/** Mavzulashtirilgan mashq uchun tanlash mumkin bo'lgan bo'limlar (kamida 30 savolli). */
+export function practiceTopics() {
+  return SECTIONS.filter(s => questionsOfSection(s).length >= 30);
+}
+
+export function selectPractice(kind, topic = null) {
+  const rng = seededRng(`practice:${Date.now()}:${Math.random()}`);
+  const ALL = allQuestions();
+  if (kind === "mix") {
+    const picked = seededShuffle(ALL, rng).slice(0, MIX.count);
+    return { title: `${MIX.label} (${picked.length} ta)`, questions: picked.map(q => frozen(q, rng)) };
+  }
+  if (kind === "bmb") {
+    const lit = ALL.filter(q => q.bolim.toLowerCase().includes("adabiyot"));
+    const lang = ALL.filter(q => !q.bolim.toLowerCase().includes("adabiyot"));
+    const picked = lit.length >= 10 && lang.length >= 20
+      ? [...seededShuffle(lang, rng).slice(0, 20), ...seededShuffle(lit, rng).slice(0, 10)]
+      : seededShuffle(ALL, rng).slice(0, 30);
+    return { title: `${CONTESTS.bmb.label} (${picked.length} ta)`, questions: picked.map(q => frozen(q, rng)) };
+  }
+  if (kind === "topic") {
+    const pool = topic ? questionsOfSection(topic) : [];
+    if (pool.length < 10) return { title: "", questions: [] };
+    const picked = seededShuffle(pool, rng).slice(0, CONTESTS.topic.count);
+    return { title: `${topic} (${picked.length} ta)`, questions: picked.map(q => frozen(q, rng)) };
+  }
+  if (kind === "attest") {
+    const picked = seededShuffle(ALL, rng).slice(0, CONTESTS.attest.count);
+    return { title: `${CONTESTS.attest.label} (${picked.length} ta)`, questions: picked.map(q => frozen(q, rng)) };
+  }
+  return { title: "", questions: [] };
+}
+
 /** 'soon' (hali boshlanmagan) | 'open' | 'closed' */
 export function contestPhase(kind, hhmm) {
   const def = CONTESTS[kind];

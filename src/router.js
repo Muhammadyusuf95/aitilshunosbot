@@ -2,18 +2,18 @@ import { dailyQuestion, totalCount, searchTopicQuestions } from "./bank.js";
 import { RULES_TEXT, CATEGORY_LABEL, BLOCKED_TEXT } from "./security.js";
 import { esc, card } from "./textfmt.js";
 import {
-  mainMenu, MENU_BUTTONS, BTN_QUIZ, BTN_CERT, BTN_DAILY, BTN_MISTAKES,
-  BTN_ESSAY, BTN_RESEARCH, BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE, BTN_ADMIN,
+  mainMenu, MENU_BUTTONS, BTN_QUIZ, BTN_CONTEST, BTN_CERT, BTN_LESSONS, BTN_DAILY, BTN_MISTAKES,
+  BTN_RESEARCH, BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE, BTN_ADMIN,
   btn,
 } from "./keyboards.js";
 import { openQuizMenu, handleQuizCallback, openCertMenu, handleCertCallback, startQuiz } from "./handlers/quiz.js";
-import {
-  openEssayMenu, handleEssayCallback, runEssayReview,
-  openResearchMenu, handleResearchCallback, runResearch,
-  openTranslitMenu, handleTranslitCallback, runTranslit,
-  openToolsMenu, handleToolCallback, runTool,
-} from "./handlers/ai_tools.js";
-import { showRating, showProfile, handleProfileCallback, handleClassCallback, createAiClassTest } from "./handlers/social.js";
+import { openResearchMenu, handleResearchCallback, runResearch } from "./handlers/research.js";
+import { handleEssayCallback, runEssayReview, handleMaterialCallback } from "./handlers/cert.js";
+import { openTranslitMenu, handleTranslitCallback, runTranslit, openToolsMenu, handleToolCallback, runTool } from "./handlers/tools.js";
+import { openLessonsMenu, handleLessonCallback } from "./handlers/lessons.js";
+import { openContestHub, startContest, handleContestCallback, handlePracticeCallback, openPracticeMenu } from "./handlers/contest.js";
+import { CONTESTS } from "./contest.js";
+import { showRating, showProfile, handleProfileCallback, handleClassCallback, createClassTest } from "./handlers/social.js";
 import { openAdminMenu, handleAdminCallback, handleAdminState, showAdminUserCard } from "./handlers/admin.js";
 import { handleGroupQuizCmd, handleGroupCallback, handlePollAnswer } from "./handlers/group.js";
 import { smartSampleQuestions } from "./bank.js";
@@ -101,6 +101,18 @@ async function onPrivateMessage(ctx, msg) {
 
     if (!await ctx.ensureSub(uid, chatId, user)) return;
 
+    if (arg.startsWith("ct_") && CONTESTS[arg.slice(3)]) {
+      await startContest(ctx, chatId, user, arg.slice(3));
+      return;
+    }
+    if (arg === "cert") {
+      await openCertMenu(ctx, chatId);
+      return;
+    }
+    if (arg === "lessons") {
+      await openLessonsMenu(ctx, chatId, uid);
+      return;
+    }
     if (arg === "daily") {
       const q = dailyQuestion();
       await startQuiz(ctx, chatId, user, q ? [q] : [], "daily", "Kun savoli", "daily_start");
@@ -199,22 +211,33 @@ async function onPrivateMessage(ctx, msg) {
     return startQuiz(ctx, chatId, user, qs, "quick", "10 talik tezkor test", "q_quick");
   }
   if (/^\/(kun|daily)(@\w+)?$/i.test(text)) return openDailyQuestion(ctx, chatId, uid);
-  if (/^\/(top|reyting)(@\w+)?$/i.test(text)) return showRating(ctx, chatId, uid, "all");
+  if (/^\/(top|reyting)(@\w+)?$/i.test(text)) return showRating(ctx, chatId, uid, "m");
+  if (/^\/(musobaqa|contest)(@\w+)?$/i.test(text)) return openContestHub(ctx, chatId, uid);
+  if (/^\/(mashq|practice)(@\w+)?$/i.test(text)) return openPracticeMenu(ctx, chatId);
+  if (/^\/(dars|darslar)(@\w+)?$/i.test(text)) return openLessonsMenu(ctx, chatId, uid);
   if (/^\/(profil|profile)(@\w+)?$/i.test(text)) return showProfile(ctx, chatId, user);
   if (/^\/(taklif|invite)(@\w+)?$/i.test(text)) return sendInvite(ctx, chatId, uid);
+
+  // Admin: hujjat/video/audio yuborsa, uning file_id si qaytariladi (darslar va materiallar bazasi uchun)
+  if (ctx.isAdmin(uid) && (msg.document || msg.video || msg.audio)) {
+    const f = msg.document || msg.video || msg.audio;
+    await ctx.tg.sendHtml(chatId, `📎 <b>file_id</b> (darslar.json / sertifikat.json dagi <code>"fayl"</code> maydoniga qo'ying):\n\n<code>${esc(f.file_id)}</code>`);
+    return;
+  }
 
   if (MENU_BUTTONS.has(text)) {
     await ctx.db.clearState(uid);
     if (text === BTN_ADMIN && ctx.isAdmin(uid)) return openAdminMenu(ctx, chatId);
     if (text === BTN_QUIZ) return openQuizMenu(ctx, chatId);
+    if (text === BTN_CONTEST) return openContestHub(ctx, chatId, uid);
     if (text === BTN_CERT) return openCertMenu(ctx, chatId);
+    if (text === BTN_LESSONS) return openLessonsMenu(ctx, chatId, uid);
     if (text === BTN_DAILY) return openDailyQuestion(ctx, chatId, uid);
     if (text === BTN_MISTAKES) return openMistakes(ctx, chatId, uid);
-    if (text === BTN_ESSAY) return openEssayMenu(ctx, chatId);
     if (text === BTN_RESEARCH) return openResearchMenu(ctx, chatId);
     if (text === BTN_TRANSLIT) return openTranslitMenu(ctx, chatId, uid);
     if (text === BTN_TOOLS) return openToolsMenu(ctx, chatId);
-    if (text === BTN_RATING) return showRating(ctx, chatId, uid, "all");
+    if (text === BTN_RATING) return showRating(ctx, chatId, uid, "m");
     if (text === BTN_PROFILE) return showProfile(ctx, chatId, user);
   }
 
@@ -286,7 +309,7 @@ async function onPrivateMessage(ctx, msg) {
     }
     if (st.action === "await_class_ai" && text) {
       await ctx.db.clearState(uid);
-      await createAiClassTest(ctx, chatId, uid, st.data.code, text);
+      await createClassTest(ctx, chatId, uid, st.data.code, text);
       return;
     }
   }
@@ -305,7 +328,7 @@ async function onPrivateMessage(ctx, msg) {
     } else {
       await ctx.tg.sendHtml(
         chatId,
-        "📌 Kerakli bo'limni pastki menyudan tanlang (<b>🎯 Test yechish</b>, <b>🎓 Milliy sertifikat</b>, <b>🔤 Alifbo o'girish</b>).",
+        "📌 Kerakli bo'limni pastki menyudan tanlang (<b>🎯 Testlar</b>, <b>🏆 Musobaqa</b>, <b>🎓 Milliy sertifikat</b>).",
         mainMenu(ctx.isAdmin(uid))
       );
     }
@@ -325,7 +348,8 @@ async function onCallback(ctx, cq) {
     return;
   }
 
-  await ctx.tg.answerCallback(cq.id);
+  // Musobaqa javoblari o'z ogohlantirishini (vaqt tugadi) ko'rsatishi uchun oldindan "answer" qilinmaydi
+  if (!data.startsWith("ct:a:")) await ctx.tg.answerCallback(cq.id);
 
   if (data === "check_sub") {
     if (await ctx.ensureSub(uid, chatId, cq.from, cq.id)) {
@@ -365,7 +389,23 @@ async function onCallback(ctx, cq) {
     return;
   }
   if (data.startsWith("rating:")) {
-    await showRating(ctx, chatId, uid, data.split(":")[1], cq.message.message_id);
+    await showRating(ctx, chatId, uid, data.slice(7), cq.message.message_id);
+    return;
+  }
+  if (data.startsWith("ct:")) {
+    await handleContestCallback(ctx, cq, data);
+    return;
+  }
+  if (data.startsWith("res:")) {
+    await handleResearchCallback(ctx, cq, data);
+    return;
+  }
+  if (data.startsWith("pr:")) {
+    await handlePracticeCallback(ctx, cq, data);
+    return;
+  }
+  if (data.startsWith("ds:")) {
+    await handleLessonCallback(ctx, cq, data);
     return;
   }
   if (data.startsWith("prof:")) {
@@ -381,15 +421,11 @@ async function onCallback(ctx, cq) {
     return;
   }
   if (data.startsWith("cert:")) {
-    await handleCertCallback(ctx, cq, data);
+    if (!await handleMaterialCallback(ctx, cq, data)) await handleCertCallback(ctx, cq, data);
     return;
   }
   if (data.startsWith("essay:")) {
     await handleEssayCallback(ctx, cq, data);
-    return;
-  }
-  if (data.startsWith("res:")) {
-    await handleResearchCallback(ctx, cq, data);
     return;
   }
   if (data.startsWith("tr_")) {
@@ -410,12 +446,12 @@ async function sendWelcome(ctx, chatId, user) {
     "🎓 AI Tilshunos",
     `Xush kelibsiz, ${esc(user.first_name || "Do'st")}!`,
     (proof ? `${proof}\n\n` : "") +
-    `🎯 <b>Testlar</b> — ${totalCount()} ta savol: tezkor, BMB 30, Attestatsiya\n` +
-    "🎓 <b>Milliy sertifikat</b> tayyorgarligi\n" +
-    "✍️ <b>Esse</b> tekshirish va namunalar\n" +
-    "🔤 <b>Alifbo o'girish</b> — Lotin ↔ Kirill\n" +
-    "🛠 <b>Til vositalari</b> — imlo, bo'g'in, qoidalar\n" +
-    "🏆 <b>Reyting</b>, seriya va yutuqlar\n\n" +
+    `🎯 <b>Testlar</b> — ${totalCount()} ta savol: tezkor, BMB 30, Attestatsiya 40\n` +
+    "🏆 <b>Musobaqa</b> — har kuni 19:30, 20:00, 21:00 (reytingli)\n" +
+    "🎓 <b>Milliy sertifikat</b> — mock, esse tekshirish, materiallar\n" +
+    "📚 <b>Online dars</b> — mavzuli darslar (offline)\n" +
+    "🔤 <b>Alifbo o'girish</b> · 🛠 <b>Til vositalari</b>\n" +
+    "🥇 <b>Oylik reyting</b>, seriya va yutuqlar\n\n" +
     "<i>Pastdagi menyudan boshlang yoki /test ni yuboring 👇</i>"
   );
   await ctx.tg.sendHtml(chatId, txt, mainMenu(ctx.isAdmin(user.id)));
