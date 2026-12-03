@@ -9,6 +9,15 @@ import {
 
 const MEDALS = ["🥇", "🥈", "🥉"];
 
+/** Xatoni bazaga yozib qo'yadi: admin «Diagnostika» da oxirgi xatoni ko'radi (log'larga kirmasdan). */
+export async function logErr(ctx, tag, e) {
+  const msg = String(e?.message || e).slice(0, 300);
+  console.error(`${tag}:`, msg);
+  try {
+    await ctx.db.kvSet("err:last", JSON.stringify({ t: new Date().toISOString(), tag, msg }));
+  } catch {}
+}
+
 export function botLink(cfg, start = "") {
   return `https://t.me/${cfg.BOT_USERNAME}${start ? `?start=${start}` : ""}`;
 }
@@ -52,7 +61,7 @@ export async function postDailyPoll(ctx, today) {
       await ctx.tg.sendPoll(ch(ctx), p.question, p.options, p.extra);
       await ctx.tg.sendHtml(ch(ctx), "👆 Javobni shu yerda belgilang, XP va reyting uchun botga o'ting:", markup);
     } catch (e2) {
-      console.error("daily poll:", e2.message);
+      await logErr(ctx, "daily poll", e2);
       return false;
     }
   }
@@ -63,12 +72,13 @@ export async function postDailyPoll(ctx, today) {
 const MIX_END = "19:30";
 
 /** Alohida cron triggeri (har daqiqa, 19:xx) chaqiradi. Bir ishga tushishda bittadan ko'p so'rov yubormaydi. */
-export async function pollTick(ctx, day, hhmm) {
-  if (hhmm < MIX.slot || hhmm >= MIX_END || !ch(ctx)) return "skip";
+export async function pollTick(ctx, day, hhmm, { force = false } = {}) {
+  if (!ch(ctx)) return "skip";
+  if (!force && (hhmm < MIX.slot || hhmm >= MIX_END)) return "skip";
   const key = `chpoll:${day}`;
   let st = { next: 0, last: "", announced: false };
   try { st = { ...st, ...JSON.parse((await ctx.db.kvGet(key, "{}")) || "{}") }; } catch {}
-  if (st.last === hhmm) return "same-minute";
+  if (!force && st.last === hhmm) return "same-minute";
 
   const contest = await getOrCreateContest(ctx.db, day, "mix");
   if (!contest) return "no-questions";
@@ -90,14 +100,14 @@ export async function pollTick(ctx, day, hhmm) {
     const p = pollPayload(q, { prefix: `[${st.next + 1}/${total}] `, openPeriod: MIX.per, shuffle: false });
     await ctx.tg.sendPoll(ch(ctx), p.question, p.options, p.extra);
     st.next += 1;
-    st.last = hhmm;
+    st.last = force ? "force" : hhmm;
     await ctx.db.kvSet(key, JSON.stringify(st));
     return "poll";
   }
 
   if (!st.announced) {
     st.announced = true;
-    st.last = hhmm;
+    st.last = force ? "force" : hhmm;
     await ctx.db.kvSet(key, JSON.stringify(st));
     await postEveningProgram(ctx, day);
     return "program";

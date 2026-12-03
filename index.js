@@ -79,6 +79,7 @@ export default {
       if (update && typeof update === "object") {
         execCtx.waitUntil((async () => {
           try {
+            await ctx.db.ensureSchema().catch(e => console.error("ensureSchema:", e.message));
             if (!await claimUpdate(ctx.db, update.update_id)) return; // takroriy update
             await handleUpdate(ctx, update);
           } catch (err) {

@@ -6,6 +6,7 @@ export const BTN_CERT = "🎓 Milliy sertifikat";
 export const BTN_LESSONS = "📚 Online dars";
 export const BTN_DAILY = "📅 Kun savoli";
 export const BTN_MISTAKES = "🔁 Xatolar ustida";
+export const BTN_RESEARCH = "📚 Ilmiy tadqiqot";
 export const BTN_TRANSLIT = "🔤 Alifbo o'girish";
 export const BTN_TOOLS = "🛠 Til vositalari";
 export const BTN_RATING = "🥇 Reyting";
@@ -14,7 +15,7 @@ export const BTN_ADMIN = "🛡 Admin panel";
 
 export const MENU_BUTTONS = new Set([
   BTN_QUIZ, BTN_CONTEST, BTN_CERT, BTN_LESSONS, BTN_DAILY, BTN_MISTAKES,
-  BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE, BTN_ADMIN,
+  BTN_RESEARCH, BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE, BTN_ADMIN,
 ]);
 
 export const btn = (text, callback_data) => ({ text, callback_data });
@@ -25,8 +26,9 @@ export function mainMenu(isAdmin = false) {
     [{ text: BTN_QUIZ }, { text: BTN_CONTEST }],
     [{ text: BTN_CERT }, { text: BTN_LESSONS }],
     [{ text: BTN_DAILY }, { text: BTN_MISTAKES }],
-    [{ text: BTN_TRANSLIT }, { text: BTN_TOOLS }],
-    [{ text: BTN_RATING }, { text: BTN_PROFILE }],
+    [{ text: BTN_RESEARCH }, { text: BTN_TRANSLIT }],
+    [{ text: BTN_TOOLS }, { text: BTN_RATING }],
+    [{ text: BTN_PROFILE }],
   ];
   if (isAdmin) rows.push([{ text: BTN_ADMIN }]);
   return {
@@ -51,6 +53,7 @@ export function quizMenu() {
       [btn("🎲 10 talik tezkor test", "q_quick")],
       [btn("🏛 BMB 30 talik test", "q_bmb30"), btn("👩‍🏫 Attestatsiya (40)", "q_attest")],
       [btn("📚 Bo'lim bo'yicha", "q_sections"), btn("⏱ Imtihon (25 savol)", "q_exam")],
+      [btn("⏱ 30 soniyali mashq (10 · 30 · 30 · 40)", "pr:menu")],
       [btn("⚔️ Do'st bilan bellashuv", "q_duel"), btn("👥 Guruhda quiz", "q_group_help")],
     ],
   };
@@ -118,6 +121,16 @@ export function essaySamplesKb(samples) {
   const rows = samples.map((s, i) => [btn(`${i + 1}. ${s.title.slice(0, 38)}`, `essay:sample:${i}`)]);
   rows.push([btn("🔙 Orqaga", "essay:back")]);
   return { inline_keyboard: rows };
+}
+
+export function researchMenu() {
+  return {
+    inline_keyboard: [
+      [btn("🔬 Tadqiqot metodlari", "res:analyze"), btn("📝 Annotatsiya (UZ/RU/EN)", "res:abstract")],
+      [btn("📖 OAK / GOST namunalari", "res:refs"), btn("🗂 Dissertatsiya rejasi", "res:outline")],
+      [btn("🔑 UDK va kalit so'zlar", "res:keywords")],
+    ],
+  };
 }
 
 export function translitMenu(active = "lat2new") {
@@ -200,7 +213,7 @@ export function adminMenu() {
       [btn("📢 Hammaga xabar", "adm:broadcast"), btn("📣 Kanalga post", "adm:ch_post")],
       [btn("📝 Kanalga test", "adm:ch_test"), btn("🗓 Kanalga oylik reyting", "adm:ch_board")],
       [btn("📌 Kanal qo'llanmasi (pin)", "adm:ch_guide"), btn("🏁 Bugungi natijalar", "adm:ch_day")],
-      [btn("💚 Tizim holati", "adm:health")],
+      [btn("🩺 Kanal diagnostikasi", "adm:diag"), btn("💚 Tizim holati", "adm:health")],
     ],
   };
 }

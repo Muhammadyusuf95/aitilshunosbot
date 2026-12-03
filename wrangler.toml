@@ -24,10 +24,9 @@ tag = "v2"
 new_sqlite_classes = ["ContestRunner"]
 
 [triggers]
-# 1) Har daqiqa: ommaviy xabar navbati + kunlik jadval (Toshkent vaqti kod ichida: 07:30, 18:00, 19:30, 20:00, 21:00, 23:10, oy oxiri)
-# 2) "* 14 * * *" (UTC) = Toshkent 19:00-19:59: kechki aralash testning har daqiqadagi quiz-poll'i.
-#    Bu qiymat src/cron.js dagi POLL_CRON bilan AYNAN bir xil bo'lishi shart.
-crons = ["* * * * *", "* 14 * * *"]
+# Bitta trigger yetarli: har daqiqa ishlaydi, jadval (07:30, 18:00, 19:00-19:09 pollar, 19:30, 20:00, 21:00, 23:10, oy oxiri)
+# kod ichida Toshkent vaqti bilan belgilangan (src/cron.js).
+crons = ["* * * * *"]
 
 [vars]
 BOT_VERSION = "v15.0-cf"

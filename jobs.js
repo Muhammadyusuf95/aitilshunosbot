@@ -15,8 +15,8 @@ export async function enqueueReminder(ctx, dates) {
   return ctx.db.createJob("reminder", { dates }, null);
 }
 
-export async function enqueueQuizAlert(ctx, kind) {
-  return ctx.db.createJob("quiz_alert", { kind }, null);
+export async function enqueueQuizAlert(ctx, kind, hhmm = "") {
+  return ctx.db.createJob("quiz_alert", { kind, hhmm }, null);
 }
 
 function messageFor(kind, payload, user) {
@@ -28,6 +28,12 @@ function messageFor(kind, payload, user) {
       ? `🔥 Salom, <b>${name}</b>! <b>${st} kunlik</b> seriyangiz uzilib qolmasligi uchun bugun kamida 1 ta savolga javob bering!`
       : `👋 Salom, <b>${name}</b>! Bugungi <b>Kun savoli</b> sizni kutmoqda (+20 XP).`;
     return { text, markup: { inline_keyboard: [[btn("📅 Kun savoli", "daily_start")]] } };
+  }
+  if (kind === "quiz_alert" && !payload.kind) {
+    return {
+      text: `⏰ <b>Kechki mashq vaqti (${esc(payload.hhmm || "")})!</b>\nBilimingizni mustahkamlash uchun 10 savollik tezkor testni boshlang:`,
+      markup: { inline_keyboard: [[btn("🎲 Tezkor test (10 savol)", "q_quick")]] },
+    };
   }
   if (kind === "quiz_alert") {
     const def = CONTESTS[payload.kind];

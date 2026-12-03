@@ -8,7 +8,7 @@ import {
 } from "../src/contest.js";
 import { ContestRunner } from "../src/contest_runner.js";
 import { pollTick, postSlotAnnouncement, postDailyResults, postMonthlyRanking, maybeAnnounceMonth, pollPayload, postDailyPoll } from "../src/channel.js";
-import { runScheduled, POLL_CRON, inWindow } from "../src/cron.js";
+import { runScheduled, inWindow } from "../src/cron.js";
 import { tashkentMonth } from "../src/config.js";
 import { getConfig } from "../src/config.js";
 
@@ -297,8 +297,12 @@ test("19:30 dan keyin musobaqa boshlanadi, tugma orqali javob beriladi, ikkinchi
     assert.match(sent.at(-1).text, /Umumiy reyting/);
     await handleUpdate(ctx, cb(42, "rating:pm"));
     assert.match(sent.at(-1).text, /Umumiy reyting/);
+    await handleUpdate(ctx, cb(42, "rating:points"));
+    assert.match(sent.at(-1).text, /XP ballar/);
+    await handleUpdate(ctx, cb(42, "rating:week"));
+    assert.match(sent.at(-1).text, /Haftalik/);
     await handleUpdate(ctx, cb(42, "rating:all"));
-    assert.match(sent.at(-1).text, /Jami XP/);
+    assert.match(sent.at(-1).text, /Reyting · Umumiy/);
   } finally { mock.timers.reset(); }
 });
 
@@ -436,16 +440,24 @@ test("oy yakuni e'loni o'tkazib yuborilsa, keyingi oy 1-kunida yetkaziladi", asy
 });
 
 // ---------- cron ----------
-test("cron: 07:30 / 19:30 / 20:00 / 21:00 / 23:10 vaqtlarida to'g'ri postlar", async () => {
+test("cron: 07:30 / 19:00 pollar / 19:30 / 20:00 / 21:00 vaqtlarida to'g'ri postlar (bitta trigger)", async () => {
   const { ctx, posts, polls } = channelCtx();
-  const run = async (h, m, cron = "* * * * *") => {
+  const run = async (h, m) => {
     mock.timers.enable({ apis: ["Date"], now: Date.UTC(2026, 11, 2, h - 5, m, 0) });
-    try { await runScheduled(ctx, cron); } finally { mock.timers.reset(); }
+    try { await runScheduled(ctx, "* * * * *"); } finally { mock.timers.reset(); }
   };
   await run(7, 30);
   assert.equal(polls.length, 1);
   await run(7, 31);
   assert.equal(polls.length, 1, "kun savoli ikki marta yuborilmasligi kerak");
+  // kechki aralash test — oddiy daqiqalik cron orqali
+  await run(19, 0);
+  assert.equal(polls.length, 2);
+  assert.ok(posts.some(p => /Kechki aralash test boshlandi/.test(p.text)));
+  for (let m = 1; m < 10; m++) await run(19, m);
+  assert.equal(polls.length, 11);
+  await run(19, 10);
+  assert.ok(posts.some(p => /Kechki musobaqalar/.test(p.text)));
   await run(19, 30);
   assert.ok(posts.some(p => /BMB testi boshlandi/.test(p.text)));
   await run(20, 0);
@@ -455,24 +467,41 @@ test("cron: 07:30 / 19:30 / 20:00 / 21:00 / 23:10 vaqtlarida to'g'ri postlar", a
   const n = posts.length;
   await run(21, 1);
   assert.equal(posts.length, n, "e'lon takrorlanmaydi");
-  // kechki poll cron
-  await run(19, 0, POLL_CRON);
-  assert.equal(polls.length, 2);
-  assert.ok(posts.some(p => /Kechki aralash test boshlandi/.test(p.text)));
+  // yurak urishi yozildi
+  assert.ok(Number(await ctx.db.kvGet("cron:last", 0)) > 0);
 });
 
-test("cron: poll triggeri faqat poll yuboradi; inWindow", async () => {
-  assert.equal(POLL_CRON, "* 14 * * *");
+test("cron: xato bo'lsa keyingi daqiqada qayta uriniladi va xato yozib qo'yiladi", async () => {
+  let fail = true;
+  const polls = [];
+  const { ctx } = makeCtx({
+    tg: {
+      async sendPoll(chat, q, o, e) { if (fail) throw new Error("Bad Request: CHAT_ADMIN_REQUIRED"); polls.push(q); return { message_id: 1 }; },
+      async sendHtml() { return { message_id: 1 }; },
+    },
+  });
+  const run = async (h, m) => {
+    mock.timers.enable({ apis: ["Date"], now: Date.UTC(2026, 11, 2, h - 5, m, 0) });
+    try { await runScheduled(ctx, "* * * * *"); } finally { mock.timers.reset(); }
+  };
+  await run(7, 30);
+  const err = JSON.parse(await ctx.db.kvGet("err:last"));
+  assert.match(err.msg, /CHAT_ADMIN_REQUIRED/);
+  fail = false;
+  await run(7, 31);
+  assert.equal(polls.length, 1);
+});
+
+test("inWindow", async () => {
   assert.ok(inWindow("19:35", "19:30", 10));
   assert.ok(!inWindow("19:40", "19:30", 10));
   assert.ok(!inWindow("19:29", "19:30", 10));
 });
 
-test("wrangler.toml: ikkala cron va DO migratsiyasi e'lon qilingan", async () => {
+test("wrangler.toml: bitta cron va DO migratsiyasi e'lon qilingan", async () => {
   const { readFileSync } = await import("node:fs");
   const t = readFileSync(new URL("../wrangler.toml", import.meta.url), "utf8");
-  assert.ok(t.includes(`"${POLL_CRON}"`));
-  assert.ok(t.includes('"* * * * *"'));
+  assert.match(t, /crons = \["\* \* \* \* \*"\]/);
   assert.match(t, /class_name = "ContestRunner"/);
   assert.match(t, /new_sqlite_classes = \["ContestRunner"\]/);
 });

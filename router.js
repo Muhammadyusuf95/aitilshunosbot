@@ -3,14 +3,15 @@ import { RULES_TEXT, CATEGORY_LABEL, BLOCKED_TEXT } from "./security.js";
 import { esc, card } from "./textfmt.js";
 import {
   mainMenu, MENU_BUTTONS, BTN_QUIZ, BTN_CONTEST, BTN_CERT, BTN_LESSONS, BTN_DAILY, BTN_MISTAKES,
-  BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE, BTN_ADMIN,
+  BTN_RESEARCH, BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE, BTN_ADMIN,
   btn,
 } from "./keyboards.js";
 import { openQuizMenu, handleQuizCallback, openCertMenu, handleCertCallback, startQuiz } from "./handlers/quiz.js";
+import { openResearchMenu, handleResearchCallback, runResearch } from "./handlers/research.js";
 import { handleEssayCallback, runEssayReview, handleMaterialCallback } from "./handlers/cert.js";
 import { openTranslitMenu, handleTranslitCallback, runTranslit, openToolsMenu, handleToolCallback, runTool } from "./handlers/tools.js";
 import { openLessonsMenu, handleLessonCallback } from "./handlers/lessons.js";
-import { openContestHub, startContest, handleContestCallback } from "./handlers/contest.js";
+import { openContestHub, startContest, handleContestCallback, handlePracticeCallback, openPracticeMenu } from "./handlers/contest.js";
 import { CONTESTS } from "./contest.js";
 import { showRating, showProfile, handleProfileCallback, handleClassCallback, createClassTest } from "./handlers/social.js";
 import { openAdminMenu, handleAdminCallback, handleAdminState, showAdminUserCard } from "./handlers/admin.js";
@@ -212,6 +213,7 @@ async function onPrivateMessage(ctx, msg) {
   if (/^\/(kun|daily)(@\w+)?$/i.test(text)) return openDailyQuestion(ctx, chatId, uid);
   if (/^\/(top|reyting)(@\w+)?$/i.test(text)) return showRating(ctx, chatId, uid, "m");
   if (/^\/(musobaqa|contest)(@\w+)?$/i.test(text)) return openContestHub(ctx, chatId, uid);
+  if (/^\/(mashq|practice)(@\w+)?$/i.test(text)) return openPracticeMenu(ctx, chatId);
   if (/^\/(dars|darslar)(@\w+)?$/i.test(text)) return openLessonsMenu(ctx, chatId, uid);
   if (/^\/(profil|profile)(@\w+)?$/i.test(text)) return showProfile(ctx, chatId, user);
   if (/^\/(taklif|invite)(@\w+)?$/i.test(text)) return sendInvite(ctx, chatId, uid);
@@ -232,6 +234,7 @@ async function onPrivateMessage(ctx, msg) {
     if (text === BTN_LESSONS) return openLessonsMenu(ctx, chatId, uid);
     if (text === BTN_DAILY) return openDailyQuestion(ctx, chatId, uid);
     if (text === BTN_MISTAKES) return openMistakes(ctx, chatId, uid);
+    if (text === BTN_RESEARCH) return openResearchMenu(ctx, chatId);
     if (text === BTN_TRANSLIT) return openTranslitMenu(ctx, chatId, uid);
     if (text === BTN_TOOLS) return openToolsMenu(ctx, chatId);
     if (text === BTN_RATING) return showRating(ctx, chatId, uid, "m");
@@ -250,6 +253,11 @@ async function onPrivateMessage(ctx, msg) {
       }
       await ctx.db.clearState(uid);
       await runEssayReview(ctx, chatId, uid, text, photo);
+      return;
+    }
+    if (st.action === "await_research" && text) {
+      await ctx.db.clearState(uid);
+      await runResearch(ctx, chatId, uid, st.data.kind, text);
       return;
     }
     if (st.action === "await_translit" && text) {
@@ -386,6 +394,14 @@ async function onCallback(ctx, cq) {
   }
   if (data.startsWith("ct:")) {
     await handleContestCallback(ctx, cq, data);
+    return;
+  }
+  if (data.startsWith("res:")) {
+    await handleResearchCallback(ctx, cq, data);
+    return;
+  }
+  if (data.startsWith("pr:")) {
+    await handlePracticeCallback(ctx, cq, data);
     return;
   }
   if (data.startsWith("ds:")) {

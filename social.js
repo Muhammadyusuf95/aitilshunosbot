@@ -47,14 +47,28 @@ function buildCertificateSvg(name, levelName, levelEmoji, points, tests, accurac
 /** view: "m" (oylik) | "pm" (o'tgan oy) | "all" (jami XP) | "c:<tur>:<kun>" (musobaqa reytingi) */
 export async function showRating(ctx, chatId, uid, view = "m", editMid = null) {
   let out;
-  if (view === "all") {
-    const rows = await ctx.db.pointsBoard(15);
+  if (view === "points") {
+    const rows = await ctx.db.pointsBoard(20);
     const body = rows.map((r, i) => {
       const m = i < 3 ? MEDALS[i] : `${i + 1}.`;
       const me = Number(r.user_id) === Number(uid) ? " ◀️" : "";
       return `${m} <b>${esc(r.first_name || "Foydalanuvchi")}</b> — <b>${r.points} XP</b> (🔥${r.streak || 0})${me}`;
     }).join("\n") || "<i>Hali ma'lumot yo'q</i>";
-    out = { text: card("🌟 Jami XP reytingi", "Bot ochilgandan beri to'plangan ballar", body), active: "all" };
+    out = { text: card("🏆 Umumiy XP ballar reytingi", "Bot ochilgandan beri to'plangan ballar", body), active: "points" };
+  } else if (view === "all" || view === "week" || view === "month") {
+    const labels = { all: "Umumiy", week: "Haftalik (7 kun)", month: "Oylik (30 kun)" };
+    const rows = await ctx.db.leaderboard(view, 20);
+    const [myRank, totalP] = await ctx.db.userRank(uid, view);
+    const lines = rows.map((r, i) => {
+      const m = i < 3 ? MEDALS[i] : `${i + 1}.`;
+      const me = Number(r.user_id) === Number(uid) ? " ◀️" : "";
+      return `${m} <b>${esc(r.name || "Foydalanuvchi")}</b> — <b>${r.correct}/${r.total}</b> (${r.tests} test)${me}`;
+    });
+    const myLine = myRank ? `\n\n📍 Sizning o'rningiz: <b>${myRank}/${totalP}</b>` : "";
+    out = {
+      text: card(`🏆 Reyting · ${labels[view]}`, "To'g'ri javoblar soni bo'yicha", (lines.join("\n") || "<i>Hali test natijalari yo'q</i>") + myLine),
+      active: view,
+    };
   } else if (view.startsWith("c:")) {
     const [, kind, day] = view.split(":");
     out = await contestBoardView(ctx, uid, kind, day || tashkentDate());

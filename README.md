@@ -4,12 +4,16 @@ Bot **100% offline baza** asosida ishlaydi: hech qanday sun'iy intellekt yoki ta
 
 ## Nima o'zgardi (v15)
 
-- Barcha AI'ga bog'liq qismlar olib tashlandi (`ai.js`, AI limitlari, «Ilmiy tadqiqot» generatori).
+- AI'ga bog'liq o'lik kod (`ai.js`, AI limitlari) olib tashlandi. Boshqa barcha mavjud funksiyalar (Ilmiy tadqiqot, haftalik g'oliblar, eski reyting bo'limlari, tezkor testlar va boshqalar) saqlangan.
 - **Kunlik musobaqalar** va **kanal dasturi** (pastda).
 - **Oylik umumiy reyting** (har oy 0 dan, oy oxirida kanalda e'lon) + har test bo'yicha alohida reyting.
 - **📚 Online dars** bo'limi (siz joylaydigan baza, offline).
 - **🎓 Milliy sertifikat** ichida: ✍️ Esse tekshirish (offline) va 📂 Materiallar (siz joylaydigan baza).
-- Menyu ixchamlashtirildi (10 ta tugma), attestatsiya 40 savolga o'tkazildi.
+- **⏱ 30 soniyali mashq** (🎯 Testlar ichida): aralash 10, BMB 30, mavzulashtirilgan 30 (mavzuni tanlaysiz), attestatsiya 40 — istalgan vaqtda, bazadan tasodifiy, har savolga 30 soniya; reytingga yozilmaydi (XP yarmi).
+- **🩺 Kanal diagnostikasi** (`/admin`): cron ishlayaptimi, baza jadvallari, botning kanal huquqlari, oxirgi xato; hamda kanalga sinov postlarini qo'lda yuborish tugmalari.
+- Bot yangi jadvallarni (`schema.sql` ishga tushirilmagan bo'lsa ham) o'zi yaratadi.
+- Faqat **bitta cron trigger** (`* * * * *`) ishlatiladi.
+- Attestatsiya 40 savolga o'tkazildi.
 - Xatolar tuzatildi: bazadagi takroriy savollar (27 ta), «Barchasi/A va B» variantlari aralashganda ma'nosini yo'qotishi, 3 variantli savollarda «—» tugmasi, bo'g'in sanashda `ʻ` belgisi unli deb hisoblanishi, imlo tekshiruvidagi yolg'on xabarlar, esse uchun cheksiz XP.
 
 ## Kunlik jadval (Toshkent vaqti)
@@ -41,9 +45,10 @@ Bot **100% offline baza** asosida ishlaydi: hech qanday sun'iy intellekt yoki ta
 4. Webhook (bir marta, buyruqlar va bot tavsifi ham yangilanadi): brauzerda `https://<worker-domeni>/set-webhook?secret=<WEBHOOK_SECRET>` ni oching.
 5. Botni kanalda **administrator** qiling: xabar yuborish, xabarni mahkamlash, kanal ma'lumotlarini o'zgartirish huquqlari bilan.
 6. Botda `/admin` → **📌 Kanal qo'llanmasi (pin)** — jadval posti joylanadi va pin qilinadi.
-7. Triggerlar `wrangler.toml` da e'lon qilingan (2 ta cron). Ikkinchisi (`* 14 * * *`) `src/cron.js` dagi `POLL_CRON` bilan bir xil bo'lishi shart.
+7. Trigger `wrangler.toml` da e'lon qilingan (`* * * * *`). Tekshirish: Cloudflare → Worker → Settings → Triggers → Cron Triggers.
+8. Botda `/admin` → **🩺 Kanal diagnostikasi**: hammasi ✅ bo'lishi kerak. Pastdagi tugmalar bilan kanalga sinov postlarini darhol yuborib ko'rishingiz mumkin (kutib o'tirmasdan).
 
-> Free rejada: 5 tagacha cron, Durable Objects (SQLite) bor — barchasi sig'adi. Foydalanuvchilar ko'payganda (10 000+) ommaviy xabar yuborish daqiqasiga 30 ta bilan cheklangani sababli Workers Paid rejasi tavsiya etiladi.
+> Free rejada Durable Objects (SQLite) va cron bor — barchasi sig'adi. Foydalanuvchilar ko'payganda (10 000+) ommaviy xabar yuborish daqiqasiga 30 ta bilan cheklangani sababli Workers Paid rejasi tavsiya etiladi.
 
 ## Online dars bazasini joylash
 
@@ -77,7 +82,7 @@ Ball qo'ymaydi (mazmunni qoidalar bilan baholab bo'lmaydi); hajm, abzatslar, gap
 
 ```
 npm install
-npm test                 # 122 ta avtomatik test
+npm test                 # 130 ta avtomatik test
 cp dev.vars.example .dev.vars
 npm run db:init:local && npm run dev
 ```

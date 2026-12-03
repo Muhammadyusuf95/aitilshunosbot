@@ -1,5 +1,15 @@
 import { tashkentDate, tashkentMonth, utcNowStr } from "./config.js";
 
+const V15_DDL = [
+  `CREATE TABLE IF NOT EXISTS monthly_points ( month TEXT NOT NULL, user_id INTEGER NOT NULL, points INTEGER DEFAULT 0, PRIMARY KEY (month, user_id) )`,
+  `CREATE INDEX IF NOT EXISTS idx_mp_rank ON monthly_points(month, points DESC)`,
+  `CREATE TABLE IF NOT EXISTS monthly_invites ( month TEXT NOT NULL, user_id INTEGER NOT NULL, n INTEGER DEFAULT 0, PRIMARY KEY (month, user_id) )`,
+  `CREATE TABLE IF NOT EXISTS contests ( day TEXT NOT NULL, kind TEXT NOT NULL, title TEXT, questions TEXT NOT NULL, created_at INTEGER NOT NULL, PRIMARY KEY (day, kind) )`,
+  `CREATE TABLE IF NOT EXISTS contest_results ( day TEXT NOT NULL, kind TEXT NOT NULL, user_id INTEGER NOT NULL, name TEXT, correct INTEGER DEFAULT 0, total INTEGER DEFAULT 0, score REAL DEFAULT 0, duration REAL DEFAULT 0, created_at TEXT, PRIMARY KEY (day, kind, user_id) )`,
+  `CREATE INDEX IF NOT EXISTS idx_cr_rank ON contest_results(day, kind, score DESC, duration ASC)`,
+  `CREATE TABLE IF NOT EXISTS lesson_views ( user_id INTEGER NOT NULL, lesson_id TEXT NOT NULL, viewed_at TEXT, PRIMARY KEY (user_id, lesson_id) )`,
+];
+
 export class Database {
   constructor(d1) {
     this.db = d1;
@@ -20,6 +30,16 @@ export class Database {
     const stmt = this.db.prepare(sql).bind(...params);
     const res = await stmt.run();
     return res.meta?.changes || 0;
+  }
+
+  /**
+   * v15 jadvallari mavjud bo'lmasa o'zi yaratadi (schema.sql qo'lda ishga tushirilmagan bo'lsa ham bot ishlayveradi).
+   * Faqat CREATE TABLE/INDEX IF NOT EXISTS — mavjud ma'lumotga tegmaydi. Har bir Worker nusxasida bir marta bajariladi.
+   */
+  async ensureSchema(force = false) {
+    if (globalThis.__aitSchemaV15 && !force) return;
+    await this.db.batch(V15_DDL.map(sql => this.db.prepare(sql)));
+    globalThis.__aitSchemaV15 = true;
   }
 
   async getUser(uid) {

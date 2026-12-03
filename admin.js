@@ -3,7 +3,11 @@ import { totalCount, searchTopicQuestions } from "../bank.js";
 import { enqueueBroadcast } from "../jobs.js";
 import { adminMenu, adminUsersNav, confirmKb, btn } from "../keyboards.js";
 import { tashkentDate, tashkentMonth } from "../config.js";
-import { postMonthlyRanking, postDailyResults, channelGuideText, channelGuideKb, channelDescription } from "../channel.js";
+import {
+  postMonthlyRanking, postDailyResults, channelGuideText, channelGuideKb, channelDescription,
+  postDailyPoll, pollTick, postEveningProgram, postSlotAnnouncement, logErr,
+} from "../channel.js";
+import { buildDiagnostics, lastErrText } from "../diagnostics.js";
 
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 
@@ -108,6 +112,41 @@ export async function handleAdminCallback(ctx, cq, data) {
       chatId,
       "📝 <b>Kanal testi mavzusini yozing</b> (masalan: <i>Imlo</i>, <i>Adabiyot</i>, <i>Sintaksis</i> yoki <i>Aralash</i> — bazadan 10 ta savol olinadi):"
     );
+    return true;
+  }
+  // ===== Kanal diagnostikasi va qo'lda sinash =====
+  if (sub === "diag") {
+    await ctx.tg.sendHtml(chatId, await buildDiagnostics(ctx), { inline_keyboard: [
+      [btn("📅 Kun savolini yuborish", "adm:t_daily"), btn("🎲 Aralash testdan 1 poll", "adm:t_poll")],
+      [btn("🌙 Kechki dastur posti", "adm:t_program")],
+      [btn("🏛 BMB e'loni", "adm:t_slot:bmb"), btn("📚 Mavzu e'loni", "adm:t_slot:topic"), btn("👩‍🏫 Attest. e'loni", "adm:t_slot:attest")],
+      [btn("🔄 Yangilash", "adm:diag")],
+    ] });
+    return true;
+  }
+  if (sub === "t_daily") {
+    const ok = await postDailyPoll(ctx, tashkentDate()).catch(async e => { await logErr(ctx, "test daily", e); return false; });
+    await ctx.tg.sendHtml(chatId, ok ? "✅ Kun savoli kanalga yuborildi." : `⚠️ Yuborilmadi.\n${await lastErrText(ctx)}`);
+    return true;
+  }
+  if (sub === "t_poll") {
+    try {
+      const r = await pollTick(ctx, tashkentDate(), "00:00", { force: true });
+      await ctx.tg.sendHtml(chatId, r === "poll" ? "✅ Aralash testdan navbatdagi poll kanalga yuborildi (10 tagacha davom etadi)." : `ℹ️ Natija: <code>${esc(r)}</code>`);
+    } catch (e) {
+      await logErr(ctx, "test poll", e);
+      await ctx.tg.sendHtml(chatId, `⚠️ Yuborilmadi.\n${await lastErrText(ctx)}`);
+    }
+    return true;
+  }
+  if (sub === "t_program") {
+    try { await postEveningProgram(ctx, tashkentDate()); await ctx.tg.sendHtml(chatId, "✅ Kechki dastur posti kanalga yuborildi."); }
+    catch (e) { await logErr(ctx, "test program", e); await ctx.tg.sendHtml(chatId, `⚠️ Yuborilmadi.\n${await lastErrText(ctx)}`); }
+    return true;
+  }
+  if (sub === "t_slot") {
+    try { await postSlotAnnouncement(ctx, data.split(":")[2], tashkentDate()); await ctx.tg.sendHtml(chatId, "✅ E'lon kanalga yuborildi."); }
+    catch (e) { await logErr(ctx, "test slot", e); await ctx.tg.sendHtml(chatId, `⚠️ Yuborilmadi.\n${await lastErrText(ctx)}`); }
     return true;
   }
   if (sub === "ch_board") {
