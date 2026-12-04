@@ -3,9 +3,13 @@ import {
   SECTIONS, sectionCounts, totalCount, questionKey, dailyQuestion, shuffleOptions,
 } from "../bank.js";
 import { certMenuText } from "./cert.js";
+import { MATERIALS } from "../content_data.js";
+import {
+  MILLIY_COUNTS, MILLIY_SECTIONS, milliyCount, milliySectionCounts, milliyTimeLimit, sampleMilliy, searchMilliy,
+} from "../milliy_bank.js";
 import { esc, card, bar } from "../textfmt.js";
 import { badgeTitle } from "../levels.js";
-import { quizMenu, sectionsKb, countKb, quizControl, quizResultKb, certMenu, btn } from "../keyboards.js";
+import { quizMenu, sectionsKb, countKb, quizControl, quizResultKb, certMenu, milliyCountKb, milliySectionsKb, milliySectionCountKb, btn } from "../keyboards.js";
 
 const LETTER = ["A", "B", "C", "D"];
 
@@ -461,9 +465,21 @@ export async function handleQuizCallback(ctx, cq, data) {
 }
 
 export async function openCertMenu(ctx, chatId, editMid = null) {
-  const txt = certMenuText(totalCount());
+  const txt = certMenuText(totalCount(), milliyCount());
   if (editMid) await ctx.tg.editHtml(chatId, editMid, txt, certMenu());
   else await ctx.tg.sendHtml(chatId, txt, certMenu());
+}
+
+/** Milliy sertifikat testini boshlaydi: savollar Milliy bazadan; baza hali bo'sh bo'lsa — asosiy bazadan (tugma o'lik bo'lib qolmasin). */
+async function startMilliy(ctx, chatId, user, count, sectionIdx = null, retryOverride = "") {
+  const own = milliyCount() > 0;
+  const qs = own
+    ? await sampleMilliy(ctx.db, user.id, count, sectionIdx)
+    : await smartSampleQuestions(ctx.db, user.id, null, count);
+  const sec = own && sectionIdx !== null ? MILLIY_SECTIONS[sectionIdx] : null;
+  const title = sec ? `Milliy sertifikat · ${sec} (${qs.length})` : `Milliy sertifikat · ${qs.length} savol`;
+  const retry = retryOverride || (sec ? `cert:msc:${sectionIdx}:${count}` : `cert:mc:${count}`);
+  await startQuiz(ctx, chatId, user, qs, sec ? "cert_topic" : "cert_full", title, retry, milliyTimeLimit(qs.length));
 }
 
 export async function handleCertCallback(ctx, cq, data) {
@@ -485,9 +501,57 @@ export async function handleCertCallback(ctx, cq, data) {
     await startQuiz(ctx, chatId, cq.from, qs, "attest", "Attestatsiya testi (40 savol)", "cert:attest", 50 * 60);
     return true;
   }
+  // 🎓 Milliy sertifikat testi — savollar alohida bazadan (src/data/milliy_test.json). Eski «cert:full» tugmasi ham shu yerga ulanadi.
   if (kind === "full") {
-    const qs = await smartSampleQuestions(ctx.db, uid, null, 25);
-    await startQuiz(ctx, chatId, cq.from, qs, "cert_full", "Milliy sertifikat · Full Mock", "cert:full", 30 * 60);
+    await startMilliy(ctx, chatId, cq.from, 25, null, "cert:full");
+    return true;
+  }
+  if (kind === "mn") {
+    const n = milliyCount() || totalCount();
+    const txt = card(
+      "🎓 Milliy sertifikat testi",
+      `Savollar bazasi: ${n} ta`,
+      "Nechta savol ishlamoqchisiz? Savollar bazadan tasodifiy olinadi, ilgari ko'rmaganlaringiz birinchi navbatda keladi.\n<i>Vaqt: har savolga 72 soniya.</i>"
+    );
+    await ctx.tg.editHtml(chatId, cq.message.message_id, txt, milliyCountKb(MILLIY_SECTIONS.length > 1));
+    return true;
+  }
+  if (kind === "mc") {
+    const n = Number(data.split(":")[2]);
+    if (!MILLIY_COUNTS.includes(n)) return true;
+    await startMilliy(ctx, chatId, cq.from, n);
+    return true;
+  }
+  if (kind === "mb") {
+    if (MILLIY_SECTIONS.length < 2) return handleCertCallback(ctx, cq, "cert:mn");
+    await ctx.tg.editHtml(chatId, cq.message.message_id, "📚 <b>Bo'limni tanlang:</b>", milliySectionsKb(MILLIY_SECTIONS, milliySectionCounts()));
+    return true;
+  }
+  if (kind === "ms") {
+    const i = Number(data.split(":")[2]);
+    const sec = MILLIY_SECTIONS[i];
+    if (!sec) return true;
+    await ctx.tg.editHtml(chatId, cq.message.message_id, `📚 Bo'lim: <b>${esc(sec)}</b>\nSavollar sonini tanlang:`, milliySectionCountKb(i));
+    return true;
+  }
+  if (kind === "msc") {
+    const [, , i, c] = data.split(":");
+    const n = Number(c);
+    if (!MILLIY_SECTIONS[Number(i)] || !MILLIY_COUNTS.includes(n)) return true;
+    await startMilliy(ctx, chatId, cq.from, n, Number(i));
+    return true;
+  }
+  if (kind === "rt") {
+    // Material (dars) oxiridagi «Shu mavzuda test» — savollar Milliy sertifikat bazasidan
+    const [, , gi, mi] = data.split(":");
+    const it = MATERIALS[Number(gi)]?.items[Number(mi)];
+    if (!it || !it.test_bolim) return true;
+    const { questions, label, exactCount } = searchMilliy(it.test_bolim, 10);
+    if (!exactCount) {
+      await ctx.tg.sendHtml(chatId, "⚠️ Bu mavzu bo'yicha Milliy sertifikat bazasida savollar hali yo'q.");
+      return true;
+    }
+    await startQuiz(ctx, chatId, cq.from, questions, "cert_topic", `Material testi · ${label}`, `cert:rt:${gi}:${mi}`);
     return true;
   }
   if (kind === "norms") {

@@ -53,7 +53,7 @@ export function parseLessons(input) {
   return out;
 }
 
-/** Materiallar: [{ id, nom, bolim, matn, havola, fayl }] — bo'limlar bo'yicha guruhlanadi. */
+/** Materiallar: [{ id, nom, bolim, matn, havola, fayl, test_bolim }] — bo'limlar bo'yicha guruhlanadi. */
 export function parseMaterials(input) {
   const data = unwrap(input);
   const raw = Array.isArray(data) ? data : Array.isArray(data?.materiallar) ? data.materiallar : [];
@@ -65,7 +65,7 @@ export function parseMaterials(input) {
     const havola = /^https?:\/\//i.test(str(m?.havola)) ? str(m.havola) : "";
     const fayl = str(m?.fayl);
     if (!nom || (!matn && !havola && !fayl)) return;
-    items.push({ id: uniqueId(slug(m.id || nom, `m${i + 1}`), used), nom, bolim: str(m.bolim) || "Umumiy", matn, havola, fayl });
+    items.push({ id: uniqueId(slug(m.id || nom, `m${i + 1}`), used), nom, bolim: str(m.bolim) || "Umumiy", matn, havola, fayl, test_bolim: str(m.test_bolim) });
   });
   const groups = [];
   for (const it of items) {

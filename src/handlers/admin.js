@@ -1,5 +1,6 @@
 import { esc, card } from "../textfmt.js";
 import { totalCount, searchTopicQuestions } from "../bank.js";
+import { milliyCount } from "../milliy_bank.js";
 import { enqueueBroadcast } from "../jobs.js";
 import { adminMenu, adminUsersNav, confirmKb, btn } from "../keyboards.js";
 import { tashkentDate, tashkentMonth } from "../config.js";
@@ -20,7 +21,7 @@ export async function openAdminMenu(ctx, chatId, editMid = null) {
     `👥 Jami foydalanuvchilar: <b>${c.total}</b> (faol: ${c.active}, blok: ${c.blocked})\n` +
     `📅 Bugun faol: <b>${c.today}</b> · Haftada: <b>${c.week}</b>\n` +
     `📝 Yechilgan testlar: <b>${s.tests}</b> (${s.participants} qatnashchi)\n` +
-    `📚 Savollar bazasi: <b>${totalCount()} ta</b>`
+    `📚 Savollar bazasi: <b>${totalCount()} ta</b> · 🎓 Milliy sertifikat bazasi: <b>${milliyCount()} ta</b>`
   );
   if (editMid) await ctx.tg.editHtml(chatId, editMid, txt, adminMenu());
   else await ctx.tg.sendHtml(chatId, txt, adminMenu());

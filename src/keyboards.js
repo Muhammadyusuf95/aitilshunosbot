@@ -1,4 +1,5 @@
 import { MODES } from "./translit.js";
+import { MILLIY_COUNTS } from "./milliy_bank.js";
 
 export const BTN_QUIZ = "🎯 Testlar";
 export const BTN_CONTEST = "🏆 Musobaqa";
@@ -100,9 +101,35 @@ export function certMenu() {
     inline_keyboard: [
       [btn("🏛 BMB 30 talik blok (63 ballik)", "cert:bmb30")],
       [btn("👩‍🏫 Attestatsiya testi (40 savol)", "cert:attest")],
-      [btn("📋 Milliy sertifikat Mock (25 savol)", "cert:full")],
+      [btn("🎓 Milliy sertifikat testi", "cert:mn")],
       [btn("📐 Til me'yorlari (15)", "cert:norms"), btn("📖 Adabiyot (15)", "cert:lit")],
       [btn("✍️ Esse tekshirish", "essay:menu"), btn("📂 Materiallar", "cert:res")],
+    ],
+  };
+}
+
+/** Milliy sertifikat testi: savollar sonini tanlash (+ bo'lim bo'yicha). */
+export function milliyCountKb(withSections) {
+  const rows = [MILLIY_COUNTS.map(n => btn(`${n} ta`, `cert:mc:${n}`))];
+  if (withSections) rows.push([btn("📚 Bo'lim bo'yicha", "cert:mb")]);
+  rows.push([btn("🔙 Sertifikat", "cert:back")]);
+  return { inline_keyboard: rows };
+}
+
+export function milliySectionsKb(sections, counts) {
+  const rows = [];
+  for (let i = 0; i < sections.length; i += 2) {
+    rows.push(sections.slice(i, i + 2).map((s, k) => btn(`${s} (${counts[s] || 0})`.slice(0, 58), `cert:ms:${i + k}`)));
+  }
+  rows.push([btn("🔙 Orqaga", "cert:mn")]);
+  return { inline_keyboard: rows };
+}
+
+export function milliySectionCountKb(idx) {
+  return {
+    inline_keyboard: [
+      MILLIY_COUNTS.map(n => btn(`${n} ta`, `cert:msc:${idx}:${n}`)),
+      [btn("🔙 Bo'limlar", "cert:mb")],
     ],
   };
 }

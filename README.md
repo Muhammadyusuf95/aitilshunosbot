@@ -2,6 +2,12 @@
 
 Bot **100% offline baza** asosida ishlaydi: hech qanday sun'iy intellekt yoki tashqi API'ga bog'liq emas. Savollar `src/data/baza.json` dan olinadi.
 
+## Nima o'zgardi (v15.2)
+
+- **🎓 Milliy sertifikat testi uchun alohida baza**: `src/data/milliy_test.json`. Foydalanuvchi 🎓 Milliy sertifikat → «Milliy sertifikat testi»ni tanlaydi, savollar sonini (10 / 20 / 30 / 50) yoki bo'limni belgilaydi — savollar faqat shu bazadan olinadi (ilgari ko'rmaganlari birinchi navbatda). Asosiy `baza.json` ga tegilmaydi.
+- Milliy baza hali bo'sh bo'lsa, tugma o'lik qolmasin deb savollar vaqtincha asosiy bazadan olinadi; birinchi savol joylangan zahoti faqat milliy bazadan ishlaydi.
+- Dars materiali (`src/data/sertifikat.json`) ga ixtiyoriy `test_bolim` maydoni qo'shildi: material ochilganda «🎯 Shu mavzuda test» tugmasi chiqadi va savollar milliy bazadan olinadi.
+
 ## Nima o'zgardi (v15)
 
 - AI'ga bog'liq o'lik kod (`ai.js`, AI limitlari) olib tashlandi. Boshqa barcha mavjud funksiyalar (Ilmiy tadqiqot, haftalik g'oliblar, eski reyting bo'limlari, tezkor testlar va boshqalar) saqlangan.
@@ -66,9 +72,13 @@ Fayl: `src/data/darslar.json`. Namuna: `docs/darslar.namuna.json`.
 - Yangi dars ochilganda +3 XP, ko'rilgan darslar ✅ bilan belgilanadi.
 - Fayl bo'sh bo'lsa, bo'lim «Darslar tez orada joylanadi» deb ko'rinadi.
 
+## Milliy sertifikat testlari bazasi
+
+Fayl: `src/data/milliy_test.json` → `tests` ro'yxati. Namuna: `docs/milliy_test.namuna.json`. Format `baza.json` bilan bir xil: `question`, `options` (2–4 ta), `correct_option_id` (0 dan), `explanation`, `bolim`. `bolim` bo'yicha «📚 Bo'lim bo'yicha» tanlash ishlaydi. Bir xil savol matni takror qo'shilsa, bittasi hisoblanadi.
+
 ## Milliy sertifikat materiallari
 
-Fayl: `src/data/sertifikat.json`. Namuna: `docs/sertifikat.namuna.json`. Maydonlar: `nom`, `bolim` (guruhlash), `matn`, `havola`, `fayl`. Esse namunalari — `src/data/essays.json`.
+Fayl: `src/data/sertifikat.json`. Namuna: `docs/sertifikat.namuna.json`. Maydonlar: `nom`, `bolim` (guruhlash), `matn`, `havola`, `fayl`, `test_bolim` (ixtiyoriy — milliy bazadagi bo'lim nomi yoki kalit so'z). Esse namunalari — `src/data/essays.json`.
 
 ## Esse tekshirish (offline)
 

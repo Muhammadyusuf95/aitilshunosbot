@@ -33,13 +33,13 @@ const ESSAY_XP = 15;
 const ESSAY_XP_DAILY_CAP = 3; // bir kunda XP beriladigan tekshiruvlar soni (XP "fermasi"ning oldini oladi)
 
 // ===== Milliy sertifikat bosh menyusi matni (tugmalar keyboards.certMenu da) =====
-export function certMenuText(totalQuestions) {
+export function certMenuText(totalQuestions, milliyQuestions = 0) {
   return card(
     "🎓 Milliy sertifikat, BMB va Attestatsiya",
-    `Savollar bazasi: ${totalQuestions} ta · hammasi offline`,
+    `Savollar bazasi: ${totalQuestions} ta` + (milliyQuestions ? ` · Milliy sertifikat bazasi: ${milliyQuestions} ta` : "") + " · hammasi offline",
     "• <b>BMB 30 talik blok</b> — 1.1 / 2.1 / 3.1 ballik mezon (63.0 ball)\n" +
     "• <b>Attestatsiya testi</b> — 40 savol, toifa darajasi tahlili\n" +
-    "• <b>Milliy sertifikat Mock</b> — 25 savol · 30 daqiqa\n" +
+    "• <b>Milliy sertifikat testi</b> — alohida baza, savollar sonini o'zingiz tanlaysiz\n" +
     "• <b>Til me'yorlari</b> va <b>Adabiyot</b> — mavzuli mashq\n" +
     "• <b>✍️ Esse tekshirish</b> — hajm, tuzilish, imlo, takrorlar\n" +
     "• <b>📂 Materiallar</b> — qoidalar, namunalar va manbalar"
@@ -218,6 +218,7 @@ export async function handleMaterialCallback(ctx, cq, data) {
     if (!it) return true;
     const kb = [];
     if (it.havola) kb.push([{ text: "🔗 Havolani ochish", url: it.havola }]);
+    if (it.test_bolim) kb.push([btn("🎯 Shu mavzuda test", `cert:rt:${p[2]}:${p[3]}`)]);
     kb.push([btn("🔙 Ro'yxat", `cert:rs:${p[2]}`)]);
     if (it.matn) await ctx.tg.sendLong(chatId, `<b>${esc(it.nom)}</b>\n\n${esc(it.matn)}`, { inline_keyboard: kb }, true);
     else await ctx.tg.sendHtml(chatId, `<b>${esc(it.nom)}</b>`, { inline_keyboard: kb });

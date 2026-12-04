@@ -1,0 +1,14 @@
+{
+  "_izoh": "NAMUNA. Haqiqiy savollaringizni src/data/milliy_test.json fayliga shu tuzilishda («tests» ro'yxatiga) yozing.",
+  "tests": [
+    {
+      "id": "ms_gram_001",
+      "type": "quiz",
+      "bolim": "Grammatika",
+      "question": "NAMUNA savol matni shu yerda yoziladi?",
+      "options": ["Birinchi variant", "Ikkinchi variant", "Uchinchi variant", "To'rtinchi variant"],
+      "correct_option_id": 1,
+      "explanation": "To'g'ri javob nima uchun to'g'riligi qisqacha tushuntiriladi."
+    }
+  ]
+}

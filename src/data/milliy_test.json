@@ -1,0 +1,4 @@
+{
+  "_izoh": "Milliy sertifikat testlari bazasi (asosiy baza.json dan alohida). Foydalanuvchi 🎓 Milliy sertifikat → «Milliy sertifikat testi»ni tanlasa, savollar shu fayldan olinadi. Format baza.json bilan bir xil: har savolda question, options (2–4 ta), correct_option_id (0 dan boshlanadi), explanation va bolim. Namuna: docs/milliy_test.namuna.json",
+  "tests": []
+}

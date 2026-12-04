@@ -95,25 +95,30 @@ export function validateQuestion(q) {
   };
 }
 
-const RAW = extractRawList(BAZA);
-const ALL = [];
-const BY_SEC = {};
-const SEEN_KEYS = new Set();
-
-for (const q of RAW) {
-  const v = validateQuestion(q);
-  if (v) {
+/** Savollar ro'yxatini tekshirib, takrorlarsiz hovuz quradi: { all, bySec, sections }. Asosiy va Milliy sertifikat bazalari uchun umumiy. */
+export function buildPool(input) {
+  const all = [];
+  const bySec = {};
+  const seen = new Set();
+  for (const q of extractRawList(input)) {
+    const v = validateQuestion(q);
+    if (!v) continue;
     // Bir xil savol matni ikki marta kirib qolmasin (bazada takrorlar bor)
     const key = questionKey(v);
-    if (SEEN_KEYS.has(key)) continue;
-    SEEN_KEYS.add(key);
-    ALL.push(v);
-    if (!BY_SEC[v.bolim]) BY_SEC[v.bolim] = [];
-    BY_SEC[v.bolim].push(v);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    all.push(v);
+    if (!bySec[v.bolim]) bySec[v.bolim] = [];
+    bySec[v.bolim].push(v);
   }
+  return { all, bySec, sections: Object.keys(bySec).sort() };
 }
 
-export const SECTIONS = Object.keys(BY_SEC).sort();
+const MAIN = buildPool(BAZA);
+const ALL = MAIN.all;
+const BY_SEC = MAIN.bySec;
+
+export const SECTIONS = MAIN.sections;
 
 export function sectionCounts() {
   const out = {};
@@ -125,7 +130,7 @@ export function totalCount() {
   return ALL.length;
 }
 
-function shuffle(arr) {
+export function shuffle(arr) {
   const a = arr.slice();
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -140,14 +145,14 @@ export function sampleQuestions(section = null, count = 10) {
   return shuffle(pool).slice(0, Math.min(count, pool.length));
 }
 
-async function pickNonRepeating(db, uid, pool, count) {
+export async function pickNonRepeating(db, uid, pool, count, kvPrefix = "seen_q", keepLast = 150) {
   if (!pool.length) return [];
   const target = Math.min(count, pool.length);
   if (!db || !uid) return shuffle(pool).slice(0, target);
 
   let seenList = [];
   try {
-    const raw = await db.kvGet(`seen_q:${uid}`, "[]");
+    const raw = await db.kvGet(`${kvPrefix}:${uid}`, "[]");
     const parsed = typeof raw === "string" ? JSON.parse(raw) : raw;
     if (Array.isArray(parsed)) seenList = parsed;
   } catch {}
@@ -166,9 +171,9 @@ async function pickNonRepeating(db, uid, pool, count) {
   }
 
   const newKeys = picked.map(questionKey);
-  const updated = [...new Set([...seenList, ...newKeys])].slice(-150);
+  const updated = [...new Set([...seenList, ...newKeys])].slice(-keepLast);
   try {
-    await db.kvSet(`seen_q:${uid}`, JSON.stringify(updated));
+    await db.kvSet(`${kvPrefix}:${uid}`, JSON.stringify(updated));
   } catch {}
 
   return picked;
