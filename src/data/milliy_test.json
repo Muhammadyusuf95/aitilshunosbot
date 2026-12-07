@@ -7104,6 +7104,680 @@
     "explanation": "Kalit boʻyicha: a) ruboiy; b) mohim.",
     "manba": "RASH TESTI-5 (24.09.2026), Iqro jamoasi",
     "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_1",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Imloviy jihatdan barcha so'zlar to'g'ri yozilgan qatorini aniqlang.",
+    "options": [
+      "texnalogiya, safma-saf, ahamiyatsiz",
+      "gul beor, xufiyona, nazarkarda",
+      "fufayka, reanimatsiya, doxillik",
+      "safsataboz, taamul, lab-dahan"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (fufayka, reanimatsiya, doxillik).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_2",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Quyidagi berilgan gapda imloviy xatoliklarning qaysi turlari kuzatilgan?\n\nShayboniylar davri davlat boshqaruvi ularga qadar ko'p asrlar mobayinida shakllangan, asosan, o'troq aholiga xos murakkab idora tizimi an'analari hamda ayrim hollarda yarim tekislik hududi vakillarining yildan yilga moslashuvini ta'minlagan mentalitet asosiga qurilgan.\n\n1. Unli yoki undosh harflar imlosiga oid.\n2. Qo'shib yoki ajratib yozish imlosiga oid.\n3. Chiziqcha bilan yozish imlosiga oid.\n4. Asos va qo'shimchalar imlosiga oid.",
+    "options": [
+      "1, 3",
+      "2, 3",
+      "1, 2",
+      "2, 3, 4"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (1, 2).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_3",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Qaysi javobda so'zlarning leksik tahlili to'g'ri ko'rsatilgan?",
+    "options": [
+      "bezak — antonimi: ko'rksiz; sinonimi: ziynat",
+      "tul — antonimi: boy; sinonimi: yesir",
+      "husn — antonimi: xunuk; sinonimi: zeb",
+      "qalin — antonimi: tarqoq; sinonimi: totuv"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D (qalin — antonimi: tarqoq; sinonimi: totuv).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_4",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Ushbu diagrammada \"zarar\" so'zi bilan quyidagilarning nechtasi nutqda oʻzaro ma'nodosh boʻla oladi?\n\n1. shikast\n2. ziyon\n3. zarb\n4. putur\n5. sustlik",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "to'rttasi"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (uchtasi).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_5",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Ushbu parchada qatnashgan qo'shimchalarning uslubiyatiga oid to'g'ri hukm(lar)ni aniqlang.\n\nTaqdir kulgan ustimda\nYashamoqqa imkon yo'q.\nBemajolsiz qolganman\nHam dardimga darmon yo'q.\nUmid bog'im gullamas\nAdirzorim biyobon\nMeni dardim azalga\nBitilgan bir soyabon.\n\n1) ikki o'rinda kelishik qo'shimchasi bilan bog'liq uslubiy xatolik kuzatilgan\n2) so'z yasovchi qo'shimchalarning uslubiy jihatdan ortiqcha qo'llanishi kuzatilgan\n3) narsa oti yasovchi qo'shimcha bilan bog'liq uslubiy xatolik kuzatilgan\n4) lug'aviy shakl yasovchilar bilan bog'liq uslubiy xatolik kuzatilgan\n5) o'rin-joy oti yasovchi qo'shimchaning uslubiy jihatdan ortiqcha qo'llanishi kuzatilgan",
+    "options": [
+      "1, 2, 3",
+      "2, 3, 4",
+      "1, 2, 5",
+      "3, 4, 5"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (1, 2, 5).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_6",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan so'zlar va ularning ma'nolari xato izohlangan javobni aniqlang.",
+    "options": [
+      "Namoyanda — biror ijtimoiy guruhga yoki sohaga mansub boʻlgan shaxs; vakil.",
+      "Noshud — ich-ichidan ko'rolmaslik xususiyatiga ega, hasadgo'y, g'arazgo'y insonga nisbatan ishlatiladigan xarakter.",
+      "Nazarkarda — ollohning, ulug' kishilarning nazari tushgan, koʻp iltifot-u mehribonliklarga sazovor boʻlgan.",
+      "Namoyish — biror marosim yoki bayram munosabati bilan oʻtkaziladigan, biror maqsad bilan uyushtiriladigan ommaviy yurish."
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (Noshud).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_7",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Ushbu gapda qatnashgan qoʻshimchalar haqidagi to'g'ri hukm(lar)ni aniqlang.\n\nTo'rt tomonining o'ralganligi soyasida yaproqlarini to'kilishdan saqlab qolgan bu gilos yog'ochlari ham bukun tungi qora sovuqqa chidolmay yelning ozgina harakati bilan-da barglarini shirt-shirt uzib tashlamoqda edilar.\n\n1. Fe'ldan va otdan sifat yasashga xizmat qilgan so'z yasovchi qatnashgan.\n2. Fe'l tarkibida oʻzlik va birgalik nisbat qo'shimchasi ketma-ket qo'llangan.\n3. Ikki o'rinda oʻrin-payt kelishigi qo'shimchasi qo'llangan.\n4. Sifat yasovchi bilan shakldosh boʻla oladigan sintaktik shakl yasovchi qo'shimcha qo'llangan.\n5. Sifat tarkibida ozaytirma daraja qo'shimchasi qo'llangan.",
+    "options": [
+      "1, 2, 4",
+      "1, 4",
+      "1, 3",
+      "1, 4, 5"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (1, 4).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_8",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Mazkur parchada qatnashgan fe'llar haqidagi hukm(lar)dan nechtasi noto'g'ri izohlangan?\n\nOtasidan bir kun olib pul,\nKitob do'kon sari soldi yo'l.\nKetayotsa yo'lida o'g'lon,\nUchrab qoldi muzqaymoq do'kon.\n\n1. Fe'llarning tuzilishiga koʻra ikki turi ishtirok etgan.\n2. Sodda tub va sodda yasama fe'llar qatnashgan.\n3. Fe'l vazifa shakllarining barcha turi ishtirok etgan.\n4. Barcha fe'llar bir xil mayl shaklida ifodalangan.\n5. Ko'makchi fe'lli so'z qo'shilmasi qatnashgan.",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "to'rttasi"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (uchtasi).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_9",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Har ikkala parchada ham ishtirok etgan otga xos birliklarni aniqlang.\n\nTarix g'ildiragini orqaga aylantira oladigan kuch dunyoda yo'q.\nAravaga ortilgan qoplarni ko'rib, Abdullaning na sabri na madori qolgandi.\n\n1) tub ot; 2) yasama ot; 3) mavhum ot; 4) shaxs oti; 5) narsa oti; 6) atoqli ot.",
+    "options": [
+      "1, 2, 4, 5",
+      "2, 5, 6",
+      "1, 3, 5",
+      "1, 3, 4, 6"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (1, 3, 5).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_10",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan parcha haqida xato hukmni aniqlang.\n\nShamol shiddat bilan quyunday yopirilar, hovlidagi olchalarning shoxlarini qarsillatib, ayqash-uyqash qilar, uzun stol ustidagi dasturxonlarni shartta ko'tarib, taqsimchalarni chil-chil qilib yuborardi.",
+    "options": [
+      "Tub so'zning tub so'zga tobelanishi natijasida qaratqich-qaralmish munosabati yuzaga kelgan",
+      "Vositasiz to'ldiruvchi hol vazifasidagi yasama so'zga tobelangan",
+      "Holning holga tobelanishi turli so'z turkumlari o'rtasida sodir bo'lgan",
+      "Kesimning tuzilishiga va ifodalanishiga ko'ra bir turi qatnashgan"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_11",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Gapdagi so'zlarning mazmun va grammatik jihatdan bog'lanishi to'g'ri koʻrsatilgan javobni aniqlang.\n\nQalamkash, avvalo, inson bolasining quvonch va iztiroblarini, muhabbati va nafratini, buyukligi va tubanligini haqqoniy tasvirlamog'i lozim.",
+    "options": [
+      "Avvalo tasvirlamog'i lozim; inson bolasining",
+      "Haqqoniy tasvirlamog'i lozim; qalamkash buyukligini",
+      "Muhabbati va nafrati; tasvirlamog'i lozim",
+      "Iztiroblarini tasvirlamog'i lozim; buyukligi va tubanligi"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_12",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Quyidagi jadvalda tinish belgilarga oid mos izohlarni belgilang.\n\n1. Arastu: \"Tarbiya baxtda bezak, baxtsizlikda himoya va uch narsaga muhtoj qobiliyat, ilm, mashq\", - deydi.\n2. Men hozir jo`nayman, dedi u - Siz esa yarim soatlardan keyin yo`lga chiqing.\n3. Buni ko`rgan Aziz o`zi haydab kelayotgan \"GAZ 69 ning yurishini tezlatib, yo`lga chiqdi-da \"Jiguli\" tomonga burildi.\n\na) Vergul tushirib qoldirilgan\nb) Tire tushirib qoldirilgan\nc) Ikki nuqta tushirib qoldirilgan\nd) Qo'shtirnoq tushirib qoldirilgan\ne) Nuqta tushirib qoldirilgan",
+    "options": [
+      "1-b; 2-d,e; 3-a,c",
+      "1-d,c; 2-a,e; 3-b",
+      "1-b,c; 2-d,e; 3-a",
+      "1-b,c; 2-d; 3-a,e"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (1-b,c; 2-d,e; 3-a).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_13",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Abdulla Oripov qalamiga mansub quyidagi she'riy parchaning mazmuni qaysi javobda to'g'ri izohlangan?\n\nQaylardadir hamon kezar zulmat timsoli,\nQaylardadir hamon tinmay oqmoqda-ku qon.\nKo'zlarimga goh koʻrinar telba misoli\nMen bir vaqtlar sajda qilgan hazrati inson.\n\nQaylardadir fisq-u fasod, hasad, xusumat\nInsoniyat farzandlarin tortmoqda dorga.\nGar bor bo'lsang javob ber, ey ilohiy qudrat,\nNahot go'dak ishonchini yozibsan qorga?!",
+    "options": [
+      "Shoir insoniyatdagi zulm va adolatsizlikni tasvirlash orqali hayotning murakkabligini falsafiy jihatdan anglatadi.",
+      "She'rda insoniyatning ma'naviy inqirozi, adolat va oʻzaro ishonchning yo'qolganini tanqid qilinadi.",
+      "Shoir bashariyatdagi axloqiy buzilishlarni tasvirlar ekan, ilgari mavjud bo'lgan insoniylikning va o'zi muqaddas deb bilgan tushunchalarning yemirilishidan iztirob chekadi.",
+      "Asarda tarixiy va zamonaviy muammolar qiyoslanib, insoniyatning doimiy kurashi ko'rsatib beriladi."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_14",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "\"Hukumat xudo degani emas, modomiki, u istagan taqdirda ham tortib olgan narsani egasiga qaytarib berolmaydi-ku!\"\n\n\"Garov\" hikoyasidan olingan parchadagi ajratib ko'rsatilgan so'zda (narsani) nima nazarda tutilgan?",
+    "options": [
+      "vaqt",
+      "olam",
+      "hayot",
+      "erkinlik"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (hayot).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_15",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "\"Molxona\" asarida yakuniy manzara qanday xulosaga yetaklaydi?",
+    "options": [
+      "Inqilob muvaffaqiyatli yakunlanib, baxtli hayot manzarasi tasvirlangan edi.",
+      "Adolat qaror topib, ijtimoiy tenglik ta'minlangan edi.",
+      "Zulm shakli o'zgargan, mohiyati o'zgarmagan edi.",
+      "Oʻzaro hurmatga asoslangan demokratik jamiyat qaror topgan edi."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_16",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "\"O'tkan kunlar\" romanida Homid: \"Otabekning bu so'ziga qutidor va Akram hojilar qo'shilishib, bu yo'lda men unga yordamlashmakchi bo'ldilar. Ammo bo'lsam, bu gapka qarshi tushib, sizlarning bu fikrlaringiz yanglishdir, dedim\" deya Otabekka boʻhton qiladi. Otabekni dor ostiga yetaklagan ushbu bo'hton nima ekanligini aniqlang.",
+    "options": [
+      "Toshkent ahlini Azizbekka qarshi qo'yish",
+      "Qipchoqlarga qarshi isyonga da'vat etish",
+      "Normuhammad qo'shiniga qarshilik qilish",
+      "Rus istilochilariga yon bosish"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (Qipchoqlarga qarshi isyonga da'vat etish).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_17",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "\"Qiyomat\" romani haqida berilgan noto'g'ri hukmni aniqlang.",
+    "options": [
+      "Asarda ota-onasini ko'rmagan, bolalar uyida o'sib, keyinchalik bir kapitan oilasi asrab olgan Pasha obrazining narkotik moddaga berilib, buning orqasidan qamalishi tasvirlangan.",
+      "Hayot tarzi Hazrati Isoga yaqin bo'lgan Avdiy Kallistratov oʻzini jamiyatning oldi kishilari deb bilgan, aslida esa ma'nan nopok kishilarga qarshi so'z aytgani uchun Mo'yimqum dashtida daraxtga chormix qilib tortilgan edi.",
+      "Roman voqealari asosida ezgulik, insoniylik, yaxshilik va to'g'rilik, adolat va haqgoʻylikning qiyomat qoyim darajasiga tushayotgan holatlari tabiat, jamiyat, inson va iymon muammolari orqali ochib berilgan.",
+      "Ola Moʻngʻu dovonida muz yorig'iga tiqilib qolib halok bo'lgan Ernazarning jasadini yaqin do'sti Bo'ston qishloqqa amallab olib keladi."
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_18",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "matn": "Koinot\n\nKoinot fazo, vaqt, materiya va energiya jamlanmasidan iborat bo'lgan, cheksizlikka yaqin tuzilish. U ichiga barcha yulduzlar, sayyoralar, galaktikalar, chang va gaz bulutlari, qora tuynuklar, nurlar, hamda shu kungacha aniqlanmagan ko'zga ko'rinmas modda va energiyani oladi. Koinotning paydo boʻlishi haqida ilmiy jihatdan eng keng tarqalgan nazariya Buyuk portlash nazariyasidir. [1] Bu nazariyaga koʻra, koinot taxminan 13,8 milliard yil avval bitta nuqtadan favqulodda zichlik va haroratda portlab, kengayishni boshlagan.\n\nKoinotning bugungi holati kengayishda davom etayotgan murakkab tizimdir. Galaktikalar bir-biridan uzoqlashmoqda. Bu jarayon ilmiy tajribalar va teleskop kuzatuvlari orqali isbotlangan. Astronom Edvin Xabbl XX asr boshlarida galaktikalar spektrining qizil tomonga siljishini aniqlab, koinot kengayayotganini koʻrsatdi. Koinotdagi barcha galaktikalar bu kengayish ichida oʻzaro joylashgan. Har bir galaktika millionlab yoki milliardlab yulduzlardan iborat. Masalan, biz yashayotgan Quyosh sistemasining galaktikasi Somon yo'li taxminan 200 milliard yulduzga ega. Uning diametri 100 ming yorug'lik yili atrofida. Quyosh Somon yo'lining spiral tarmog'ida joylashgan kichik yulduzlardan biridir.\n\nKoinotning tarkibi haqida gap ketganda, faqat 5 foiz atrofida moddani biz sezamiz: yulduzlar, sayyoralar, asteroidlar va boshqalar. Qolgan 95 foiz koinotni qorong'i modda (27%) va qorong'i energiya (68%) tashkil qiladi. [2] Bu ikki komponent hali to'liq o'rganilmagan, lekin ularning mavjudligi koinotning harakat va tuzilmasini tushunishda muhim rol o'ynaydi. Qorong'i modda oddiy modda bilan bevosita ta'sirlashmaydi, lekin tortishish kuchi orqali seziladi. Qorong'i energiya esa koinotning kengayishini tezlashtiruvchi omil sifatida tushuniladi.\n\nKoinotda fizik qonuniyatlar juda aniq ishlaydi. Gravitatsiya, elektromagnit kuch, kuchli va kuchsiz yadro kuchlari to'rtta asosiy kuchlar hisoblanadi. Ular har bir yulduzning yoqilishi, galaktikalar harakati, modda tuzilishi va hatto atom darajasidagi jarayonlarni boshqaradi. Har bir yulduz yadro reaksiyasi orqali energiya ishlab chiqaradi. Masalan, Quyoshda har soniyada millionlab tonna vodorod geliyga aylanib, yorug'lik va issiqlik chiqaradi. Ushbu energiya bizning hayotimizni ta'minlaydi. [3] Bundan kelib chiqadiki, biz koinotning 100 foizidan 10 foiz moddasinigina seza olamiz xolos.\n\nKoinotda yulduzlar turli bosqichlarda boʻladi. Yulduzlar tug'iladi, yashaydi, keyin esa o'z holatiga qarab portlaydi, cho'kadi yoki boshqa shaklga kiradi. Katta yulduzlar hayotining oxirida supernova tarzida portlab, qora tuynuk yoki neytron yulduzga aylanadi. Qora tuynuklar tortishish kuchi shu qadar kuchliki, hatto yorug'lik ham undan qochib qutula olmaydi. Ular koinotdagi eng sirli va kuchli obyektlardan biridir. [4] NASA va boshqa kosmik agentliklar ularni o'rganish uchun maxsus teleskoplar, sun'iy yo'ldoshlar va zondlar yuborib, ilmiy ma'lumotlarni yig'moqda.\n\nKoinotda vaqt va makon oʻzaro bog'langan. Bu tushuncha Albert Eynshteynning nisbiylik nazariyasida asoslab berilgan. Og'ir jismlar fazoni egib, vaqtning o'tishini ham sekinlashtiradi.\n\nKoinot faqat fizika bilan emas, hayotning kelib chiqishi va mavjudligi bilan ham bog'liq. Astrobiologiya boshqa sayyoralarda hayot izlash bilan shug'ullanadigan fan sohasidir. Hozirgacha Yer tashqarisida hayot topilmagan, lekin ilm-fan hayot uchun mos bo'lishi mumkin bo'lgan minglab ekzoplanetalarni aniqlagan. Bular orasida suv, atmosfera, o'rtacha harorat kabi shartlarga ega boʻlganlari ham bor.\n\nKoinotni o'rganishda insoniyat yutuqlari muhim ahamiyatga ega. 1990-yilda ishga tushirilgan Hubble teleskopi orqali koinotning uzoq burchaklari suratga olindi. 2021-yilda ishga tushirilgan James Webb teleskopi esa yanada chuqurroq ko'rish imkonini berdi. Bu qurilmalar yulduzlarning tug'ilishi, galaktikalar shakllanishi va eng qadimgi yorug'liklar haqida yangi bilimlar beradi. Koinotdagi hodisalarni tushunish inson tafakkurining imkoniyatlarini kengaytiradi, mavjudlik, vaqt, hayot va kelajak haqida chuqur savollar tug'diradi. Shu sababli, koinot insoniyat ilmiy, falsafiy va ruhiy izlanishlarining eng katta obyekti hisoblanadi.",
+    "question": "Matn mazmuniga mos bo'lgan javobni aniqlang.",
+    "options": [
+      "Yulduzlar bir xil pallada bo'lsalar ham, ular tug'iladi, yashaydi va yo'q boʻlib ketadilar.",
+      "Ayrim sayyoralarda yerdagidek sharoitlar bor bo'lsa-da, olimlar u yerlarda hayot mavjud emas deb ta'kidlaydilar.",
+      "Osmon jismlarining og'irligi ham fazoga ta'sir qilib, vaqtni turli xil qilishi mumkin.",
+      "Qora tuynuklar yorug'likdan boshqa barcha jismlarni yutib yuborishga qodir."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_19",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Moslashtiring:\n1) ... koinot kengayib borayotganini anglatadi.\n2) ... koinotning kengayib borishini tezlashtiruvchi omil hisoblanadi.\n\na) Yorug'lik va issiqlik energiyasi\nb) Qorong'i energiya\nc) Koinotda makon va zamonning oʻzaro bog'liqligi\nd) Galaktikalarning qizil tomonga siljishi",
+    "options": [
+      "1-a; 2-d",
+      "1-a; 2-c",
+      "1-d; 2-b",
+      "1-b; 2-a"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (1-d; 2-b).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_20",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Ajratib ko'rsatilgan jumlalarning qaysi biri matn mazmunida uslubiy g'alizlikni keltirib chiqarmoqda?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (3).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_21",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Matn mazmuniga xos bo'lmagan javobni belgilang.",
+    "options": [
+      "Yulduzlarning yo'q boʻlib ketishi turli jarayonlarda yuz berishi mumkin.",
+      "Koinotda fizika qonunlari aniq ishlasa-da, koinot faqat u soha bilan bog'liq emas.",
+      "Qorong'i modda oddiy modda bilan o'zaro reaksiyaga kirishib, katta yulduzlarni shunchaki yutib yuborishi mumkin.",
+      "Koinot hali ham kengayishda davom etmoqda."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_22",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Qaysi omil koinotni yanada yaxshiroq oʻrganish asosi boʻlib xizmat qildi?",
+    "options": [
+      "Yerga o'xshagan sayyoralarning aniqlanishi.",
+      "James Webb teleskopining ishga tushirilishi.",
+      "Buyuk portlash nazariyasini o'rtaga olib chiqilishi.",
+      "Koinotda makon va zamonning oʻzaro bog'liqligi."
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (James Webb teleskopining ishga tushirilishi).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_23",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "matn": "AYB KIMDA?\n\nHamroyev kechki ovqatdan keyin birpas choʻzilmoqchi boʻlgan edi, to'g'ri kelmadi: narigi uy toʻpolon bolalar bir-birini yostiq bilan urib o'ynayotibdi; soat sakkiz yarimda majlisga borish ham kerak. Kecha Hamdam ota-onalar majlisi bo'lishi to'g'risida maktabidan qog'oz olib kelgan.\nHamroyev hech qachon majlisga borgan emas, ammo fursati boʻlganda bir tayyorlanib bormoqchi va bola tarbiyalashni bilmagan yoki bu ishga sovuq qaragan oʻqituvchilarni uyaltirmoqchi edi. Bu niyat uning xotini Sobiraxonga juda ma'qul boʻldi.\n[1] Gapiring, izza qiling! Bolalar maktabda o'qib qayta bevosh boʻlib ketyapti. Siz uyda yo'q vaqtlarda Hamdamingizning dastidan menga kun yo'q. Ilgarilar urib yengar edim, endi uray desam, qochib tomga chiqib ketadi, tomda turib menga tilini koʻrsatadi. Hamroyev qoʻyin daftariga nimalarnidir yozdi.\n— Xo'sh, tag'in nimalar qiladi?\n— Tag'in... ursam «baribir og'rimaydi» deb xir-xir kuladi... Ha, aytgancha, bir yildan beri biron marta «aya» deganini eshitganim yo'q, hamisha «Turondot» deydi.\nHamroyev kulib yubordi. Bu laqabni Sobiraxonga oʻtgan yili bayramda birovnikiga mehmon boʻlib borishganida oʻzi qo'ygan va shu bilan hammani kuldirgan edi.\n— «Turondot» deydimi-a? Lekin buni majlisda gapirib bo'lmaydi, chunki... lekin bir tomondan gapirilsa ham bo'ladi, bola degan kattalarning gapini gapirmasligi kerak.\n— Albatta! Maktabda shunaqa narsalarni oʻrgatmasa nimani o'rgatadi? Quruq ilm bilan bola bola boʻlar ekanmi?\nHamroyev Sobiraxonning shikoyatlarini, gazetalarda o'qigan, odamlardan eshitgan tarbiyaga doir gaplarni yozib qoʻyin daftarini to'ldirdi, keyin bularning hammasidan xulosa chiqardi:\n— Men biron qog'ozga o'qimasdan qo'l qo'ysam, sen biron koʻylakning yoqasini qiyshiq qadab qo'ysang, ishga sovuqqonlik bilan qaraganimiz uchun javobgar boʻlamiz, nima uchun bola tarbiyasiga sovuqqonlik bilan qaragan oʻqituvchiga qonun yoʻq, qani, chaqir bu yoqqa Hamdamni! Narigi uydan, uvadasi chiqib ketgan yostiqni ko'tarib, Hamdam chiqdi.\n— O'tir, bu yoqqa! Xo'sh, sen nima uchun ko'cha bolalariga o'xshab axloqsizlik qilasan!\nHamdam yostiqni kursiga qo'yib ustiga o'tirdi va onasiga qaradi.\n— Nima qildim?\n— Men so'rayotibman, menga qara! Nima qilganingni bilmaysanmi? Nima uchun oying urganda... xayr, bu ham mayli. Nima uchun oyingni «aya» demay... yoʻq, nima uchun tomda turib, ayangga... umuman, tomlarda yurar emishsan, yer ko'tarmaydimi? Maktabda senga shuni ta'lim beradimi? Qani daftarlaring?\nHamdam ayasiga qaradi.\n— Qachon men tomda yuribman?\n— Yo'q, tomni qoʻy, menga daftarlaringni koʻrsat! Bu yil o'qish boshlangandan beri nechta «a'lo» baho olding?\n— Bitta ham... yomon baho olganim yo'q. Mana...\nHamroyev daftarlarini varaqlay boshladi.\n— Xoʻp, hozir ko'ramiz... «yaxshi»... «oʻrta»... «oʻrta»... Qani «a'lo»? Ruschadan nima uchun «yaxshi»?\n— A'lo o'qisam ham o'qituvchimiz «yaxshi» qo'yadi, «a'lo»dan «yaxshi» yaxshi deydi.\n— Ha-ha! Hali siz yolg'on gapirishni ham bilasizmi?! Qani, beriroq kel, ko'zimga qara! «Yaxshi» yaxshi deydimi?\nHamdam yolg'on gapirishning bunday oqibatini umrida birinchi ko'rishi edi, yig'lab yubordi.\n— Menga qara deyman! Kim o'rgatdi senga yolg'on gapirishni? Qaysi domlang?\nSobiraxon aralashdi:\n— Qoʻying endi, minba'd yolg'on gapirmaydi. Voy, tavba, ruschadan nega «yaxshi», baloday gapiradi shekilli-ku!\nHamroyev Hamdamning qulog'idan choʻzib, oʻziga qaratdi.\n— Tag'in yolg'on gapirasanmi? Bundan keyin yolg'on gapiradigan bo'lsang, bilib qoʻy, men oyingga o'xshab og'rimaydigan qilib urmayman-a!.. Shu yolg'on gapingdan keyin ruschadan «yaxshi» olganingga ham ishonmayman. [2] Qani, xo'sh, masalan, choynakning qopqog'ini ruscha nima deydi? Samovarning joʻmragini nima deydi? Hamdam ikkovini ham bilmadi va yig'laganicha nariga uyga kirib ketdi. Hamroyev qoʻyin daftarini olib nimalarnidir o'chirdi, yana nimalarnidir yozdi.\n— Yo'q, dedi daftarini cho'ntagiga solib, bu ishga jiddiy qarash kerak. Shunday bo'lgandan keyin majlisga jiddiy tayyorgarlik ko'rib borilmasa bo'lmaydi. Tarbiyaga doir kitob koʻp.\n— Soat sakkiz bo'ldi, dedi Sobiraxon.\nHamroyev oʻylanib qoldi: borsa, albatta gapirishi kerak, gapirmaydigan bo'lsa borishning keragi yo'q. Soʻzga chiqqanda gapni nimadan boshlaydi, nima toʻgʻrida gapiradi va qanday xulosa chiqaradi.\n— Yo'q, bu xilda borishdan foyda yo'q, Turondot, dedi, bu safarcha siz boring. Men yanagi safar jiddiy tayyorlik ko'rib boraman.\n— Qo'ysangiz-chi! Umrimda bormagan joyimga qanaqa qilib boraman. Mening borishimdan nima foyda?\n— Foyda bo'lmasa ziyon ham yoʻq-ku!\nEr-xotin foyda-ziyon toʻgʻrisida tortishib soatni sakkiz yarim qilishdi. Hamdam chiqdi.\n— Nima qilib o'tiribsizlar? Direktor juda tayinlagan edi, xatni topshirmagandirsan deb ertaga meni urishadi.\n— Oying bormaydi, borishidan foyda ham yo'q, men yanagi safar boraman.\n— Mudir so'rasa shunaqa deymanmi?\n— Nega? Kap-katta boʻlib shunga ham vaj topolmaysanmi? Dadam ishdan kech keldi, oyim betob yotibdi degin!\nHamdam dadasiga qaraganicha uzoq turib qoldi. U ertaga xuddi shunday deydi.",
+    "question": "Asarning umumiy mazmuniga xos bo'lgan javobni belgilang.",
+    "options": [
+      "Asarda har bir ota-ona ma'lum payt bolasiga be'tibor bo'lib qolgan bo'lsa-da, tezda uni nazoratga olishi va xatolarini to'g'rilashi haqida fikr yuritilgan.",
+      "Maktabga qadam qoʻymagan ota-ona ustozlari bilan aloqa o'rnatib, ustozlariga biroz ko'rsatma bermasa, bola tarbiyasi yomonlashishi umumiy xulosaga olingan.",
+      "Jamiyatda aybni boshqalardan qidirishga oshiqadigan insonlar ba'zan oʻzidan o'tgan ayblarni sezmay qolishi va oʻzidagi nuqsonlar boshqalarni ham o'zidek qilishi haqida xulosa mavjud.",
+      "Jamiyatdagi ta'limiy muammolarni ochib berish bilan bir qatorda, ustozlarning ota-onalar bilan yaxshi aloqa bog'lamasligi muammosi o'rtaga qo'yilgan."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_24",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "Hamroyevga berilgan noto'g'ri ta'rifni toping.",
+    "options": [
+      "O'z bolasining tarbiyasiga bee'tibor bo'lsa-da, uning tarbiyasini toʻgʻrilay olmagan ustozlarning adabini berib qo'yishga oshiqqan qahramon.",
+      "Bola tarbiyasi bilan jiddiy shug'ullanmagan ustozlar uchun qonuniy jazo yo'qligidan shikoyat qilgan hamda majlisda buni o'rtaga tashlashga ahd qilgan obraz.",
+      "Majlis vaqti yaqinlashganida nimalar haqida gapirishini bilmagan va u yerga borishga boshqa kishini taklif qilgan qahramon.",
+      "Barcha fanlardan, ayniqsa, rus tilidan nega \"yaxshi\" baho olganligiga qistov qilgan va farzandini yolg'onchilikda ayblagan qahramon."
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_25",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "[1] raqami bilan ajratib ko'rsatilgan gap orqali anglashilgan ma'noni aniqlang.",
+    "options": [
+      "Barcha aybni maktab mas'ullariga yuklash va oilaviy muhitga ham boshqalarni aybdor qilishga urinish.",
+      "Majlisga otlangan otaga barcha haqiqatlarni ochib berish va uning majlisda qo'rqmay gapirishi uchun dalillar to'plab berishga urinish.",
+      "Vaziyatdan foydalanib, o'z turmush o'rtog'iga o'g'lining tarbiyasidan shikoyat qilib olish.",
+      "Turmush o'rtog'ining majlisga borishidan sevinib, unga minnatdorchilik belgisi sifatida voqealarni to'liq tasvirlab berish, asliyatni ochib berish."
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_26",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "Hamdam obraziga berilgan to'g'ri ta'rifni toping.",
+    "options": [
+      "O'zini jabrlangan bir bola sifatida ko'rsatishga uringan qahramon.",
+      "Otasining qattiq qistovidan qo'rqib, barcha fanlardan \"a'lo\" baho olganini e'tirof etgan obraz.",
+      "Ba'zi oilaviy muhit natijasida xulq o'zgarishiga uchragan asar qahramoni.",
+      "So'nggi damda ham otasidan yolg'on so'z tinglagan va bu uchun ustozidan dakki eshitishini ta'kidlagan qahramon."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_27",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "[2] raqami bilan ajratib ko'rsatilgan gap orqali anglashilgan ma'noni aniqlang.",
+    "options": [
+      "Bolasining asl bilimini tekshirish uchun so'zlangan jumla.",
+      "Haqiqiy maqsadi ilmni aniqlash emas, boshqalarni ayblashga qaratilgan jumla.",
+      "O'g'lining yolg'onidan keyin jiddiy jahl otiga mingan otaning qay holda ekanini anglatish uchun ishlatilgan jumla.",
+      "Bolasini ruschadan \"a'lo\" bahoga loyiqligini e'tirof etgan onaga haqiqiylikni oydinlatish uchun aytilgan jumla."
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_28",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "matn": "1. Baqo dashti nechuk qat' oʻlmasun aylab murur ayyom,\nKi har manzil anga bir kunduru, har dam anga bir gom.\n2. Bo'lur manzilda turmoq muddate gom urmamoq ko'p vaqt,\nBu manzil qat'iyu bu gomdan bo'lmas dame orom.\n3. Ajoyib qat'i bir manzilda gomedurki o'rnidin\nKishi tebranmayin ham qat' o'lur, ham solilur nokom.\n4. Bu yanglig manzilu gomi zaruriy chun erur voqe',\nHam avlo Ka'bai maqsud sori bogʻlamoq ehrom.\n5. Suluku sayr ko'rmishki gar chillanishin qori\nVa yoxud chilla ichra tifl tengdur anda subhu shom.\n6. Erur bu turfakim mundoq suluku sayr aro solik\nEmas o'z ixtiyori birla ne og'ozu ne anjom.\n7. Bu andin turfaroqkim, yetmayin maqsadqa mingdin bir,\nBu yo'l qat'ida tufroq o'ldilar yo'l topmayin itmom.\n8. Musofirkim, bu yo'l ollig'a tushkoy turfatul-ayne,\nAgar o'z holidin g'ofil bo'lur, bo'lg'oy bag'oyat zom.\n9. Ilohiy, yo'l erur behad qotiq, manzil yiroq asru,\nNavoiy birla SEN bo'lsang, yetar manzilga avval gom.\n(«Navodir ush-shabob», 417-g'azal)\n\nLug'at: Baqo dashti — mangulik sahrosi; Qat' — uzilish, tamom boʻlish; Murur — o'tish; Ayyom — kunlar; Gom — qadam; Dam — lahza; Nokom — maqsadiga yetmagan; Ka'bai maqsud — maqsad Ka'basi, Haq taolo huzuri; Ehrom — hojilar kiyimi; Suluku sayr — tariqat yo'li; Chillanishin — chilla oʻtiruvchi; Tifl — bola; Og'ozu anjom — boshlanish va oxir; Itmom — oxiriga yetkazish; Turfatul-ayn — ko'z ochib yumguncha o'tadigan vaqt; Avlo — yaxshiroq; Solik — yo'lovchi.",
+    "question": "G'azal matla'si haqida noto'g'ri fikrni aniqlang.",
+    "options": [
+      "Baytda ta'did san'ati qo'llangan.",
+      "Oshiq bir kun tariqatdagi martabaning adog'iga yetishiga ishora qilmoqda.",
+      "Baytda litota san'ati qo'llangan.",
+      "Martaba o'laroq oshiqning qadamlari (unga yetishish) tezlashgani ifoda qilingan."
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_29",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "G'azalda qaysi tasvir mavjud?",
+    "options": [
+      "Tuproq qattiq bir jismga qiyoslangan.",
+      "Qori va yosh bola (chaqaloq) kecha va kunduzga qiyoslangan.",
+      "Tariqatni tanlaganlarning koʻplari tuproqqa aylanish tasviri mavjud.",
+      "Solihlarning Alloh uchun bu yo'lni tanlaganlik tasviri mavjud."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_30",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "G'azalda quyidagi qaysi badiiy san'atlar mavjud?\n\n1) Tarse'\n2) Tavzi'\n3) Ruju'\n4) Kalomi jomi'",
+    "options": [
+      "1, 2",
+      "2, 4",
+      "faqat 4",
+      "2, 3, 4"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (2, 4).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_31",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "Baytlar mazmuni toʻgʻri tahlil qilingan qatorni belgilang.",
+    "options": [
+      "2-baytda oshiq charchoq his qilsa, har bir manzilda to'xtab olishi bayon qilingan.",
+      "4-baytda baqo dashtida izlangandan koʻra Ka'ba tomon qadam tashlash kerakligi haqida bayon qilingan.",
+      "5-baytda oshiq o'z tariqat yo'lining sayri ajoyibligi va unda barcha teng ekanligini bayon qilgan.",
+      "7-baytda qolganlaridan ham ajoyibi oshiqlarning koʻplari manzilga yetishlari uchun tuproqqa aylanishlari lozimligi bayon qilingan."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_32",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "G'azal maqta'si to'g'ri tahlil qilingan qatorni aniqlang.",
+    "options": [
+      "Oshiq uni qo'llab turuvchi Parvardigori bo'lsa, yo'lning qattiqligi ham, manzilning uzoqligi ham unga arzimas ekanligini ta'kidlagan.",
+      "Agar manzilda oshiqning yori (Ilohi) bor bo'lsa, oshiq uchun na manzilning yiroqligi, na yo'lning qattiqligi ta'sir qilmasligi bayon qilingan.",
+      "Oshiq behad qattiq va yiroq yoʻlga chiqayotgani sababli o'z Ilohidan madad so'rashi bayon qilingan.",
+      "Navoiy bilan uning yori doim birga bo'lsa, Parvardigori ham ularga qattiq va uzoq yo'llarni yaqin qilishi ta'kidlangan."
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_33",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring:\n\nInsonni butun borliq: odamlar, buyum va narsalar, voqea-hodisalar, ammo, eng avvalo, va aksar hollarda, odamlar tarbiyalaydi.",
+    "options": [
+      "Ikki bosh bo'lakli gap",
+      "Shaxsi (egasi) umumlashgan gap",
+      "Ajratilgan bo'lakli gap",
+      "Undalmali gap",
+      "So'z-gap",
+      "Atov gap"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A (Ikki bosh bo'lakli gap).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_34",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring:\n\nXullas, o'rtoq rais, aylangiz imdod, sizga haq gapni aytaman tikka.",
+    "options": [
+      "Ikki bosh bo'lakli gap",
+      "Shaxsi (egasi) umumlashgan gap",
+      "Ajratilgan bo'lakli gap",
+      "Undalmali gap",
+      "So'z-gap",
+      "Atov gap"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D (Undalmali gap).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_35",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring:\n\nO'z hayotining mohiyatini bilmaydigan kishilarning, befarqlarning ahvoliga voy.",
+    "options": [
+      "Ikki bosh bo'lakli gap",
+      "Shaxsi (egasi) umumlashgan gap",
+      "Ajratilgan bo'lakli gap",
+      "Undalmali gap",
+      "So'z-gap",
+      "Atov gap"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (Ajratilgan bo'lakli gap).",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_36",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Quyida berilgan har ikkala izohga ham mos kela oladigan shakldosh so'zni yozing:\n1) Kengligi uncha katta bo'lmagan; ensiz\n2) Cholg'u asboblarining tovush chiqaradigan ipi",
+    "answer": "tor",
+    "explanation": "Kalit boʻyicha toʻgʻri javob: tor.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_37",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Berilgan gapda qo'llanilishi lozim bo'lgan tinish belgilarining to'g'ri ketma-ketligini yozing.\n\nO'tmish allomalari shunday ta'kidlaydi Bilim olmagan odam ko'r bo'lgan odam kabidir u haqiqatni ko'rmaydi shu bois yolg'onlarga ishonadi bilimga intilgan odam esa zulmat ichra yongan chiroq kabidir u nafaqat o'zini balki boshqalarni ham yoritadi",
+    "answer": ": \" : , ; : , \" .",
+    "explanation": "Kalit boʻyicha toʻgʻri javob: : \" : , ; : , \" .",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_38",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapda qaysi qoʻshimchaning qo'llanishi bilan bog'liq uslubiy xatolik kuzatilgan?\n\nAlisher Navoiy asarlarida insonparvarlik, do'stlik va vatanparvarlik g'oyalari yuksak darajada ifodalangan boʻlib, ular nafaqat o'z davrining, balki bugundagi kun o'quvchilarning ham ong-shuuriga ta'sir ko'rsatadi.",
+    "answer": "dagi",
+    "explanation": "Kalit boʻyicha toʻgʻri javob: dagi.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_39",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapdagi ajratib ko'rsatilgan sintaktik birlik turini toping.\n\n— Assalomu alaykum!\n— Assalomu alaykum, xush kelibsiz!\n— Menga 2 kunlik xona kerak.\n— Bir o'zingizmi?\n— Yo'q, sherigim bor.\n— Hujjatlaringizni bera olasizmi, iltimos!\n— Albatta, marhamat.\n— Siz turkiyalikmisiz?\n— Ha, turkiyalikman. O'zbekistonga sayohat uchun keldim.\n— Juda ajoyib, janob. Merhaba!\n— Mamnunman!\n— Bizning mehmonxonamizda barcha sharoitlar bor. Chapdan liftda 512-xonaga joylashishingiz mumkin. Sizga xodimimiz yordamlashib yuboradi.\n— Rahmat! Sog'lik tilayman!\n— Salomat bo'ling!",
+    "answer": "toʻliqsiz gap",
+    "explanation": "Kalit boʻyicha toʻgʻri javob: toʻliqsiz gap.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_40",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapdagi so'zlarning mazmun va grammatik jihatdan bog'lanishini tahlil qiling.\n\nBadiiy uslub tilning kommunikativ va estetik vazifalari birligi bilan boshqa uslubga xos unsurlardan keng foydalanishi (1), ekspressiv va tasviriy vositalarning ko'p ishlatilishi, so'zlarning obrazli (2), koʻchma-metaforik qoʻllanishi va shu kabi belgilari bilan ajralib turadi.\n\na) gapda ajratib ko'rsatilgan (1) so'z tobelanib bog'langan so'zni toping.\nb) gapda ajratib ko'rsatilgan (2) so'z bilan teng munosabatda bog'langan so'zni toping.",
+    "answer": {
+      "a": "ajralib turadi",
+      "b": "koʻchma metaforik"
+    },
+    "explanation": "Kalit boʻyicha toʻgʻri javob: a) ajralib turadi; b) koʻchma metaforik.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_41",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Berilgan gaplarni grammatik jihatdan to'g'ri bog'lang.\n\n1. Vatanga mehr qo'yishning darajasi, bahosi boʻlmaydi, ya'ni biroz kam yoki biroz ortiq sevilmaydi.\n2. Vatan yagona, Vatan bittadir.\n\na) birinchi va ikkinchi gapni qanday bog'lovchi vosita yordamida to'g'ri bog'lash mumkin?\nb) natijada qo'shma gapning qaysi turi hosil bo'ladi?",
+    "answer": {
+      "a": "chunki",
+      "b": "ergashgan qo'shma gap"
+    },
+    "explanation": "Kalit boʻyicha toʻgʻri javob: a) chunki; b) ergashgan qo'shma gap.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_42",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "She'riy parchada aks etgan she'riy san'at(lar)ni aniqlang va yozing.\n\nChun o'larmen ul alifdek qaddu tor og'zing uchun,\nSen oʻtarda turbatimdin qo'yg'usidur «oh-oh».\n\na) birinchi misradagi tashbihning o'xshatilmish unsuri orqali yana qaysi she'riy san'at shakllantirilgan?\nb) parchada ajratib ko'rsatilgan so'z orqali qanday she'riy san'at shakllantirilgan?",
+    "answer": {
+      "a": "kitobat",
+      "b": "litota"
+    },
+    "explanation": "Kalit boʻyicha toʻgʻri javob: a) kitobat; b) litota.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_43",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "She'riy parchaning qofiyasini tahlil qiling va yozing.\n\nYuzung xurshedtek tobanda boʻlsun,\nJamoling to abad poyanda boʻlsun.\n\na) qofiyadosh so'zlar tarkibidagi raviyni aniqlang.\nb) raviyning o'rniga koʻra qofiyaning qaysi turi hosil qilingan?",
+    "answer": {
+      "a": "d",
+      "b": "mutlaq"
+    },
+    "explanation": "Kalit boʻyicha toʻgʻri javob: a) d; b) mutlaq.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_44",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Quyidagi qit'a mazmunini tahlil qiling va savollarga javob yozing.\n\nShahning af'oli etar xaylu sipohig'a asar,\nChu nabi dediki, «annosu 'alo dini muluk».\nHukamo ham dedilar shahni tengiz, xayli ariq,\nUl achig'dur, bu achig', ul chuchuk oʻlsa, bu chuchuk.\n\na) parchada nimaga targ'ib qilingan?\nb) parchada nima dengizga, nima ariqqa qiyoslangan?",
+    "answer": {
+      "a": "adolatli va yaxshi xulqli bo'lish",
+      "b": "shoh dengizga – xalq ariqqa"
+    },
+    "explanation": "Kalit boʻyicha toʻgʻri javob: a) adolatli va yaxshi xulqli bo'lish; b) shoh dengizga – xalq ariqqa.",
+    "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
   }
  ]
 }
