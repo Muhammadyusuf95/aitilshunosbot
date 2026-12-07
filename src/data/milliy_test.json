@@ -3028,6 +3028,535 @@
     "explanation": "33 — «Cheksiz dasht, yassi tepaliklar...» atov gap (A); 34 — «Qutlugʻ...» soʻz gap (F); 35 — «rafiq» undalmali gap (C).",
     "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
     "javob_turi": "kalit"
+  },
+  [
+  {
+    "id": "ms_r8_1",
+    "type": "quiz",
+    "bolim": "Imlo",
+    "question": "Imloviy jihatdan barcha soʻzlar xato yozilgan qatorni aniqlang.",
+    "options": [
+      "muvofiq, tahallus, qanaot",
+      "mushoxada, avzal, raxbar",
+      "aslahafurish, vakum, oxirat",
+      "sipektakl, xaqorat, rasm-rusum"
+    ],
+    "correct_option_id": 1,
+    "explanation": "B qatordagi barcha soʻzlar xato yozilgan: toʻgʻri shakllari — mushohada, afzal, rahbar.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_2",
+    "type": "quiz",
+    "bolim": "Imlo",
+    "question": "Imloviy jihatdan toʻgʻri yozilgan soʻzlar qatorini aniqlang.",
+    "options": [
+      "bekam-koʻst, birtalay, ozmuncha",
+      "kundan kunga, oyma oy, qirqoyoq",
+      "oyoq-ogʻriq, qirratosh, har kuni",
+      "qirqboʻgʻim, qisib-qimtib, qit'alar aro"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Toʻgʻri javob: A (bekam-koʻst, birtalay, ozmuncha). B da «kundan-kunga, oyma-oy», C da «oyoq ogʻriq», D da «qisib-qimtib, qit'alararo» tarzida yozilishi kerak.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_3",
+    "type": "quiz",
+    "bolim": "Leksikologiya",
+    "question": "Qaysi javobdagi soʻzlarning ma'nosi oʻzaro muvofiqlashtirilmagan?",
+    "options": [
+      "Smart — zamonaviy",
+      "Xeshteg — kalitsoʻz",
+      "Trening — mashgʻulot",
+      "Fitnes — badantarbiya"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A («Smart» — aqlli degan ma'noni bildiradi).",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_4",
+    "type": "quiz",
+    "bolim": "Leksikologiya",
+    "question": "Oʻzaro ma'nodoshlik hosil qila olmaydigan soʻzlarni belgilang.",
+    "options": [
+      "qalin — yaqin — qadrdon",
+      "ayon — ravshan — ma'lum",
+      "aziyat — sitam — zahmat",
+      "nadomat — taassuf — iztirob"
+    ],
+    "correct_option_id": 3,
+    "explanation": "«Nadomat» va «taassuf» afsuslanish ma'nosini bildiradi, «iztirob» esa ruhiy azob-uqubatni anglatadi, shu bois ular bitta sinonimik qator boʻla olmaydi.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_5",
+    "type": "quiz",
+    "bolim": "Uslubiyat",
+    "question": "Ushbu parchada qatnashgan qoʻshimchalar uslubiyatiga oid toʻgʻri mulohazani toping.\n\nMana hozir ona suratiga tikilarkan, uni yuzidagi tanish, koʻp voqealarning shohidi boʻlgan ajinlar, hech qachon kulmagan qisiq lablar, hasrat toʻla koʻzlar Nizomjonga: \"Bolaginam... Yomonga yondashma!\" deyayotgandek.",
+    "options": [
+      "Sifat yasovchi qoʻshimchani ortiqcha qoʻllash bilan bogʻliq uslubiy xatolik yuzaga kelgan",
+      "Ikki xil soʻz yasovchi qoʻshimchani qoʻllash bilan bogʻliq uslubiy xatolik yuzaga kelgan",
+      "Bir oʻrinda kelishik qoʻshimchasini qoʻllash bilan bogʻliq uslubiy xatolik yuzaga kelgan",
+      "Uslubiy xatoliklar faqat sintaktik va soʻz yasovchi qoʻshimchalar bilan bogʻliq holatda yuzaga kelgan"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Parchada «uni yuzidagi» birikmasida qaratqich kelishigi (-ning) oʻrniga tushum kelishigi (-ni) qoʻllangan.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_6",
+    "type": "quiz",
+    "bolim": "Uslubiyat",
+    "question": "Quyida keltirilgan gaplarning nechtasida uslubiy xatolik kuzatilgan?\n\n1) Kechasi yogʻilgan shamlar oʻchirilmagan, ikkinchi oshonaga olib chiqadigan tor yoʻlak ham, yuqoridagi mashvaratxona ham yop-yorugʻ edi.\n2) ... Oʻnlab jarrohiya asboblarini, huqna qilishning yangi yoʻllarini oʻylab topdi.\n3) Ular sizdan keyinoq Shirmonbuloqqa koʻchib ketishgan. Dadangizning boʻlalari olib ketdilar.\n4) Dilfuzani koʻrishi bilan birdan yuzi yorishdi-yu, sekin-sekin yurib ketdi.\n5) Turdiyev asrni toʻgʻri batalyon shtabiga olib joʻnadi.",
+    "options": [
+      "bittasida",
+      "ikkitasida",
+      "uchtasida",
+      "toʻrttasida"
+    ],
+    "correct_option_id": 1,
+    "explanation": "1-gapda «yogʻilgan shamlar» (yoqilgan), 5-gapda «asrni» (asirni) soʻzlari xato qoʻllangan — jami 2 ta gapda uslubiy xatolik bor.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_7",
+    "type": "quiz",
+    "bolim": "Morfologiya",
+    "question": "Ushbu parchada qatnashgan qoʻshimchalar haqidagi hukmlarning nechtasi toʻgʻri?\n\nBa'zan sertashvish tunlarda, xayollarim tinchlik bermay, yuragimni turli oʻylar chulgʻab olsa-da, orzularim menga kuch va umid bagʻishlab, ertangi kun sari dadil qadam tashlashimga ilhom beradi.\n\n1) Soʻzning fonetik tarkibini oʻzgartirgan sintaktik shakl yasovchi qoʻshimcha qoʻllangan\n2) Oʻzaro shakldoshlik xususiyatiga ega soʻz yasovchi qoʻshimchalar qoʻllangan\n3) Ma'no kuchaytirishga xizmat qilgan koʻplik shakli qoʻllangan\n4) Fe'lning vazifa shakllari soʻzlarga ketma-ket qoʻshilib kelgan\n5) Belgining me'yordan ortiqligini bildiruvchi soʻz yasovchi qoʻshimcha qoʻllangan",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "toʻrttasi"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (uchtasi).",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_8",
+    "type": "quiz",
+    "bolim": "Morfologiya",
+    "question": "Ushbu parchada qatnashgan fe'llarga oid hukmlarning nechtasi toʻgʻri?\n\nUlar bahor mavsumida yashab oʻrganib qolgan yerlarini tashlab ketish oldidan bir-birlarinikiga qoʻnoq boʻlib borar, dorivor oʻtlarni yeb semirgan biyalarning sutidan tayyorlangan oʻtkir qimizlarni ichgan yigitlar qizlar bilan lapar aytishar edi.\n\n1) birgalik nisbatdagi oʻtimli sof fe'l qatnashgan.\n2) harakat nomining boʻlishsiz shakli qatnashgan.\n3) maqsad maylidagi qoʻshma fe'l qatnashgan.\n4) sifatdosh shaklidagi yasama fe'l qatnashgan.\n5) II shaxsdagi koʻmakchi fe'lli soʻz qoʻshilmasi qatnashgan.",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "toʻrttasi"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (ikkitasi).",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_9",
+    "type": "quiz",
+    "bolim": "Sintaksis",
+    "question": "Berilgan gapda // belgisi oʻrnida qaysi bogʻlovchi vositani qoʻllash mumkin?\n\nAsh'oriy kitoblarga ixlosmand boʻlgan Husayn yangi \"Devon\" // \"Bayoz\" lar topish ishtiyoqida saxxof doʻkoniga tez-tez kelib turardi.",
+    "options": [
+      "ya'ni",
+      "balki",
+      "yoki",
+      "bilan"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Gap mazmuniga koʻra «Devon» yoki «Bayoz»lar tarzida ayiruv bogʻlovchisini qoʻllash mantiqan toʻgʻri.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_10",
+    "type": "quiz",
+    "bolim": "Sintaksis",
+    "question": "Ajratilgan soʻz («inson») qaysi soʻzga mazmun va grammatik jihatdan tobelangan?\n\nOdobli va adolatli inson qoʻlidagi qalam odamlarni zavqlantiradi, bir-biriga birlashtiradi, doʻstlikni mustahkamlaydi.",
+    "options": [
+      "adolatli",
+      "birlashtiradi",
+      "zavqlantiradi",
+      "qoʻlidagi"
+    ],
+    "correct_option_id": 3,
+    "explanation": "«Inson qoʻlidagi» qaratqich-qaralmish munosabatidagi birikma boʻlib, «inson» soʻzi «qoʻlidagi» soʻziga tobelangan.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_11",
+    "type": "quiz",
+    "bolim": "Sintaksis",
+    "question": "Ushbu parchaning sintaktik qurilishiga oid notoʻgʻri mulohazani aniqlang.\n\nJozibador qoʻshiqlar el-elatlarni birlashtiradi, ularni tinch-totuv va osoyishta yashashga, Vatanni har jihatdan yuksaltirishga, koʻz qorachigʻiday asrashga va uni himoya qilishga da'vat etadi.",
+    "options": [
+      "Vositasiz toʻldiruvchi vositali toʻldiruvchiga tobelanib kelgan",
+      "Aniqlovchini tobelantirgan tub soʻz kesimga bevosita tobelanib kelgan",
+      "Vositasiz toʻldiruvchi maqsad holiga tobelanib kelgan",
+      "Vaziyat holini tobelantirgan yasama soʻz kesimga bevosita tobelanib kelgan"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_12",
+    "type": "quiz",
+    "bolim": "Punktuatsiya",
+    "question": "Quyidagi berilgan gapda // belgisi oʻrnida qanday tinish belgisi qoʻyilishi kerak?\n\nNavoiy Husayn Boyqaro qoshiga kirib, vaziyatni tushuntirdi // isyonchi valiahdi bilan mustahkam sulh barpo etish kerakligini talab qildi.",
+    "options": [
+      "vergul",
+      "tire",
+      "ikki nuqta",
+      "nuqtali vergul"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D (nuqtali vergul).",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_13",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "\"Kecha va kunduz\" romanidan olingan quyidagi parcha mazmuni qaysi javobda toʻgʻri izohlangan?\n\n\"Bilasanmi, Miryoqub, rus xalqining oʻqiganlari orasida ma'yuslik bor, ogʻir bir ma'yuslik bor. Ular butun bu baxtsizliklarni oq podshoning oʻzidan koʻradilar... — Oq podshodan? Hech bir podsho oʻz yurtini yovga bergisi keladimi? — Senlarning xonlaring bilan bizlarning podshohimiz yurtlariga koʻp ham achinmaydilar, shekilli... Senlarning Xudoyorxoningga «Oʻruslar Oqmachitni olib qoʻydi», deganlar. Xudoyorxon «U yurtim necha kunlik yoʻlda?» deb soʻragan, «Bir oylik yoʻlda», deganlar. «Unday boʻlsa, menga unaqa olis joydagi yurtning keragi yoʻq. Olsa ola bersin!» degan... Bizniki ham, vallohi a'lam, undan qolishmas\".",
+    "options": [
+      "Texnika taraqqiyotidan ortda qolayotgan millatning ayanchli holati ochib berilgan",
+      "Rus ziyolilarining oʻz yurtlari va uning kelajagidan xavotirlanishi tasvirlangan",
+      "Birinchi jahon urushidagi magʻlubiyatning sabablari koʻrsatib berilgan",
+      "Mustabid tuzumning siyosiy nayranglaridan aziyat chekkan xalqning holati tasvirlangan"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Jadid ziyolisining rus oʻqimishli qatlami orasidagi tushkunlik va oʻz mamlakati taqdiridan xavotiri haqidagi mulohazalari aks etgan.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_14",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "\"Oq kema\" asaridan olingan quyidagi parcha mazmuni haqida berilgan toʻgʻri javobni toping.\n\n\"Uning yoshidagi kishilarga qanday hurmat, izzatda boʻlishmasin, Moʻminga hech kim bunday munosabatda boʻlmasdi. U bilan betakalluf muomala qilishardi. Bugʻu avlodining mashhur oqsoqollaridan birontasining ulugʻ ma'rakalarida (Moʻmin bugʻu avlodidan boʻlib, bu bilan gʻoyatda faxrlanar va oʻz qabiladoshlaridan birontasining ma'rakasidan qolmasdi) unga mol soʻydirishar, martabali mehmonlarni qarshi olib, otdan tushirish, choy uzatish-u oʻtin yorib, suv keltirishgacha hamma ishni unga topshiraverishardi\".\n\n1) jamiyatda avj olgan ijtimoiy tengsizlik oqibatlari ochib berilgan;\n2) oddiylik va jonkuyarlik jamiyat tomonidan ojizlik sifatida qabul qilinishi tasvirlangan;\n3) ma'naviy qadriyatlarning moddiy manfaatlar soyasida qolib ketgani aks ettirilgan.",
+    "options": [
+      "1, 2, 3",
+      "1 va 3",
+      "2 va 3",
+      "faqat 3"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (2 va 3).",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_15",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "\"Temir xotin\" dramasidan olingan quyidagi parcha mazmuni qaysi javobda toʻgʻri izohlangan?\n\nAlomat: Oʻzingizga bir tashqaridan qarang, qaysi zamonda yashayapsiz, oʻzi? Kimga oʻxshaysiz? \"Paxtakorman\" deb koʻkragingizga urasiz-u, koʻrpangizga paxta topolmaysiz! Oyogʻingizga ilib olgan kalishingiz qayerdan chiqqan? Yangiyoʻldanmi, Toshkentdanmi?\nQoʻchqor: Kalishmas, patinka...\nAlomat: Bu dunyoga kelib, nima koʻrdingiz, Qoʻchqor aka? \"Ikki marta Toshkentga borganman\" deb maqtanasiz, odamlar «Oq dengiz-u Qora dengiz» qilib yurishipti! \"Ha, endi ular boshqacha odamlar-da\" deysiz. Qanaqa boshqacha? Nimasi boshqacha? Shu darajaga yetgansizki, bora-bora undaylarga havas ham qilmay qoʻygansiz! Havas qilaverib, orzu qilaverib charchagansiz, holdan toygansiz!\nQoʻchqor: Nima qipti, el qatori yashayapmiz...",
+    "options": [
+      "Inson erki va ijtimoiy adolat toptalgan jamiyatning inqirozi ifodalangan",
+      "Nohaqlikka koʻngan, oʻz haq-huquqlariga da'vo qilmay qoʻygan xalq fojiasi tasvirlangan",
+      "Boshqaruv tizimida qilingan islohotlarning oddiy xalqqacha yetib bormasligi ta'kidlangan",
+      "Chorasizlikdan qiynalayotgan aholining kelajakka boʻlgan ishonchi tasvirlangan"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Barcha qiyinchilik va tengsizliklarga koʻnikib, «el qatori yashayapmiz» deya oʻz huquqlaridan voz kechgan kishilar fojiasi tasvirlangan.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_16",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Anton Chexov qalamiga mansub \"Garov\" hikoyasida ilgari surilgan asosiy gʻoya toʻgʻri berilgan javobni aniqlang.",
+    "options": [
+      "Inson hayot ekan, hamisha unda oʻzlikni anglashga, kamolot sari intilishga imkon topadi.",
+      "Hayotning asl qiymatini tashkil etadigan mablagʻ dunyoda insonning qudratli boʻlishini ta'minlaydi.",
+      "Hayot haqiqatlarini anglash uchun inson juda koʻp mashaqqatlarni boshdan kechirishi kerak.",
+      "Inson umrining oxirigacha dunyo noz-u ne'mati bilan yashaydi, undan oʻzini ihota qila olmaydi."
+    ],
+    "correct_option_id": 0,
+    "explanation": "Hikoyada moddiy boylikning oʻtkinchi ekani, insonning ma'naviy yuksalishi va oʻzlikni anglashi hamma narsadan ustunligi ilgari suriladi.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_17",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "She'riy parcha mazmuniga xos toʻgʻri javobni belgilang.\n\nYodimni ogʻritar kechirganlarim,\nKoʻpdir qilmaganim qilganlarimdan.\nKechalar tobora oydinlashadi,\nKoʻzingda quyoshning chechagi soʻlmas,\nyashaging keladi, faqat umrni\nqumsoat singari toʻnkarib boʻlmas.",
+    "options": [
+      "Qahramon hech bir foydali ish qilmaganidan afsuslanadi.",
+      "Oʻz hayotidan norozi kimsaning hasrati ifodalangan.",
+      "Shoir hayot tobora chigallashib borayotganidan noliydi.",
+      "Umrning oʻtkinchi ekanligi achinish bilan tilga olingan."
+    ],
+    "correct_option_id": 3,
+    "explanation": "«Umrni qumsoat singari toʻnkarib boʻlmas» misralari orqali vaqt va umrning ortga qaytmasligi achinish bilan tasvirlangan.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_18",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Matn («Shilliqqurt») da aks etgan ma'lumotni aniqlang.\n\nMatndan parcha: «Shilliqqurtlarning koʻpchiligi tuxum qoʻyadi. Ayrimlari bir nechta ancha katta, boshqalari esa juda koʻp, mayda tuxumlar qoʻyadi. Ba'zi turlarda yangi avlod tirik tugʻiladi».",
+    "options": [
+      "Shilliqqurtlarning tana tuzilishi bir xil boʻladi.",
+      "Shilliqqurtlarning koʻpayish usullari turli xildir.",
+      "Moʻylovidagi ogʻzi xartum shaklda joylashgan.",
+      "Shilliqqurtlar oʻzlarida bir xil shilliq paydo qiladi."
+    ],
+    "correct_option_id": 1,
+    "explanation": "Matnda ba'zi shilliqqurtlar tuxum qoʻyishi, ayrimlari esa tirik tugʻishi orqali koʻpayish usullarining turlichaligi aytilgan.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_19",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Matn («Shilliqqurt») mazmuniga mos boʻlmagan javobni belgilang.\n\nMatndan parcha: «Teri epiteliysi koʻp miqdorda shilimshiqni chiqaradi, bu terining qurishini oldini oladi, sirt ustida yaxshiroq sirpanishga yordam beradi, shuningdek, yirtqichlardan himoya qiladi».",
+    "options": [
+      "Shilliqqurtlar tabiatga deyarli zarar keltiradilar.",
+      "Nerv tizimi deyarli eng quyi tana qismigacha boradi.",
+      "Chigʻanoqdagi shilliq ularni turli xavfdan saqlaydi.",
+      "Shilliqqurtlar turli usulda nafas olishi mumkin."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Matnda shilimshiq chigʻanoqdan emas, balki teri epiteliysidan ajralib chiqishi bayon qilingan.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_20",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Matn («Shilliqqurt») da mavjud boʻlgan ma'lumotni aniqlang.\n\nMatndan parcha: «Aksariyat shilliqqurtlar qobiq rudimentlarini saqlaydi. Bu ibtidoiy organ kalsiy tuzlarini saqlash uchun xizmat qiladi...»",
+    "options": [
+      "Tuproq shilliqqurtlarining tanasi oʻsish xususiyatiga ega hisoblanadi.",
+      "Barcha shilliqqurtlar suvda ham oʻzlarini juda ham erkin tuta oladi.",
+      "Terida hosil qilingan shilliqlar ovqat hazm qilish uchun ishlaydi.",
+      "Shilliqqurtlarining koʻp qismi ajdodlardan qolgan qoldiqni saqlab qolgan."
+    ],
+    "correct_option_id": 3,
+    "explanation": "«Qobiq rudimentlari» (ajdodlardan qolgan qoldiq organ) aksariyat shilliqqurtlarda saqlanishi matnda qayd etilgan.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_21",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Matn («Shilliqqurt») da aks etgan ma'lumotni aniqlang.",
+    "options": [
+      "Ayrim shilliqqurtlar boshqalaridan hajm jihatidan farq qilishi mumkin.",
+      "Shilliqqurtlardagi nerv ularni yaxshi harakat qilishi uchun yordamlashadi.",
+      "Shilliqqurt tuxumlari shakl va hajm jihatidan ham bir xil boʻladi.",
+      "Shilliqqurt tishlari asosan chigʻanoqlarni kemirish uchun zarur boʻladi."
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_22",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Ajratib koʻrsatilgan jumlalarning qaysi biri matn («Shilliqqurt») ning mazmuniy qurilishida uslubiy gʻalizlikni keltirib chiqarmoqda?\n\n1) Koʻp turi dala, poliz va sabzavot ekinlariga katta zarar yetkazadi.\n2) Ularning koʻpincha chiroyli shaklga ega boʻlgan chigʻanoqlarini mantiya ishlab chiqaradi.\n3) Bu ibtidoiy organ kalsiy tuzlarini saqlash uchun xizmat qiladi va koʻpincha ovqat hazm qilish bezlari bilan birga faoliyat koʻrsatadi.\n4) Mukus, shuningdek, yirtqichlardan himoya qiladi va namlikni saqlashga yordam beradi.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Matn davomida «shilimshiq» deb qoʻllangan atama 4-jumlada tarjimasiz «Mukus» shaklida berilib, uslubiy gʻalizlik keltirib chiqargan.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_23",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "O. Genrining «Kaktus» hikoyasi umumiy mazmuni toʻgʻri berilgan qatorni toping.",
+    "options": [
+      "Kuchli kibr va soxta manmanlik insonning baxtini qanday barbod etishi yoritilgan.",
+      "Ikki yosh oʻrtasidagi tushunmovchiliklar ularning oilalari ajralishiga sabab boʻlishi koʻrsatilgan.",
+      "Chet tillarini oʻrganmaslik inson hayotida qanday ogʻir oqibatlarga olib kelishi tasvirlangan.",
+      "Inson oʻz xatolarini vaqtida anglab, oʻtmishdagi sevgisini saqlab qolishi kerakligi tasvirlangan."
+    ],
+    "correct_option_id": 0,
+    "explanation": "Trisdalning soxta bilimdonligi (ispanchadan yolgʻon maqtanishi) va haddan ziyod magʻrurligi oʻz baxtidan ayrilishiga sabab boʻladi.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_24",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "«Kaktus» hikoyasidagi Trisdal obrazi haqida notoʻgʻri fikrni toping.",
+    "options": [
+      "Oʻzining baland gʻururi sababli qizni izlab borishdan butunlay tiyilgan qahramon.",
+      "Tillarni yaxshi bilmasligini anglab, yuqori ta'riflagan doʻstidan xafa boʻlgan qahramon.",
+      "Oʻzining magʻrur, dimogʻdor hamda olifta boʻlganligidan qattiq afsuslangan qahramon.",
+      "Yuborilgan gulga ham, undagi yozuv ma'nosiga ham e'tibor bermagan qahramon."
+    ],
+    "correct_option_id": 1,
+    "explanation": "Trisdal kapitan Karuzersning yolgʻon maqtovidan xafa boʻlmagan, aksincha, qizni qoyil qoldirish uchun bu yolgʻonni oʻzi ham boʻrttirib tasdiqlagan.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_25",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "«Kaktus» hikoyasida [1] raqami bilan ajratib koʻrsatilgan jumla («Biroq qiz unga tushuncha berish oʻrniga yuzini ters oʻgirgancha ketib qoldi») dan anglashilgan ma'noni aniqlang.",
+    "options": [
+      "Qiz yigitning sovuq munosabatidan ranjib, u bilan barcha aloqalarni batamom uzishga qaror qilgan.",
+      "Qiz oʻzining sirlarini fosh boʻlib qolishidan qoʻrqib, Trisdaldan butkul uzoqlashish yoʻlini afzal deb bilgan.",
+      "Yigitning beparvoligi va harakatsizligidan norozi boʻlgan qizning chuqur ranjishi hamda umidsizligi ifodalangan.",
+      "Ikki yosh oʻrtasidagi uzoq yillik kelishmovchiliklar qizning yigitga boʻlgan nafratini yanada oshirgan."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Qiz rozilik belgisi sifatida «Kelib, meni olib ket» ma'nosidagi kaktusni yuborgan, ammo yigit kelmagach, uning beparvoligidan ranjigan.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_26",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "«Kaktus» hikoyasidagi qizning akasi haqida toʻgʻri fikrni toping.",
+    "options": [
+      "Kaktus gulining nomini oʻqib, uning ma'nosini Trisdalga qasddan ochib bergan qahramon.",
+      "Singlisining nikohidan norozi bildirishni istamay, toʻy kuni javon yonida yolgʻiz ichayotgan obraz.",
+      "Trisdalga oʻz yurtlarining ajoyib ichimliklarini maqtab, qahramonni shu ichimliklarga taklif qilgan obraz.",
+      "Kapitan Karuzersning yolgʻon ta'riflarini fosh qilib, Trisdalning soxta bilimdonligini kitobxonga isbotlab bergan qahramon."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Hikoyada kelinning akasi Trisdalning brendisini yomonlab, oʻz yurtlaridagi ichimliklarni maqtaydi va tatib koʻrishga taklif qiladi.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_27",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "«Kaktus» hikoyasida [2] raqami bilan ajratib koʻrsatilgan jumla («Oʻzi bittagina singlim bor edi, endi mana, uyam ketyapti») dan anglashilgan ma'noni aniqlang.",
+    "options": [
+      "Akalik mehrining gʻamginligi hamda singlisiga boʻlgan cheksiz muhabbati bayon qilingan.",
+      "Singlisining oila qurishidan norozi boʻlgan akaning tushkun va alamzadalik holati ochiq ifodalangan.",
+      "Doʻstining qaygʻuli hayotiga befarq qaramay, uni shunchaki bayramona kayfiyatga chorlashga urinish.",
+      "Singlisini uzatayotgan akaning kelajakdagi yolgʻizlikdan qoʻrqishi va Trisdaldan yordam kutishi yoritilgan."
+    ],
+    "correct_option_id": 0,
+    "explanation": "Yolgʻiz singlisini turmushga uzatayotgan akaning mehr-muhabbati va biroz gʻamgin kayfiyati ifodalangan.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_28",
+    "type": "quiz",
+    "bolim": "Mumtoz adabiyot",
+    "question": "Alisher Navoiyning «Har tikan bu gʻunchadek koʻnglumda paykon bogʻladi...» gʻazalining 1- va 2-baytlari toʻgʻri izohlangan qatorni belgilang.\n\n1. Har tikan bu gʻunchadek koʻnglumda paykon bogʻladi,\nEy jigar pargolasi, sensiz ichim qon bogʻladi.\n2. Sendin ayrilmoq koʻngulga mumkin ermas to abad,\nChun sening birla azaldin ahd-u paymon bogʻladi.",
+    "options": [
+      "Har ikki baytda ham zid ma'noli soʻzlar orqali tazod san'ati mavjud.",
+      "Har ikki baytda ham ichki oʻxshatishga oid soʻzlar istiorani yaratgan.",
+      "Koʻngilning ayrilishi jumlasi orqali kalomi jome' san'ati yaratilgan.",
+      "Baytda undalmani qoʻllash orqali iltifot san'ati hosil qilingan."
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A (2-baytda «azal» va «abad» zid ma'noli soʻzlari qoʻllangan).",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_29",
+    "type": "quiz",
+    "bolim": "Mumtoz adabiyot",
+    "question": "Gʻazalda qaysi oʻxshatish mavjud emas?",
+    "options": [
+      "Koʻngil gulning gʻunchasiga qiyoslangan.",
+      "Gulning tikani tigʻga tashbih qilingan.",
+      "Oshiq oyogʻi bogʻlangan kishiga oʻxshatilgan.",
+      "Oshiqning koʻz yoshlari qonga qiyoslangan."
+    ],
+    "correct_option_id": 3,
+    "explanation": "3-baytda koʻz yoshlar qonga oʻxshatilmagan, balki koʻzdan toʻkilgan har bir qatra qon sovuq ohdan la'l-u marjonga aylangani aytilgan.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_30",
+    "type": "quiz",
+    "bolim": "Mumtoz adabiyot",
+    "question": "Quyidagi she'riy san'at(lar)ning qaysilari gʻazalda mavjud emas?\n\n1) Husni ta'lil — chiroyli dalillash;\n2) Kalomi jome' — nasihat yoki shikoyat qilish;\n3) Ta'did — sanash ohangida soʻzlarni yoki jumlalarni keltirish.",
+    "options": [
+      "1, 3",
+      "faqat 1",
+      "2, 3",
+      "faqat 3"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (faqat 1).",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_31",
+    "type": "quiz",
+    "bolim": "Mumtoz adabiyot",
+    "question": "Baytlar tahlili notoʻgʻri izohlangan qatorni belgilang.",
+    "options": [
+      "2-baytda oshiq koʻngli va ma'shuqa bir-biri bilan ahd qilgani bayon qilingan.",
+      "3-baytda oshiqning koʻngli qonga toʻla holatda ekani bayon qilib oʻtilgan.",
+      "4-baytda oshiqqa yor hech ham yorugʻ kunlarning xabarini bermagani bayon etilgan.",
+      "6-baytda bolalar tuproq bilan teng qilgan gullarni yaxshi bogʻbon yana tiklay olishi ta'kidlangan."
+    ],
+    "correct_option_id": 3,
+    "explanation": "6-baytda xazon bolasi tuproqqa qormagan qaysi guldastani dehqon bogʻladi ekan, deya ritorik soʻroq qoʻyilgan (tiklay olishi ta'kidlanmagan).",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_32",
+    "type": "quiz",
+    "bolim": "Mumtoz adabiyot",
+    "question": "Maqta' («Ishtiyoqingdin Navoiy oʻldiyu yetmas sanga, / Goʻyiyo bu nav' oyogʻin bandi hijron bogʻladi») haqida toʻgʻri hukmni aniqlang.",
+    "options": [
+      "Navoiyning oʻladigan holati ham yorga bormasligi bayon qilingan.",
+      "Hijron Navoiyni goʻyo shu xilda bandi qilib tashlagani ta'kidlangan.",
+      "Hijronga bu holat tutish uchun imkon bermayotgani bayon qilingan.",
+      "Oʻlar holdagi Navoiy yor uchungina yashayotgani bayon qilingan."
+    ],
+    "correct_option_id": 1,
+    "explanation": "Baytda Navoiyning yor ishtiyoqida oʻlib ham unga yeta olmasligi sababi hijron uning oyogʻini bogʻlab tashlagani bilan izohlanadi.",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_33",
+    "type": "quiz",
+    "bolim": "Sintaksis",
+    "question": "Gaplar (33, 34, 35) va sintaktik tahlilga oid izohlar (A–F) ni oʻzaro toʻgʻri moslashtiring.\n\n33. Mayli, nega buni ilgariroq aytmadingiz, bilganimda shunga qarab toʻn bichardim, gapning toʻppa-toʻgʻrisini aytib berardim.\n34. Xalqimiz muxolif boʻlishni zap yaxshi koʻradi-da. Hamma narsa qoyilmaqom, deb yozadigan boʻlsak, xalqimiz bizdan ranjib qoladi, janob.\n35. Anvarov kechagi, ya'ni urushdan oldingi hayotning naqadar maroqli ekanini bilgandir.\n\nA) Kirish soʻz ishtirok etgan; B) Toʻliqsiz gap ishtirok etgan; C) Undalma ishtirok etgan; D) Soʻz-gap ishtirok etgan; E) Ajratilgan boʻlak ishtirok etgan; F) Atov gap ishtirok etgan",
+    "options": [
+      "33-A; 34-C; 35-E",
+      "33-D; 34-C; 35-E",
+      "33-A; 34-B; 35-E",
+      "33-D; 34-C; 35-A"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha: 33 — «Mayli» kirish soʻz (A); 34 — «janob» undalma (C); 35 — «ya'ni urushdan oldingi» ajratilgan aniqlovchi (E).",
+    "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
   }
  ]
 }
