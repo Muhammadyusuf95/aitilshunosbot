@@ -3557,6 +3557,535 @@
     "explanation": "Kalit boʻyicha: 33 — «Mayli» kirish soʻz (A); 34 — «janob» undalma (C); 35 — «ya'ni urushdan oldingi» ajratilgan aniqlovchi (E).",
     "manba": "RASH TESTI-8 (04.10.2026), O. Toʻlanboyev / J. Norqulov",
     "javob_turi": "kalit"
+  },
+   [
+  {
+    "id": "ms_r7_1",
+    "type": "quiz",
+    "bolim": "Imlo",
+    "question": "Imloviy jihatdan toʻgʻri yozilgan soʻzlar berilgan qatorni aniqlang.",
+    "options": [
+      "energetika, plastmassa, ovvora",
+      "konteyner, gidroinshoot, mubtolo",
+      "selofan, industriya, maza",
+      "ssenariy, kilovatt, melodrama"
+    ],
+    "correct_option_id": 3,
+    "explanation": "D qatordagi barcha soʻzlar (ssenariy, kilovatt, melodrama) toʻgʻri yozilgan. A da «ovora», B da «mubtalo», C da «sellofan» tarzida yozilishi kerak.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_2",
+    "type": "quiz",
+    "bolim": "Imlo",
+    "question": "Imloviy qoidasiga muvofiq yozilgan soʻzlar berilgan qatorni aniqlang.",
+    "options": [
+      "Buloqboshi, Qorovulbozor, Jar qoʻrgʻon",
+      "Sogʻliqni Saqlash Vazirligi, Oʻzbekiston milliy universiteti, Toshkent traktor zavodi",
+      "Samarqand chinni zavodi, \"Turkiston\" saroyi, Madaniyat va sport ishlari vazirligi",
+      "Qurbon hayiti, 9-may - Xotira va Qadrlash kuni, Olot Tuman hokimligi"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Toʻgʻri javob: C. A da «Jarqoʻrgʻon», B da «Sogʻliqni saqlash vazirligi», D da «Xotira va qadrlash kuni, Olot tuman hokimligi» tarzida yoziladi.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_3",
+    "type": "quiz",
+    "bolim": "Leksikologiya",
+    "question": "Qaysi javobdagi soʻzlarning ma'nosi oʻzaro muvofiqlashtirilmagan?",
+    "options": [
+      "audit — tekshiruv",
+      "bankrot — yutqiziq",
+      "dominant — yetakchi",
+      "rezerv — zaxira"
+    ],
+    "correct_option_id": 1,
+    "explanation": "«Bankrot» soʻzi «sinish, xonavayron boʻlish, toʻlovga qobiliyatsizlik» ma'nosini bildiradi, «yutqiziq» emas.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_4",
+    "type": "quiz",
+    "bolim": "Leksikologiya",
+    "question": "Keltirilgan soʻzlarning nechtasi «qalin» soʻzi bilan nutqda oʻzaro ma'nodosh boʻla olmaydi?\n\nSoʻzlar: yaqin, quyuq, tigʻiz, quyuq, zich",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "toʻrttasi"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A (bittasi).",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_5",
+    "type": "quiz",
+    "bolim": "Uslubiyat",
+    "question": "Qaysi gapda qoʻshimcha qoʻllash bilan bogʻliq uslubiy xatolik mavjud?",
+    "options": [
+      "Agar tabiat in'om etgan serobgarchilik oqilona boshqarilmasa, ba'zan ortiqcha hosil ham isrof boʻlishi mumkin.",
+      "Ustma-ust yogʻgan qor ikki kunda tizza boʻyi boʻldi, bu esa chorvadorchilarni gangitib qoʻydi.",
+      "Bu shaxsiyatparast vahshiylar faqat oʻzlarini oʻylaydilar, shaxsiy oʻchlarini olsalar, shu bas!",
+      "Tuppa-tuzuk ayolmand kosibning bolasi edim, menga hozir shu qilib turgan oʻgʻrilik kasbi yoqadi, deysizmi."
+    ],
+    "correct_option_id": 1,
+    "explanation": "B javobda «chorvadorchilarni» soʻzida -chi qoʻshimchasi ortiqcha qoʻllangan (toʻgʻrisi: chorvadorlarni).",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_6",
+    "type": "quiz",
+    "bolim": "Leksikologiya",
+    "question": "Quyidagi gapda raqamlab koʻrsatilgan oʻrinlarga qoʻllanishi lozim boʻlgan soʻzlarni aniqlang.\n\nInson qalbida [1] nuri uygʻonsa, u ilm va haqiqatni izlashga intiladi; [2] esa ana shu bilimni chuqur anglash orqali qalbni poklab, insonni ma'naviy kamolot sari yetaklaydi. Mustahkam [3] esa kishining hayotiy qarashlarining barqarorligini ta'minlaydi.",
+    "options": [
+      "1-irfon, 2-ma'rifat, 3-ixlos",
+      "1-ma'rifat, 2-irfon, 3-e'tiqod",
+      "1-e'tiqod, 2-ma'rifat, 3-irfon",
+      "1-irfon, 2-e'tiqod, 3-ma'rifat"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Mazmunga koʻra: [1] ma'rifat (ilm-bilim), [2] irfon (chuqur ma'naviy anglash), [3] e'tiqod (qarashlar barqarorligi).",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_7",
+    "type": "quiz",
+    "bolim": "Morfologiya",
+    "question": "Berilgan gapda qoʻllangan qoʻshimchalar haqida nechta hukm toʻgʻri?\n\nInson hayoti davomida shunchaki kun kechirmaydi, balki oʻzligini anglashga intiladi; agar u oʻz oldiga yuksak maqsadlar qoʻymasa va doimiy ravishda bilimga chanqoqlik bilan yashamasa, vaqt oʻtishi bilan nafaqat atrofdagilar, balki oʻzi uchun ham qiziqarsiz shaxsga aylanib qoladi.\n\n1) Ot asosga sifat yasovchi qoʻshimcha qoʻshilgan;\n2) Sintaktik shakl yasovchi qoʻshimcha bilan shakldoshlik hosil qiladigan soʻz yasovchi qoʻshimcha ishtirok etgan.\n3) Sintaktik shakl yasovchi qoʻshimchaning belgisiz kelishi kuzatilgan.\n4) Lugʻaviy shakl yasovchi va soʻz yasovchi qoʻshimcha shakldoshlik hosil qilgan.\n5) Ot va fe'l soʻz turkumining lugʻaviy shakl yasovchi qoʻshimchalari qatnashgan.",
+    "options": [
+      "bittasi",
+      "uchtasi",
+      "ikkitasi",
+      "toʻrttasi"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (uchtasi).",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_8",
+    "type": "quiz",
+    "bolim": "Morfologiya",
+    "question": "Ushbu parchada ishtirok etgan fe'l shakllarini aniqlang.\n\nMextiyev, master va Rajab aka uchovi shosha-pisha maslahat qilishdi. Rajab aka idoraga xabar berish uchun budkadagi ratsiyaga yugurdi. Mextiyev haligi yuk mashinasiga minib, yaqin orada bor texnikani boshlab kelgani ketdi. Potr Petrovich qolganlarimizni toʻpladi-da, buyruq berdi, ovozi shovqinda zoʻrgʻa eshitildi: «Nasoslar, dizellar, hamma qimmatli mexanizmlar demontaj qilinsin! Zarur boʻlsa qutqaramiz!\"\n\n1) harakat nomining boʻlishsiz shakli qoʻllangan;\n2) oʻzlik nisbatdagi sof fe'l ishtirok etgan;\n3) orttirma nisbat shaklidagi oʻtimsiz fe'l qoʻllangan;\n4) maqsad ravishdoshi qoʻllangan.\n5) birgalik nisbatdagi koʻmakchi fe'lli soʻz qoʻshilmasi qoʻllangan;\n6) buyruq maylidagi qoʻshma fe'l qoʻllangan.",
+    "options": [
+      "1, 4, 5",
+      "2, 3, 4",
+      "2, 4, 6",
+      "1, 2, 6"
+    ],
+    "correct_option_id": 2,
+    "explanation": "2) «eshitildi» — oʻzlik nisbatdagi sof fe'l; 4) «kelgani» — maqsad ravishdoshi; 6) «demontaj qilinsin» — buyruq maylidagi qoʻshma fe'l.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_9",
+    "type": "quiz",
+    "bolim": "Sintaksis",
+    "question": "Berilgan gaplar (1, 2) da // belgilari oʻrniga qaysi yordamchilarni qoʻyish mumkin?\n\n1. Fuqarolarga davlat // boshqa subyektlar qonunda belgilangan hollarda muntazam toʻlaydigan toʻlovlar, ijtimoiy ta'minot shakli pensiyadir.\n2. Insonni maqsad sari harakat qilishga undovchi ichki // tashqi sabablar motivatsiyadir.",
+    "options": [
+      "1-ya'ni; 2-va",
+      "1-va; 2-va",
+      "1-va; 2-yoki",
+      "1-yoki; 2-yoki"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Har ikkala gapda ham uyushiq boʻlaklar oʻrtasida muqobillik ma'nosini ifodalovchi «yoki» ayiruv bogʻlovchisini qoʻllash toʻgʻri.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_10",
+    "type": "quiz",
+    "bolim": "Sintaksis",
+    "question": "Quyidagi koʻchirma gapli qoʻshma gapni oʻzlashtirma gapga aylantirganda yuz beradigan oʻzgarishlar haqida berilgan notoʻgʻri hukmni aniqlang.\n\nAbdulla Qahhor jilmayib: \"Ey ilm ahli, inson hasad qilmasligi kerak. Havas qilishi kerak. Havas qilgan odam murodiga yetadi\", — dedi.",
+    "options": [
+      "Koʻchirma gapning kesimi vositasiz toʻldiruvchiga aylanadi.",
+      "Koʻchirma gap tarkibidagi undalma vositali toʻldiruvchiga aylanadi.",
+      "Muallif gapining kesimi vositasiz toʻldiruvchiga aylanadi.",
+      "Muallif gapining egasi oʻzgarishsiz qoladi."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Oʻzlashtirma gapda muallif gapining kesimi («dedi» -> «aytdi/ta'kidladi») kesimligicha qoladi, vositasiz toʻldiruvchiga aylanmaydi.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_11",
+    "type": "quiz",
+    "bolim": "Sintaksis",
+    "question": "Gapdagi soʻzlarning mazmun va grammatik jihatdan bogʻlanishi notoʻgʻri koʻrsatilgan javobni aniqlang.\n\nAytish joizki, farzandlarimizning har qanday illatga ruju qoʻyishlarida, avvalo, ota-ona, mahalla-koʻy, bir soʻz bilan aytganda, oʻzimizning bilib-bilmay qilgan xatti-harakatimiz bosh omil boʻlib xizmat qiladi.",
+    "options": [
+      "Kelishiklar yordamida hosil boʻlgan tobe bogʻlanish mavjud",
+      "Ushbu parchada soʻz qoʻshilmasi faqat sanash ohangi orqali vujudga kelgan",
+      "Parchada gap boʻlaklari bilan aloqaga kirishmaydigan birliklar qatnashgan",
+      "Soʻzlarning bir-biriga bilvosita tobelanishida yordamchi soʻzlar ham ishtirok etgan"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_12",
+    "type": "quiz",
+    "bolim": "Punktuatsiya",
+    "question": "Berilgan parchada qatnashgan tinish belgilar haqida xato fikrni aniqlang.\n\n— Qoʻying, ovsin poshsha, hali koʻp yurasiz, — deydi Bahri xola mingʻirlab (qattiq sovuqda burni shamollab qolgandi).",
+    "options": [
+      "Bir oʻrinda vazifadosh modal soʻzdan soʻng vergul tinish belgisi qoʻyilgan.",
+      "Kiritma gap qatnashgani uchun qavs tinish belgisi qoʻyilgan.",
+      "Koʻchirma gap oldin muallif gapi keyin kelgani uchun verguldan soʻng tire tinish belgisi qoʻyilgan.",
+      "Yoyiq undalma gap oʻrtasida kelgani uchun vergul tinish belgisi qoʻyilgan."
+    ],
+    "correct_option_id": 0,
+    "explanation": "Gapda «qoʻying» soʻzi modal soʻz emas, undov (fe'ldan koʻchgan undov) vazifasida kelgan, shu bois A javobdagi fikr xato.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_13",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "\"Graf Monte-Kristo\" asari voqealari haqidagi toʻgʻri hukmni aniqlang.",
+    "options": [
+      "Danglar va Fernan qilmishlaridan pushaymon boʻlib, Dantes qamalganidan soʻng uning otasiga gʻamxoʻrlik qilishadi va uni moddiy jihatdan qoʻllab-quvvatlashadi.",
+      "Abbat Faria Dantesga nafaqat turli ilm-fan sirlarini oʻrgatadi, balki Monte-Kristo orolidagi xazina haqida ma'lumot berib, uning qamoqdan qochishiga zamin yaratadi.",
+      "Prokuror yordamchisi Vilfor Dantes olib kelgan maktubni oʻqigach, uning aybsizligiga ishonch hosil qiladi va zudlik bilan ozod etishga qaror qiladi.",
+      "Dantes If qal'asida oʻz kuchi bilan yolgʻiz oʻzi yerosti yoʻlini qaziydi hamda qamoqxona soqchilari bilan kelishib, yashirincha qochishga muvaffaq boʻladi."
+    ],
+    "correct_option_id": 1,
+    "explanation": "If qal'asida Abbat Faria Edmon Dantesga bilim beradi va Monte-Kristo orolidagi xazina xaritasini topshiradi.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_14",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Zulfiya Qurolboy qizining \"Tafakkur\" hikoyasidagi rais Eshboyev obrazi haqida toʻgʻri hukmni aniqlang.",
+    "options": [
+      "Qishloq aholisi va ularning bolalari kelajagi haqida qaygʻuradigan haqiqiy homiy.",
+      "Faqat oʻz manfaatini koʻzlaydigan, xalqni mensimaydigan zolim rahbar.",
+      "Odamlarga yarqiroq tomoni bilan koʻrinadigan, ammo va'dalari koʻpincha puch boʻlgan \"oy\"simon shaxs.",
+      "Qishloqdagi suv muammosini hal qilish uchun tinimsiz harakat qilayotgan fidoyi inson."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Hikoyada rais Eshboyev tashqi koʻrinishidan xalqparvar va saxiydak koʻrinsa-da, amalda va'dalari puch «oy»simon kishi sifatida tasvirlangan.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_15",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Sadriddin Ayniyning \"Sudxoʻrning oʻlimi\" qissasi haqidagi toʻgʻri hukmni aniqlang.",
+    "options": [
+      "Qissadagi voqealar asosan Qoʻqon xonligi saroyidagi tarixiy fitnalar va siyosiy oʻzgarishlarni yoritishga qaratilgan.",
+      "Asar qahramoni oʻzining butun boyligini el-yurt manfaati, ilm-ma'rifat tarqatish va maktablar qurish uchun sarflagan shaxs sifatida gavdalanadi.",
+      "Asar bosh qahramoni Qori Ishkamba obrazida ochkoʻzlik, xasislik va boylikka ortiqcha ruju qoʻyish kabi illatlar oʻtkir hajv ostiga olingan.",
+      "Qissada xalqning bosqinchilarga qarshi olib borgan mardona kurashi va jang maydonlaridagi qahramonliklari madh etilgan."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Qissada Qori Ishkamba timsolida oʻta xasislik, ochkoʻzlik va mol-dunyo hirsiga berilish illati fosh etilgan.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_16",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Abdulla Qodiriyning \"Oʻtkan kunlar\" romani xotimasida berilgan ushbu parcha haqidagi toʻgʻri hukmni aniqlang.\n\nQanoatsho Avliyo otadan yozar edi: «Oʻglingiz Otabek yana bir kishi bilan bizning qoʻshunda edi. Olmaota ustidagi oʻrus bilan toʻqunishmamizda birinchi safimizni shu ikki yigit oldi va qahramonona urushib shahid boʻldi. Men oʻz qoʻlim bilan ikkisini dafn etdim...»",
+    "options": [
+      "Otabek Kumushning vafotidan soʻng shaxsiy alamlarini unutish uchun qasddan oʻlim izlagani va siyosatdan qochgani ifodalangan.",
+      "Qoʻqon xonligi baribir Rossiya armiyasi oldida taslim boʻlishga majbur ekanligini tarixiy tasdiqlash ma'nosi ifodalangan.",
+      "Otabek kabi millatparvar yoshlarning asl gʻayrati ichki taxt talashishlarda emas, balki Vatan ozodligini tashqi bosqinchilardan asrash yoʻlida sarflanishi kerakligi gʻoyasi ilgari surilgan.",
+      "Faqat harbiy qon toʻkishlargina Otabekdek insonlarning ruhiy inqirozdan qutqara olishi ifodalangan."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Qodiriy Otabekning oʻlimini oʻzaro ichki nizolarda emas, balki yurt mustaqilligi uchun tashqi bosqinchilarga qarshi jangda koʻrsatish orqali milliy uygʻonish gʻoyasini ilgari surgan.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_17",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Shavkat Rahmonning \"Jangda oʻlgan emas\" she'ridan olingan ushbu parchani oʻqing va unda ifodalangan asosiy gʻoyani aniqlang.\n\nHar gal bahodirlar yiqilar ekan\nkurakka sanchilgan nomard tigʻidan,\nqayta tirilganday boʻlardi nogoh\nhar bir bolakayning qorachigʻida.\nIshongil, hech qachon seni aldamas\nsofdil elatlarning asotirlari,\nbirorta bahodir oʻlganmas jangda,\nqoʻrqoqlar oʻldirgan bahodirlarni.",
+    "options": [
+      "Nomard tigʻidan yiqilgan bahodirlarning fojiasi kelajak avlod qalbida dushmanga va xoinlarga nisbatan cheksiz nafrat va qasos oʻtini uygʻotadi.",
+      "Sofdil xalq asotirlaridagi bahodirlar obrazi avloddan avlodga oʻtib, yosh bolalarni jasorat hamda vatanparvarlik ruhida tarbiyalash uchun xizmat qiladi.",
+      "Qahramonlar xiyonat tufayli jismonan halok boʻlsa-da, ularning jasorati va mardlik ruhi kelajak avlod qalbida mangu yashaydi.",
+      "Haqiqiy bahodirlar ochiq jangda yengilmasligini kelajak avlod chuqur anglashi kerak, shundagina ular qahramonlarni qoʻrqoqlardan farqlay oladilar."
+    ],
+    "correct_option_id": 2,
+    "explanation": "She'rda mardlar jangda emas, xiyonat tigʻidan halok boʻlsa-da, ularning ruhi har bir avlod qalbida qayta tirilib, mangu yashashi tarannum etilgan.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_18",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Matn («Miya») mazmuniga xos boʻlgan ma'lumotni aniqlang.\n\nMatndan parcha: «Katta miya yarim sharlari insonning ongli faoliyati, fikrlash, xotira, nutq va sezgi jarayonlari bilan bogʻliq...»",
+    "options": [
+      "Tirik organizmlar miyasi 1300-1500 gramm keladi.",
+      "Katta miya yarimshari aqliy faoliyatni boshqaradi.",
+      "Miyacha ishlamasa, harakatlanish butunlay imkonsiz.",
+      "Katta miya signallarga zudlik bilan javob berish vazifasini bajaradi."
+    ],
+    "correct_option_id": 1,
+    "explanation": "Matnda katta miya yarim sharlari fikrlash, xotira, nutq kabi aqliy va ongli faoliyat bilan bogʻliq ekani bayon qilingan.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_19",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Matn («Miya») asosida moslashtiring.\n\n1. Miya insonning harakatlarini boshqaruvchi organ.\n2. Idrok qilish qobiliyati katta miya yarimshari bilan bogʻliq.\n3. Mutaxassislar miya tuzilishini toʻliq oʻrganmagan.\n4. Miya maxsus tizim orqali himoyalanmagan.\n\na) toʻgʻri   b) notoʻgʻri",
+    "options": [
+      "1,2,3-a; 4-b",
+      "1,3,4-a; 2-b",
+      "1,2-a; 3,4-b",
+      "2,3-a; 1,4-b"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Matnda miya bosh suyagi, maxsus suyuqlik va pardalar bilan himoyalangani aytilgan (4 — notoʻgʻri; 1, 2, 3 — toʻgʻri).",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_20",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Matn («Miya») mazmuniga mos shakllantirilmagan ma'lumotni aniqlang.\n\nMatndan parcha: «Miyaning tashqi qatlami miya poʻstlogʻi deb ataladi. Bu qatlam nerv hujayralarining juda zich joylashgan qismidan iborat...»",
+    "options": [
+      "Miya soʻgʻoni insonning hayotiy jarayonlarini boshqaradi.",
+      "Sinapslar neyronlarning ma'lumot berish jarayonini ta'minlaydi.",
+      "Katta miya yarim shari ikki qismdan iborat.",
+      "Katta miya tashqi qismida nerv hujayralari tarqoq."
+    ],
+    "correct_option_id": 3,
+    "explanation": "Matnda tashqi qatlam (miya poʻstlogʻi) da nerv hujayralari tarqoq emas, aksincha juda zich joylashgani qayd etilgan.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_21",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Raqamlab koʻrsatilgan gaplardan qaysi biri matn («Miya») mazmunida uslubiy xatolikni yuzaga keltirgan?\n\n1) Ushbu hujayralar bir-biri bilan murakkab aloqalar hosil qilib, axborotni qabul qilish, qayta ishlash va uzatish vazifasini bajaradi.\n2) Aynan shu qism orqali inson tashqi muhitdan kelayotgan axborotni qabul qiladi, uni tahlil qiladi va tegishli javob reaksiyalarini shakllantiradi.\n3) Agar miyacha faoliyati buzilsa, insonning yurishi yoki harakatlari notekis boʻlib qolishi mumkin.\n4) Shuning uchun miyaning tuzilishi, funksiyalari, nerv tizimi faoliyatini oʻrganish biologiya, tibbiyot va fizika fanlarining eng muhim yoʻnalishlaridan biri hisoblanadi.",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correct_option_id": 3,
+    "explanation": "4-gapda miya va nerv tizimini oʻrganadigan fanlar qatorida psixologiya/neyrofiziologiya oʻrniga «fizika» fani nooʻrin keltirilgan.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_22",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Matn («Miya») mazmuniga mos toʻgʻri shakllantirilmagan gapni aniqlang.\n\nMatndan parcha: «Inson miyasida taxminan 80-100 milliard neyron mavjud boʻlib, har bir neyron minglab boshqa hujayralar bilan sinapslar orqali bogʻlanadi».",
+    "options": [
+      "Miya miyacha, katta miya va miya soʻgʻonidan iborat.",
+      "Miya soʻgʻoni faoliyati buzilsa, inson hayoti xavf ostida qoladi.",
+      "Inson miyasi javob reaksiyalarini boshqaradi.",
+      "Inson miyasi 800 milliard neyronlardan iborat."
+    ],
+    "correct_option_id": 3,
+    "explanation": "Matnda neyronlar soni 800 milliard emas, 80–100 milliard ekanligi koʻrsatilgan.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_23",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Togʻay Murodning «Otamdan qolgan dalalar» asaridan olingan parcha mazmuni haqida berilgan toʻgʻri hukmni aniqlang.",
+    "options": [
+      "Kelajak avlod hayotini qurbon qilish evaziga shuhrat choʻqqisiga intilayotgan rahbarlar qoralangan.",
+      "Millat ravnaqi yoʻlida oʻzligidan voz kechgan kimsalarning ayanchli qismati tasvirlangan.",
+      "Kommunistik partiyaga boʻlgan sadoqati tufayli hayotini mehnatga bagʻishlagan millat yoshlari ulugʻlangan.",
+      "Inson qadr-qimmatining oyoqosti qilinishiga sabab boʻlgan siyosiy tuzum tanqid qilingan."
+    ],
+    "correct_option_id": 3,
+    "explanation": "Parchada maktab bolalarining ogʻir paxta mehnatiga jalb qilinishi, ularning sogʻligʻi va bolaligini tortib olgan mustabid tuzum tanqid ostiga olingan.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_24",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Parchada (1) raqami bilan ajratib koʻrsatilgan qism (direktorning nutqi) mazmuni haqidagi toʻgʻri hukmni aniqlang.",
+    "options": [
+      "Ta'lim sohasidagi ilm-fandan yiroq kimsalarning faoliyati tanqid qilingan.",
+      "Oʻz qadriyatlari va e'tiqodini unutgan millat kimsalarining qiyofasi aks etgan.",
+      "Mansab va shon-shuhrat uchun oʻzligidan kechgan rahbarlar tanqid qilingan.",
+      "Kommunistik partiya fidoyi rahbarlar xizmatiga befarq emasligi ifodalangan."
+    ],
+    "correct_option_id": 1,
+    "explanation": "Direktorning partiya safiga kirganidan faxrlanib, egizak qizlariga Roza Lyuksemburg va Klara Setkin ismlarini qoʻyishi milliy qadriyatlaridan yiroqlashgan kimsa qiyofasini koʻrsatadi.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_25",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Parchada (2) raqami bilan ajratib koʻrsatilgan qism (oppoq soch odamning bolalar bilan koʻrishishi va hasrati) mazmuni haqidagi toʻgʻri hukmni aniqlang.",
+    "options": [
+      "Adolatsiz tuzum siyosatini anglashga qodir boʻlgan ziyoli kimsalar qiyofasi aks etgan.",
+      "Millat yoshlari taqdiriga befarq boʻlmagan kishining hukumat rahbarlariga nafrati aks etgan.",
+      "Millat boshiga yogʻilayotgan kulfatlarning yagona sababi paxta siyosati ekani tasvirlangan.",
+      "Kommunistik partiya xizmatiga bel bogʻlagan vijdonli rahbarlar qiyofasi tasvirlangan."
+    ],
+    "correct_option_id": 0,
+    "explanation": "Rayon xalq maorifi mudiri bolalarning qadoq qoʻllari va qiyshaygan yelkalarini koʻrib, tuzum siyosati bolalikni oʻgʻirlayotganini anglaydi.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_26",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Parchada (3) raqami bilan ajratib koʻrsatilgan qism («Koʻchma Qizil Bayroq» va ajdodlar haqidagi nutq) mazmuni haqidagi toʻgʻri hukmni aniqlang.",
+    "options": [
+      "Millat himoyasi uchun hukumatga qarshi kurashga shaylangan kishining isyoni aks etgan.",
+      "Tuzum siyosati tufayli ajdodlari izidan bora olmagan avlodning qismati ifoda qilingan.",
+      "E'tiqodsizligi tufayli kommunizm siyosatiga aldangan millat kishilari tanqid qilingan.",
+      "Mustamlakachilik siyosatining abadiy emasligi, roʻshnolik kunlarga umidvorlik aks etgan."
+    ],
+    "correct_option_id": 1,
+    "explanation": "«Bizning yurtga Amir Temurlar, Boburlar, Ulugʻbeklar kerak... Ammo sizlar Temur boʻlolmaysizlar...» soʻzlari orqali ajdodlari izidan borish imkonidan mahrum qilingan avlod taqdiri aks ettirilgan.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_27",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Asar parchasi («Otamdan qolgan dalalar») haqidagi xato hukmni aniqlang.",
+    "options": [
+      "Ma'naviyatdan yiroq xalqning qullikka yuz tutishi tanqid qilingan.",
+      "Erkidan mahrum mustamlaka millatning fojiasi tasvirlangan.",
+      "Qadr-qimmati toptalayotgan xalqning ayanchli ahvoli aks etgan.",
+      "Tuzum siyosati tufayli hayoti barbod boʻlayotgan yoshlar tasvirlangan."
+    ],
+    "correct_option_id": 0,
+    "explanation": "Asarda xalqning oʻzi «ma'naviyatdan yiroq» qilib ayblanmagan, balki mustabid tuzum siyosati tufayli bolalar va xalqning qadr-qimmati toptalgani fosh etilgan.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_28",
+    "type": "quiz",
+    "bolim": "Mumtoz adabiyot",
+    "question": "Alisher Navoiyning «Har tikan bu gʻunchadek koʻnglumda paykon bogʻladi...» gʻazalining 1- va 2-baytlari toʻgʻri izohlangan qatorni belgilang.\n\n1. Har tikan bu gʻunchadek koʻnglumda paykon bogʻladi,\nEy jigar pargolasi, sensiz ichim qon bogʻladi.\n2. Sendin ayrilmoq koʻngulga mumkin ermas to abad,\nChun sening birla azaldin ahd-u paymon bogʻladi.",
+    "options": [
+      "Har ikki baytda ham tazod san'ati mavjud.",
+      "Har ikki baytda ham istiora san'ati qoʻllangan.",
+      "Yorning koʻngildan ayrilishi umuman mumkin emasligi bayon qilingan.",
+      "Undalmani qoʻllash orqali oshiq oʻz koʻngliga ishora qilgan."
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_29",
+    "type": "quiz",
+    "bolim": "Mumtoz adabiyot",
+    "question": "Gʻazal baytlari tahlili notoʻgʻri izohlangan qatorni belgilang.",
+    "options": [
+      "2-baytda koʻngil va ma'shuqa ahd qilgani bayon qilingan.",
+      "3-baytda oshiq koʻngli qonga toʻlgani ta'kidlangan.",
+      "4-baytda oshiqqa yor hech ham yorugʻ kunlarning xabarini bermagani bayon etilgan.",
+      "6-baytda bolalar tuproq bilan teng qilgan gullarni yaxshi bogʻbon yana tiklay olishi bayon qilingan."
+    ],
+    "correct_option_id": 3,
+    "explanation": "6-baytda xazon bolasi tuproqqa teng qilmagan guldastani qaysi dehqon bogʻladi ekan, deya ritorik soʻroq qoʻyilgan (tiklay olishi aytilmagan).",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_30",
+    "type": "quiz",
+    "bolim": "Mumtoz adabiyot",
+    "question": "Gʻazalda qaysi oʻxshatish mavjud emas?",
+    "options": [
+      "Oshiq koʻngli gʻunchaga qiyoslangan.",
+      "Tikan tigʻga qiyoslangan.",
+      "Oshiq oyogʻi bogʻlangan kishidek ta'kidlangan.",
+      "Oshiq koʻz yoshi qonga qiyoslangan."
+    ],
+    "correct_option_id": 1,
+    "explanation": "1-baytda tikan «tigʻ»ga emas, balki «paykon»ga (kamon oʻqining uchiga) oʻxshatilgan.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_31",
+    "type": "quiz",
+    "bolim": "Mumtoz adabiyot",
+    "question": "Quyidagi she'riy san'at(lar)ning qaysilari gʻazalda mavjud emas?\n\n1. Husni ta'lil — chiroyli dalillash;\n2. Kalomi jome' — nasihat yoki shikoyat qilish;\n3. Ta'did — sanash ohangida soʻzlarni yoki jumlalarni keltirish.",
+    "options": [
+      "1, 3",
+      "faqat 1",
+      "2, 3",
+      "faqat 3"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Gʻazalda husni ta'lil va kalomi jome' san'atlari mavjud, faqat 3-banddagi ta'did san'ati qoʻllanmagan.",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_32",
+    "type": "quiz",
+    "bolim": "Mumtoz adabiyot",
+    "question": "Gʻazal haqidagi toʻgʻri hukmni aniqlang.",
+    "options": [
+      "Gʻazalda mutlaq qofiya qoʻllangan.",
+      "Gʻazal ramali musammani maqsur vaznida bitilgan.",
+      "Yoyiq radif qoʻllangan.",
+      "Gʻazal an'anaviy baytda bitilgan."
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D (Gʻazal 7 baytdan iborat an'anaviy hajmda bitilgan; qofiyasi muqayyad: qon, paymon, marjon...; radifi sodda: «bogʻladi»).",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r7_33",
+    "type": "quiz",
+    "bolim": "Sintaksis",
+    "question": "Gaplar (33, 34, 35) va sintaktik tahlilga oid izohlar (A–F) ni oʻzaro toʻgʻri moslashtiring.\n\n33. Ularning bir-birlari (bu holatni men avval koʻrmagan edim), kichkintoylarga boʻlgan mehrlari menga yoqdi.\n34. Dedi: Nedur senga olamda pesha?\nDedi: Ishq ichra majnunliq hamesha.\n35. Ey qorni och, sabr qil, hayotda har bir non boʻlagi mehnat bilan topiladi.\n\nA) Ritorik soʻroq gap; B) Ajratilgan boʻlakli gap; C) Undalmali gap; D) Kiritma gap; E) Toʻliqsiz gap; F) Uyushiq boʻlakli gap",
+    "options": [
+      "33-D; 34-E; 35-C",
+      "33-B; 34-A; 35-C",
+      "33-D; 34-A; 35-F",
+      "33-B; 34-E; 35-C"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha: 33 — «(bu holatni men avval koʻrmagan edim)» kiritma gap (D); 34 — «Ishq ichra majnunliq hamesha» kesimi tushirilgan toʻliqsiz gap (E); 35 — «Ey qorni och» undalmali gap (C).",
+    "manba": "RASH TESTI-7 (01.10.2026), Iqro jamoasi",
+    "javob_turi": "kalit"
   }
  ]
 }
