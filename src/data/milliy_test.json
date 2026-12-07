@@ -7778,6 +7778,2007 @@
     "explanation": "Kalit boʻyicha toʻgʻri javob: a) adolatli va yaxshi xulqli bo'lish; b) shoh dengizga – xalq ariqqa.",
     "manba": "RASH TEST - 7 (aprel), Iqro jamoasi",
     "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_1",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Qaysi qatordagi barcha so'zlar imloviy jihatdan to'g'ri yozilgan?",
+    "options": [
+      "yuzma-yuz, dilozor, g'ishtin",
+      "ma'naviy-ma'rifiy, saroybon, o'qituvchi",
+      "ko'p yillik, barcha, tashrif",
+      "yangi yil, xalqaro, ilmiy"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A (yuzma-yuz, dilozor, g'ishtin).",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_2",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan gapda imloviy xatoliklarning qaysi turlari uchraydi?\n\nBugungi kunda yoshlarimizning ilm-fan, madaniyat va san'at sohalarida erishayotgan yutuqlari barchamizni quvontiradi, albatta.",
+    "options": [
+      "Unli yoki undosh harflar imlosiga oid",
+      "Qo'shib yoki ajratib yozish imlosiga oid",
+      "Chiziqcha bilan yozish imlosiga oid",
+      "Imloviy xatolik yo'q"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D (Imloviy xatolik yo'q).",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_3",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "So'zlarning leksik tahlili to'g'ri berilgan qatorni toping.",
+    "options": [
+      "ko'rkam — sinonimi: go'zal; antonimi: xunuk",
+      "baland — sinonimi: yuksak; antonimi: qisqa",
+      "tez — sinonimi: sekin; antonimi: chaqqon",
+      "to'g'ri — sinonimi: rost; antonimi: yolg'on"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_4",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "\"Yorug'\" so'zi bilan nutqda ma'nodosh bo'la oladigan so'zlar sonini aniqlang.\n\n1. nurli\n2. ravshan\n3. qorong'i\n4. tiniq\n5. ziyo",
+    "options": [
+      "ikkitasi",
+      "uchtasi",
+      "to'rttasi",
+      "barchasi"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (uchtasi).",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_5",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "She'riy parchadagi qo'shimchalar uslubiyatiga oid to'g'ri hukmni aniqlang.",
+    "options": [
+      "Kelishik qo'shimchasi uslubiy jihatdan xato qo'llangan",
+      "So'z yasovchi qo'shimcha ortiqcha qo'llangan",
+      "Shakl yasovchi qo'shimcha me'yorida qo'llangan",
+      "Barcha qo'shimchalar uslubiy jihatdan noto'g'ri"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_6",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "So'z ma'nosi noto'g'ri izohlangan javobni aniqlang.",
+    "options": [
+      "Zukko — tez fahmlaydigan, idrokli, ziyrak",
+      "Mashaqqat — og'ir mehnat, qiyinchilik",
+      "Sabr — chidam, bardosh",
+      "Xasis — saxiy, qo'li ochiq"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_7",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Gapdagi qo'shimchalar tahliliga oid to'g'ri hukmni toping.",
+    "options": [
+      "Faqat so'z yasovchi qo'shimchalar qatnashgan",
+      "Kelishik va egalik qo'shimchalari mavjud",
+      "Nisbat qo'shimchalari qo'llanmagan",
+      "Daraja qo'shimchasi xato yozilgan"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_8",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Parchadagi fe'llar haqidagi hukmlardan nechtasi to'g'ri?",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "to'rttasi"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (ikkitasi).",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_9",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan gaplardagi ot turkumiga xos xususiyatlarni aniqlang.",
+    "options": [
+      "1, 2",
+      "2, 3",
+      "1, 3",
+      "3, 4"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (1, 3).",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_10",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Gapning sintaktik tahlili haqidagi noto'g'ri hukmni aniqlang.",
+    "options": [
+      "Gap ikki bosh bo'lakli",
+      "Ega ot bilan ifodalangan",
+      "Kesim sodda fe'l bilan ifodalangan",
+      "Gapda ajratilgan bo'lak mavjud"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_11",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Gapdagi so'zlarning mazmun va grammatik bog'lanishi to'g'ri ko'rsatilgan qatorni aniqlang.",
+    "options": [
+      "A — B",
+      "B — C",
+      "C — D",
+      "A — D"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_12",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Tinish belgilariga oid moslikni aniqlang.",
+    "options": [
+      "1-a; 2-b; 3-c",
+      "1-b; 2-a; 3-c",
+      "1-c; 2-b; 3-a",
+      "1-a; 2-c; 3-b"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (1-b; 2-a; 3-c).",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_13",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "She'riy parchaning asosiy g'oyasi qaysi javobda to'g'ri ifodalangan?",
+    "options": [
+      "Vatan tuyg'usi va sadoqat",
+      "Tabiat go'zalligini madh etish",
+      "Insoniy qadr va ma'naviyat",
+      "O'tkinchi dunyo tasviri"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_14",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Badiiy asardagi ajratib ko'rsatilgan so'z nimani anglatadi?",
+    "options": [
+      "umr mazmuni",
+      "ozodlik",
+      "haqiqat",
+      "sadoqat"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A (umr mazmuni).",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_15",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Asar yakunidagi badiiy xulosa nimaga qaratilgan?",
+    "options": [
+      "Adolat tantanasiga",
+      "Ijtimoiy tengsizlikni fosh etishga",
+      "Tabiat uyg'unligiga",
+      "Xayoliy orzularga"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_16",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Qahramon kechinmalari va xatti-harakatiga oid to'g'ri fikrni toping.",
+    "options": [
+      "Qahramon vaziyatga befarq qaraydi",
+      "Qahramon haqiqat yo'lida qat'iyat ko'rsatadi",
+      "Qahramon o'z aybini boshqalarga yuklaydi",
+      "Qahramon maqsadidan voz kechadi"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_17",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Asar tahliliga oid noto'g'ri hukmni aniqlang.",
+    "options": [
+      "Syujet keskin konfliktga qurilgan",
+      "Obrazlar tizimi murakkab",
+      "Asarda tarixiy voqealar umuman tilga olinmagan",
+      "Muallif pozitsiyasi aniq seziladi"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_18",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Ilmiy matn mazmuniga mos javobni aniqlang.",
+    "options": [
+      "Ilmiy kashfiyotlar faqat nazariy ahamiyatga ega",
+      "Zamonaviy texnologiyalar tadqiqot imkoniyatlarini kengaytiradi",
+      "Jarayon o'zgarishsiz qoladi",
+      "Matnda hech qanday fakt keltirilmagan"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_19",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Matn asosida to'g'ri moslikni belgilang.",
+    "options": [
+      "1-a; 2-b",
+      "1-b; 2-a",
+      "1-a; 2-c",
+      "1-c; 2-b"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_20",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Ajratib ko'rsatilgan jumlalarning qaysi birida uslubiy xatolik mavjud?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (3).",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_21",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Matn mazmuniga zid bo'lgan javobni toping.",
+    "options": [
+      "Kuzatuvlar yangi ma'lumotlar beradi",
+      "Hodisa o'zaro bog'liq omillarga ega",
+      "Jarayon to'liq o'rganilib bo'lingan va savol qolmagan",
+      "Tahlil natijalari amaliyotda qo'llanadi"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_22",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Matnda keltirilgan asosiy sabab-oqibat munosabatini aniqlang.",
+    "options": [
+      "A sababli B yuzaga keladi",
+      "B sababli A yo'qoladi",
+      "Sabab va oqibat o'rtasida bog'liqlik yo'q",
+      "Oqibat sababdan oldin keladi"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_23",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "Badiiy matnning umumiy mazmuniga mos javobni belgilang.",
+    "options": [
+      "Insoniy munosabatlar va mas'uliyat",
+      "Sayohat va sarguzashtlar",
+      "Tarixiy jang lavhasi",
+      "Tabiat hodisalari tavsifi"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_24",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "Asosiy obrazga berilgan noto'g'ri ta'rifni aniqlang.",
+    "options": [
+      "Vaziyatni to'g'ri baholay oladi",
+      "O'zgarishlarga moslashadi",
+      "Hech qachon xato qilmaydi va mulohazasiz harakatlanadi",
+      "Atrofdagilar bilan muloqotga kirishadi"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_25",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "Matndagi [1] belgi bilan ajratilgan gapning ma'nosi nimadan iborat?",
+    "options": [
+      "E'tiroz va tanbeh",
+      "Rozilik va mamnuniyat",
+      "Beqarorlik",
+      "Bezorilik"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_26",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "Ikkinchi qahramon xarakteriga mos ta'rifni toping.",
+    "options": [
+      "Sodda va samimiy",
+      "Qattiqqo'l va talabchan",
+      "Befarq va loqayd",
+      "Shubhali va ehtiyotkor"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_27",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "Matndagi [2] belgi bilan ajratilgan gap qanday maqsadda qo'llangan?",
+    "options": [
+      "Fikrni umumlashtirish uchun",
+      "Savol-javobni keskinlashtirish uchun",
+      "Tabiatni tasvirlash uchun",
+      "Xulosani yakunlash uchun"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_28",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "G'azal matla'si haqidagi noto'g'ri fikrni toping.",
+    "options": [
+      "Qofiya va radif uyg'unligi saqlangan",
+      "Lirik qahramon holati ifodalangan",
+      "Baytda hech qanday badiiy tasvir vositasi qo'llanmagan",
+      "Fikr ravon va ta'sirchan bayon etilgan"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_29",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "G'azalda qaysi badiiy tasvir yetakchilik qiladi?",
+    "options": [
+      "Ishq va sadoqat tasviri",
+      "Fasllar almashinuvi",
+      "Harbiy yurish manzarasi",
+      "Hunarmandchilik hayoti"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_30",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "G'azalda qo'llangan badiiy san'atlarni aniqlang.",
+    "options": [
+      "Tashbih va talmeh",
+      "Tazod va husni ta'lil",
+      "Istiora va mubolag'a",
+      "Tajnis va iyhom"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_31",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "Baytlar mazmuni to'g'ri izohlangan qatorni aniqlang.",
+    "options": [
+      "1-baytda xulosa chiqarilgan",
+      "O'rta baytlarda kechinmalar chuqurlashtirilgan",
+      "Maqta'da tabiat tasvirlangan",
+      "Barcha baytlar bir xil mazmunga ega"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_32",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "G'azal maqta'si haqidagi to'g'ri fikrni toping.",
+    "options": [
+      "Shoir taxallusi qo'llangan va yakuniy xulosa berilgan",
+      "Taxallus ishlatilmagan",
+      "Fikr yarim qoldirilgan",
+      "Faqat savol shaklida yakunlangan"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_33",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapning sintaktik tuzilishiga ko'ra turini aniqlang.",
+    "options": [
+      "Ikki bosh bo'lakli gap",
+      "Shaxsi topilmaydigan gap",
+      "Atov gap",
+      "So'z-gap"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_34",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapdagi sintaktik hodisani belgilang.",
+    "options": [
+      "Undalma",
+      "Kirish so'z",
+      "Ajratilgan bo'lak",
+      "Uyumushiq bo'lak"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_35",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapdagi ajratilgan bo'lak turini aniqlang.",
+    "options": [
+      "Ajratilgan aniqlovchi",
+      "Ajratilgan to'ldiruvchi",
+      "Ajratilgan hol",
+      "Ajratilgan izohlovchi"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_36",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Har ikkala izohga mos keladigan shakldosh so'zni yozing.",
+    "answer": "soʻz",
+    "explanation": "Kalit rasmidagi 36-savol javobiga muvofiq yozilgan.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_37",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapda qo'llanilishi lozim bo'lgan tinish belgilarining ketma-ketligini yozing.",
+    "answer": ": , .",
+    "explanation": "Kalit rasmidagi 37-savol javobiga muvofiq yozilgan.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_38",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapdagi uslubiy xatolikka sabab bo'lgan qo'shimchani aniqlang.",
+    "answer": "ning",
+    "explanation": "Kalit rasmidagi 38-savol javobiga muvofiq yozilgan.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_39",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Ajratib ko'rsatilgan sintaktik birlik turini yozing.",
+    "answer": "toʻliqsiz gap",
+    "explanation": "Kalit rasmidagi 39-savol javobiga muvofiq yozilgan.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_40",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapdagi so'zlar bog'lanishini tahlil qiling (a va b).",
+    "answer": {
+      "a": "aniqlanmish",
+      "b": "uyushgan boʻlak"
+    },
+    "explanation": "Kalit rasmidagi 40-savol javobiga muvofiq yozilgan.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_41",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Berilgan gaplarni bog'lovchi vosita yordamida bog'lang va qo'shma gap turini ko'rsating (a va b).",
+    "answer": {
+      "a": "lekin",
+      "b": "bogʻlangan qoʻshma gap"
+    },
+    "explanation": "Kalit rasmidagi 41-savol javobiga muvofiq yozilgan.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_42",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "She'riy parchadagi she'riy san'atlarni aniqlang (a va b).",
+    "answer": {
+      "a": "tashbih",
+      "b": "mubolagʻa"
+    },
+    "explanation": "Kalit rasmidagi 42-savol javobiga muvofiq yozilgan.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_43",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Qofiyadagi raviyni va qofiya turini ko'rsating (a va b).",
+    "answer": {
+      "a": "r",
+      "b": "mutlaq"
+    },
+    "explanation": "Kalit rasmidagi 43-savol javobiga muvofiq yozilgan.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r8_44",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Qit'a mazmunini tahlil qiling va savollarga javob yozing (a va b).",
+    "answer": {
+      "a": "adolatli boʻlish",
+      "b": "shoh dengizga – xalq ariqqa"
+    },
+    "explanation": "Kalit rasmidagi 44-savol javobiga muvofiq yozilgan.",
+    "manba": "RASH TEST - 8 (aprel), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_1",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Imloviy jihatdan barcha so'zlar to'g'ri yozilgan qatorni aniqlang.",
+    "options": [
+      "me'morchilik, hunarmand, taassurot",
+      "memorchilik, hunarmand, tasurot",
+      "me'morchilik, hunarmandchilik, tasurot",
+      "memorchilik, hunarmandchilik, taassurot"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_2",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Gapda qaysi imloviy xatolik turi kuzatilgan?",
+    "options": [
+      "Unli yoki undosh harflar imlosi",
+      "Qo'shib yoki ajratib yozish imlosi",
+      "Chiziqcha bilan yozish imlosi",
+      "Bosh harflar imlosi"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_3",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "So'zlarning leksik munosabatlari to'g'ri berilgan javobni aniqlang.",
+    "options": [
+      "sinonim",
+      "antonim",
+      "omonim",
+      "paronim"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_4",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan so'z bilan nutqda ma'nodosh bo'la oladigan birliklar sonini aniqlang.",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "to'rttasi"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (uchtasi).",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_5",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Qo'shimchalar uslubiyatiga oid to'g'ri hukmni toping.",
+    "options": [
+      "1, 2",
+      "2, 3",
+      "1, 3",
+      "3, 4"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (1, 3).",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_6",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "So'z ma'nosi noto'g'ri izohlangan qatorni aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_7",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Gapdagi qo'shimchalar tahliliga oid to'g'ri hukmni belgilang.",
+    "options": [
+      "1, 2",
+      "2, 4",
+      "1, 3",
+      "3, 4"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (2, 4).",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_8",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Parchadagi fe'llarga oid noto'g'ri hukmlar sonini aniqlang.",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "to'rttasi"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (ikkitasi).",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_9",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Ot turkumiga oid to'g'ri birliklarni ko'rsating.",
+    "options": [
+      "1, 2, 3",
+      "2, 3, 4",
+      "1, 3, 5",
+      "2, 4, 6"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (1, 3, 5).",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_10",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Gap tahliliga oid noto'g'ri fikrni toping.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_11",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "So'zlarning mazmun va grammatik bog'lanishi to'g'ri ko'rsatilgan javobni aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_12",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Tinish belgilariga oid moslikni aniqlang.",
+    "options": [
+      "1-a; 2-b; 3-c",
+      "1-b; 2-c; 3-a",
+      "1-c; 2-a; 3-b",
+      "1-b; 2-a; 3-c"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (1-b; 2-c; 3-a).",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_13",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "She'riy parchaning mazmun-mohiyatini aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_14",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Ajratib ko'rsatilgan so'z orqali ifodalangan tushunchani toping.",
+    "options": [
+      "vaqt",
+      "hayot",
+      "orzu",
+      "haqiqat"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (hayot).",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_15",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Asar yakunidagi xulosani aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_16",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Qahramon xatti-harakati bilan bog'liq savolga to'g'ri javob bering.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_17",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Asar tahliliga oid noto'g'ri hukmni aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_18",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Ilmiy matn mazmuniga mos javobni toping.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_19",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Matn asosida moslashtiring.",
+    "options": [
+      "1-a; 2-b",
+      "1-b; 2-a",
+      "1-c; 2-b",
+      "1-a; 2-c"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_20",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Ajratib ko'rsatilgan jumlalardan qaysi biri uslubiy g'alizlikni keltirib chiqaradi?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (3).",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_21",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Matn mazmuniga xos bo'lmagan javobni belgilang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_22",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Matnga ko'ra asosiy omilni aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_23",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "Badiiy matnning umumiy mazmuniga mos javobni toping.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_24",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "Asosiy qahramonga berilgan noto'g'ri ta'rifni aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_25",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "[1] raqamli gap mazmunini aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_26",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "Ikkinchi qahramonga berilgan to'g'ri ta'rifni toping.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_27",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "[2] raqamli gap mazmunini aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_28",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "G'azal matla'si haqidagi noto'g'ri fikrni aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_29",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "G'azalda qaysi tasvir mavjud?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_30",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "G'azalda qo'llangan badiiy san'atlarni toping.",
+    "options": [
+      "1, 2",
+      "2, 4",
+      "faqat 4",
+      "2, 3, 4"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_31",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "Baytlar mazmuni to'g'ri tahlil qilingan qatorni belgilang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_32",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "G'azal maqta'si to'g'ri tahlil qilingan javobni aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_33",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapning sintaktik tuzilishini aniqlang.",
+    "options": [
+      "Ikki bosh bo'lakli gap",
+      "Shaxsi umumlashgan gap",
+      "Ajratilgan bo'lakli gap",
+      "Undalmali gap"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_34",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapning sintaktik xususiyatini belgilang.",
+    "options": [
+      "Ikki bosh bo'lakli gap",
+      "Shaxsi umumlashgan gap",
+      "Ajratilgan bo'lakli gap",
+      "Undalmali gap"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_35",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapdagi sintaktik birlik turini aniqlang.",
+    "options": [
+      "Ikki bosh bo'lakli gap",
+      "Shaxsi umumlashgan gap",
+      "Ajratilgan bo'lakli gap",
+      "Undalmali gap"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_36",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Har ikkala izohga mos shakldosh so'zni yozing.",
+    "answer": "koʻz",
+    "explanation": "Kalit rasmidagi 36-savol javobiga muvofiq yozilgan.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_37",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapdagi tinish belgilarining to'g'ri ketma-ketligini yozing.",
+    "answer": ": , ; .",
+    "explanation": "Kalit rasmidagi 37-savol javobiga muvofiq yozilgan.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_38",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapda uslubiy xatolikka sabab bo'lgan qo'shimchani aniqlang.",
+    "answer": "da",
+    "explanation": "Kalit rasmidagi 38-savol javobiga muvofiq yozilgan.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_39",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Ajratib ko'rsatilgan sintaktik birlik turini yozing.",
+    "answer": "toʻliqsiz gap",
+    "explanation": "Kalit rasmidagi 39-savol javobiga muvofiq yozilgan.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_40",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "So'zlarning mazmun va grammatik bog'lanishini tahlil qiling (a va b).",
+    "answer": {
+      "a": "kesim",
+      "b": "uyushgan boʻlak"
+    },
+    "explanation": "Kalit rasmidagi 40-savol javobiga muvofiq yozilgan.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_41",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gaplarni grammatik bog'lang va qo'shma gap turini ko'rsating (a va b).",
+    "answer": {
+      "a": "shuning uchun",
+      "b": "ergashgan qoʻshma gap"
+    },
+    "explanation": "Kalit rasmidagi 41-savol javobiga muvofiq yozilgan.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_42",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "She'riy parchadagi she'riy san'atlarni aniqlang (a va b).",
+    "answer": {
+      "a": "tashbih",
+      "b": "talmeh"
+    },
+    "explanation": "Kalit rasmidagi 42-savol javobiga muvofiq yozilgan.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_43",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Qofiyadagi raviyni va qofiya turini ko'rsating (a va b).",
+    "answer": {
+      "a": "n",
+      "b": "mutlaq"
+    },
+    "explanation": "Kalit rasmidagi 43-savol javobiga muvofiq yozilgan.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_ap_44",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Qit'a mazmunini tahlil qiling va savollarga javob yozing (a va b).",
+    "answer": {
+      "a": "adolatli boʻlish",
+      "b": "shoh dengizga – xalq ariqqa"
+    },
+    "explanation": "Kalit rasmidagi 44-savol javobiga muvofiq yozilgan.",
+    "manba": "Aprel imtihonida tushgan savollar, Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_1",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Imloviy jihatdan barcha so'zlar to'g'ri yozilgan qatorni aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_2",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Gapda imloviy xatoliklarning qaysi turlari uchraydi?",
+    "options": [
+      "1, 3",
+      "2, 3",
+      "1, 2",
+      "2, 3, 4"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (1, 2).",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_3",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "So'zlarning leksik tahlili to'g'ri ko'rsatilgan qatorni toping.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_4",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan so'z bilan ma'nodosh bo'la oladigan birliklar sonini aniqlang.",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "to'rttasi"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (uchtasi).",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_5",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Qo'shimchalar uslubiyatiga oid to'g'ri hukmni aniqlang.",
+    "options": [
+      "1, 2, 3",
+      "2, 3, 4",
+      "1, 2, 5",
+      "3, 4, 5"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (1, 2, 5).",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_6",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "So'z va ma'nosi xato izohlangan javobni toping.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_7",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Gapdagi qo'shimchalar haqidagi to'g'ri hukmni aniqlang.",
+    "options": [
+      "1, 2, 4",
+      "1, 4",
+      "1, 3",
+      "1, 4, 5"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (1, 4).",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_8",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Parchadagi fe'llar haqidagi noto'g'ri hukmlar sonini belgilang.",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "to'rttasi"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (uchtasi).",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_9",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Har ikkala parchada ham ishtirok etgan otga xos birliklarni toping.",
+    "options": [
+      "1, 2, 4, 5",
+      "2, 5, 6",
+      "1, 3, 5",
+      "1, 3, 4, 6"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (1, 3, 5).",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_10",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Parcha haqidagi xato hukmni aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_11",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Gapdagi so'zlarning mazmun va grammatik bog'lanishi to'g'ri ko'rsatilgan qatorni aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_12",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Tinish belgilariga oid moslikni aniqlang.",
+    "options": [
+      "1-b; 2-d,e; 3-a,c",
+      "1-d,c; 2-a,e; 3-b",
+      "1-b,c; 2-d,e; 3-a",
+      "1-b,c; 2-d; 3-a,e"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_13",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "She'riy parchaning mazmunini to'g'ri izohlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_14",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Ajratib ko'rsatilgan so'zda nima nazarda tutilgan?",
+    "options": [
+      "vaqt",
+      "olam",
+      "hayot",
+      "erkinlik"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (hayot).",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_15",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Asar yakunidagi manzara qanday xulosaga yetaklaydi?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_16",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Qahramonga qilingan bo'hton mazmunini aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_17",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Roman haqidagi noto'g'ri hukmni aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_18",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Matn mazmuniga mos javobni toping.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_19",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Moslashtiring.",
+    "options": [
+      "1-a; 2-d",
+      "1-a; 2-c",
+      "1-d; 2-b",
+      "1-b; 2-a"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_20",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Ajratib ko'rsatilgan jumlalardan qaysi biri matn mazmunida uslubiy g'alizlikni keltirib chiqarmoqda?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C (3).",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_21",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Matn mazmuniga xos bo'lmagan javobni aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_22",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Ilmiy matn)",
+    "question": "Qaysi omil o'rganish asosi bo'lib xizmat qildi?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_23",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "Asarning umumiy mazmuniga xos javobni belgilang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_24",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "Qahramonga berilgan noto'g'ri ta'rifni toping.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_25",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "[1] raqami bilan ajratilgan gap ma'nosini aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_26",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "Qahramonga berilgan to'g'ri ta'rifni toping.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_27",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (Badiiy matn)",
+    "question": "[2] raqami bilan ajratilgan gap ma'nosini aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_28",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "G'azal matla'si haqidagi noto'g'ri fikrni aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_29",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "G'azalda qaysi tasvir mavjud?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_30",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "G'azalda qaysi badiiy san'atlar mavjud?",
+    "options": [
+      "1, 2",
+      "2, 4",
+      "faqat 4",
+      "2, 3, 4"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_31",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "Baytlar mazmuni to'g'ri tahlil qilingan qatorni belgilang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_32",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi (G'azal tahlili)",
+    "question": "G'azal maqta'si to'g'ri tahlil qilingan qatorni aniqlang.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_33",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring.",
+    "options": [
+      "Ikki bosh bo'lakli gap",
+      "Shaxsi (egasi) umumlashgan gap",
+      "Ajratilgan bo'lakli gap",
+      "Undalmali gap",
+      "So'z-gap",
+      "Atov gap"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_34",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring.",
+    "options": [
+      "Ikki bosh bo'lakli gap",
+      "Shaxsi (egasi) umumlashgan gap",
+      "Ajratilgan bo'lakli gap",
+      "Undalmali gap",
+      "So'z-gap",
+      "Atov gap"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_35",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring.",
+    "options": [
+      "Ikki bosh bo'lakli gap",
+      "Shaxsi (egasi) umumlashgan gap",
+      "Ajratilgan bo'lakli gap",
+      "Undalmali gap",
+      "So'z-gap",
+      "Atov gap"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_36",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Har ikkala izohga mos shakldosh so'zni yozing.",
+    "answer": "tor",
+    "explanation": "Kalit boʻyicha toʻgʻri javob: tor.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_37",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Tinish belgilarining to'g'ri ketma-ketligini yozing.",
+    "answer": ": \" : , ; : , \" .",
+    "explanation": "Kalit boʻyicha toʻgʻri javob: : \" : , ; : , \" .",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_38",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapda qaysi qo'shimchaning qo'llanishi bilan bog'liq uslubiy xatolik kuzatilgan?",
+    "answer": "dagi",
+    "explanation": "Kalit boʻyicha toʻgʻri javob: dagi.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_39",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapdagi ajratib ko'rsatilgan sintaktik birlik turini toping.",
+    "answer": "toʻliqsiz gap",
+    "explanation": "Kalit boʻyicha toʻgʻri javob: toʻliqsiz gap.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_40",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapdagi so'zlarning mazmun va grammatik jihatdan bog'lanishini tahlil qiling (a va b).",
+    "answer": {
+      "a": "ajralib turadi",
+      "b": "koʻchma metaforik"
+    },
+    "explanation": "Kalit boʻyicha toʻgʻri javob: a) ajralib turadi; b) koʻchma metaforik.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_41",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Berilgan gaplarni grammatik jihatdan to'g'ri bog'lang (a va b).",
+    "answer": {
+      "a": "chunki",
+      "b": "ergashgan qoʻshma gap"
+    },
+    "explanation": "Kalit boʻyicha toʻgʻri javob: a) chunki; b) ergashgan qoʻshma gap.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_42",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "She'riy parchada aks etgan she'riy san'atlarni aniqlang (a va b).",
+    "answer": {
+      "a": "kitobat",
+      "b": "litota"
+    },
+    "explanation": "Kalit boʻyicha toʻgʻri javob: a) kitobat; b) litota.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_43",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "She'riy parchaning qofiyasini tahlil qiling va yozing (a va b).",
+    "answer": {
+      "a": "d",
+      "b": "mutlaq"
+    },
+    "explanation": "Kalit boʻyicha toʻgʻri javob: a) d; b) mutlaq.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_n2_44",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Qit'a mazmunini tahlil qiling va savollarga javob yozing (a va b).",
+    "answer": {
+      "a": "adolatli va yaxshi xulqli bo'lish",
+      "b": "shoh dengizga – xalq ariqqa"
+    },
+    "explanation": "Kalit boʻyicha toʻgʻri javob: a) adolatli va yaxshi xulqli bo'lish; b) shoh dengizga – xalq ariqqa.",
+    "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
+    "javob_turi": "kalit"
   }
  ]
 }
