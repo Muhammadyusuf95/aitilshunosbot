@@ -9779,6 +9779,2075 @@
     "explanation": "Kalit boʻyicha toʻgʻri javob: a) adolatli va yaxshi xulqli bo'lish; b) shoh dengizga – xalq ariqqa.",
     "manba": "Namunaviy test topshirig'i (2), Iqro jamoasi",
     "javob_turi": "kalit"
+  },
+  {
+ "_izoh": "Milliy sertifikat testlari bazasi (asosiy baza.json dan alohida). «javob_turi»: «kalit» — manbaning rasmiy javoblar kalitidan; «yechilgan» — javobsiz kitobdan yechilgan, nashrdan oldin tekshirib chiqing. «parcha» — uzun matn: savoldan oldin alohida xabar bo‘lib yuboriladi.",
+ "tests": [
+  {
+   "id": "ms_5v_01",
+   "type": "quiz",
+   "bolim": "Imlo",
+   "question": "Imloviy jihatdan toʻgʻri yozilgan soʻzlar qatorini aniqlang.",
+   "options": [
+    "mujassam, mahliyo, moʻylab",
+    "chagʻalay, dasturxon, koʻzaynak",
+    "zangori, tarazi, chiroyli",
+    "mutasaddi, ehtiyot, muallaq"
+   ],
+   "correct_option_id": 3,
+   "explanation": "Qolgan qatorlarda bittadan xato bor: moʻylov, koʻzoynak, tarozi.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_02",
+   "type": "quiz",
+   "bolim": "Imlo",
+   "question": "Imloviy jihatdan toʻgʻri yozilgan soʻzlar qatorini aniqlang.",
+   "options": [
+    "nuqtayi nazar, tarjimayi hol, dardisar",
+    "dardi bedavo, guli beor, SamDU",
+    "Kosonsoy, Toʻrt koʻl, ToshDUning",
+    "radiostansiya, fotoapparat, tele koʻrsatuv"
+   ],
+   "correct_option_id": 0,
+   "explanation": "Izofa yozilmaydigan soʻzlar: gulbeor, Toʻrtkoʻl, telekoʻrsatuv qoʻshib yoziladi. A qatordagi soʻzlar toʻgʻri.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_03",
+   "type": "quiz",
+   "bolim": "Imlo",
+   "question": "Qaysi javobda imloviy xatolik KUZATILMAGAN?",
+   "options": [
+    "Vazirlar Mahkamasi qarori bilan Yozuvchilar Uyushmasiga yangi bino berildi.",
+    "Ota-onam «Oltin yulduz» medali bilan taqdirlangan faxriy bilan suhbatlashdi.",
+    "Kecha «Navroʻz» xayriya jamgʻarmasi vakillari maktabimizga kelishdi.",
+    "Biz Toshkent davlat Texnika universiteti talabalari bilan uchrashdik."
+   ],
+   "correct_option_id": 2,
+   "explanation": "A: Yozuvchilar uyushmasi; B: «Oltin Yulduz»; D: Toshkent davlat texnika universiteti — bosh harf qoidalari buzilgan. C toʻgʻri.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_04",
+   "type": "quiz",
+   "bolim": "Leksikologiya",
+   "question": "Nutqda oʻzaro almashtirib qoʻllash mumkin boʻlgan ma’nodosh soʻzlar qatorini aniqlang.",
+   "options": [
+    "azobli, dardli, gʻamgin",
+    "ovunchoq, ovunch, yupanch",
+    "molxona, ogʻil, ombor",
+    "soqov, gung, kar"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Ovunchoq, ovunch, yupanch — bitta sinonimik qator. Boshqa qatorlarda uchinchi soʻz qatorga kirmaydi.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_05",
+   "type": "quiz",
+   "bolim": "Leksikologiya",
+   "question": "Shakldoshlik xususiyatiga ega soʻzlar qatorini belgilang.",
+   "options": [
+    "kul, tirsak, tish",
+    "chek, soch, soʻk",
+    "oʻng, elka, sur",
+    "qozon, barmoq, ota"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Chek, soch, soʻk — shakldosh soʻzlar. Boshqa qatorlarda bittadan koʻp ma’noli soʻz bor.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_06",
+   "type": "quiz",
+   "bolim": "Leksikologiya",
+   "question": "Berilgan soʻzlardan nechtasining izohi toʻgʻri berilgan?\n1. AZIM – “gʻoyat katta, ulkan”\n2. KAMOB – “kam topiladigan, kam uchraydigan”\n3. PAY – “muskul”\n4. JODU – “beda, makkajoʻxori poyasini maydalaydigan qoʻl asbobi”\n5. DAHA – “shaharning ma’muriy rayoni yoki qismi”\n6. KECHINMA – “boshdan kechgan hodisalar”",
+   "options": [
+    "2 tasining",
+    "3 tasining",
+    "4 tasining",
+    "5 tasining"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Toʻgʻri izohlar: AZIM, PAY, DAHA. KAMOB, JODU, KECHINMA izohlari paronimlariga (kamyob, jodi, kechirma) tegishli.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_07",
+   "type": "quiz",
+   "bolim": "Leksikologiya",
+   "question": "Ibora (frazema) va uning ma’nosi toʻgʻri moslashtirilgan javobni aniqlang.\n\n1) koʻz suzmoq: a) koʻz-koʻz qilinganidan havasi kelmoq; b) noz-karashma bilan qaramoq\n2) uch pul: c) barbod boʻlmoq; d) qadr-qiymatsiz\n3) soʻz tegadigan boʻlmoq: e) tanbeh eshitadigan boʻlmoq; f) kishining yana soʻzlashiga yoʻl qoʻymaslik\n4) yelkasiga olmoq: g) oʻzini javobgarlikdan xoli qilmoq; h) e’tirof qilmoq, biror holatga rozi boʻlmoq",
+   "options": [
+    "1-a; 2-d; 3-e",
+    "1-b; 2-d; 4-h",
+    "1-b; 3-f; 4-g",
+    "2-c; 3-e; 4-h"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Koʻz suzmoq — noz-karashma bilan qaramoq; uch pul — qadr-qiymatsiz; yelkasiga olmoq — e’tirof qilmoq, rozi boʻlmoq.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_08",
+   "type": "quiz",
+   "bolim": "Leksikologiya",
+   "question": "Qaysi javobda soʻz muqobili XATO berilgan?",
+   "options": [
+    "banket – ziyofat",
+    "bonus – siylama",
+    "palatka – chodir",
+    "simptom – imo"
+   ],
+   "correct_option_id": 3,
+   "explanation": "Simptom uchun taklif qilingan muqobil — «belgi, alomat».",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_09",
+   "type": "quiz",
+   "bolim": "Uslubiyat",
+   "question": "Qaysi javobda soʻz qoʻllash bilan bogʻliq uslubiy XATOLIK kuzatilgan?",
+   "options": [
+    "Uzoq yoʻldan kelgan daqqi otni dam oldirishdi.",
+    "Ochiq havoda sayr qilish salomatlikka foyda keltiradi.",
+    "Ishga kechikkani uchun xodim rahbardan daqqi eshitdi.",
+    "Talabalar ilmiy anjumanda ma’ruza qilishdi."
+   ],
+   "correct_option_id": 2,
+   "explanation": "Paronimlar: «tanbeh, hayfsan» ma’nosida DAKKI qoʻllanadi; DAQQI — holdan toygan (A da toʻgʻri).",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_10",
+   "type": "quiz",
+   "bolim": "Uslubiyat",
+   "question": "Qaysi javobda qoʻshimcha qoʻllash bilan bogʻliq uslubiy XATOLIK kuzatilgan?",
+   "options": [
+    "Biz maktabimiz jamoasi bilan sport musobaqasini qatnashdik.",
+    "Biz maktabimiz jamoasi bilan sport musobaqasini tomosha qildik.",
+    "Men bu filmni allaqachon tomosha qilganman.",
+    "Ukam qishloqdagi doʻstiga xat yozdi."
+   ],
+   "correct_option_id": 0,
+   "explanation": "«Qatnashmoq» fe’li oʻrin-payt kelishigini talab qiladi: «musobaqada qatnashdik».",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_11",
+   "type": "quiz",
+   "bolim": "Uslubiyat",
+   "question": "Gapdagi qoʻshimcha qoʻllash bilan bogʻliq uslubiy XATOni bartaraf etish uchun quyidagi qaysi grammatik amal bajarilishi lozim?\n\nAkam bu yil Toshkentdagi universitetda oʻqishga kirdi. Butun oilamiz uning muvaffaqiyatidan xursand boʻldi.",
+   "options": [
+    "Bir oʻrinda oʻrin-payt kelishigi chiqish kelishigiga almashtirilishi lozim.",
+    "Bir oʻrinda oʻrin-payt kelishigi joʻnalish kelishigiga almashtirilishi lozim.",
+    "Bir oʻrinda chiqish kelishigi oʻrin-payt kelishigiga almashtirilishi lozim.",
+    "Bir oʻrinda qaratqich kelishigi qoʻshimchasi tushirib qoldirilishi lozim."
+   ],
+   "correct_option_id": 1,
+   "explanation": "«Kirmoq» fe’li joʻnalish kelishigini talab qiladi: «universitetga oʻqishga kirdi».",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_12",
+   "type": "quiz",
+   "bolim": "Morfologiya",
+   "question": "Ushbu parchaning morfologik xususiyatiga oid toʻgʻri hukmni belgilang.\n\nKimdir eshikni taqillatdi. Men uni ochdim va qarshimda oʻzimning eski doʻstimni koʻrdim. Hech kim uning kelishini kutmagan edi.",
+   "options": [
+    "Soʻroq olmoshi ishtirok etgan.",
+    "Gumon olmoshi ishtirok etgan.",
+    "Belgilash olmoshi ishtirok etgan.",
+    "Oʻzlik olmoshi ishtirok etmagan."
+   ],
+   "correct_option_id": 1,
+   "explanation": "«Kimdir» — gumon olmoshi. «Oʻzimning» — oʻzlik, «hech kim» — boʻlishsizlik olmoshi.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_13",
+   "type": "quiz",
+   "bolim": "Morfologiya",
+   "question": "Parchadagi fe’l turkumiga mansub soʻzlarga oid hukmlardan nechtasi toʻgʻri?\n\nUstoz bizga yangi mavzuni tushuntirdi. Darsdan soʻng biz kutubxonaga borib, kerakli kitoblarni topdik. Ertaga ham kutubxonaga borsak, yaxshi boʻlardi.\n\n1) Orttirma nisbatdagi fe’l ishtirok etgan.\n2) Shart maylidagi fe’l ishtirok etgan.\n3) Ravishdosh shaklidagi fe’l ishtirok etgan.\n4) Buyruq-istak maylidagi fe’l ishtirok etgan.",
+   "options": [
+    "1 tasi",
+    "2 tasi",
+    "3 tasi",
+    "4 tasi"
+   ],
+   "correct_option_id": 2,
+   "explanation": "1 — tushun-tir-di; 2 — borsak; 3 — borib toʻgʻri; 4 — buyruq-istak maylidagi fe’l yoʻq.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_14",
+   "type": "quiz",
+   "bolim": "Morfemika va so‘z yasalishi",
+   "question": "Ushbu parchaning morfemik xususiyatiga oid toʻgʻri hukmni belgilang.\n\nBolalikdan kitobga mehr qoʻygan oʻquvchilar bilimdon boʻlib ulgʻayadi. Ular hayotda oʻz oʻrnini topishda qiynalmaydi.",
+   "options": [
+    "Fe’ldan yasalgan ot ishtirok etgan.",
+    "Bir soʻzga ikkita soʻz yasovchi qoʻshimchaning ketma-ket qoʻshilishi kuzatilgan.",
+    "Old qoʻshimcha yordamida yasalgan soʻz ishtirok etgan.",
+    "Qoʻshma soʻz ishtirok etgan."
+   ],
+   "correct_option_id": 0,
+   "explanation": "Oʻqi-vchi — fe’ldan yasalgan ot. Bola-lik, bilim-don — bittadan yasovchi; old qoʻshimchali va qoʻshma soʻz yoʻq.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_15",
+   "type": "quiz",
+   "bolim": "Morfologiya",
+   "question": "Ushbu parchadagi yordamchi soʻzlarga oid XATO hukmni belgilang.\n\nDalada faqat chol bilan nabirasi qolgan edi. Ular kechgacha ishlashdi, ammo ishni tugata olishmadi. Ertaga yana kelib, qolganini bitirishadi.",
+   "options": [
+    "Uyushiq boʻlaklarni bogʻlagan biriktiruv bogʻlovchisi ishtirok etgan.",
+    "Zidlov bogʻlovchisi ishtirok etgan.",
+    "Ayiruv-chegaralov yuklamasi ishtirok etgan.",
+    "Soʻroq-taajjub yuklamasi ishtirok etgan."
+   ],
+   "correct_option_id": 3,
+   "explanation": "Soʻroq-taajjub yuklamasi (-mi, -chi, -a) yoʻq. Bilan — biriktiruv, ammo — zidlov, faqat — ayiruv-chegaralov.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_16",
+   "type": "quiz",
+   "bolim": "Tinish belgilari",
+   "question": "Qaysi javobda gapda qoʻllanishi lozim boʻlgan tinish belgilari toʻliq va toʻgʻri ketma-ketlikda berilgan?\n\nAfsuski bugun na quyosh na iliq shamol bor",
+   "options": [
+    ", , .",
+    ", .",
+    "– , .",
+    ", , , ."
+   ],
+   "correct_option_id": 0,
+   "explanation": "Afsuski, bugun na quyosh, na iliq shamol bor. — kiritmadan keyin vergul, takroriy «na…na» oldidan vergul, oxirida nuqta.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_17",
+   "type": "quiz",
+   "bolim": "Tinish belgilari",
+   "question": "Parchada tinish belgilarining qoʻllanishi bilan bogʻliq quyidagi qaysi xatolik kuzatilgan?\n\nDoʻstim kutubxonaga goh kitob olish uchun goh gazeta oʻqish uchun boradi. U, albatta, kitobxonlik tanlovida gʻolib boʻladi.",
+   "options": [
+    "Kiritma vergul bilan xato ajratilgan.",
+    "Ega va kesim orasida tire qoʻyilmagan.",
+    "Takroriy bogʻlovchi bilan bogʻlangan uyushiq boʻlaklar orasida vergul qoʻyilmagan.",
+    "Uyushiq boʻlaklardan keyin tire ortiqcha qoʻyilgan."
+   ],
+   "correct_option_id": 2,
+   "explanation": "«Goh…goh» bilan bogʻlangan uyushiq boʻlaklar vergul bilan ajratiladi. «Albatta» kiritmasi toʻgʻri ajratilgan.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_18",
+   "type": "quiz",
+   "bolim": "Sintaksis",
+   "question": "Quyidagi gapda qaysi sintaktik hodisa ishtirok etgan?\n\nSafsata va quruq gap, haqiqatan ham, nafratga loyiq. Gapdan koʻra ish qilish kerak. (V. Suxomlinskiy)",
+   "options": [
+    "Kiritma (kirish soʻz) ishtirok etgan.",
+    "Ajratilgan toʻldiruvchi ishtirok etgan.",
+    "Ajratilgan hol ishtirok etgan.",
+    "Undalma ishtirok etgan."
+   ],
+   "correct_option_id": 0,
+   "explanation": "«Haqiqatan ham» — soʻzlovchining ishonchini bildiruvchi kiritma.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_19",
+   "type": "quiz",
+   "bolim": "Sintaksis",
+   "question": "Quyidagi gapda qaysi sintaktik hodisa ishtirok etgan?\n\nUning qoʻlidan ushlab ichkariga, mehmonxonaga, boshladi.",
+   "options": [
+    "Kiritma (kirish soʻz) ishtirok etgan.",
+    "Ajratilgan toʻldiruvchi ishtirok etgan.",
+    "Ajratilgan hol ishtirok etgan.",
+    "Undalma ishtirok etgan."
+   ],
+   "correct_option_id": 2,
+   "explanation": "«Mehmonxonaga» — «ichkariga» oʻrin holini aniqlashtiruvchi ajratilgan hol.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_20",
+   "type": "quiz",
+   "bolim": "Sintaksis",
+   "question": "Quyidagi gapda qaysi sintaktik hodisa ishtirok etgan?\n\nSeni unutolmas yuragim aslo, ey Oʻrta Osiyo, Oʻrta Osiyo. (Gʻ. Gʻulom)",
+   "options": [
+    "Kiritma (kirish soʻz) ishtirok etgan.",
+    "Ajratilgan toʻldiruvchi ishtirok etgan.",
+    "Ajratilgan hol ishtirok etgan.",
+    "Undalma ishtirok etgan."
+   ],
+   "correct_option_id": 3,
+   "explanation": "«Ey Oʻrta Osiyo, Oʻrta Osiyo» — nutq qaratilgan narsani bildiruvchi undalma.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_21",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Darslikdagi talqinga koʻra, Mashrab gʻazalidagi kabi tasavvuf adabiyotida yor, jonon soʻzlari koʻpincha nimani anglatadi?\n\nBu tani xokini-yu ruhi ravonni na qilay?!\nBoʻlmasa qoshimda jonon, bu jahonni na qilay?!\nYorsiz ham bodasiz Makkaga bormoq ne kerak?!\nIbrohimdin qolgʻon ul eski doʻkonni na qilay?!\n(Boborahim Mashrab)",
+   "options": [
+    "Oshiqning dunyoviy sevgilisini.",
+    "Shoirning sogʻingan Vatanini.",
+    "Makka ziyoratini.",
+    "Ilohiy ma’rifatning oshiq qalbidagi jilolanishini."
+   ],
+   "correct_option_id": 3,
+   "explanation": "11-sinf «Adabiyot»: tasavvufda yor, jonon — ilohiy ma’rifatning oshiq qalbidagi jilolanishi.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_22",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Jyul Vernning “Oʻn besh yoshli kapitan” romanidan berilgan parchalarga oid toʻgʻri javobni belgilang.",
+   "options": [
+    "Dik Sendga uni topib olib, tarbiyaxonaga topshirgan kishining ismi Richard boʻlgani uchun Dik nomi berilgan.",
+    "Negoro Ispaniyada tugʻilgan, dengiz ishlarini yaxshi biladigan tajribali oshpaz edi.",
+    "Dik Send oʻn yoshida kemaga yunga boʻlib ishga kirgan.",
+    "Dingo laqabli it boshidanoq Negoroni yaxshi koʻrib qolgan."
+   ],
+   "correct_option_id": 0,
+   "explanation": "Negoro Portugaliyada tugʻilgan; Dik sakkiz yoshida yunga boʻlgan; Dingo Negoroni yomon koʻrgan.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_23",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Abdulla Qodiriyning “Mehrobdan chayon” romanidan berilgan parchaga oid toʻgʻri javobni aniqlang.",
+   "options": [
+    "Mulla Abdurahmon Sultonalini doʻstiga xiyonat qilgan deb qat’iy hisoblaydi.",
+    "Kalonshoh Abdurahmonning fikrini darhol ma’qullab, uning aqliga tahsin oʻqiydi.",
+    "Muftilar Sultonali haqidagi arizani imzosiz yozib, xonning qulogʻiga shubha yetkazishga kelishadi.",
+    "Anvar oʻn ikki yoshida otasidan, yetti yoshida onasidan ayriladi."
+   ],
+   "correct_option_id": 2,
+   "explanation": "Muftilar arizani imzosiz yozib, shubhani xonga yetkazishga kelishadi.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_24",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Shaxs, narsa yoki voqea-hodisaning biron-bir jihati, xususiyati ajratib koʻrsatiladigan badiiy tasvir vositasi (masalan, “abadiy yomgʻirlar”) qanday ataladi?",
+   "options": [
+    "oʻxshatish",
+    "sifatlash",
+    "jonlantirish",
+    "metafora"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Sifatlashda narsa yoki hodisaning biror jihati ajratib koʻrsatiladi.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_25",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "She’riy parcha mazmuniga oid toʻgʻri javobni belgilang.\n\nNavoiy, tiling asragʻil zinhor,\nDesangkim, yemay dahr ishidin fusus.\nNazar qilki, oʻq ogʻzi tilsiz uchun\nQilur tojvarlar bila dastboʻs.\nNecha tojvardur, kesarlar boshin,\nChu hangomsiz nagʻma tortar xurus.\n(Alisher Navoiy)\n\nLugʻat: dahr – zamon, dunyo; fusus – afsus; tojvar – podshoh; dastboʻs – qoʻl oʻpish; hangom – payt; xurus – xoʻroz.",
+   "options": [
+    "Oʻq podshohlarga yaqin boʻlgani uchun tilsiz qolgani aytilgan.",
+    "Xoʻrozning toji boʻlgani uchun bevaqt qichqirsa ham kechirilishi aytilgan.",
+    "Afsus chekmaslik uchun dunyo ishlaridan butunlay uzoqlashish kerakligi aytilgan.",
+    "Tilni tiyish zarurligi tilsiz oʻq va bevaqt qichqirgan xoʻroz misolida asoslangan."
+   ],
+   "correct_option_id": 3,
+   "explanation": "Oʻqning ogʻzi tilsiz boʻlgani uchun u podshohlar qoʻlida; toji boʻlsa ham, bevaqt qichqirgan xoʻrozning boshi kesiladi — tilni asrash kerak.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_26",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "She’riy parchani oʻqing.\n\nOsmon sogʻinch kabi poyonsiz, yashil,\nQirlar lahza sayin oʻzga turlanar.\n“Qur-qur”lar toʻlmoqda koʻkka muttasil,\nQaytib kelayotir yurtga turnalar.\nTomlarda qizgʻaldoq – argʻuvon mujda,\nTogʻlarda lolalar – qirmizi xabar.\nOsmoni falakda – shoshqin bir mavjda\nQaytib kelayotir yurtga turnalar.\nQishning zardalari oxir chekildi,\nKoʻklam deb kim oʻzi solayotgan jar?!\nBorliq nigoh boʻlib koʻkka tikildi,\nQaytib kelayotir yurtga turnalar.\nAna, ana ular! Safbasta, mumtoz,\nBarisi bir jon-u bir tan-u bir par.\nIzidan olamni etkizib parvoz,\nQaytib kelayotir yurtga turnalar.\n(Omon Matjon)\n\nShe’r mazmuniga oid toʻgʻri javobni belgilang.",
+   "options": [
+    "Lirik qahramon koʻklam kelib, turnalarning yurtga qaytayotganini quvonch bilan tasvirlaydi.",
+    "Lirik qahramon kuzda turnalarning yurtni tark etib ketayotganidan qaygʻuradi.",
+    "She’rda qish hali davom etayotgani, koʻklam kechikayotgani aytilgan.",
+    "Turnalar tarqoq holda, bir-biridan ajralib uchayotgani tasvirlangan."
+   ],
+   "correct_option_id": 0,
+   "explanation": "«Qaytib kelayotir yurtga turnalar», «Qishning zardalari oxir chekildi» — koʻklam va turnalar qaytishi.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_27",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "She’riy parchani oʻqing.\n\nOsmon sogʻinch kabi poyonsiz, yashil,\nQirlar lahza sayin oʻzga turlanar.\n“Qur-qur”lar toʻlmoqda koʻkka muttasil,\nQaytib kelayotir yurtga turnalar.\nTomlarda qizgʻaldoq – argʻuvon mujda,\nTogʻlarda lolalar – qirmizi xabar.\nOsmoni falakda – shoshqin bir mavjda\nQaytib kelayotir yurtga turnalar.\nQishning zardalari oxir chekildi,\nKoʻklam deb kim oʻzi solayotgan jar?!\nBorliq nigoh boʻlib koʻkka tikildi,\nQaytib kelayotir yurtga turnalar.\nAna, ana ular! Safbasta, mumtoz,\nBarisi bir jon-u bir tan-u bir par.\nIzidan olamni etkizib parvoz,\nQaytib kelayotir yurtga turnalar.\n(Omon Matjon)\n\nShe’rdagi ifodalar haqida toʻgʻri javobni belgilang.",
+   "options": [
+    "“Tomlarda qizgʻaldoq – argʻuvon mujda” misrasidagi “mujda” soʻzi “ogohlantirish” ma’nosida qoʻllangan.",
+    "“Qaytib kelayotir yurtga turnalar” misrasi faqat she’r oxirida keladi.",
+    "“Osmon sogʻinch kabi poyonsiz, yashil” misrasida osmon sogʻinchga oʻxshatilgan.",
+    "“argʻuvon” soʻzi she’rda “yashil” rang ma’nosida qoʻllangan."
+   ],
+   "correct_option_id": 2,
+   "explanation": "«Kabi» koʻmakchisi yordamida osmon sogʻinchga oʻxshatilgan. Mujda — xushxabar, argʻuvon — qirmizi.",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_28",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Matnni oʻqing.\n\nOʻtkir Hoshimov (1941–2013) – oʻzbek xalqining sevimli yozuvchilaridan biri. U Toshkent shahrida oddiy xizmatchi oilasida tugʻilgan. [1] Yozuvchi otasini qattiq izzat qilishni unga onasi oʻrgatganini eslaydi.\nOnasi juda mehribon, farishtali, diyonatli ayol boʻlgani uchun mahalla-koʻyda uni yosh-u qari birdek hurmat qilgan. [2] Odamlar oʻrtasida u “Poshsha oyi” degan nom bilan shuhrat topgan.\nYozuvchining bolaligi Ikkinchi jahon urushidan keyingi ocharchilik, ogʻir sharoitga toʻgʻri kelgan. [3] Shu sababli u oʻqishi bilan birga roʻzgʻor ishlarida ota-onasiga koʻmaklashgan. Maktabda oʻqib yurgan kezlarida adabiyotga mehr qoʻygan va unda yozuvchi boʻlish ishtiyoqi uygʻongan.\n“Dunyoning ishlari” qissasi haqida muallif shunday yozadi: “Bu qissa katta-kichik hikoyalardan iborat. Biroq ularning barchasida eng aziz odam – onam siymosi bor. Bundagi odamlarning hammasini oʻz koʻzim bilan koʻrganman”. [4] Qissadagi hikoyalar onaga bagʻishlangan boʻlsa-da, ularning hech birida ona siymosi uchramaydi.\n\nMatnda aks etgan ma’lumotni aniqlang.",
+   "options": [
+    "Oʻtkir Hoshimov Samarqand shahrida tugʻilgan.",
+    "Yozuvchining bolaligi farovonlik yillariga toʻgʻri kelgan.",
+    "Yozuvchi adabiyotga oliy oʻquv yurtida oʻqiyotganda mehr qoʻygan.",
+    "Yozuvchining onasi mahallada “Poshsha oyi” nomi bilan tanilgan."
+   ],
+   "correct_option_id": 3,
+   "explanation": "Matnda: «Odamlar oʻrtasida u “Poshsha oyi” degan nom bilan shuhrat topgan».",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_29",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Matnni oʻqing.\n\nOʻtkir Hoshimov (1941–2013) – oʻzbek xalqining sevimli yozuvchilaridan biri. U Toshkent shahrida oddiy xizmatchi oilasida tugʻilgan. [1] Yozuvchi otasini qattiq izzat qilishni unga onasi oʻrgatganini eslaydi.\nOnasi juda mehribon, farishtali, diyonatli ayol boʻlgani uchun mahalla-koʻyda uni yosh-u qari birdek hurmat qilgan. [2] Odamlar oʻrtasida u “Poshsha oyi” degan nom bilan shuhrat topgan.\nYozuvchining bolaligi Ikkinchi jahon urushidan keyingi ocharchilik, ogʻir sharoitga toʻgʻri kelgan. [3] Shu sababli u oʻqishi bilan birga roʻzgʻor ishlarida ota-onasiga koʻmaklashgan. Maktabda oʻqib yurgan kezlarida adabiyotga mehr qoʻygan va unda yozuvchi boʻlish ishtiyoqi uygʻongan.\n“Dunyoning ishlari” qissasi haqida muallif shunday yozadi: “Bu qissa katta-kichik hikoyalardan iborat. Biroq ularning barchasida eng aziz odam – onam siymosi bor. Bundagi odamlarning hammasini oʻz koʻzim bilan koʻrganman”. [4] Qissadagi hikoyalar onaga bagʻishlangan boʻlsa-da, ularning hech birida ona siymosi uchramaydi.\n\nMatn mazmuniga mos toʻgʻri shakllantirilgan jumlani aniqlang.",
+   "options": [
+    "Yozuvchi bolaligida oʻqish bilan birga roʻzgʻor ishlarida ota-onasiga yordam bergan.",
+    "Yozuvchi otasini qattiq izzat qilishni otasining oʻzidan oʻrgangan.",
+    "“Dunyoning ishlari” bitta yaxlit hikoyadan iborat.",
+    "Qissadagi odamlarning hammasi toʻqima, muallif ularni koʻrmagan."
+   ],
+   "correct_option_id": 0,
+   "explanation": "Matnda: «u oʻqishi bilan birga roʻzgʻor ishlarida ota-onasiga koʻmaklashgan».",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_5v_30",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Matnni oʻqing.\n\nOʻtkir Hoshimov (1941–2013) – oʻzbek xalqining sevimli yozuvchilaridan biri. U Toshkent shahrida oddiy xizmatchi oilasida tugʻilgan. [1] Yozuvchi otasini qattiq izzat qilishni unga onasi oʻrgatganini eslaydi.\nOnasi juda mehribon, farishtali, diyonatli ayol boʻlgani uchun mahalla-koʻyda uni yosh-u qari birdek hurmat qilgan. [2] Odamlar oʻrtasida u “Poshsha oyi” degan nom bilan shuhrat topgan.\nYozuvchining bolaligi Ikkinchi jahon urushidan keyingi ocharchilik, ogʻir sharoitga toʻgʻri kelgan. [3] Shu sababli u oʻqishi bilan birga roʻzgʻor ishlarida ota-onasiga koʻmaklashgan. Maktabda oʻqib yurgan kezlarida adabiyotga mehr qoʻygan va unda yozuvchi boʻlish ishtiyoqi uygʻongan.\n“Dunyoning ishlari” qissasi haqida muallif shunday yozadi: “Bu qissa katta-kichik hikoyalardan iborat. Biroq ularning barchasida eng aziz odam – onam siymosi bor. Bundagi odamlarning hammasini oʻz koʻzim bilan koʻrganman”. [4] Qissadagi hikoyalar onaga bagʻishlangan boʻlsa-da, ularning hech birida ona siymosi uchramaydi.\n\nRaqamlab koʻrsatilgan qaysi jumla mantiqiy-uslubiy xatolikni yuzaga keltirgan?",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "correct_option_id": 3,
+   "explanation": "[4] jumla oldingi muallif soʻziga zid: «barchasida onam siymosi bor» deyilgan, [4] da «hech birida ona siymosi uchramaydi».",
+   "manba": "Ona tili va adabiyot, 5-variant (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_01",
+   "type": "quiz",
+   "bolim": "Imlo",
+   "question": "Imloviy jihatdan toʻgʻri yozilgan soʻzlar qatorini aniqlang.",
+   "options": [
+    "muzokora, mujassam, raqobat",
+    "mutafakir, muqobil, istiqomat",
+    "muhtasham, iqtibos, muxtasar",
+    "muvafaqiyat, mufassal, ixtilof"
+   ],
+   "correct_option_id": 2,
+   "explanation": "Toʻgʻri yozilishi: muzokara, mutafakkir, muvaffaqiyat. C qatordagi uchala soʻz lugʻatdagi shaklda.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_02",
+   "type": "quiz",
+   "bolim": "Tinish belgilari",
+   "question": "Matnda qoʻllangan tinish belgilari haqidagi toʻgʻri hukmni aniqlang.\n\nVatan – ona demakdir. Bu soʻzda hamma narsa mujassam: tugʻilib oʻsgan uy, bolalik koʻchalari, ota-onaning mehri... Uni sevish oson, ammo uning qadriga yetish har kimga ham nasib etavermaydi.",
+   "options": [
+    "Ega va ot kesim orasida tire qoʻllangan.",
+    "Uyushiq boʻlaklardan keyin kelgan umumlashtiruvchi soʻzdan oldin tire qoʻllangan.",
+    "Ergashgan qoʻshma gap qismlari orasida vergul qoʻllangan.",
+    "Koʻchirma gapdan soʻng vergul va tire qoʻllangan."
+   ],
+   "correct_option_id": 0,
+   "explanation": "«Vatan – ona demakdir»: ega va ot kesim orasida tire. Umumlashtiruvchi soʻz uyushiq boʻlaklardan oldin kelgan, undan keyin ikki nuqta qoʻyilgan.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_03",
+   "type": "quiz",
+   "bolim": "Leksikologiya",
+   "question": "Nutqda oʻzaro sinonimlik hosil qila oluvchi soʻzlar toʻgʻri moslashtirilgan javobni belgilang.\n\na) metin  b) ishsiz  c) ziqna  d) siyqa  e) oʻlarcha  f) muloyim\n\n1 — qattiq\n2 — boʻsh",
+   "options": [
+    "1-a, d, e; 2-b, c, f",
+    "1-a, c, f; 2-b, d, e",
+    "1-b, c, e; 2-a, d, f",
+    "1-a, c, e; 2-b, d, f"
+   ],
+   "correct_option_id": 3,
+   "explanation": "«Qattiq» qatorida: metin, ziqna (xasis), oʻlarcha. «Boʻsh» qatorida: ishsiz (beish), siyqa (sayoz), muloyim (yumshoq).",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_04",
+   "type": "quiz",
+   "bolim": "Morfologiya",
+   "question": "Gapdagi qoʻshimchalar haqida berilgan toʻgʻri hukmni aniqlang.\n\nIdish nuqsonlidir, gar boʻlsa qadoq,\nAslo ayb boʻlmas qoʻldagi qadoq.\nIlmga bagʻishlab oʻtkaz har onni,\nAqling botmon boʻlsin, vazning bir qadoq.\n(A. Shukurov)",
+   "options": [
+    "Qaratqich kelishigi qoʻshimchasini olgan soʻz ishtirok etgan.",
+    "Fe’lning shart mayli va buyruq-istak mayli shakllari ishtirok etgan.",
+    "Majhul nisbat qoʻshimchasini olgan fe’l ishtirok etgan.",
+    "Joʻnalish kelishigi qoʻshimchasini olgan soʻz ishtirok etmagan."
+   ],
+   "correct_option_id": 1,
+   "explanation": "«Boʻlsa» — shart mayli; «oʻtkaz», «boʻlsin» — buyruq-istak mayli. «Aqling, vazning»dagi -ing — egalik qoʻshimchasi. «Ilmga» — joʻnalish kelishigida.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_05",
+   "type": "quiz",
+   "bolim": "Morfologiya",
+   "question": "Berilgan gaplar va ularda ishtirok etgan fe’l shakllari toʻgʻri moslashtirilgan javobni aniqlang.\n\n1. Kitob oʻqish insonni ulugʻlaydi, koʻp oʻqigan bola yoʻldan adashmaydi.\n2. Daraxt ekib qoʻysang, soyasida oʻzing dam olasan.\n\na) harakat nomi; b) sifatdosh; c) koʻmakchi fe’lli soʻz qoʻshilmasi; d) shart maylidagi fe’l; e) boʻlishsiz shakldagi fe’l.",
+   "options": [
+    "1 − a, b; 2 − c, d, e",
+    "1 − b, e; 2 − a, c, d",
+    "1 − a, b, e; 2 − c, d",
+    "1 − a, e; 2 − b, c, d"
+   ],
+   "correct_option_id": 2,
+   "explanation": "1-gap: oʻqish — harakat nomi, oʻqigan — sifatdosh, adashmaydi — boʻlishsiz. 2-gap: ekib qoʻysang — koʻmakchi fe’lli qoʻshilma, shart mayli.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_06",
+   "type": "quiz",
+   "bolim": "Sintaksis",
+   "question": "Matndagi gaplar haqida berilgan XATO hukmni toping.\n\nBahor keldi. Bogʻlarda oʻrik, olma, shaftoli gulladi. Qishloq ahli – keksalar ham, yoshlar ham – dalaga chiqdi. Tong sahardan kech kungacha dalada mehnat qizgʻin davom etdi.",
+   "options": [
+    "Uyushgan ega ishtirok etgan.",
+    "Umumlashtiruvchi soʻzli uyushiq boʻlaklar ishtirok etgan.",
+    "Yigʻiq gap ishtirok etgan.",
+    "Uyushiq kesimli gap ishtirok etgan."
+   ],
+   "correct_option_id": 3,
+   "explanation": "Oʻrik, olma, shaftoli — uyushgan ega; «Bahor keldi» — yigʻiq gap. Uyushiq kesimli gap yoʻq.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_07",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Hikoyalar va ular haqida berilgan ma’lumotlar toʻgʻri moslashtirilgan javobni aniqlang. (Ikkita ma’lumot ortiqcha — xato.)\n\na) mansabdorlarning poraxoʻrligi tufayli sarson boʻlgan dehqon qismati tasvirlangan\nb) urushga ketgan yigitning omonatini yigirma yildan ortiq asrab, egasini kutgan chol diyonati tasvirlangan\nc) amaldorning vaziyatga qarab fikrini oʻzgartirishi orqali laganbardorlik fosh etilgan\nd) qoʻlga oʻrgatilgan itning oʻz erkini qoʻmsab, ovchidan qochishi tasvirlangan\ne) frontdan qaytgan oʻgʻlini kutib olgan otaning quvonchi tasvirlangan\n\n1 — “Oʻgʻri”;  2 — “Qiyomat qarz”;  3 — “Xameleon”",
+   "options": [
+    "1-a, 2-b, 3-c",
+    "1-a, 2-e, 3-c",
+    "1-d, 2-b, 3-c",
+    "1-a, 2-b, 3-d"
+   ],
+   "correct_option_id": 0,
+   "explanation": "«Oʻgʻri» (A. Qahhor) — porachi amaldorlar tufayli sarson dehqon; «Qiyomat qarz» — omonatni asragan chol; «Xameleon» — Ochumelovning fikrini oʻzgartirishi.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_08",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Abdurauf Fitratning “Abulfayzxon” dramasidan olingan ushbu parchada minor qanday badiiy tushunchani ifodalagan?\n\nHakimbiy (tom ustidan koʻrulgan minorga qarab). Oʻlum minoridir bu! Buning koʻlkasinda yashaganlar oʻlumdan qoʻrqmaylar. Bu uzun minor oxiratning eng qisqa yoʻli boʻlub qoldi. Minor, Chil duxtaron, Kallaxona, Obxona, zindon... oʻlim...",
+   "options": [
+    "Buxoro me’morchiligining ulugʻvorligini",
+    "saltanatda hukm surgan qatl va oʻlim xavfini",
+    "xalqning ilm-ma’rifatga intilishini",
+    "Hakimbiyning taxtdan voz kechishini"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Hakimbiy minorni «oʻlum minori» deydi va uni Kallaxona, zindon, oʻlim bilan bir qatorda sanaydi.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_09",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Quyidagi she’riy parcha haqidagi toʻgʻri hukmni aniqlang.\n\nYomgʻir yogʻar, shigʻalab yogʻar,\nTomchilar tomchilar sochimga.\nYomgʻir yogʻar, shigʻalab yogʻar\nHam qaygʻumgʻa, ham quvonchimga.\nYomgʻir yogʻar, shigʻalab yogʻar,\nMen unga ochaman bagʻrimni.\nYomgʻir yogʻar, shigʻalab yogʻar,\nAsta unutaman yomgʻirni...\n(Rauf Parfi)",
+   "options": [
+    "Quyosh zambarakka, uning nurlari oʻqlarga qiyoslangan.",
+    "Lirik qahramon yomgʻirdan qochib, uning ta’siridan qutulishga intiladi.",
+    "Tashxis san’ati asosida dalalar insondek uxlatib tasvirlangan.",
+    "Takrorlanuvchi misra yomgʻirning yogʻish tovushi va harakatini tasavvur etishga yordam beradi."
+   ],
+   "correct_option_id": 3,
+   "explanation": "Darslik tahlilida: «Yomgʻir yogʻar, shigʻalab yogʻar» misrasining takrori yomgʻirning tovushini eshitishga, harakatini tasavvur etishga yordam beradi.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_10",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Anton Chexovning “Garov” hikoyasi haqidagi toʻgʻri hukmni aniqlang.",
+   "options": [
+    "Tutqunlikning birinchi yilida huquqshunos faqat mumtoz asarlar va falsafani mutolaa qiladi.",
+    "Huquqshunosning olti tilda yozgan nomasidan xato topilmagach, bankir chorbogʻda gulxan yoqtiradi.",
+    "Huquqshunos garov muddati tugashidan besh soat oldin shartni atayin buzib, ikki milliondan voz kechadi.",
+    "Bankir huquqshunosning nomasini oʻqigach ham niyatidan qaytmay, qorovulni yordamga chaqiradi."
+   ],
+   "correct_option_id": 2,
+   "explanation": "Nomada: «…muddatidan besh soat burun bu yerdan qochib chiqib, oʻrtamizdagi shartni atayin buzaman».",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_11",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Qaysi javobda “Mehrobdan chayon” romanidagi mulla Abdurahmon obraziga tegishli ma’lumot berilgan?",
+   "options": [
+    "Anvar bilan Sultonali kelishib ish qilgan, degan mulohazasi bilan muftilarning Sultonali ustidan imzosiz ariza yozishiga sabab boʻladi.",
+    "Shohidsiz aytilgan mulohazaning «shar’an toʻrt pullik qiymati yoʻq» deb, birovga ayb qoʻyish uchun dalil talab qiladi.",
+    "Kambagʻal boʻyoqchi oilasida tugʻilib, iste’dodi tufayli xon saroyida mirzaboshilik darajasiga koʻtariladi.",
+    "Doʻsti qiz bilan uyiga kelgach, tongda oʻrdaga borib voqeani tunqotarga soʻzlab beradi."
+   ],
+   "correct_option_id": 0,
+   "explanation": "Abdurahmon «Bu hammasi Sultonali bilan Anvarning oʻyunidir» degan fikrni aytadi; shu mulohaza asosida imzosiz ariza yoziladi. B — Kalonshoh, C — Anvar, D — Sultonali haqida.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_12",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Erkin A’zamning “Tanho qayiq” dramasidan olingan parchadagi qaysi soʻz Orol dengizi qaytishiga boʻlgan umid ramzi sifatida qoʻllangan?\n\nOrol bobo. ...Oroling seni tashlab ketganiga necha zamonlar boʻldi-ku! Endi qaytmaydi u, ey nodon! Sen esa bir ovulda bir oʻzing soʻppayib oʻtiribsan. Qoʻni-qoʻshni ovuldoshlaring allaqachon koʻch-koʻronini koʻtargan, hovli-joylari boyoʻgʻliga makon boʻlib yotibdi, ana! Lekin – har birining tomida bittadan qayiq. Sen yasagan qayiqlar, shogirdlaring yasagan qayiq. Suvga tashna, suvga ilhaq.",
+   "options": [
+    "boyoʻgʻli",
+    "ovul",
+    "qayiq",
+    "tom"
+   ],
+   "correct_option_id": 2,
+   "explanation": "Ovul huvillab qolgan boʻlsa ham, har bir tomda «suvga tashna, suvga ilhaq» qayiq turibdi; drama ham shu timsol nomi bilan atalgan.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_13",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Quyidagi ruboiyning raviysini aniqlang.\n\nGʻurbatda gʻarib shodmon boʻlmas emish,\nEl anga shafiq-u mehribon boʻlmas emish.\nOltun qafas ichra gar qizil gul bitsa,\nBulbulgʻa tikandek oshiyon boʻlmas emish.\n(Alisher Navoiy)",
+   "options": [
+    "m",
+    "n",
+    "b",
+    "l"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Qofiyadosh soʻzlar: shodmon – mehribon – oshiyon. «Boʻlmas emish» — radif. Qofiya «n» harfi bilan yakunlanadi, shuning uchun raviy — n.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_14",
+   "type": "quiz",
+   "bolim": "Leksikologiya",
+   "question": "Ajratib koʻrsatilgan har uchala soʻz bilan ma’nodoshlik hosil qila oladigan soʻzni toping:\n1) semiz qoʻzichoq\n2) limmo-lim kosa\n3) toʻliq ma’lumot",
+   "options": [
+    "achchiq",
+    "toʻla",
+    "boʻsh",
+    "kichik"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Semiz — toʻla; limmo-lim — toʻla; toʻliq — toʻla: sinonimik qatorlar.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_15",
+   "type": "quiz",
+   "bolim": "Leksikologiya",
+   "question": "Shakldosh iboralar: 1) «qoʻl koʻtarmoq» — “ovoz bermoq”; 2) «qoʻl koʻtarmoq» — ? Ikkinchisi qanday ma’no anglatadi?",
+   "options": [
+    "birovni urishga shaylanmoq",
+    "yordam soʻramoq",
+    "taslim boʻlmoq",
+    "uzr soʻramoq"
+   ],
+   "correct_option_id": 0,
+   "explanation": "Izohli lugʻatda: qoʻl koʻtarmoq — 1) qoʻlini yuqori tutmoq; 2) birovni urishga shaylanmoq; 3) majlisda ovoz bermoq.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_16",
+   "type": "quiz",
+   "bolim": "Tinish belgilari",
+   "question": "Quyidagi gapda tushirib qoldirilgan tinish belgilarining toʻgʻri ketma-ketligini aniqlang.\n\nYaxshi soʻz jon ozigʻi yomon soʻz bosh qozigʻi deydi xalqimiz",
+   "options": [
+    "« – , – » , – .",
+    "« , – » , – .",
+    "« – , » – , .",
+    "« – – » , , ."
+   ],
+   "correct_option_id": 0,
+   "explanation": "«Yaxshi soʻz – jon ozigʻi, yomon soʻz – bosh qozigʻi», – deydi xalqimiz. Koʻchirma qoʻshtirnoqda, ega va ot kesim orasida tire, qismlar orasida vergul, koʻchirmadan keyin vergul va tire.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_17",
+   "type": "quiz",
+   "bolim": "Morfologiya",
+   "question": "Gapdagi nisbiy sifatning ma’no guruhini aniqlang.\n\nQizil olmalar tonggi shabnamdan yaltirab turardi.",
+   "options": [
+    "rang-tus bildiruvchi sifat",
+    "makon-zamon belgisini bildiruvchi sifat",
+    "hajm-shakl bildiruvchi sifat",
+    "mazza-ta’m bildiruvchi sifat"
+   ],
+   "correct_option_id": 1,
+   "explanation": "«Tonggi» — nisbiy sifat, zamon belgisini bildiradi. «Qizil» — asliy sifat.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_18",
+   "type": "quiz",
+   "bolim": "Morfologiya",
+   "question": "Gapdagi koʻp nuqta oʻrniga mazmun va grammatik jihatdan mos keluvchi yordamchi soʻzni toping.\n\nKitob nafaqat bilim manbai, ... qalbni poklovchi sodiq doʻst hamdir.",
+   "options": [
+    "balki",
+    "chunki",
+    "garchi",
+    "agar"
+   ],
+   "correct_option_id": 0,
+   "explanation": "«Nafaqat…, balki… ham» qolipi: «balki» zidlov bogʻlovchisi vazifasida.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_19",
+   "type": "quiz",
+   "bolim": "Sintaksis",
+   "question": "Gapda ajratib koʻrsatilgan soʻz tobelangan hokim soʻzni aniqlang.\n\nHar bir xalqning ma’naviy boyligi uning ona tilida mujassam boʻladi. (ajratilgan soʻz: ona)",
+   "options": [
+    "boyligi",
+    "tilida",
+    "mujassam",
+    "xalqning"
+   ],
+   "correct_option_id": 1,
+   "explanation": "«Ona tili» birikmasida «ona» tobe, «tilida» hokim soʻz.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_20",
+   "type": "quiz",
+   "bolim": "Sintaksis",
+   "question": "Gapdagi boshqa boʻlaklar bilan grammatik aloqaga kirishmaydigan boʻlakning sintaktik vazifasini toping.\n\nKitob, shubhasiz, insonning eng sodiq hamrohi va ustozidir.",
+   "options": [
+    "ega",
+    "kiritma (kirish soʻz)",
+    "undalma",
+    "aniqlovchi"
+   ],
+   "correct_option_id": 1,
+   "explanation": "«Shubhasiz» — kiritma: gapdagi biror boʻlak bilan hokim-tobelik aloqasiga kirishmaydi.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_21",
+   "type": "quiz",
+   "bolim": "Sintaksis",
+   "question": "Berilgan maqoldagi toʻliqsiz gapda qaysi gap boʻlagi tushib qolgan?\n\nOltin oʻtda bilinadi, odam – mehnatda.",
+   "options": [
+    "ega",
+    "kesim",
+    "hol",
+    "toʻldiruvchi"
+   ],
+   "correct_option_id": 1,
+   "explanation": "«Odam – mehnatda (bilinadi)»: kesim oldingi gapdan anglashilib turadi.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_22",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Matnni oʻqing.\n\nHozirgi kunda yer yuzida 7000 ga yaqin til mavjud. Bu tillar hind-yevropa, turkiy, xom-som, xitoy-tibet singari bir necha til oilalariga boʻlinadi. [1] Bir-biriga yaqin, umumiy jihatlari koʻp boʻlgan tillar qarindosh tillar hisoblanadi. Umumiy jihatlari boʻlmagan, bir-biridan uzoq tillar esa qarindosh boʻlmagan tillar sanaladi.\nOʻzbek, turk, turkman, qirgʻiz, qozoq, tatar, uygʻur, boshqird, ozarbayjon, qoraqalpoq singari tillar turkiy tillar oilasiga mansub. [2] Qarindosh kishilar bir ajdoddan tarqalgani kabi, qarindosh tillar ham bir ajdod tilidan kelib chiqqan. Shuning uchun Toshkentdan Moskva orqali Parijga yoʻl olgan sayyoh qozoq va tatar tillaridagi gaplarda ona tiliga yaqin jihatlarni sezadi, fransuzcha gaplarni esa deyarli tushunmaydi. [3] Fransuz tili hind-yevropa tillari oilasiga mansub boʻlgani uchun turkiy tillar bilan qarindosh hisoblanadi. [4] Oʻzbek tili turkiy tillar oilasiga mansub boʻlib, Oʻzbekiston Respublikasining davlat tili sifatida erkin rivojlanib bormoqda.\n\nMatnda aks etgan ma’lumotni aniqlang.",
+   "options": [
+    "Yer yuzidagi tillarning koʻpchiligi turkiy tillar oilasiga mansub.",
+    "Qarindosh tillar bir ajdod tilidan kelib chiqqan.",
+    "Qozoq va tatar tillari hind-yevropa tillari oilasiga kiradi.",
+    "Turkiy tillar oilasiga 7000 ga yaqin til kiradi."
+   ],
+   "correct_option_id": 1,
+   "explanation": "Matnda: «qarindosh tillar ham bir ajdod tilidan kelib chiqqan».",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_23",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Matnni oʻqing.\n\nHozirgi kunda yer yuzida 7000 ga yaqin til mavjud. Bu tillar hind-yevropa, turkiy, xom-som, xitoy-tibet singari bir necha til oilalariga boʻlinadi. [1] Bir-biriga yaqin, umumiy jihatlari koʻp boʻlgan tillar qarindosh tillar hisoblanadi. Umumiy jihatlari boʻlmagan, bir-biridan uzoq tillar esa qarindosh boʻlmagan tillar sanaladi.\nOʻzbek, turk, turkman, qirgʻiz, qozoq, tatar, uygʻur, boshqird, ozarbayjon, qoraqalpoq singari tillar turkiy tillar oilasiga mansub. [2] Qarindosh kishilar bir ajdoddan tarqalgani kabi, qarindosh tillar ham bir ajdod tilidan kelib chiqqan. Shuning uchun Toshkentdan Moskva orqali Parijga yoʻl olgan sayyoh qozoq va tatar tillaridagi gaplarda ona tiliga yaqin jihatlarni sezadi, fransuzcha gaplarni esa deyarli tushunmaydi. [3] Fransuz tili hind-yevropa tillari oilasiga mansub boʻlgani uchun turkiy tillar bilan qarindosh hisoblanadi. [4] Oʻzbek tili turkiy tillar oilasiga mansub boʻlib, Oʻzbekiston Respublikasining davlat tili sifatida erkin rivojlanib bormoqda.\n\nMatn mazmuniga xos boʻlmagan ma’lumotni aniqlang.",
+   "options": [
+    "Oʻzbek tili davlat tili sifatida erkin rivojlanib bormoqda.",
+    "Umumiy jihatlari boʻlmagan tillar qarindosh boʻlmagan tillar sanaladi.",
+    "Qoraqalpoq tili turkiy tillar oilasiga mansub.",
+    "Turkiy tillar ichida eng qadimiysi oʻzbek tili hisoblanadi."
+   ],
+   "correct_option_id": 3,
+   "explanation": "Matnda turkiy tillarning qadimiyligi haqida ma’lumot yoʻq; A, B, C matnda bor.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_24",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Matnni oʻqing.\n\nHozirgi kunda yer yuzida 7000 ga yaqin til mavjud. Bu tillar hind-yevropa, turkiy, xom-som, xitoy-tibet singari bir necha til oilalariga boʻlinadi. [1] Bir-biriga yaqin, umumiy jihatlari koʻp boʻlgan tillar qarindosh tillar hisoblanadi. Umumiy jihatlari boʻlmagan, bir-biridan uzoq tillar esa qarindosh boʻlmagan tillar sanaladi.\nOʻzbek, turk, turkman, qirgʻiz, qozoq, tatar, uygʻur, boshqird, ozarbayjon, qoraqalpoq singari tillar turkiy tillar oilasiga mansub. [2] Qarindosh kishilar bir ajdoddan tarqalgani kabi, qarindosh tillar ham bir ajdod tilidan kelib chiqqan. Shuning uchun Toshkentdan Moskva orqali Parijga yoʻl olgan sayyoh qozoq va tatar tillaridagi gaplarda ona tiliga yaqin jihatlarni sezadi, fransuzcha gaplarni esa deyarli tushunmaydi. [3] Fransuz tili hind-yevropa tillari oilasiga mansub boʻlgani uchun turkiy tillar bilan qarindosh hisoblanadi. [4] Oʻzbek tili turkiy tillar oilasiga mansub boʻlib, Oʻzbekiston Respublikasining davlat tili sifatida erkin rivojlanib bormoqda.\n\nRaqamlab koʻrsatilgan qaysi jumla matnning mazmuniy tuzilishida mantiqiy xatolikni yuzaga keltirgan?",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ],
+   "correct_option_id": 2,
+   "explanation": "[3] jumla: hind-yevropa oilasiga mansub til turkiy tillar bilan qarindosh boʻla olmaydi — bu matndagi «qarindosh tillar bir oilaga mansub» fikriga zid.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_25",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Baytlarni oʻqing.\n\n(1) Kimki, oning bir malaksiymo¹ parivash²yori bor,\nOdamiy boʻlsa, pari birla malakdin ori bor.\n(2) Kecha ulkim chirmanur bir gul bila, ne tong³, agar\nGʻunchadek har subh oʻlub xandon nashot⁴izhori bor.\n(3) Yoʻq ajab bulbulgʻa gul shavqidin oʻlmoq zorkim,\nPardin oʻq jismigʻa sonchilgʻon adadsiz xori⁵bor.\n(4) Belingu la’ling xayoloti bila koʻnglum erur\nAnkabutekim⁶, oning jon rishtasidin tori bor.\n(Alisher Navoiy)\n\nLugʻat: malaksiymo¹ – farishta qiyofali; parivash² – parisifat, goʻzal; ne tong³ – ajab emas; nashot⁴ – shodlik; xor⁵ – tikan; ankabut⁶ – oʻrgimchak.\n\nBaytlarning mazmuni toʻgʻri izohlangan javobni belgilang.",
+   "options": [
+    "1-bayt – Farishta qiyofali, parisifat yori bor odam pari va malakdan ham or qiladi, ya’ni yoriga sodiq qoladi.",
+    "2-bayt – Kechasi gul bilan oʻralgan kishi tongda gʻunchadek soʻlib, qaygʻuga botadi.",
+    "3-bayt – Bulbul gulning tikanlaridan ozor chekib, uning ishqidan voz kechadi.",
+    "4-bayt – Yorning beli va labi oʻrgimchak toʻridek chigal boʻlgani uchun oshiq undan uzoqlashadi."
+   ],
+   "correct_option_id": 0,
+   "explanation": "Sharhda: «pari birla malak»ka qayrilib boqishdan orlanadigan chin sevgi sohiblari — Navoiyning yuksak orzusi.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_26",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Baytlarni oʻqing.\n\n(1) Kimki, oning bir malaksiymo¹ parivash²yori bor,\nOdamiy boʻlsa, pari birla malakdin ori bor.\n(2) Kecha ulkim chirmanur bir gul bila, ne tong³, agar\nGʻunchadek har subh oʻlub xandon nashot⁴izhori bor.\n(3) Yoʻq ajab bulbulgʻa gul shavqidin oʻlmoq zorkim,\nPardin oʻq jismigʻa sonchilgʻon adadsiz xori⁵bor.\n(4) Belingu la’ling xayoloti bila koʻnglum erur\nAnkabutekim⁶, oning jon rishtasidin tori bor.\n(Alisher Navoiy)\n\nLugʻat: malaksiymo¹ – farishta qiyofali; parivash² – parisifat, goʻzal; ne tong³ – ajab emas; nashot⁴ – shodlik; xor⁵ – tikan; ankabut⁶ – oʻrgimchak.\n\nShe’riy parchada qaysi holatning sababi husni ta’lil san’ati asosida izohlangan?",
+   "options": [
+    "oshiqning pari va malakdan or qilishi",
+    "bulbulning gulga shaydo boʻlishi",
+    "gʻunchaning har tong ochilishi",
+    "koʻngilning anqabutga oʻxshatilishi"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Bulbulning gulga mehri sababi — uning jismiga oʻqdek tikanlar sanchilgani, ya’ni hamdardlik. Bunday asoslash husni ta’lil deyiladi.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_27",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Baytlarni oʻqing.\n\n(1) Kimki, oning bir malaksiymo¹ parivash²yori bor,\nOdamiy boʻlsa, pari birla malakdin ori bor.\n(2) Kecha ulkim chirmanur bir gul bila, ne tong³, agar\nGʻunchadek har subh oʻlub xandon nashot⁴izhori bor.\n(3) Yoʻq ajab bulbulgʻa gul shavqidin oʻlmoq zorkim,\nPardin oʻq jismigʻa sonchilgʻon adadsiz xori⁵bor.\n(4) Belingu la’ling xayoloti bila koʻnglum erur\nAnkabutekim⁶, oning jon rishtasidin tori bor.\n(Alisher Navoiy)\n\nLugʻat: malaksiymo¹ – farishta qiyofali; parivash² – parisifat, goʻzal; ne tong³ – ajab emas; nashot⁴ – shodlik; xor⁵ – tikan; ankabut⁶ – oʻrgimchak.\n\nShe’riy parchada quyidagi qaysi oʻxshatish mavjud?",
+   "options": [
+    "Yorning qomati sarv daraxtiga oʻxshatilgan.",
+    "Oshiqning koʻz yoshlari durga qiyoslangan.",
+    "Lirik qahramonning koʻngli jon rishtasidan tori bor anqabutga oʻxshatilgan.",
+    "Yorning sochi sunbulga, yuzi gulga qiyoslangan."
+   ],
+   "correct_option_id": 2,
+   "explanation": "4-bayt: «…koʻnglum erur Ankabutekim, oning jon rishtasidin tori bor».",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_28",
+   "type": "quiz",
+   "bolim": "Imlo",
+   "question": "Quyidagi matndan imloviy xatolik kuzatilgan gapni aniqlang.\n\nA) Abdulla Qahhor (1907–1968) oʻzbek adabiyotining yorqin vakillaridan biri hisoblanadi.\nB) Adibning bolaligi Qoʻqon shahri atrofidagi qishloqlarda oʻtgan.\nC) Yozuvchi rus adibi Anton Chexovni oʻz ustozi deb bilgan va uning kitoblarini qoʻlidan qoʻymay mutoala qilgan.\nD) Muallif tarixiy davr muhitini koʻrsatish uchun hikoyada bir qancha eskirgan soʻzlardan foydalanadi.",
+   "options": [
+    "A gap",
+    "B gap",
+    "C gap",
+    "D gap"
+   ],
+   "correct_option_id": 2,
+   "explanation": "«Mutoala» — notoʻgʻri; toʻgʻrisi «mutolaa» (imlo lugʻati).",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_29",
+   "type": "quiz",
+   "bolim": "Uslubiyat",
+   "question": "Quyidagi gaplardan qoʻshimcha qoʻllash bilan bogʻliq uslubiy xatolik kuzatilgan gapni aniqlang.\n\nA) Abdulla Qahhor (1907–1968) oʻzbek adabiyotining yorqin vakillaridan biri hisoblanadi.\nB) Adibning bolaligi Qoʻqon shahri atrofidagi qishloqlarda oʻtgan.\nC) Adibning hikoyalari oʻzbek nasrining eng ta’sirliroq namunalari sirasiga kiradi.\nD) Muallif tarixiy davr muhitini koʻrsatish uchun hikoyada bir qancha eskirgan soʻzlardan foydalanadi.",
+   "options": [
+    "A gap",
+    "B gap",
+    "C gap",
+    "D gap"
+   ],
+   "correct_option_id": 2,
+   "explanation": "«Eng» bilan «-roq» qoʻshimchasi birga qoʻllanmaydi — «eng ta’sirli» boʻlishi kerak.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_olim_30",
+   "type": "quiz",
+   "bolim": "Tinish belgilari",
+   "question": "Quyidagi gaplardan ishoraviy (tinish belgisi) xatolik kuzatilgan gapni aniqlang.\n\nA) Abdulla Qahhor (1907–1968) oʻzbek adabiyotining yorqin vakillaridan biri hisoblanadi.\nB) Adibning bolaligi Qoʻqon shahri atrofidagi qishloqlarda oʻtgan.\nC) “Oʻgʻri”, “Bemor”, “Anor” kabi hikoyalar, oʻsha davrdagi xalq hayotini haqqoniy aks ettiradi.\nD) Muallif tarixiy davr muhitini koʻrsatish uchun hikoyada bir qancha eskirgan soʻzlardan foydalanadi.",
+   "options": [
+    "A gap",
+    "B gap",
+    "C gap",
+    "D gap"
+   ],
+   "correct_option_id": 2,
+   "explanation": "Ega («hikoyalar») va kesim orasiga vergul qoʻyilmaydi.",
+   "manba": "Olimpiada testi (X. Xoldorov)",
+   "javob_turi": "kalit"
+  },
+  {
+   "id": "ms_1v_01",
+   "type": "quiz",
+   "bolim": "Imlo",
+   "question": "Imloviy jihatdan toʻgʻri yozilgan soʻzlar qatorini aniqlang.",
+   "options": [
+    "farovon, hashamat, plasmassa",
+    "hiqchoq, mash’um, ssenariy",
+    "daxldor, jumhuriyat, zurriyod",
+    "federatsiya, daromad, tavoze"
+   ],
+   "correct_option_id": 2,
+   "explanation": "Boshqa qatorlarda xato bor: plastmassa, hiqichoq, tavozu.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_02",
+   "type": "quiz",
+   "bolim": "Imlo",
+   "question": "Quyidagi berilgan gapda imloviy xatoliklarning qaysi turlari kuzatilgan?\n\nQahramon oʻsha sovuq, yomgʻirli tunlarda front chizigʻida turib, oʻq tovushlari orasida yuragini bosib, har bir nafasini oxirgidek his qilgan paytda, hayot-mamot oʻrtasidagi nozik chiziqni aniq sezgan, shu lahzalarda inson uchun eng muhum narsa qurol yoki gʻalaba emas, balki bir qultum tinchlik, birzum osoyishtalik anglagan edi.\n\n1. Qoʻshib yoki ajratib yozish imlosi;\n2. Asos va qoʻshimchalar imlosi;\n3. Chiziqcha bilan yozish imlosi;\n4. Unli va undosh tovush imlosi;",
+   "options": [
+    "1, 4",
+    "2, 3",
+    "1, 2",
+    "2, 4"
+   ],
+   "correct_option_id": 0,
+   "explanation": "«Birzum» — «bir zum» (qoʻshib/ajratib yozish), «muhum» — «muhim» (unli tovush imlosi).",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_04",
+   "type": "quiz",
+   "bolim": "Leksikologiya",
+   "question": "Soʻzlarning leksik tahlili toʻgʻri berilgan javobni aniqlang.",
+   "options": [
+    "sir: omonimi – oshkor; antonimi – yuza",
+    "nihon: antonimi – ayon; sinonimi – yashirin",
+    "qaror: sinonimi – beqaror; sinonimi – azim",
+    "tinch: antonimi – ofat; sinonimi – balo"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Nihon — yashirin (sinonim), ayon — unga zid (antonim). Qolgan javoblarda sinonim/antonim aralashtirilgan.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_05",
+   "type": "quiz",
+   "bolim": "Uslubiyat",
+   "question": "Qaysi qatorda qoʻshimcha qoʻllash bilan bogʻliq uslubiy xatolik mavjud emas?",
+   "options": [
+    "Alifbo islohoti samarali natija berish bilan birga chalasavodsizlikka ham sabab boʻlishi mumkin.",
+    "Ishingda muvoffaqiyatsizlilikka uchrasang ham, dod-faryod qilma sabrli boʻlishga intil.",
+    "Ta’lim tizimining barcha boʻgʻinlari hamjihatlik bilan ishlasa, samaradorlik yana oshadi.",
+    "Bugungi kunda parrandachilik ham serdaromadli sohalardan biri hisoblanadi."
+   ],
+   "correct_option_id": 2,
+   "explanation": "A: «chalasavodsizlik» (ortiqcha -siz), B: «muvaffaqiyatsizlilik» (ortiqcha -lik), D: «serdaromadli» (ser- va -li birga) — xato.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_06",
+   "type": "quiz",
+   "bolim": "Leksikologiya",
+   "question": "Berilgan soʻzlar va ularning ma’nolari xato izohlangan javobni aniqlang.",
+   "options": [
+    "E’timod – samimiy, toʻgʻri, odil deb hisoblab, qattiq ishonish; shunga asoslangan ishonch",
+    "Ehtirom – ruhiy kechinmalar natijasida yuzaga keladigan chuqur hissiyot",
+    "Ekipaj – kema, samolyot, tank hamda shu kabilarning shaxsiy tarkibi",
+    "Epchil – ishni tez va uddaburonlik bilan bajarish qobiliyatiga ega"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Ehtirom — hurmat; «ruhiy kechinmalar natijasida yuzaga keladigan chuqur hissiyot» — ehtiros ma’nosi.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_07",
+   "type": "quiz",
+   "bolim": "Morfologiya",
+   "question": "Berilgan parchada qatnashgan ravishlar haqida toʻgʻri hukmni aniqlang.\n\nAlisher kechqurun deraza yoniga oʻtirib, har doim osmonni kuzatadi va uzoq oʻylandi.",
+   "options": [
+    "Ushbu parchada ravishlarning tuzilishiga koʻra bir turi qatnashgan.",
+    "Ushbu parchada bosh va ikkinchi darajali boʻlak vazifasidagi ravishlar qatnashgan.",
+    "Ushbu parchada ravishning ma’nosiga koʻra ikki turi qatnashgan.",
+    "Ushbu parchada hol va toʻldiruvchi vazifasida kelgan ravishlar qatnashgan."
+   ],
+   "correct_option_id": 2,
+   "explanation": "Kechqurun, har doim — payt ravishi; uzoq — miqdor-daraja/davomiylik ma’nosidagi ravish: ma’no jihatidan ikki tur.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_09",
+   "type": "quiz",
+   "bolim": "Uslubiyat",
+   "question": "Ushbu gaplarda qoʻllangan «uchun» koʻmakchisiga oid mulohazalarni muvofiqlashtiring.\n\n1) Abdulla bu holatdan ajablanmadi. Negaki Saida yolgʻon gapirgani uchun badal toʻlashi kerak edi.\n2) – Nimaga kulasiz? Men hammangizdan qasos olish uchun shuncha masofadan yolgʻiz oʻzim keldim.\n3) Gaplarimga ishonmayapsizmi?! Oydin, bu gullarni siz uchun ataylab Namangandan olib keldim.\n\na) atalganlik; b) sabab; c) fikr mavzusi; d) maqsad",
+   "options": [
+    "1-b; 2-d; 3-c",
+    "1-c; 2-b; 3-a",
+    "1-b; 2-d; 3-a",
+    "1-b; 2-c; 3-d"
+   ],
+   "correct_option_id": 2,
+   "explanation": "1 — sabab, 2 — maqsad, 3 — atalganlik.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_10",
+   "type": "quiz",
+   "bolim": "Sintaksis",
+   "question": "Ushbu gapdagi soʻzlarning mazmun va grammatik jihatdan bogʻlanishiga oid mos boʻlmagan mulohazani belgilang.\n\nHovuz atrofidagi mis pardozlangan chiroyli oynaband vitrinalarga eng nodir dengiz moʻjizalari qoʻyilgan.",
+   "options": [
+    "Tobe qismi qoʻshma soʻz bilan ifodalangan soʻz birikmasi qatnashgan.",
+    "Ham hokim ham tobe qism vazifasini bajargan tub soʻz qatnashgan.",
+    "Kelishik va ohang yordamida hosil boʻlgan tobe bogʻlanishlar qatnashgan.",
+    "Ushbu gapdagi boʻlaklar kesimga faqat bilvosita tobelangan."
+   ],
+   "correct_option_id": 3,
+   "explanation": "Ega kesim bilan moslashuv orqali bevosita bogʻlanadi, shuning uchun «faqat bilvosita» deyish xato.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_12",
+   "type": "quiz",
+   "bolim": "Tinish belgilari",
+   "question": "Berilgan gapda qatnashgan tinish belgilar haqida toʻgʻri hukmni aniqlang.\n\nErkin Vohidov badiiyat xazinamizga latif tuhfasi – “Soʻz latofati”da shunday deydi: “Til millatning bosh belgisi hisoblanadi. Til bor − millat bor. Til yoʻq − millat yoʻq. Istiqlol unut boʻlgan davlatchiligimizni tikladi, yoʻq boʻlishga mahkum qilingan tilimizni, demakki, millatimizni asradi va aziz qildi”.",
+   "options": [
+    "Bogʻlovchisiz qoʻshma gap qismlari orasida tire tinish belgisining qoʻllanishi kuzatilgan.",
+    "Ega va bogʻlamasiz ot kesim oʻrtasida tire tinish belgisining qoʻllanishi kuzatilgan.",
+    "Qoʻshtirnoq belgisi barcha oʻrinlarda koʻchirma gapni ajratish uchun qoʻllangan.",
+    "Vergul tinish belgisi ajratilgan boʻlak uchun qoʻllangan."
+   ],
+   "correct_option_id": 0,
+   "explanation": "«Til bor − millat bor», «Til yoʻq − millat yoʻq» — bogʻlovchisiz qoʻshma gap qismlari orasida tire.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_13",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Oʻtkir Hoshimovning “Ikki eshik orasi” romani voqealari xato izohlangan javobni aniqlang.",
+   "options": [
+    "Rus bosqinchilariga qarshi kurashgan millat fidoiylari va ularning qahramonga kurashi qalamga olinadi.",
+    "Qatagʻon siyosatining nohaq qurboniga aylangan millatparvar ziyoli muallim haqida soʻz borgan.",
+    "Ikkinchi jahon urushining insoniyat boshiga solgan kulfati bor dahshati bilan tasvirlangan.",
+    "Toshkent ahli boshiga ogʻir kulfat boʻlib yogʻilgan mudhish zilzila voqeasi tilga olinadi."
+   ],
+   "correct_option_id": 0,
+   "explanation": "Romanda qatagʻon, urush va Toshkent zilzilasi voqealari bor; rus bosqinchilariga qarshi kurash tasvirlanmagan.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_15",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Nodar Dumbadzening «Hellados» hikoyasida Yanguli Jamolning haqoratiga javob qaytarmay qoʻyadi va bu oʻzgarishni Jamol: «Shu ondan Yanguli oʻn baravar ulgʻaygandek boʻldi mening nazarimda», deya e’tirof etadi. Yangulining Jamolga munosabati bu qadar keskin oʻzgarishiga nima sabab boʻldi?",
+   "options": [
+    "Yanguli Nina xoladan qattiq gap eshitgan edi.",
+    "Yanguli magʻlubiyatini tan olgan, ya’ni Jamolning jismonan kuchli ekanligini anglab yetgan edi.",
+    "Koka Yanguliga endi Jamolga tegmaslikni iltimos qilgan edi.",
+    "Yanguli Jamolning onasi vafot etganligini bilib qolgan edi."
+   ],
+   "correct_option_id": 3,
+   "explanation": "Yanguli Jamolning onasi vafot etganini bilgach, uning haqoratiga javob qaytarmay qoʻyadi.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_16",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Jorj Oruellning “Molxona” asaridan olingan quyidagi parcha haqida toʻgʻri mulohaza berilgan qatorni aniqlang.\n\nU bilardiki, bu dunyoda ishlar hamisha shunday davom etgan, yaxshi ham, yomon ham boʻlmagan. Pastdagilar ishlagan, yuqoridagilar yeb-ichgan, hayvonlar uchun hamisha ochlik, qashshoqlik va hayronalik hasrati - bu foniy dunyo hayotining rad qilib boʻlmas haqiqatidir.",
+   "options": [
+    "Hukumat vakillarining xalq uchun yaratib bergan imkoniyatlari aks etgan.",
+    "Hukumatni xalqni siyosiy monipulatsiya qilgani tasvirlangan.",
+    "Hukumat vakillarining xalqning ezishi birovning mehnatiga kun koʻrishi tasvirlangan.",
+    "Siyosiy elitaning halq ustidan oʻrnatgan adolatli siyosati aks etgan."
+   ],
+   "correct_option_id": 2,
+   "explanation": "Pastdagilar ishlaydi, yuqoridagilar yeb-ichadi — xalqning ezilishi va birovning mehnatiga kun koʻrish tasvirlangan.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_28",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Gʻazalni oʻqing.\n\nBir quyosh hajrida chektim oʻtlugʻ afgʻon bu kecha,\nKuymakim dudidin oʻldi charx giryon bu kecha.\nUl quyosh hijronida tong har bir qarosi shaklidin,\nQoʻydilar har bir koʻzum bir dogʻi xirmon bu kecha.\nShomi hijronimni bilmonki, bu yangligʻ tuyra¹dur,\nYo² qilibtur dudi ohim oyni pinhon bu kecha.\nToʻkti kavkab³ furqating shomida koʻzum onchakim,\nQoldi gardun yuz tuman koʻz birla hayron bu kecha.\nEy ajal, dodimgʻa yetgil bu qatigʻ holatdakim,\nYoʻqturur paydo mening shomimgʻa poyon bu kecha.\nParchaming⁴ tong yelidin oshufta boʻlmush bu kecha,\nKim, qilibdur roʻzgʻorimni parishon bu kecha.\nEy Husayniy, yorning koʻksimga yetgan novakin⁵,\nJon berib qildim buzugʻ koʻnglumgʻa mehmon bu kecha.\n\nLugʻat: tuyra¹ – qorongʻulik; yo² – kamon, nayza; kavkab³ – yulduz; parcham⁴ – soch, kokil; novakin⁵ – jarohat, yara.\n\nMatla’ notoʻgʻri izohlangan qatorni toping.",
+   "options": [
+    "Baytda oshiq yorsiz qolgan holatidagi kuchli iztirobi ifodalanib, uning tutuni falakni ham yigʻlagudek qilgani ta’kidlangan.",
+    "Baytda Mubolagʻa san’atining yorqin namunasi uchraydi.",
+    "Osmonning oʻlar holatda ekani aynan oshiq hijronidan, quyoshdek yor hajridan ekani ta’kidlangan.",
+    "Oshiq “Bir quyosh” jumlasi orqali oʻz ma’shuqasiga ishora qilmoqda."
+   ],
+   "correct_option_id": 2,
+   "explanation": "Matla’da osmon «oʻlar holatda» emas, «giryon» (yigʻlayotgan) deb tasvirlangan.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_29",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Gʻazalni oʻqing.\n\nBir quyosh hajrida chektim oʻtlugʻ afgʻon bu kecha,\nKuymakim dudidin oʻldi charx giryon bu kecha.\nUl quyosh hijronida tong har bir qarosi shaklidin,\nQoʻydilar har bir koʻzum bir dogʻi xirmon bu kecha.\nShomi hijronimni bilmonki, bu yangligʻ tuyra¹dur,\nYo² qilibtur dudi ohim oyni pinhon bu kecha.\nToʻkti kavkab³ furqating shomida koʻzum onchakim,\nQoldi gardun yuz tuman koʻz birla hayron bu kecha.\nEy ajal, dodimgʻa yetgil bu qatigʻ holatdakim,\nYoʻqturur paydo mening shomimgʻa poyon bu kecha.\nParchaming⁴ tong yelidin oshufta boʻlmush bu kecha,\nKim, qilibdur roʻzgʻorimni parishon bu kecha.\nEy Husayniy, yorning koʻksimga yetgan novakin⁵,\nJon berib qildim buzugʻ koʻnglumgʻa mehmon bu kecha.\n\nLugʻat: tuyra¹ – qorongʻulik; yo² – kamon, nayza; kavkab³ – yulduz; parcham⁴ – soch, kokil; novakin⁵ – jarohat, yara.\n\n5-bayt haqida toʻgʻri hukmni toping.",
+   "options": [
+    "Oshiq ajalni oldiga chorlar ekan, u oʻzining qorongʻilik holatining poyoni qachon kelishini undan soʻroqlaydi.",
+    "Ushbu bayt ijtimoiy-falsafiy ruhda bitilgan.",
+    "Baytda joni halqumiga kelgan oshiq bir kun zulmatning poyoni kelishini kutmoqda.",
+    "Umidsizlikka qarshi va bir kun yorqin kelajakning kelishiga ishora qilinmoqda."
+   ],
+   "correct_option_id": 0,
+   "explanation": "5-baytda oshiq ajalni dodiga chaqiradi: tunining oxiri koʻrinmayapti.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_30",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Gʻazalni oʻqing.\n\nBir quyosh hajrida chektim oʻtlugʻ afgʻon bu kecha,\nKuymakim dudidin oʻldi charx giryon bu kecha.\nUl quyosh hijronida tong har bir qarosi shaklidin,\nQoʻydilar har bir koʻzum bir dogʻi xirmon bu kecha.\nShomi hijronimni bilmonki, bu yangligʻ tuyra¹dur,\nYo² qilibtur dudi ohim oyni pinhon bu kecha.\nToʻkti kavkab³ furqating shomida koʻzum onchakim,\nQoldi gardun yuz tuman koʻz birla hayron bu kecha.\nEy ajal, dodimgʻa yetgil bu qatigʻ holatdakim,\nYoʻqturur paydo mening shomimgʻa poyon bu kecha.\nParchaming⁴ tong yelidin oshufta boʻlmush bu kecha,\nKim, qilibdur roʻzgʻorimni parishon bu kecha.\nEy Husayniy, yorning koʻksimga yetgan novakin⁵,\nJon berib qildim buzugʻ koʻnglumgʻa mehmon bu kecha.\n\nLugʻat: tuyra¹ – qorongʻulik; yo² – kamon, nayza; kavkab³ – yulduz; parcham⁴ – soch, kokil; novakin⁵ – jarohat, yara.\n\nGʻazalda quyidagi qaysi badiiy san’at(lar) mavjud?\n1. Kalomi jomi’ — she’rda pand-nasihat, oʻgit, zamonadan shikoyat bilan bogʻliq fikrlar keltirilishi.\n2. Tashxis — jonlantirish, insoniy xususiyatlarni narsalarga koʻchirish.\n3. Tajohuli orifona — «bilib bilmaslikka olish», holatni soʻroq ostiga olib ifodani kuchaytirish.\n4. Mubolagʻa — narsa-hodisalarni ulkanlashtirish.",
+   "options": [
+    "1,3",
+    "2,4",
+    "faqat 2",
+    "1,2,3,4"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Charxning yigʻlashi — tashxis, tutundan osmon yigʻlashi va yulduzlarning toʻkilishi — mubolagʻa. Kalomi jomi’ gʻazalda yoʻq.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_31",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Gʻazalni oʻqing.\n\nBir quyosh hajrida chektim oʻtlugʻ afgʻon bu kecha,\nKuymakim dudidin oʻldi charx giryon bu kecha.\nUl quyosh hijronida tong har bir qarosi shaklidin,\nQoʻydilar har bir koʻzum bir dogʻi xirmon bu kecha.\nShomi hijronimni bilmonki, bu yangligʻ tuyra¹dur,\nYo² qilibtur dudi ohim oyni pinhon bu kecha.\nToʻkti kavkab³ furqating shomida koʻzum onchakim,\nQoldi gardun yuz tuman koʻz birla hayron bu kecha.\nEy ajal, dodimgʻa yetgil bu qatigʻ holatdakim,\nYoʻqturur paydo mening shomimgʻa poyon bu kecha.\nParchaming⁴ tong yelidin oshufta boʻlmush bu kecha,\nKim, qilibdur roʻzgʻorimni parishon bu kecha.\nEy Husayniy, yorning koʻksimga yetgan novakin⁵,\nJon berib qildim buzugʻ koʻnglumgʻa mehmon bu kecha.\n\nLugʻat: tuyra¹ – qorongʻulik; yo² – kamon, nayza; kavkab³ – yulduz; parcham⁴ – soch, kokil; novakin⁵ – jarohat, yara.\n\nGʻazal haqida toʻgʻri hukmni aniqlang.",
+   "options": [
+    "Oshiq oʻz yorini ikki oʻrinda quyoshga va bir oʻrinda oyga qiyoslaydi.",
+    "6-baytda ichki qofiyalanish mavjud.",
+    "Bir baytda yor zulfi oshiq roʻzgʻorini parishon qilgani ta’kidlanadi.",
+    "Oshiq koʻngli shaxslantirilgan."
+   ],
+   "correct_option_id": 2,
+   "explanation": "6-bayt: parcham (soch, kokil) — tong yelidan oshufta boʻlib, oshiqning roʻzgʻorini parishon qilgan.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_32",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Gʻazalni oʻqing.\n\nBir quyosh hajrida chektim oʻtlugʻ afgʻon bu kecha,\nKuymakim dudidin oʻldi charx giryon bu kecha.\nUl quyosh hijronida tong har bir qarosi shaklidin,\nQoʻydilar har bir koʻzum bir dogʻi xirmon bu kecha.\nShomi hijronimni bilmonki, bu yangligʻ tuyra¹dur,\nYo² qilibtur dudi ohim oyni pinhon bu kecha.\nToʻkti kavkab³ furqating shomida koʻzum onchakim,\nQoldi gardun yuz tuman koʻz birla hayron bu kecha.\nEy ajal, dodimgʻa yetgil bu qatigʻ holatdakim,\nYoʻqturur paydo mening shomimgʻa poyon bu kecha.\nParchaming⁴ tong yelidin oshufta boʻlmush bu kecha,\nKim, qilibdur roʻzgʻorimni parishon bu kecha.\nEy Husayniy, yorning koʻksimga yetgan novakin⁵,\nJon berib qildim buzugʻ koʻnglumgʻa mehmon bu kecha.\n\nLugʻat: tuyra¹ – qorongʻulik; yo² – kamon, nayza; kavkab³ – yulduz; parcham⁴ – soch, kokil; novakin⁵ – jarohat, yara.\n\nGʻazal maqta’sining mazmuni toʻgʻri izohlangan qatorni belgilang.",
+   "options": [
+    "Ey Husayniy, yorning bu koʻksimga sanchilgan oʻqlarini vayron boʻlgan koʻnglimga bu kecha mehmon qildim.",
+    "Ey Husayniy, yorning koʻksimga sanchilgan bu oʻqlarining dastidan jon berayozdim, ammo men yorni baribir qalbimda mehmon qilaverdim.",
+    "Men yorni bu koʻnglimga mehmon qildim, ey Husayniy, ammo yor esa menga oʻq otib, meni jonimni oldi.",
+    "Yorning buzugʻ oʻqlari koʻnglimga kelganida men uni mehmon qildim, u ketmasligi uchun jon berishga ham tayyor edim."
+   ],
+   "correct_option_id": 0,
+   "explanation": "Maqta’: yorning koʻksga yetgan jarohatini (oʻqini) jon berib, buzuq koʻngilga mehmon qildim.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r13_02",
+   "type": "quiz",
+   "bolim": "Imlo",
+   "question": "Ushbu parchada imlo qoidalariga oid mulohazalardan nechtasi toʻgʻri ifodalangan?\n\nDoʻstlik qudratli va buyuk kuchdir. Bu muazzam va muborak soʻz butun dunyoda magʻrur jaranglaydi. Sadoqatli do'stlik tufayli xalqlar bir biriga hamisha begʻaraz yordam beradilar. O’zbek xalqi doʻstlikni azaldan e’zozlaydi.\n\n1) Unli yoki undosh harflar imlosiga oid xatolik mavjud\n2) Qoʻshib yoki ajratib yozish imlosiga oid xatolik mavjud\n3) Chiziqcha bilan yozish imlosiga oid xatolik mavjud\n4) Tutuq belgini qoʻllash imlosiga oid xatolik mavjud",
+   "options": [
+    "bittasi",
+    "ikkitasi",
+    "uchtasi",
+    "toʻrttasi"
+   ],
+   "correct_option_id": 1,
+   "explanation": "«Bir biriga» — «bir-biriga» (chiziqcha), «O’zbek» — tutuq belgisi oʻrnida notoʻgʻri belgi. Unli/undosh va qoʻshib-ajratib yozishga oid xato yoʻq.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r13_03",
+   "type": "quiz",
+   "bolim": "Leksikologiya",
+   "question": "Qaysi javobdagi soʻzlarning ma’nosi oʻzaro muvofiqlashtirilmagan?",
+   "options": [
+    "Progress – taraqqiyot",
+    "Aktiv – faol",
+    "Versiya – namuna",
+    "Defitsit – yetishmovchilik"
+   ],
+   "correct_option_id": 2,
+   "explanation": "Versiya — talqin, variant; «namuna» emas.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r13_09",
+   "type": "quiz",
+   "bolim": "Sintaksis",
+   "question": "Berilgan gapda // belgisi oʻrnida qaysi bogʻlovchi vositani qoʻllash mumkin?\n\nBaytul-hikmat // donishmandlar uyini tashkil etib, hind, yunon, suroniy tillarida yozilgan koʻhna kitoblarni yigʻdira boshladi.",
+   "options": [
+    "ya’ni",
+    "balki",
+    "yoki",
+    "hamda"
+   ],
+   "correct_option_id": 0,
+   "explanation": "«Baytul-hikmat» ning izohi «donishmandlar uyi» — izohlovchi «ya’ni» oʻrinli.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r13_10",
+   "type": "quiz",
+   "bolim": "Sintaksis",
+   "question": "Ajratilgan soʻz qaysi soʻzga mazmun va grammatik jihatdan tobelangan?\n\nHar qanday zamonda ham insonning QADRI oddiy ashyolardan baland turadi, har qanday davrda ham kimgadir yaxshilik qilish eng goʻzal fazilat boʻlib qolaveradi.",
+   "options": [
+    "oddiy",
+    "baland turadi",
+    "fazilat boʻlib qolaveradi",
+    "ashyolardan"
+   ],
+   "correct_option_id": 1,
+   "explanation": "«Qadri» — ega, u kesim «baland turadi» ga bogʻlanadi.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r13_12",
+   "type": "quiz",
+   "bolim": "Tinish belgilari",
+   "question": "Berilgan gapdagi // belgisi oʻrniga tinish belgilarini toʻgʻri qoʻying.\n\nUyda xizmatchi ovqat qilib qoʻygan ekan// san’atkorning tomogʻidan hech narsa oʻtmadi//ikki piyola choy ichdi//xolos.",
+   "options": [
+    "vergul, tire, vergul",
+    "ikki nuqta, tire, vergul",
+    "vergul, ikki nuqta, vergul",
+    "tire, vergul, vergul"
+   ],
+   "correct_option_id": 2,
+   "explanation": "Uyda ... ekan, san’atkorning tomogʻidan hech narsa oʻtmadi: ikki piyola choy ichdi, xolos.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r13_13",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Jorj Oruell qalamiga mansub “Molxona” asari qahramonlari bilan bogʻliq toʻgʻri hukm(lar)ni aniqlang.\n\n1. Molliy — qand-qurs va bezakka oʻch boʻlgan ot, inqilobdan keyingi ogʻir mehnatni yomon koʻrib, boshqa fermaga qochib ketadi.\n2. Klover — mehnatkash biycha boʻlib, Boksyor bilan yonma-yon ishlaydi. U choʻchqalarning adolatsizligini koʻrib, ochiq kurashga chiqadi va oxir-oqibat fermadan haydaladi.\n3. Snouboll — bilimli choʻchqa boʻlib, savodxonlikni oshirish bilan shugʻullanadi, shamol tegirmoni gʻoyasini ilgari suradi, biroq Napoleon uni itlari yordamida quvib chiqaradi.",
+   "options": [
+    "1, 2, 3",
+    "1, 2",
+    "2, 3",
+    "1, 3"
+   ],
+   "correct_option_id": 3,
+   "explanation": "Klover ochiq kurashga chiqmaydi va fermadan haydalmaydi — 2-hukm xato.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r13_14",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "“Tushda kechgan umrlar” romanidan olingan quyidagi parcha mazmuni toʻgʻri izohlangan javobni aniqlang.\n\n“Zamon aynib ketdi, zamon! Hamma «demokratiya» deb chinqiradi. Oshkoralik deydi! Hamma ozod. Hammaning tili bir qarich! Ogʻziga kelganini vaysaydi. Koʻramiz, hali nima boʻlarkin... Ertaga demokratiya diktaturasi boshlanadi. Hammasi manarxiyaga aylanib ketadi. Xalq nima? Poda-ku, mol-ku! Qamchiningni qarsillatsang-chi...”",
+   "options": [
+    "Ushbu satrlar eski tuzum davrida hokimiyatni suiiste’mol qilib yashagan, xalq ustidan buyruq bilan hukmronlik qilgan odamlarning erkinlikdan qoʻrqishini koʻrsatadi. Ular demokratik islohotlar natijasida qudratini yoʻqotishdan xavfsirab, oddiy xalqni kamsitadi.",
+    "Bu parcha xalq orasida tarqalayotgan erkin fikr va soʻzlashuv madaniyatini himoya qiladi. Muallif oʻzbek jamiyatida oshkoralik davri ijobiy natijalar berishini olqishlaydi.",
+    "Matndagi fikrlar zamonaviy jamiyatda siyosiy tartibsizlik avj olganini tasvirlaydi. Muallif ogʻir ahvoldan chiqish uchun xalq ustidan yana qattiq nazorat zarur, degan fikrni ilgari suradi.",
+    "Bu soʻzlar oddiy xalqning hafsalasi pir boʻlib, ijtimoiy adolatsizlikdan norozi ekanini bildiradi. Muallif ularning ezilgan ruhiy holatini ifodalaydi."
+   ],
+   "correct_option_id": 0,
+   "explanation": "Parchada xalqni «poda, mol» deb kamsitish va qamchi bilan boshqarish istagi — qudratini yoʻqotishdan qoʻrqqan amaldor nutqi.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r13_15",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Chexovning “Garov” hikoyasida bankirning huquqshunos bilan garov oʻynashiga undovchi asosiy omil nima boʻlgan edi?",
+   "options": [
+    "Boyligiga haddan tashqari suyanib, oʻz fikrini ustun qoʻyishga intilishi va huquqshunosning ruhiy chidamliligiga ishonmasligi.",
+    "Inson ruhiyatini tajriba asosida sinab koʻrishga boʻlgan ilmiy qiziqishi va garov orqali adolatni tiklash istagi.",
+    "Huquqshunosga hayotiy tajriba berish, uni ruhiy kamolotga yetkazish uchun atalgan maqsadli sinov sifatida qaralgan shaxsiy reja.",
+    "Yoshlarga nisbatan mehribonlik, doʻstona munosabat va qiziqarli muloqotni davom ettirish uchun yaratilgan doʻstona muhit."
+   ],
+   "correct_option_id": 0,
+   "explanation": "Bankir boyligiga suyanib, oʻz fikrini ustun qoʻyadi va huquqshunosning chidamliligiga ishonmaydi.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r13_16",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "“Sarviqomat dilbarim” qissasi voqealari asosida Xadicha obrazi haqida notoʻgʻri ma’lumotni aniqlang.",
+   "options": [
+    "Avtobazada dispetcher sifatida faoliyat yuritadi va shofyorlar bilan toʻgʻridan-toʻgʻri muloqot qiladi.",
+    "Shofyorlar oʻrtasida obroʻ qozongan, oʻz qadr-qimmatini biladigan, hech narsadan choʻchimaydigan, oʻziga ishonchli ayol sifatida koʻrsatiladi.",
+    "Ilyos bilan koʻproq bahslashib, hatto janjallashib qolsa ham, keyinroq yon beradigan, ich-ichidan unga mehr qoʻygan obraz sifatida tasvirlanadi.",
+    "Asalning yaqin dugonasi boʻlsa-da, unga hasad qiladi va Ilyos bilan Asalning oʻrtasiga sovuqchilik tushishiga sababchi boʻlgan obraz sifatida tasvirlangan."
+   ],
+   "correct_option_id": 3,
+   "explanation": "Xadicha Asalning dugonasi sifatida unga hasad qilmaydi, Ilyos va Asal oʻrtasiga sovuqchilik solmaydi.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r13_17",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Muallif Said Ahmad “Sobiq” hikoyasidagi mexanik obrazi orqali jamiyatdagi qanday ijtimoiy illatni ochib bergan?",
+   "options": [
+    "Hikoyada mehnatkash insonning fidokorligi, halol harakati va natijada e’tirof topib, jamiyatda qadrlanishi targʻib qilinadi. Muallif bu orqali ogʻir mehnat ortidan kelgan yutuqni yuksak baholaydi.",
+    "Asarda rahbarlarning ishchilarga nisbatan e’tiborli va ragʻbatlantiruvchi munosabati, mehnatni qadrlashga qaratilgan ijobiy yondashuvi ijobiy tarzda koʻrsatilgan.",
+    "Muallif obrazi orqali shaxsiy fikrsizlik, sun’iy shon-shuhrat ortidan quvish, obroʻ bilan toʻyib-toʻyib bezatilgan, ammo ma’nosiz rasmiyatchilik va koʻzboʻyamachilik illatini tanqid ostiga oladi.",
+    "Hikoya qahramoni timsolida mexanizatorlarning madaniy va ijtimoiy tadbirlarga aralasha olmasligi, ular faqat ogʻir mehnatga yaroqli deb qaralayotgani aytiladi."
+   ],
+   "correct_option_id": 2,
+   "explanation": "«Sobiq» — rasmiyatchilik, koʻzboʻyamachilik va sun’iy shon-shuhratga intilishni tanqid qiluvchi hikoya.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r13_28",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Gʻazalni oʻqing.\n\n1. Koʻngulni mugʻbacha oldi mugʻona tut aqdoh\nKi, yoʻq saloh ila boʻlmogʻliq emdi bizga saloh.\n2. Bir oy firoqida bexudlugʻ istaram toʻla tut,\nAgar qilib esang aflok jirmidin aqdoh.\n3. Halol boʻldi xaroboti ishq ahligʻa may,\nTutarbiz ahli vara’, kimki ani tutsa muboh.\n4. Hayotbaxsh labing ruh emishtuk, ey soqiy,\nMagarki “vov”ini i’lol etib, qilibsen roh.\n5. Yoʻq ersa jismda ul hosil aylagan qondin,\nHakim ne uchun ajzosini dedi arvoh.\n6. Saboh maykada bogʻligʻduru xumorim tund,\nTaajjub etmang, agar zikrim oʻlsa, “Yo Fattoh”.\n7. Ne erdi maykada gʻavgʻosi, raz qizin goʻyo\nBu shom qildi Navoiygʻa piri dayr nikoh.\n\nLugʻat: mugʻbacha – may tashuvchi bola; mugʻona – mugʻlarga xos; aqdoh – qadahlar; saloh – yaxshilik, naf; aflok jirmi – osmon jismlari; bexudlik – oʻzni yoʻqotish; roh – sharob, may; vara’ – taqvo; i’lol – oʻzgartirish; ajzo – qism, boʻlaklar; saboh – tong; tund – shiddatli; raz – uzum; maykada – mayxona; dayr – butxona.\n\nGʻazalning 1- va 2-baytlari haqida toʻgʻri hukmni toping.",
+   "options": [
+    "1-baytda oshiqning koʻngli may quyib beruvchi boladek may istaganini va unga qadahlar kerak ekanligini e’tirof etmoqda.",
+    "Har ikki baytda ham oshiq oʻzini mast holatda boʻlishidan e’tiroz bildirmoqda.",
+    "2-baytda oshiq oydek yorning firoqida oʻzini unutishni istab, butun osmon jismlarining jinslaridan sharob tayyorlab, unga tutishlarini xohlaydi.",
+    "Oshiq birinchi baytda ifodalagan xohishini ikkinchi baytda yana ham darajasini oshirib ifodalaydi."
+   ],
+   "correct_option_id": 3,
+   "explanation": "1-baytda may ichish istagi, 2-baytda esa «bir oy firoqida oʻzimni unutay» deb bu istak kuchaytiriladi.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r13_32",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Gʻazalni oʻqing.\n\n1. Koʻngulni mugʻbacha oldi mugʻona tut aqdoh\nKi, yoʻq saloh ila boʻlmogʻliq emdi bizga saloh.\n2. Bir oy firoqida bexudlugʻ istaram toʻla tut,\nAgar qilib esang aflok jirmidin aqdoh.\n3. Halol boʻldi xaroboti ishq ahligʻa may,\nTutarbiz ahli vara’, kimki ani tutsa muboh.\n4. Hayotbaxsh labing ruh emishtuk, ey soqiy,\nMagarki “vov”ini i’lol etib, qilibsen roh.\n5. Yoʻq ersa jismda ul hosil aylagan qondin,\nHakim ne uchun ajzosini dedi arvoh.\n6. Saboh maykada bogʻligʻduru xumorim tund,\nTaajjub etmang, agar zikrim oʻlsa, “Yo Fattoh”.\n7. Ne erdi maykada gʻavgʻosi, raz qizin goʻyo\nBu shom qildi Navoiygʻa piri dayr nikoh.\n\nLugʻat: mugʻbacha – may tashuvchi bola; mugʻona – mugʻlarga xos; aqdoh – qadahlar; saloh – yaxshilik, naf; aflok jirmi – osmon jismlari; bexudlik – oʻzni yoʻqotish; roh – sharob, may; vara’ – taqvo; i’lol – oʻzgartirish; ajzo – qism, boʻlaklar; saboh – tong; tund – shiddatli; raz – uzum; maykada – mayxona; dayr – butxona.\n\nGʻazal maqta’sining mazmuni toʻgʻri berilgan qatorni belgilang.",
+   "options": [
+    "Navoiyning gʻavgʻosi nima uchun edi bilasanmi? U uzum qizini bu oqshom budxonada piri orqali oʻziga soʻratib olish niyatida edi.",
+    "Uzum qizining gʻavgʻosi nima edi deb oʻylanma, u Navoiyga nikohlanayotganidan norozi edi.",
+    "Bu mayxonada qilingan gʻavgʻolarning sababchisi Navoiy va uzum qizini nikohi edi.",
+    "Bu mayxonaning gʻavgʻosi nima boʻlibdi, axir uzum qizini bu oqshom Navoiyga budxona piri nikohlab berdi."
+   ],
+   "correct_option_id": 3,
+   "explanation": "Maqta’: mayxonadagi gʻavgʻo — chunki bu kechqurun piri dayr uzum qizini (sharobni) Navoiyga nikohlab berdi.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_2v_12",
+   "type": "quiz",
+   "bolim": "Tinish belgilari",
+   "question": "Ushbu parchada tinish belgilarining qoʻllanishiga oid toʻgʻri mulohazani aniqlang.\n\nDastlab ular Umidjonni koʻrganda pisandsiz: “E, bu mishiq bola-ku”, — deyishar, biroq uning “Tun sarhisobi” ertagini eshitgach, “Yoʻq, bu bola emas, dunyo koʻrgan chol ekan”, — deya tan berib ketisharkan.",
+   "options": [
+    "Qoʻshtirnoqdan faqat koʻchirma gaplarni shakllantirishda foydalanilgan",
+    "Verguldan faqat bir xil maqsadda foydalanilgan",
+    "Ikki nuqtadan umumlashtiruvchi boʻlakni shakllantirishda foydalanilgan",
+    "Tiredan koʻchirma gapli qoʻshma gaplarni hosil qilishda foydalanilgan"
+   ],
+   "correct_option_id": 3,
+   "explanation": "Qoʻshtirnoq asar nomi («Tun sarhisobi») uchun ham, ikki nuqta koʻchirmani kiritish uchun, tire esa muallif gapini koʻchirmadan ajratish uchun qoʻllangan.",
+   "manba": "Ona tili va adabiyot, 2-variant (01.12.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_2v_14",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "“Tushda kechgan umrlar” asaridan olingan ushbu parcha haqidagi toʻgʻri hukmni aniqlang.\n\n“Oʻzbekiston shunchalik aynib ketgan ekan, … markazga tola oʻrniga vagonda havo, samolyotda diplomat toʻla pul boʻlgan ekan, nega u yoqdagilar indamabdi? nega “bizga pul kerak emas, tola kerak?” demabdi nega bu yoqdan turib pora uzatganlarni qamoqqa tiqasizlar-u, u yoqdan turib pora olgan kazo-kazolar bilan ishingiz yoʻq?”",
+   "options": [
+    "Huquq va erkinliklari toptalgan mazlum xalqning mustamlakachilarga qarshi isyoni tasvirlangan",
+    "Rustam Shomatovning qamalishiga sabab boʻlgan, unga qoʻyilgan ayblovlarning asl ildizlari haqiqat aks etgan",
+    "Madaniyat va taraqqiyotdan uzoq tutilgan yerli xalqning siyosiy holati ochib berilgan",
+    "Afgʻon urushining yuzaga kelish sabablari koʻrsatib berilgan"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Parcha paxta ishi davrida jazolangan odamning (Rustam Shomatov) ayblovlari ildizi haqidagi nutq.",
+   "manba": "Ona tili va adabiyot, 2-variant (01.12.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r11_01",
+   "type": "quiz",
+   "bolim": "Imlo",
+   "question": "Imloviy jihatdan toʻgʻri yozilgan soʻzlar qatorini aniqlang.",
+   "options": [
+    "natarius, dealog, muovin",
+    "monitoring, dialog, milliard",
+    "notarius, mudofa, manitoring",
+    "mudofaa, milliard, hayol"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Toʻgʻri imlo: notarius, mudofaa, xayol, monitoring, dialog, milliard.",
+   "manba": "RASH TESTI-11 (15.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r11_02",
+   "type": "quiz",
+   "bolim": "Imlo",
+   "question": "Ajratib yoziladigan soʻzlar toʻgʻri berilgan qatorni aniqlang.",
+   "options": [
+    "havo//rang, liq//toʻla, mol//boqar",
+    "har//bir, Oʻrta//Osiyo, tarjimayi//hol",
+    "har//kuni, koʻz//oynak, Toʻrt//koʻl",
+    "bir//oz, suv//osti, oʻn//ming"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Har bir, Oʻrta Osiyo, tarjimayi hol — ajratib yoziladi. Havorang, koʻzoynak, Toʻrtkoʻl, suvosti — qoʻshib yoziladi.",
+   "manba": "RASH TESTI-11 (15.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r11_04",
+   "type": "quiz",
+   "bolim": "Leksikologiya",
+   "question": "Berilgan soʻzning leksik ma’nosi xato izohlangan javobni aniqlang.",
+   "options": [
+    "Ixtilof – kelishmovchilik, ziddiyat",
+    "Inqiroz – taraqqiyotda orqaga ketish, pasayish",
+    "Istibdod – figʻon, nola qilish",
+    "Ibtido – boshlanish, boshlangʻich nuqta"
+   ],
+   "correct_option_id": 2,
+   "explanation": "Istibdod — zulm, zoʻravonlik bilan hukmronlik qilish; «figʻon» ma’nosi xato.",
+   "manba": "RASH TESTI-11 (15.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r12_01",
+   "type": "quiz",
+   "bolim": "Imlo",
+   "question": "Imloviy jihatdan toʻgʻri yozilgan soʻzlar qatorini toping.",
+   "options": [
+    "dovruq, kuydurgi, sovuqmijoz",
+    "antivirus, margʻimush, sehr-jodu",
+    "gastrit, talluqli, pingvin",
+    "kulliyot, mavxumlik, qoʻraboshi"
+   ],
+   "correct_option_id": 0,
+   "explanation": "Boshqa qatorlarda xato bor: sehrjodu, ta’luqli, mavhumlik.",
+   "manba": "RASH TESTI-12 (18.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r12_03",
+   "type": "quiz",
+   "bolim": "Leksikologiya",
+   "question": "Raqamlab koʻrsatilgan soʻzlarning nechtasi “qalin” soʻzi bilan nutqda oʻzaro ma’nodosh boʻla olmaydi?\n\n1. yaqin\n2. quyuq\n3. zich\n4. tigʻiz\n5. quruq",
+   "options": [
+    "bittasi",
+    "ikkitasi",
+    "uchtasi",
+    "toʻrttasi"
+   ],
+   "correct_option_id": 1,
+   "explanation": "Quyuq, zich, tigʻiz — «qalin» bilan ma’nodosh; yaqin va quruq — ma’nodosh emas.",
+   "manba": "RASH TESTI-12 (18.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r12_09",
+   "type": "quiz",
+   "bolim": "Sintaksis",
+   "question": "Berilgan gapda // belgisi oʻrnida qaysi bogʻlovchi vositani qoʻllash mumkin?\n\nEkologiya tabiatni oʻrganadigan fan // atrof-muhit va tirik organizmlar oʻrtasidagi bogʻliqlikni tahlil qiladi.",
+   "options": [
+    "ya’ni",
+    "balki",
+    "yoki",
+    "hamda"
+   ],
+   "correct_option_id": 0,
+   "explanation": "Ikkinchi qism birinchisini izohlaydi — «ya’ni» oʻrinli.",
+   "manba": "RASH TESTI-12 (18.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r12_10",
+   "type": "quiz",
+   "bolim": "Sintaksis",
+   "question": "Ushbu gapdagi soʻzlarning mazmun va grammatik jihatdan bogʻlanishiga oid mos boʻlmagan mulohazani belgilang.\n\nQish yomgʻiri tun boʻyi tinimsiz yogʻib, koʻchalarni suvga toʻldirdi, daraxtlar va uylar ustini oppoq tomchilar bilan qoplab, havoga yangi, musaffo hid bagʻishladi, odamlarning yuragida esa sokinlik va iliqlik hissini uygʻotdi.",
+   "options": [
+    "Tub va yasama soʻzlar ham ohang ham bogʻlovchi vosita yordamida soʻz qoʻshilmasini yuzaga keltirgan",
+    "Ham hokim ham tobe qism vazifasini bajargan toʻldiruvchi qatnashgan.",
+    "Faqat kelishik va ohang yordamida hosil boʻlgan tobe bogʻlanishlar qatnashgan.",
+    "Ushbu gapdagi boʻlaklar kesimga ham bilvosita, ham bevosita tobelangan."
+   ],
+   "correct_option_id": 2,
+   "explanation": "Gapda koʻmakchilar («boʻyi», «bilan») ham bogʻlanish hosil qilgan, shuning uchun «faqat kelishik va ohang» deyish notoʻgʻri.",
+   "manba": "RASH TESTI-12 (18.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r12_12",
+   "type": "quiz",
+   "bolim": "Tinish belgilari",
+   "question": "Ushbu parchada tinish belgilarining qoʻllanilishiga oid toʻgʻri mulohazani aniqlang.\n\n“Tatyana toʻgʻri aytadi, — dedi Komiljon Ernazar akaga “jiddiy” qarab, — Dadajon akaning ishi — chorva, joyi — yaylov!”",
+   "options": [
+    "Tiredan ajratilgan boʻlakni hosil qilishda foydalanilgan.",
+    "Verguldan faqat bir xil maqsadda foydalanilgan.",
+    "Gapdagi qoʻshtirnoq ikki xil maqsadda ishlatilgan.",
+    "Undov belgisidan soʻroq-buyruq gapni ifodalashda foydalanilgan."
+   ],
+   "correct_option_id": 2,
+   "explanation": "Qoʻshtirnoq ham koʻchirma gapni, ham «jiddiy» soʻzini ajratib koʻrsatish uchun qoʻllangan.",
+   "manba": "RASH TESTI-12 (18.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r12_17",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "“Molxona” asarida inqilobning boshlanishiga asosiy turtki boʻlgan omil nima edi?",
+   "options": [
+    "Oziq-ovqat tanqisligi",
+    "Tenglik haqidagi mafkuraviy da’vat",
+    "Ularga qilingan tashqi tahdid",
+    "Hayvonlar oʻrtasidagi ichki nizo"
+   ],
+   "correct_option_id": 0,
+   "explanation": "Jons hayvonlarni boqmay qoʻygach, ochlikdan hayvonlar qoʻzgʻolon koʻtargan.",
+   "manba": "RASH TESTI-12 (18.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r12_18",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Matnni oʻqing va savolga javob bering.\n\nMatn mazmunida aks etgan ma’lumotni toping.",
+   "options": [
+    "Quyonlarning uy sharoitidan koʻra yovvoyi sharoitda koʻproq yashashligi ularning hayotini asrab qoladi.",
+    "Quyon bolalarining dastlab holsiz va koʻr boʻlishi ularni tabiiy sharoitda omon qolishini ta’minlaydi.",
+    "Dushmanlardan qochishda quyonlar uchun uzun quloqlar foyda beradi.",
+    "Tez koʻpayganliklari uchun parhez taomlar sifatida ham quyon goʻshtidan keng foydalaniladi."
+   ],
+   "correct_option_id": 2,
+   "explanation": "Matnda: uzun quloqlar kichik tovushlarni eshitishga yordam beradi, bu dushmanlardan qochishda foydali.",
+   "manba": "RASH TESTI-12 (18.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan",
+   "parcha": "Quyonlar — yovvoyi va uy sharoitida yashovchi hayvonlarning bir guruhi boʻlib, ularning tanasi yumshoq jun bilan qoplangan, quloqlari uzun va old oyoqlari qisqaroq, orqa oyoqlari esa kuchli va rivojlangan boʻladi. Quyonlar odatda oʻrtacha hajmdagi kemiruvchilar bilan yaqin qarindosh boʻlib, koʻp hollarda ochiq maydonlar, oʻrmonlar va choʻllarda uchraydi.\n\nQuyonlar oʻziga xos biologik xususiyatlarga ega. [1.]Ularning old va orqa oyoqlari teng boʻlmagan uzunlikda boʻlib,old oyoqlari orqa oyoqlariga qaraganda kalta va kuchlidir. Ularning old tishlari oʻsib boradi, bu esa ularni muntazam ravishda oziqlanishda ishlatishni talab qiladi. Ular oʻsimlik bilan oziqlanuvchi hayvonlar sifatida oʻtlarga, barglarga, ildizlarga va daraxt novdalariga katta ehtiyoj sezadi. Quyonlar koʻpincha kechqurun yoki tun qorongʻusida faol boʻlishadi va oʻzlarini xavfdan saqlash uchun tuproq ostiga chuqurlar qazib yashirinadi.\n\nQuyonlarning koʻpayish qobiliyati juda yuqori. Ular yil davomida bir necha marta koʻpayishi mumkin va har bir nasl koʻplab yosh bolalardan iborat boʻladi. Urgʻochi quyonlar 28- 31 kun davomida homilador boʻladi va har galda 4-12 ta bola tugʻishi mumkin. Yangi tugʻilgan quyonlar holsiz va koʻr boʻladi, ammo ona quyon ularni dastlabki kunlarda himoya qilib boqadi. Quyonlar tez oʻsadi va qisqa vaqt ichida yetuk yoshga yetadi, bu esa ularning tabiiy sharoitda omon qolishini ta’minlaydi.\n\nQuyonlarning dushmanlari koʻp boʻlib, ular orasida tulki, boʻri, qoplon va yirtqich qushlar bor. [2.]Shu sababli ular oʻzini himoya qilish uchun kuchli eshitish va hid bilish qobiliyatiga ega. Ularning uzun quloqlari kichik tovushlarni ham eshitishga yordam beradi, bu esa ularga dushmanlardan qochishda foydali. Quyonlar xavf yaqinlashganida toʻxtovsiz harakatlanib, sakrash bilan himoya qilishadi.\n\nQuyonlar iqtisodiy ahamiyatga ega hayvonlar qatoriga kiradi. Ularning goʻshti oqsilga boy va oziq-ovqat sanoatida qimmatli hisoblanadi. Goʻshtining ta’mi yengil va hazm boʻlishi osonligi sababli parhez taomlar uchun ham quyon goʻshtidan keng foydalaniladi. [3.]Quyonlarning junning mayinligi va sifati tufayli ular kiyim-kechak sanoatida, ayniqsa moʻyna mahsulotlarini ishlab chiqarishda ishlatiladi. Shuningdek, quyonlar ba’zi ilmiy tadqiqotlarda laboratoriya hayvonlari sifatida foydalaniladi, chunki ular immun tizimi va boshqa biologik xususiyatlari boʻyicha koʻplab tajribalarni oʻtkazishda qulay namuna hisoblanadi.\n\nQuyonlar ekologik muvozanatda ham muhim rol oʻynaydi. Ular oʻsimliklarning urugʻini tarqatib, tuproqni oziqlantiruvchi mikroorganizmlarni qoʻllab-quvvatlaydi. Bundan tashqari, quyonlar oziq-ovqat zanjirining bir qismi sifatida yirtqich hayvonlar uchun ozuqa manbai boʻlib xizmat qiladi. Shu sababli ularning soni tabiiy muvozanatni saqlashda katta ahamiyatga ega. [4.]Shunday qilib, quyonlar biologik xilma-xillikning ajralmas qismi boʻlib, ularning yashash sharoitlari, ovqatlanish va koʻpayish usullari tabiatda muhim vazifalarni bajaradi. Quyonlarni oʻrganish va ularni muhofaza qilish kelajakda ham ekotizimdagi muvozanatni ta’minlashga yordam beradi."
+  },
+  {
+   "id": "ms_r12_19",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Matnni oʻqing va savolga javob bering.\n\nQuyidagi qaysi jumla matn mazmuniga mos emas?",
+   "options": [
+    "Quyonlarning xavf yaqinlashganda toʻxtovsiz harakat qilishi ularni asrab qolishi mumkin.",
+    "Quyonlarni laboratoriya hayvonlari sifatida foydalanishiga sabab immun tizimi va boshqa biologik xususiyatlaridir.",
+    "Quyonlar juda ham tez koʻpayish xususiyatiga ega.",
+    "Quyonlar oziq-ovqat zanjirining bir qismi sifatida yirtqich hayvonlar bilan ham oziqlanishi mumkin."
+   ],
+   "correct_option_id": 3,
+   "explanation": "Matnda quyonlar yirtqichlar uchun ozuqa manbai boʻlib xizmat qilishi aytilgan, ular yirtqichlar bilan oziqlanmaydi.",
+   "manba": "RASH TESTI-12 (18.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan",
+   "parcha": "Quyonlar — yovvoyi va uy sharoitida yashovchi hayvonlarning bir guruhi boʻlib, ularning tanasi yumshoq jun bilan qoplangan, quloqlari uzun va old oyoqlari qisqaroq, orqa oyoqlari esa kuchli va rivojlangan boʻladi. Quyonlar odatda oʻrtacha hajmdagi kemiruvchilar bilan yaqin qarindosh boʻlib, koʻp hollarda ochiq maydonlar, oʻrmonlar va choʻllarda uchraydi.\n\nQuyonlar oʻziga xos biologik xususiyatlarga ega. [1.]Ularning old va orqa oyoqlari teng boʻlmagan uzunlikda boʻlib,old oyoqlari orqa oyoqlariga qaraganda kalta va kuchlidir. Ularning old tishlari oʻsib boradi, bu esa ularni muntazam ravishda oziqlanishda ishlatishni talab qiladi. Ular oʻsimlik bilan oziqlanuvchi hayvonlar sifatida oʻtlarga, barglarga, ildizlarga va daraxt novdalariga katta ehtiyoj sezadi. Quyonlar koʻpincha kechqurun yoki tun qorongʻusida faol boʻlishadi va oʻzlarini xavfdan saqlash uchun tuproq ostiga chuqurlar qazib yashirinadi.\n\nQuyonlarning koʻpayish qobiliyati juda yuqori. Ular yil davomida bir necha marta koʻpayishi mumkin va har bir nasl koʻplab yosh bolalardan iborat boʻladi. Urgʻochi quyonlar 28- 31 kun davomida homilador boʻladi va har galda 4-12 ta bola tugʻishi mumkin. Yangi tugʻilgan quyonlar holsiz va koʻr boʻladi, ammo ona quyon ularni dastlabki kunlarda himoya qilib boqadi. Quyonlar tez oʻsadi va qisqa vaqt ichida yetuk yoshga yetadi, bu esa ularning tabiiy sharoitda omon qolishini ta’minlaydi.\n\nQuyonlarning dushmanlari koʻp boʻlib, ular orasida tulki, boʻri, qoplon va yirtqich qushlar bor. [2.]Shu sababli ular oʻzini himoya qilish uchun kuchli eshitish va hid bilish qobiliyatiga ega. Ularning uzun quloqlari kichik tovushlarni ham eshitishga yordam beradi, bu esa ularga dushmanlardan qochishda foydali. Quyonlar xavf yaqinlashganida toʻxtovsiz harakatlanib, sakrash bilan himoya qilishadi.\n\nQuyonlar iqtisodiy ahamiyatga ega hayvonlar qatoriga kiradi. Ularning goʻshti oqsilga boy va oziq-ovqat sanoatida qimmatli hisoblanadi. Goʻshtining ta’mi yengil va hazm boʻlishi osonligi sababli parhez taomlar uchun ham quyon goʻshtidan keng foydalaniladi. [3.]Quyonlarning junning mayinligi va sifati tufayli ular kiyim-kechak sanoatida, ayniqsa moʻyna mahsulotlarini ishlab chiqarishda ishlatiladi. Shuningdek, quyonlar ba’zi ilmiy tadqiqotlarda laboratoriya hayvonlari sifatida foydalaniladi, chunki ular immun tizimi va boshqa biologik xususiyatlari boʻyicha koʻplab tajribalarni oʻtkazishda qulay namuna hisoblanadi.\n\nQuyonlar ekologik muvozanatda ham muhim rol oʻynaydi. Ular oʻsimliklarning urugʻini tarqatib, tuproqni oziqlantiruvchi mikroorganizmlarni qoʻllab-quvvatlaydi. Bundan tashqari, quyonlar oziq-ovqat zanjirining bir qismi sifatida yirtqich hayvonlar uchun ozuqa manbai boʻlib xizmat qiladi. Shu sababli ularning soni tabiiy muvozanatni saqlashda katta ahamiyatga ega. [4.]Shunday qilib, quyonlar biologik xilma-xillikning ajralmas qismi boʻlib, ularning yashash sharoitlari, ovqatlanish va koʻpayish usullari tabiatda muhim vazifalarni bajaradi. Quyonlarni oʻrganish va ularni muhofaza qilish kelajakda ham ekotizimdagi muvozanatni ta’minlashga yordam beradi."
+  },
+  {
+   "id": "ms_r12_20",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Matnni oʻqing va savolga javob bering.\n\nRaqamlab ajratib koʻrsatilgan qaysi gap matn mazmunining uslubiy qurilishida gʻalizlikni keltirib chiqargan?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "correct_option_id": 0,
+   "explanation": "[1] jumlada old oyoqlar «kalta va kuchli» deyilgan, matn boshida esa orqa oyoqlar kuchli ekani aytilgan — ziddiyat.",
+   "manba": "RASH TESTI-12 (18.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan",
+   "parcha": "Quyonlar — yovvoyi va uy sharoitida yashovchi hayvonlarning bir guruhi boʻlib, ularning tanasi yumshoq jun bilan qoplangan, quloqlari uzun va old oyoqlari qisqaroq, orqa oyoqlari esa kuchli va rivojlangan boʻladi. Quyonlar odatda oʻrtacha hajmdagi kemiruvchilar bilan yaqin qarindosh boʻlib, koʻp hollarda ochiq maydonlar, oʻrmonlar va choʻllarda uchraydi.\n\nQuyonlar oʻziga xos biologik xususiyatlarga ega. [1.]Ularning old va orqa oyoqlari teng boʻlmagan uzunlikda boʻlib,old oyoqlari orqa oyoqlariga qaraganda kalta va kuchlidir. Ularning old tishlari oʻsib boradi, bu esa ularni muntazam ravishda oziqlanishda ishlatishni talab qiladi. Ular oʻsimlik bilan oziqlanuvchi hayvonlar sifatida oʻtlarga, barglarga, ildizlarga va daraxt novdalariga katta ehtiyoj sezadi. Quyonlar koʻpincha kechqurun yoki tun qorongʻusida faol boʻlishadi va oʻzlarini xavfdan saqlash uchun tuproq ostiga chuqurlar qazib yashirinadi.\n\nQuyonlarning koʻpayish qobiliyati juda yuqori. Ular yil davomida bir necha marta koʻpayishi mumkin va har bir nasl koʻplab yosh bolalardan iborat boʻladi. Urgʻochi quyonlar 28- 31 kun davomida homilador boʻladi va har galda 4-12 ta bola tugʻishi mumkin. Yangi tugʻilgan quyonlar holsiz va koʻr boʻladi, ammo ona quyon ularni dastlabki kunlarda himoya qilib boqadi. Quyonlar tez oʻsadi va qisqa vaqt ichida yetuk yoshga yetadi, bu esa ularning tabiiy sharoitda omon qolishini ta’minlaydi.\n\nQuyonlarning dushmanlari koʻp boʻlib, ular orasida tulki, boʻri, qoplon va yirtqich qushlar bor. [2.]Shu sababli ular oʻzini himoya qilish uchun kuchli eshitish va hid bilish qobiliyatiga ega. Ularning uzun quloqlari kichik tovushlarni ham eshitishga yordam beradi, bu esa ularga dushmanlardan qochishda foydali. Quyonlar xavf yaqinlashganida toʻxtovsiz harakatlanib, sakrash bilan himoya qilishadi.\n\nQuyonlar iqtisodiy ahamiyatga ega hayvonlar qatoriga kiradi. Ularning goʻshti oqsilga boy va oziq-ovqat sanoatida qimmatli hisoblanadi. Goʻshtining ta’mi yengil va hazm boʻlishi osonligi sababli parhez taomlar uchun ham quyon goʻshtidan keng foydalaniladi. [3.]Quyonlarning junning mayinligi va sifati tufayli ular kiyim-kechak sanoatida, ayniqsa moʻyna mahsulotlarini ishlab chiqarishda ishlatiladi. Shuningdek, quyonlar ba’zi ilmiy tadqiqotlarda laboratoriya hayvonlari sifatida foydalaniladi, chunki ular immun tizimi va boshqa biologik xususiyatlari boʻyicha koʻplab tajribalarni oʻtkazishda qulay namuna hisoblanadi.\n\nQuyonlar ekologik muvozanatda ham muhim rol oʻynaydi. Ular oʻsimliklarning urugʻini tarqatib, tuproqni oziqlantiruvchi mikroorganizmlarni qoʻllab-quvvatlaydi. Bundan tashqari, quyonlar oziq-ovqat zanjirining bir qismi sifatida yirtqich hayvonlar uchun ozuqa manbai boʻlib xizmat qiladi. Shu sababli ularning soni tabiiy muvozanatni saqlashda katta ahamiyatga ega. [4.]Shunday qilib, quyonlar biologik xilma-xillikning ajralmas qismi boʻlib, ularning yashash sharoitlari, ovqatlanish va koʻpayish usullari tabiatda muhim vazifalarni bajaradi. Quyonlarni oʻrganish va ularni muhofaza qilish kelajakda ham ekotizimdagi muvozanatni ta’minlashga yordam beradi."
+  },
+  {
+   "id": "ms_r12_21",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Matnni oʻqing va savolga javob bering.\n\nQuyonlar haqidagi qaysi fikr notoʻgʻri?",
+   "options": [
+    "Quyonlar ekologik muvozanatda ham muhim rol oʻynaydi, chunki ular urugʻlarni oʻz uyalarida saqlaydi va ular unib chiqadi hamda bu ushbu oʻsimliklarning keng rivojlanib borishining asosi boʻlib xizmat qiladi.",
+    "Quyonlarning tez katta boʻlishi bu ularning tabiiy sharoitda omon qolishini ta’minlaydi.",
+    "Tishlarni muntazam ravishda oziqlanishda ishlatishni talab qilishi ushbu tishlarining oʻsib borishi bilan bogʻliq.",
+    "Quyonlarni muhofaza qilish kelajakda ham ekologiyadagi muvozanatni ta’minlashga yordam berishi mumkin."
+   ],
+   "correct_option_id": 0,
+   "explanation": "Matnda quyonlar oʻsimliklarning urugʻini tarqatishi aytilgan, uyalarida saqlashi emas.",
+   "manba": "RASH TESTI-12 (18.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan",
+   "parcha": "Quyonlar — yovvoyi va uy sharoitida yashovchi hayvonlarning bir guruhi boʻlib, ularning tanasi yumshoq jun bilan qoplangan, quloqlari uzun va old oyoqlari qisqaroq, orqa oyoqlari esa kuchli va rivojlangan boʻladi. Quyonlar odatda oʻrtacha hajmdagi kemiruvchilar bilan yaqin qarindosh boʻlib, koʻp hollarda ochiq maydonlar, oʻrmonlar va choʻllarda uchraydi.\n\nQuyonlar oʻziga xos biologik xususiyatlarga ega. [1.]Ularning old va orqa oyoqlari teng boʻlmagan uzunlikda boʻlib,old oyoqlari orqa oyoqlariga qaraganda kalta va kuchlidir. Ularning old tishlari oʻsib boradi, bu esa ularni muntazam ravishda oziqlanishda ishlatishni talab qiladi. Ular oʻsimlik bilan oziqlanuvchi hayvonlar sifatida oʻtlarga, barglarga, ildizlarga va daraxt novdalariga katta ehtiyoj sezadi. Quyonlar koʻpincha kechqurun yoki tun qorongʻusida faol boʻlishadi va oʻzlarini xavfdan saqlash uchun tuproq ostiga chuqurlar qazib yashirinadi.\n\nQuyonlarning koʻpayish qobiliyati juda yuqori. Ular yil davomida bir necha marta koʻpayishi mumkin va har bir nasl koʻplab yosh bolalardan iborat boʻladi. Urgʻochi quyonlar 28- 31 kun davomida homilador boʻladi va har galda 4-12 ta bola tugʻishi mumkin. Yangi tugʻilgan quyonlar holsiz va koʻr boʻladi, ammo ona quyon ularni dastlabki kunlarda himoya qilib boqadi. Quyonlar tez oʻsadi va qisqa vaqt ichida yetuk yoshga yetadi, bu esa ularning tabiiy sharoitda omon qolishini ta’minlaydi.\n\nQuyonlarning dushmanlari koʻp boʻlib, ular orasida tulki, boʻri, qoplon va yirtqich qushlar bor. [2.]Shu sababli ular oʻzini himoya qilish uchun kuchli eshitish va hid bilish qobiliyatiga ega. Ularning uzun quloqlari kichik tovushlarni ham eshitishga yordam beradi, bu esa ularga dushmanlardan qochishda foydali. Quyonlar xavf yaqinlashganida toʻxtovsiz harakatlanib, sakrash bilan himoya qilishadi.\n\nQuyonlar iqtisodiy ahamiyatga ega hayvonlar qatoriga kiradi. Ularning goʻshti oqsilga boy va oziq-ovqat sanoatida qimmatli hisoblanadi. Goʻshtining ta’mi yengil va hazm boʻlishi osonligi sababli parhez taomlar uchun ham quyon goʻshtidan keng foydalaniladi. [3.]Quyonlarning junning mayinligi va sifati tufayli ular kiyim-kechak sanoatida, ayniqsa moʻyna mahsulotlarini ishlab chiqarishda ishlatiladi. Shuningdek, quyonlar ba’zi ilmiy tadqiqotlarda laboratoriya hayvonlari sifatida foydalaniladi, chunki ular immun tizimi va boshqa biologik xususiyatlari boʻyicha koʻplab tajribalarni oʻtkazishda qulay namuna hisoblanadi.\n\nQuyonlar ekologik muvozanatda ham muhim rol oʻynaydi. Ular oʻsimliklarning urugʻini tarqatib, tuproqni oziqlantiruvchi mikroorganizmlarni qoʻllab-quvvatlaydi. Bundan tashqari, quyonlar oziq-ovqat zanjirining bir qismi sifatida yirtqich hayvonlar uchun ozuqa manbai boʻlib xizmat qiladi. Shu sababli ularning soni tabiiy muvozanatni saqlashda katta ahamiyatga ega. [4.]Shunday qilib, quyonlar biologik xilma-xillikning ajralmas qismi boʻlib, ularning yashash sharoitlari, ovqatlanish va koʻpayish usullari tabiatda muhim vazifalarni bajaradi. Quyonlarni oʻrganish va ularni muhofaza qilish kelajakda ham ekotizimdagi muvozanatni ta’minlashga yordam beradi."
+  },
+  {
+   "id": "ms_r12_23",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Hikoyani oʻqing va savolga javob bering.\n\nAsarning umumiy mazmuniga xos boʻlgan javobni belgilang.",
+   "options": [
+    "Asarda qoʻlidan kelmagan narsaga urunish insonni sharmanda qilishi haqida umumiy mazmun mavjud.",
+    "Birovdan bilmagan narsasini soʻrash qanchalik uyatli holat ekaniga ishora mavjud.",
+    "Ba’zi odamlarning oʻz kamchiliklarini tan olishdan qochishi va oʻzini barcha bilimga ega shaxsdek tutishi qoralangan.",
+    "Oʻzi yashayotgan tuzumning tarixini bilmagan qiz orqali ilmsizlik qoralangan."
+   ],
+   "correct_option_id": 2,
+   "explanation": "Boqijon Baqoyev bilimsizligini yashirib, oʻzini hamma narsani biluvchi qilib koʻrsatadi — hikoya shuni qoralaydi.",
+   "manba": "RASH TESTI-12 (18.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan",
+   "parcha": "Abdulla Qahhor. «Adabiyot muallimi»\n\nOʻzining aytishiga koʻra «nafis adabiyot muallimi» oʻrtoq Boqijon Baqoyev ogʻilga kirib ta’bi xira boʻldi: sigirning qulogʻiga yana kana tushibdi! Kanadan ham koʻra sigir uning achchigʻini keltirdi: kanani teray desa qoʻymaydi — boshini silkiydi, pishqiradi.\n\n— Hayvon! Sigir emas, hayvon! — dedi ogʻilning eshigini qattiq yopib.— Hayvon!\n\nXotini Mukarram hovlida samovarga suv quyar edi.\n\n— Hayvon! — dedi Baqoyev,— bu sigirni sotib puliga choʻchqa olish kerak!\n\n— Shaharda choʻchqa asrash mumkin emas,— dedi Mukarram samovarga koʻmir solayotib.\n\n— Nima uchun? Taqiq qilinganmi? Kim aytdi? Men aytib edimmi? Toʻgʻri, mumkin emas… albatta, mumkin emas…\n\n— Uyga kiring, Hamida keldi.\n\nHamida oʻn olti yoshlardagi tirik, quvnoq qiz, pochchasini koʻrib sevinib ketdi.\n\n— Siz uyda ekansiz, bilsam, daftarimni olib kelar ekanman… esizgina…\n\nOʻrtoq Boqijon Baqoyevning ta’bi ochildi — sigir, uning qulogʻidagi koʻm-koʻk kana, gʻoʻqillab tumshugʻi bilan ariq yoqalarini buzib yurgan choʻchqa koʻz oldidan ketdi.\n\n— Texnikumdan rabfakka oʻtibsan, deb eshitdim, rostmi? — dedi.— Himm… yaxshi qilibsan.\n\nRabfakka oʻt, deb men aytib edim shekilli? Himm… Auff, zarda boʻlibman… Rabfak yaxshi. Men bir borgan edim. Kantselyariyaning eshigiga praktikum deb yozib qoʻyipti. Toʻgʻri emas. Praktikum, minimum, maksimum bular hammasi lotincha yoki lotinchaga yahin soʻzlar. Men, shaxsan shunday deb bilaman. Bir oz jim qolishdi.\n\n— Boqijon aka,- dedi qiz uyalibroq,- bir narsani sizdan soʻramoqchi edim: biz sinfda Chexovning\n\n«Uyqu istagi»ni oʻqidik, goʻdakni oʻldirgan qizni sud qilmoqchimiz. Da’vogar goʻdakning onasi — Rahima boʻladi, qoralovchi — Sharifjon. Sudyalar ham boʻladi. Men qizni oqlab, butun gunohni uning xoʻjayiniga, yosh qizni bu qadar berahm ekspluatatsiya qilgan kishiga qoʻymoqchiman. Mana shu… Shuni yozdim. Shu toʻgʻrida sizning fikringizni bilmoqchiman. Chexov shunday demoqchi emasmi?\n\nOʻrtoq Baqoyev oʻylab turib, soʻradi:\n\n— Nafis adabiyot darsini sizlarga kim beradi? Hakimov? Axmoq odam! Oʻz ustida ishlamaydi. Savol alomati hammavaqt»mi» dan keyin qoʻyiladi desam, kuladi. Gap bunda ham emas…\n\nMukarram samovar koʻtarib kirdi. Hamida irgʻib turib, samovarni opasining qoʻlidan oldi va stolga qoʻydi. U, homilador xotinga samovar koʻtartirib, qarab oʻtirgan pochchasidan oʻpkalamoqchi edi, biroq uyaldi, indamadi. Oʻrtoq Boqijon Baqoyev juda chanqab turgan ekan, ustma-ust toʻrt piyola choy ichdi va terladi.\n\n— Chuchvaradan keyin choy juda yaxshi ketadi-da,— dedi yuzidagi terni artib,— Himm… soqol ham oʻsipti, sartarosh boʻlmasa odamlar maymun boʻlib ketar edi. Maymun, juni toʻkilib, odam boʻlgan. Bu haqda Engelsning fikri bor…\n\n— Haligini aytmadingiz, Boqijon aka,— dedi qiz,— Chexov shunday demoqchi emasmi?\n\nOʻrtoq Baqoyev yana bir piyola choy soʻradi.\n\n— Chexovmi? Himm… burjuaziya realizmi toʻgʻrisida soʻzlaganda, eng avval uning obyektiga diqqat qilish kerak. Burjuaziya realistlari tushungan, ular aks egtirgan obyektiv voqelikni anglash lozim boʻladi. Turgan gapki, Chexovning ijodi boshdan-oyoq, butun mohiyati bilan ilk burjuaziya realizmi, ya’ni… himm… Qoʻyish kerak, boʻlmasa daydi boʻlib ketadi…\n\nTavba, tovuqdan ahmoq jonivor yoʻq — moyak qoʻysang tugʻadi! Nima guchun moyak qoʻysang tugʻadi? Xoʻroz nima uchun saharda qichqiradi? Ajoyib psixologiya! Biologiya oʻqiysizlarmi?\n\nHamida biologiyadan nimalar oʻqiganini, bu oʻqish yilida yana nimalar oʻtilajagini soʻzlab berdi va oʻzining oqlash nutqida fiziologik asoslar ham koʻrsatish niyati bor ekanini aytib, yana soʻzni Chexov ustiga burdi.\n\n— Himm…- dedi Baqoyev,-Chexov toʻgʻrisida oʻzimning fikrim bor. Boshqalar nima desa desin, har holda uning dunyoga qarashida… Uning dunyoga qarashi Pushkin va Lermontovlarning dunyoga qarashidan farq qiladi. Bir davr, bir sinf, bir mamlakat yozuvchilari boʻlishlariga qaramasdan, mutlaqo farq qiladi!\n\n— Chexov Pushkin bilan bir davrda yashagan emas-ku,— dedi Mukarram,— bizning kutubxonada uning Maksim Gorkiy bilan oldirgan surati bor. Chexov 1904 yilda oʻlgan boʻlsa kerak.\n\nOʻrtoq Baqoyev bir oz oʻngʻaysizlandi.\n\n— Sizlar qaysi Chexov toʻgʻrisida gapirayotibsizlar? Choydan quy!.. Bu Chexov haqidami? Toʻgʻri, bu 1904 yilning birinchi yarmidami, ikkinchi yarmidami oʻlgan… Boshqa roʻmolcha ber, bundan piyoz hidi kelayotipti. Men ana u Chexov, ilk burjuaziya realizmining namoyandasi boʻlgan Chexov haqida soʻzlayotibman.\n\n— dedi Hamida.\n\n— Hech shubhasiz bu Chexovniki. Bu narsa birinchi marta «Sovremennik» jurnalida bosilgan. Shundan keyin oʻrtoq Boqijon Baqoyev uzundan-uzoq soʻzlab ketdi. Uning nima toʻgʻrida soʻzlayotganini Hamida bilmas edi. Detirding degan allaqanday mashhur tanqidchi Shelling degan yozuvchiga «sen dastyorga zor boʻlguncha oʻgʻling dastyor boʻladi» deb xat yozgan; Marks Dobrolyubovni Mering bilan bir qatorga qoʻygan; Stending degan allaqanday bir dramaturg oʻlar chogida Demping degan bir tanqidchiga: «Agar butun jonivorlarni xudo yaratgan boʻlsa, men uning zavqiga qoyil emasman, echkiyemar ham jonivor boʻldimi?» degan…\n\nHamidaning boshi ogʻirlashib ketdi; ikki marta sekin, ogʻzini ochmasdan esnadi.\n\nHamida mezbonlar bilan xayrlashib koʻchaga chiqqanda qorongʻi tushgan edi; «Uyqu istagi» toʻgʻrisida pochchasidan hech qanday fikr ololmadi. Uning soʻzlaridan nima olgani haqida oʻziga hisob berar ekan, gʻuvillab turgan boshida shundan boshqa hech narsa yoʻq edi: praktikum, minimum, maksimum; Detirding, Stending, Shelling, Mering, Demping…"
+  },
+  {
+   "id": "ms_r12_24",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Hikoyani oʻqing va savolga javob bering.\n\nBoqijon Baqoyev haqida notoʻgʻri fikrni toping.",
+   "options": [
+    "Oʻzining bilimsizligini turli xil qarashlar bilan yashirmoqchi boʻlgan asar qahramoni.",
+    "Qarindoshining bilimsizligi, oʻz oʻtmishini bilmaganligidan ta’sirlanib, unga dakki bergan obraz.",
+    "Maqtov hamda iltimoslardan kibr otiga minib oluvchi va oʻzini juda ham aqlli shaxsdek tutuvchi obraz.",
+    "Oʻzini “nafis adabiyot muallimi” deb atagan shaxs."
+   ],
+   "correct_option_id": 1,
+   "explanation": "Bilimsiz — Baqoyevning oʻzi; u Hamidaga dakki bermaydi, balki oʻz nodonligini yashiradi.",
+   "manba": "RASH TESTI-12 (18.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan",
+   "parcha": "Abdulla Qahhor. «Adabiyot muallimi»\n\nOʻzining aytishiga koʻra «nafis adabiyot muallimi» oʻrtoq Boqijon Baqoyev ogʻilga kirib ta’bi xira boʻldi: sigirning qulogʻiga yana kana tushibdi! Kanadan ham koʻra sigir uning achchigʻini keltirdi: kanani teray desa qoʻymaydi — boshini silkiydi, pishqiradi.\n\n— Hayvon! Sigir emas, hayvon! — dedi ogʻilning eshigini qattiq yopib.— Hayvon!\n\nXotini Mukarram hovlida samovarga suv quyar edi.\n\n— Hayvon! — dedi Baqoyev,— bu sigirni sotib puliga choʻchqa olish kerak!\n\n— Shaharda choʻchqa asrash mumkin emas,— dedi Mukarram samovarga koʻmir solayotib.\n\n— Nima uchun? Taqiq qilinganmi? Kim aytdi? Men aytib edimmi? Toʻgʻri, mumkin emas… albatta, mumkin emas…\n\n— Uyga kiring, Hamida keldi.\n\nHamida oʻn olti yoshlardagi tirik, quvnoq qiz, pochchasini koʻrib sevinib ketdi.\n\n— Siz uyda ekansiz, bilsam, daftarimni olib kelar ekanman… esizgina…\n\nOʻrtoq Boqijon Baqoyevning ta’bi ochildi — sigir, uning qulogʻidagi koʻm-koʻk kana, gʻoʻqillab tumshugʻi bilan ariq yoqalarini buzib yurgan choʻchqa koʻz oldidan ketdi.\n\n— Texnikumdan rabfakka oʻtibsan, deb eshitdim, rostmi? — dedi.— Himm… yaxshi qilibsan.\n\nRabfakka oʻt, deb men aytib edim shekilli? Himm… Auff, zarda boʻlibman… Rabfak yaxshi. Men bir borgan edim. Kantselyariyaning eshigiga praktikum deb yozib qoʻyipti. Toʻgʻri emas. Praktikum, minimum, maksimum bular hammasi lotincha yoki lotinchaga yahin soʻzlar. Men, shaxsan shunday deb bilaman. Bir oz jim qolishdi.\n\n— Boqijon aka,- dedi qiz uyalibroq,- bir narsani sizdan soʻramoqchi edim: biz sinfda Chexovning\n\n«Uyqu istagi»ni oʻqidik, goʻdakni oʻldirgan qizni sud qilmoqchimiz. Da’vogar goʻdakning onasi — Rahima boʻladi, qoralovchi — Sharifjon. Sudyalar ham boʻladi. Men qizni oqlab, butun gunohni uning xoʻjayiniga, yosh qizni bu qadar berahm ekspluatatsiya qilgan kishiga qoʻymoqchiman. Mana shu… Shuni yozdim. Shu toʻgʻrida sizning fikringizni bilmoqchiman. Chexov shunday demoqchi emasmi?\n\nOʻrtoq Baqoyev oʻylab turib, soʻradi:\n\n— Nafis adabiyot darsini sizlarga kim beradi? Hakimov? Axmoq odam! Oʻz ustida ishlamaydi. Savol alomati hammavaqt»mi» dan keyin qoʻyiladi desam, kuladi. Gap bunda ham emas…\n\nMukarram samovar koʻtarib kirdi. Hamida irgʻib turib, samovarni opasining qoʻlidan oldi va stolga qoʻydi. U, homilador xotinga samovar koʻtartirib, qarab oʻtirgan pochchasidan oʻpkalamoqchi edi, biroq uyaldi, indamadi. Oʻrtoq Boqijon Baqoyev juda chanqab turgan ekan, ustma-ust toʻrt piyola choy ichdi va terladi.\n\n— Chuchvaradan keyin choy juda yaxshi ketadi-da,— dedi yuzidagi terni artib,— Himm… soqol ham oʻsipti, sartarosh boʻlmasa odamlar maymun boʻlib ketar edi. Maymun, juni toʻkilib, odam boʻlgan. Bu haqda Engelsning fikri bor…\n\n— Haligini aytmadingiz, Boqijon aka,— dedi qiz,— Chexov shunday demoqchi emasmi?\n\nOʻrtoq Baqoyev yana bir piyola choy soʻradi.\n\n— Chexovmi? Himm… burjuaziya realizmi toʻgʻrisida soʻzlaganda, eng avval uning obyektiga diqqat qilish kerak. Burjuaziya realistlari tushungan, ular aks egtirgan obyektiv voqelikni anglash lozim boʻladi. Turgan gapki, Chexovning ijodi boshdan-oyoq, butun mohiyati bilan ilk burjuaziya realizmi, ya’ni… himm… Qoʻyish kerak, boʻlmasa daydi boʻlib ketadi…\n\nTavba, tovuqdan ahmoq jonivor yoʻq — moyak qoʻysang tugʻadi! Nima guchun moyak qoʻysang tugʻadi? Xoʻroz nima uchun saharda qichqiradi? Ajoyib psixologiya! Biologiya oʻqiysizlarmi?\n\nHamida biologiyadan nimalar oʻqiganini, bu oʻqish yilida yana nimalar oʻtilajagini soʻzlab berdi va oʻzining oqlash nutqida fiziologik asoslar ham koʻrsatish niyati bor ekanini aytib, yana soʻzni Chexov ustiga burdi.\n\n— Himm…- dedi Baqoyev,-Chexov toʻgʻrisida oʻzimning fikrim bor. Boshqalar nima desa desin, har holda uning dunyoga qarashida… Uning dunyoga qarashi Pushkin va Lermontovlarning dunyoga qarashidan farq qiladi. Bir davr, bir sinf, bir mamlakat yozuvchilari boʻlishlariga qaramasdan, mutlaqo farq qiladi!\n\n— Chexov Pushkin bilan bir davrda yashagan emas-ku,— dedi Mukarram,— bizning kutubxonada uning Maksim Gorkiy bilan oldirgan surati bor. Chexov 1904 yilda oʻlgan boʻlsa kerak.\n\nOʻrtoq Baqoyev bir oz oʻngʻaysizlandi.\n\n— Sizlar qaysi Chexov toʻgʻrisida gapirayotibsizlar? Choydan quy!.. Bu Chexov haqidami? Toʻgʻri, bu 1904 yilning birinchi yarmidami, ikkinchi yarmidami oʻlgan… Boshqa roʻmolcha ber, bundan piyoz hidi kelayotipti. Men ana u Chexov, ilk burjuaziya realizmining namoyandasi boʻlgan Chexov haqida soʻzlayotibman.\n\n— dedi Hamida.\n\n— Hech shubhasiz bu Chexovniki. Bu narsa birinchi marta «Sovremennik» jurnalida bosilgan. Shundan keyin oʻrtoq Boqijon Baqoyev uzundan-uzoq soʻzlab ketdi. Uning nima toʻgʻrida soʻzlayotganini Hamida bilmas edi. Detirding degan allaqanday mashhur tanqidchi Shelling degan yozuvchiga «sen dastyorga zor boʻlguncha oʻgʻling dastyor boʻladi» deb xat yozgan; Marks Dobrolyubovni Mering bilan bir qatorga qoʻygan; Stending degan allaqanday bir dramaturg oʻlar chogida Demping degan bir tanqidchiga: «Agar butun jonivorlarni xudo yaratgan boʻlsa, men uning zavqiga qoyil emasman, echkiyemar ham jonivor boʻldimi?» degan…\n\nHamidaning boshi ogʻirlashib ketdi; ikki marta sekin, ogʻzini ochmasdan esnadi.\n\nHamida mezbonlar bilan xayrlashib koʻchaga chiqqanda qorongʻi tushgan edi; «Uyqu istagi» toʻgʻrisida pochchasidan hech qanday fikr ololmadi. Uning soʻzlaridan nima olgani haqida oʻziga hisob berar ekan, gʻuvillab turgan boshida shundan boshqa hech narsa yoʻq edi: praktikum, minimum, maksimum; Detirding, Stending, Shelling, Mering, Demping…"
+  },
+  {
+   "id": "ms_r12_28",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Gʻazalni oʻqing va savolga javob bering.\n\nGʻazal matla’si haqida notoʻgʻri hukmni toping.",
+   "options": [
+    "Baytda oshiq yorini erkalab nomlash orqali Istiora san’atini shakllantirgan.",
+    "Har ikki misrasida ham Ishtiqoq san’ati qoʻllangan.",
+    "Oshiq sirlardan bexabarligidan shikoyati bayon qilingan.",
+    "Oshiq oʻz muhabbatini yashirmay bayon qilgani izohlangan."
+   ],
+   "correct_option_id": 2,
+   "explanation": "Matla’da oshiq sirlardan bexabarligidan shikoyat qilmaydi: u yorga ishqini izhor etganini aytadi.",
+   "manba": "RASH TESTI-12 (18.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan",
+   "parcha": "Qildim ul oy ollida oshiqligʻim izhorini,\nMen anga sirrim dedim bilman aning asrorini.\nKoʻz qarosin hal qilib ul oygʻa yozgʻum nomaye,\nBore bu tazvir ila koʻrgay koʻzum ruxsorini.\nKoʻzidin to jongʻa yetman la’lidin bermas hayot,\nUl Masih oʻldum deganda tirgizur bemorini.\nHayfdurkim, rishtayi tasbih qilgʻay ahli zuhd,\nKufr zulfi ichra oʻlgan xalqning zunnorini.\nOrazing davrin chekarda goʻyiyo naqqoshi sun’,\nMehr davri birla teng ochmish edi pargorini.\nToʻkma jominkim, balo sayli jahonni buzmasun,\nMast koʻrsang, zohido, dayri fano xammorini.\nEy Navoiy, shavqidin oʻlsam imorat qilgʻasen,\nTufrogʻim birla muhabbat koʻyining devorini.\n\n(Alisher Navoiy)"
+  },
+  {
+   "id": "ms_r12_32",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Gʻazalni oʻqing va savolga javob bering.\n\nBaytlar izohi toʻgʻri tahlil qilingan qatorni belgilang.",
+   "options": [
+    "2-bayt: Oshiq yoriga yoziladigan maktubga koʻz qorasini ishlatishi bayon qilingan.",
+    "3-bayt: Koʻzi tufayli jonidan toʻygan oshiqqa yor labi davo boʻlishi ta’kidlangan.",
+    "4-bayt: Kufr yoʻlida oʻlganlarga zohidlar afsus qilishi bayon qilingan.",
+    "6-bayt: Zohidlar oʻz qoʻlidagi sharobni toʻkmasliklari ta’kidlangan."
+   ],
+   "correct_option_id": 0,
+   "explanation": "2-bayt: «Koʻz qarosin hal qilib ul oygʻa yozgʻum nomaye» — koʻz qorasidan siyoh qilib maktub yozish.",
+   "manba": "RASH TESTI-12 (18.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan",
+   "parcha": "Qildim ul oy ollida oshiqligʻim izhorini,\nMen anga sirrim dedim bilman aning asrorini.\nKoʻz qarosin hal qilib ul oygʻa yozgʻum nomaye,\nBore bu tazvir ila koʻrgay koʻzum ruxsorini.\nKoʻzidin to jongʻa yetman la’lidin bermas hayot,\nUl Masih oʻldum deganda tirgizur bemorini.\nHayfdurkim, rishtayi tasbih qilgʻay ahli zuhd,\nKufr zulfi ichra oʻlgan xalqning zunnorini.\nOrazing davrin chekarda goʻyiyo naqqoshi sun’,\nMehr davri birla teng ochmish edi pargorini.\nToʻkma jominkim, balo sayli jahonni buzmasun,\nMast koʻrsang, zohido, dayri fano xammorini.\nEy Navoiy, shavqidin oʻlsam imorat qilgʻasen,\nTufrogʻim birla muhabbat koʻyining devorini.\n\n(Alisher Navoiy)"
+  },
+  {
+   "id": "ms_r10_01",
+   "type": "quiz",
+   "bolim": "Imlo",
+   "question": "Imloviy jihatdan barcha soʻzlar toʻgʻri yozilgan qatorni belgilang.",
+   "options": [
+    "duppa-durus, gumroh, kakao",
+    "lavha, laureat, liberalizim",
+    "mehrob, nozikta’b, peshayvon",
+    "suveren, bomdod, taziya"
+   ],
+   "correct_option_id": 2,
+   "explanation": "Toʻgʻri imlo: duppa-durust, liberalizm, ta’ziya.",
+   "manba": "RASH TESTI-10 (11.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r10_05",
+   "type": "quiz",
+   "bolim": "Uslubiyat",
+   "question": "Qaysi javobda qoʻshimcha qoʻllash bilan bogʻliq uslubiy xatolik mavjud?",
+   "options": [
+    "Dadasi har kuni ishga ketishda ham, ishdan qaytishda ham uni qoʻliga olar, suyar va yuzlarini, sochlarini silab qoʻyar edi.",
+    "Respublikamizda maktab oʻqituvchilari va oʻquvchilarini oʻquv darsliklari, qoʻllanmalar bilan ta’minlash yoʻlga qoʻyilgan.",
+    "Balki, ishonmassiz, serchang, sershovqin koʻchalarda, hattoki xiyobonlarda odamlar daryoday oqib borar edi.",
+    "Mustaqilligimizni shukuhli kunlarini, bayram tantanalarini munosib kutib olish uchun, astoydil ishga kirishdik."
+   ],
+   "correct_option_id": 3,
+   "explanation": "«Mustaqilligimizni shukuhli kunlari» — qaratqich kelishigi oʻrniga tushum kelishigi: «Mustaqilligimizning».",
+   "manba": "RASH TESTI-10 (11.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r10_06",
+   "type": "quiz",
+   "bolim": "Uslubiyat",
+   "question": "Qaysi javobda soʻz qoʻllash bilan bogʻliq uslubiy xatolik mavjud?",
+   "options": [
+    "Boychechakning quyoshda tovlanib turgan gulbarglari hammaning koʻnglidagi baxt-u quvonchga barham berdi.",
+    "Shoirning qalbi samimiy va begʻubor tuygʻulardan oziqlansa, uning ijod daraxti gurkirab boʻy choʻzadi.",
+    "Endi uni harbiy mashq va ta’limning mashaqqatli sinovlari, yangi kasb, yangi doʻstlar kutmoqda edi.",
+    "Sen oʻz zanjirlaring ichida eng uqubatlisi, eng ogʻriqlisi – tobelik va mutelik zanjiridan xalos boʻlding."
+   ],
+   "correct_option_id": 0,
+   "explanation": "«Quvonchga barham berdi» — quvonchni tugatdi degani; gulbarglar quvonch keltirishi nazarda tutilgan, soʻz nooʻrin.",
+   "manba": "RASH TESTI-10 (11.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r10_09",
+   "type": "quiz",
+   "bolim": "Uslubiyat",
+   "question": "Quyidagi gap mazmuni bilan toʻgʻri muvofiqlashtirilgan javobni aniqlang.\n\nIsh beruvchi tashkilotlarda faoliyat yurituvchilar yuridik va (yoki) jismoniy shaxslar boʻlib, ular fuqarolarni toʻliq ish bilan ta’minlaydi.",
+   "options": [
+    "Ish beruvchi tashkilotlarda yuridik yoki jismoniy shaxslar toʻliq ish bilan ta’minlanadi.",
+    "Ish beruvchi tashkilotlarda faoliyat yurituvchilar ham yuridik, ham jismoniy boʻlib, ular fuqarolarni ish bilan ta’minlaydi.",
+    "Ish beruvchi tashkilotlarda faoliyat yurituvchilar yuridik shaxslar boʻlib ular jismoniy shaxslarni toʻliq ish bilan ta’minlaydi.",
+    "Ish beruvchi tashkilotlarda faoliyat yurituvchi fuqarolardan yuridik yoki jismoniy shaxslardan biri toʻliq ish bilan ta’minlanadi."
+   ],
+   "correct_option_id": 1,
+   "explanation": "Asl gapda faoliyat yurituvchilar (yuridik va/yoki jismoniy shaxslar) fuqarolarni ish bilan ta’minlaydi — B shu mazmunga eng yaqin.",
+   "manba": "RASH TESTI-10 (11.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r10_14",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Nazar Eshonqulning “Shamolni tutib boʻlmaydi” asaridan olingan ushbu parchadagi «minorasi qulagan shahardek» jumlasi orqali qanday ma’no ifodalangan?\n\n…Mirshablar Rayim polvonning qoʻradagi podasi-yu otlarini haydab ketishdi. Zamon otbogar otlarni quvib ketarkan, bir yoʻla otasi bilan uning qasosini olishi mumkin boʻlgan oʻgʻlini ham otib tashlaganidan xursand edi — u shu ketishi bilan qishloqning eng sara narsasini haydab ketdi, endi qishloq birdan minorasi qulagan shahardek gʻarib va notavon koʻrinardi…",
+   "options": [
+    "Qishloqdagi barcha baland binolar va minoralar Zamon otbogar tomonidan buzib tashlanganligini.",
+    "Zamon otbogar hokimiyatga kelishi bilan qishloqning me’moriy qiyofasi oʻzgarib, zamonaviy uylar qurila boshlaganligini.",
+    "Rayim polvon kabi mardlar yoʻq qilinishi bilan qishloqning ma’naviy suyanchiqlari qulaganini.",
+    "Zamon otbogar qishloqning yangi rahnamosi sifatida xalq tomonidan tan olinganini."
+   ],
+   "correct_option_id": 2,
+   "explanation": "Minora — qishloqning suyanchi, mard va obroʻli kishilar; ular yoʻq qilingach qishloq gʻarib va notavon boʻlib qolgan.",
+   "manba": "RASH TESTI-10 (11.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r11_13",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "“Oltin zanglamas” asari voqealari toʻgʻri keltirilgan javobni aniqlang.",
+   "options": [
+    "Asarda jadidlarning qatagʻon qilinishi va uning sabablari tasvirlangan",
+    "Asarda 80-yillardagi qayta qurish siyosati davri voqealari hikoya qilingan",
+    "Dilovarxoʻja shoʻro hukumati oldida gunohini yuvish uchun astoydil jang qiladi.",
+    "Sodiq boʻhtonlar bilan qamalgan boʻlsa-da, frontda ham jasorat bilan jang qildi."
+   ],
+   "correct_option_id": 3,
+   "explanation": "Roman urush yillari voqealari haqida; Sodiq boʻhtonga qaramay frontda jasorat koʻrsatadi.",
+   "manba": "RASH TESTI-11 (15.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_r11_17",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "Jek Londonning “Hayotga muhabbat” hikoyasi haqidagi xato hukmni aniqlang.",
+   "options": [
+    "Hikoyadagi kasal boʻri bilan boʻlgan jang tasviri yashash uchun boʻladigan kurash hayotdagi eng shiddatli jang boʻlishini isbot etadi.",
+    "Hikoyada yoʻlovchining koʻlmakdagi baliqchani tuta olmagandagi holati orqali oʻzidan boshqalarga ham imkon berish lozimligi oʻz isbotini topgan.",
+    "Hikoyada Billning taqdiri misolida inson hayotining qiymatini boylik bilan oʻlchab boʻlmasligi isbot etiladi.",
+    "Hikoyada ayiq bilan boʻlgan toʻqnashuv misolida qoʻrquv ham yashash uchun kurashga undovchi omil ekanligi isbotlanadi."
+   ],
+   "correct_option_id": 1,
+   "explanation": "Baliqchani tutolmagan holat «boshqalarga ham imkon berish» gʻoyasini emas, ochlik va yashash uchun kurashni koʻrsatadi.",
+   "manba": "RASH TESTI-11 (15.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_dg3_01",
+   "type": "quiz",
+   "bolim": "Imlo",
+   "question": "Imloviy jihatdan barcha soʻzlar toʻgʻri yozilgan qatorni aniqlang.",
+   "options": [
+    "lavha, nuqtayi nazar, haqirona",
+    "chinchalog, elektirod, farovonlik",
+    "istemol, ofatijon, shon-shuhrat",
+    "fasoxat, imkoniyat, depsinmoq"
+   ],
+   "correct_option_id": 0,
+   "explanation": "Boshqa qatorlarda xato bor: chinchalak, elektrod, iste’mol, fasohat.",
+   "manba": "Diagnostik test sinovi-3, O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_dg3_02",
+   "type": "quiz",
+   "bolim": "Imlo",
+   "question": "Qaysi qatordagi barcha soʻzlar ajratib yoziladi?",
+   "options": [
+    "yildan//yilga, dardi//sar, tarjimayi//hol",
+    "unter//ofitser, kilovatt//soat, foto//apparat",
+    "choʻl//yalpiz, yozdi//oldi, suv//ilon",
+    "aytib//ber, yangidan//yangi, dardi//bedavo"
+   ],
+   "correct_option_id": 3,
+   "explanation": "Dardisar, fotoapparat, choʻlyalpiz qoʻshib yoziladi; D qatordagi hamma soʻz ajratib yoziladi.",
+   "manba": "Diagnostik test sinovi-3, O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_dg3_03",
+   "type": "quiz",
+   "bolim": "Leksikologiya",
+   "question": "Qaysi javobdagi soʻzlarning ma’nosi oʻzaro muvofiqlashtirilmagan?",
+   "options": [
+    "Lider – yetakchi",
+    "Otvyortka – buragich",
+    "Navigator – yoʻllagich",
+    "Masterklass – sarayechim"
+   ],
+   "correct_option_id": 3,
+   "explanation": "Masterklass — mahorat darsi; «sarayechim» unga mos emas.",
+   "manba": "Diagnostik test sinovi-3, O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan"
+  },
+  {
+   "id": "ms_1v_18",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Matn mazmuniga mos toʻgʻri shakllantirilgan gapni aniqlang.",
+   "options": [
+    "Shoqollarning junlari mavsumga qarab rang-tusini oʻzgartirishi mumkin.",
+    "Shoqollar har qanday ozuqalar bilan ham oziqlanib ketish qobiliyatiga ega hayvonlardir.",
+    "Bu hayvonlar issiq mintaqadan tarqalganligi haqida taxmin qilinadi.",
+    "Zamonaviy shoqollarning eng qadimiysi oltin shoqol turidir."
+   ],
+   "correct_option_id": 0,
+   "explanation": "Matnda jun qoplami mavsumga qarab oʻzgarishi (yozda sargʻish-jigarrang, qishda ochroq) aytilgan. «Eng keng tarqalgani» oltin shoqol — «eng qadimiysi» emas.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan",
+   "parcha": "Shoqollar — yirtqich sutemizuvchilar turkumiga mansub boʻlib, itlar oilasiga kiradi. Ular asosan Yevropa janubi, Osiyo, Shimoliy Afrika va Yaqin Sharq hududlarida keng tarqalgan. Shoqol qadim zamonlardan buyon inson bilan yaqin yashab kelgan yirtqich hayvon boʻlidir. Shoqollar tashqi koʻrinishidan ham koʻp jihatdan itlarga oʻxshaydi. Ularning tana uzunligi oʻrtacha 70–85 sm, dumi esa 25 sm atrofida boʻladi. Boʻyi yelkada 40–50 sm gacha yetadi. Voyaga yetgan shoqolning ogʻirligi 8 dan 12 kilogrammgacha oʻzgaradi. Yelka qismi baland, orqa tomonga qarab pasaygan. Quloqlari tik, uchlari oʻtkir, burni choʻziq va qora rangda boʻladi. Koʻzlari biroz choʻziq, diqqatli nigohga ega. Ularning jun qoplami mavsumga qarab oʻzgaradi. Yoz oylarida jun yupqalashadi va sargʻish-jigarrang tusga kiradi, qishda esa qalinroq, ochroq rangli boʻlib qoladi. Bu oʻzgarishlar hayvonning issiqlikka moslashuvini ta’minlaydi. Shoqollar boshqa yirtqichlardan farqli ravishda chiroyli, yumshoq va yaltir junli boʻladi.\n\nShoqollar asosan tungi hayvonlardir, ammo ayrim hollarda erta tongda yoki kechqurun ham ov qiladi. Ular juft-juft boʻlib yoki kichik guruhlar holida yashaydi. Shoqollar nihoyatda chaqqon, hushyor va ehtiyotkor hayvonlardir. Ularning yugurish tezligi 40–45 km/soatgacha yetadi. Oziqlanish jihatidan shoqollar oportunistik yirtqichlar sirasiga kiradi, ya’ni ular mavjud sharoitga qarab turli xil ozuqalar bilan oziqlana oladi. Ularning asosiy ovi – mayda sutemizuvchilar, kemiruvchilar, qushlar, sudralib yuruvchilar, hasharotlar hamda ba’zan meva va ildizmevalardir. Ba’zi hollarda shoqollar yirtqich hayvonlarning oʻljalaridan qolgan qismlarini ham iste’mol qiladi. Shu sababli ular tabiatda tozalovchi vazifasini ham bajaradi. Shoqollar oʻziga xos “ijtimoiy” hayvonlardir. Ular oʻz juftlariga juda sodiq boʻlib, odatda umrining oxirigacha bir juftlikda yashaydi. Nasl davrida erkak va urgʻochi birgalikda in quradi. Urgʻochi shoqol yiliga bir marta, asosan bahor oylarida bolalaydi. Homiladorlik davri 60–63 kun davom etadi. Bitta urgʻochi odatda 4–6 ta bola tugʻadi. Bolalar dastlab onasining suti bilan oziqlanadi, keyinchalik ota-onasi ovdan olib kelgan goʻsht bilan boqiladi. Shoqollar oʻz hududini maxsus hidli belgilar orqali himoya qiladi. Ularning uvillashi – muhim aloqa vositasi boʻlib, bu orqali ular bir-birlari bilan masofa orqali “muloqot” qiladi. Ayniqsa kechasi oʻrmonda eshitiladigan shoqol uvillashi tabiatdagi eng tanish ovozlardan biridir.\n\nShoqollar iqlimga nisbatan bardoshli hayvonlar boʻlib, choʻl, dasht, oʻrmon, togʻ etaklari va qishloq atroflarida yashay oladi. Ular suv manbalariga yaqin joylarni afzal koʻradi, ammo uzoq vaqt suvsiz ham yashay oladi. Markaziy Osiyo, xususan, Oʻzbekiston hududida shoqollar Qizilqum, Qoraqum, Surxondaryo va Zarafshon vodiysi atrofida keng tarqalgan. Shoqollar tabiiy ekotizimda muvozanatni saqlashda muhim rol oʻynaydi. Ular kemiruvchilar sonini nazorat qiladi, shuningdek, chirigan goʻsht va oʻlik hayvonlarni yeyish orqali infeksiya tarqalishining oldini oladi. Shu sababdan ular “tabiat tozalovchisi” sifatida ham e’tirof etiladi.\n\nGenetik tadqiqotlarga koʻra, ular taxminan 1,5–2 million yil avval Afrika qit’asida paydo boʻlgan. Ularning eng yaqin qarindoshlari – boʻrilar va afrika shoqollari hisoblanadi. Zamonaviy shoqol turlari orasida eng keng tarqalgani — oltin shoqol. Shoqollar bilan boʻrilar oʻrtasida genetik aralashish holatlari ham kuzatilgan. Masalan, ayrim mintaqalarda “boʻri-shoqol gibridi” mavjud boʻlib, u har ikki turning xususiyatlarini oʻzida mujassam etgan. Insonlar qadimdan shoqollarni turli ma’noda qabul qilgan. Ba’zi xalqlarda ular yovuzlik timsoli sifatida tasvirlangan, boshqalar ularni donolik, ayyorlik yoki jasorat belgisi deb bilgan. Markaziy Osiyoda shoqollar haqida koʻplab maqollar va afsonalar mavjud. Masalan, “Shoqol hiylakor, lekin yurak yoʻq” degan ibora xalq ogʻzaki ijodida keng qoʻllaniladi."
+  },
+  {
+   "id": "ms_1v_19",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Quyidagi ma’lumotlarni matn mazmuniga koʻra toʻgʻri (a) va notoʻgʻri (b) deb moslashtiring.\n\n1. Shoqollar kunning istalgan vaqtida ov qila olishi mumkin.\n2. Kemiruvchilar bilan boshqa narsalarga qaraganda koʻp oziqlanishi shoqollarning ekotizimga eng katta foydasidir.\n3. Shoqollar asosan suvli hududlarni oʻzlari uchun ma’qul koʻradilar.\n4. Erkak shoqol urgʻochi shoqol uchun in qurish va ularni boqish mas’uliyatini olgan.\n5. Ularning oziqlanish tarkibi mavjud sharoitga bogʻliq.\n6. Yuzining ayrim qismlarining rangi tanasining rangidan farq qilishi mumkin.",
+   "options": [
+    "a: 1,3,5; b: 2,4,6",
+    "a: 1,2,3,6; b: 4,5",
+    "a: 3,5,6; b: 1,2,4",
+    "a: 4,5,6; b: 1,2,3"
+   ],
+   "correct_option_id": 2,
+   "explanation": "Matnga mos: 3 (suv manbalariga yaqin joylar), 5 (sharoitga qarab oziqlanish), 6 (burni qora). 1, 2, 4 matnda shunday aytilmagan.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan",
+   "parcha": "Shoqollar — yirtqich sutemizuvchilar turkumiga mansub boʻlib, itlar oilasiga kiradi. Ular asosan Yevropa janubi, Osiyo, Shimoliy Afrika va Yaqin Sharq hududlarida keng tarqalgan. Shoqol qadim zamonlardan buyon inson bilan yaqin yashab kelgan yirtqich hayvon boʻlidir. Shoqollar tashqi koʻrinishidan ham koʻp jihatdan itlarga oʻxshaydi. Ularning tana uzunligi oʻrtacha 70–85 sm, dumi esa 25 sm atrofida boʻladi. Boʻyi yelkada 40–50 sm gacha yetadi. Voyaga yetgan shoqolning ogʻirligi 8 dan 12 kilogrammgacha oʻzgaradi. Yelka qismi baland, orqa tomonga qarab pasaygan. Quloqlari tik, uchlari oʻtkir, burni choʻziq va qora rangda boʻladi. Koʻzlari biroz choʻziq, diqqatli nigohga ega. Ularning jun qoplami mavsumga qarab oʻzgaradi. Yoz oylarida jun yupqalashadi va sargʻish-jigarrang tusga kiradi, qishda esa qalinroq, ochroq rangli boʻlib qoladi. Bu oʻzgarishlar hayvonning issiqlikka moslashuvini ta’minlaydi. Shoqollar boshqa yirtqichlardan farqli ravishda chiroyli, yumshoq va yaltir junli boʻladi.\n\nShoqollar asosan tungi hayvonlardir, ammo ayrim hollarda erta tongda yoki kechqurun ham ov qiladi. Ular juft-juft boʻlib yoki kichik guruhlar holida yashaydi. Shoqollar nihoyatda chaqqon, hushyor va ehtiyotkor hayvonlardir. Ularning yugurish tezligi 40–45 km/soatgacha yetadi. Oziqlanish jihatidan shoqollar oportunistik yirtqichlar sirasiga kiradi, ya’ni ular mavjud sharoitga qarab turli xil ozuqalar bilan oziqlana oladi. Ularning asosiy ovi – mayda sutemizuvchilar, kemiruvchilar, qushlar, sudralib yuruvchilar, hasharotlar hamda ba’zan meva va ildizmevalardir. Ba’zi hollarda shoqollar yirtqich hayvonlarning oʻljalaridan qolgan qismlarini ham iste’mol qiladi. Shu sababli ular tabiatda tozalovchi vazifasini ham bajaradi. Shoqollar oʻziga xos “ijtimoiy” hayvonlardir. Ular oʻz juftlariga juda sodiq boʻlib, odatda umrining oxirigacha bir juftlikda yashaydi. Nasl davrida erkak va urgʻochi birgalikda in quradi. Urgʻochi shoqol yiliga bir marta, asosan bahor oylarida bolalaydi. Homiladorlik davri 60–63 kun davom etadi. Bitta urgʻochi odatda 4–6 ta bola tugʻadi. Bolalar dastlab onasining suti bilan oziqlanadi, keyinchalik ota-onasi ovdan olib kelgan goʻsht bilan boqiladi. Shoqollar oʻz hududini maxsus hidli belgilar orqali himoya qiladi. Ularning uvillashi – muhim aloqa vositasi boʻlib, bu orqali ular bir-birlari bilan masofa orqali “muloqot” qiladi. Ayniqsa kechasi oʻrmonda eshitiladigan shoqol uvillashi tabiatdagi eng tanish ovozlardan biridir.\n\nShoqollar iqlimga nisbatan bardoshli hayvonlar boʻlib, choʻl, dasht, oʻrmon, togʻ etaklari va qishloq atroflarida yashay oladi. Ular suv manbalariga yaqin joylarni afzal koʻradi, ammo uzoq vaqt suvsiz ham yashay oladi. Markaziy Osiyo, xususan, Oʻzbekiston hududida shoqollar Qizilqum, Qoraqum, Surxondaryo va Zarafshon vodiysi atrofida keng tarqalgan. Shoqollar tabiiy ekotizimda muvozanatni saqlashda muhim rol oʻynaydi. Ular kemiruvchilar sonini nazorat qiladi, shuningdek, chirigan goʻsht va oʻlik hayvonlarni yeyish orqali infeksiya tarqalishining oldini oladi. Shu sababdan ular “tabiat tozalovchisi” sifatida ham e’tirof etiladi.\n\nGenetik tadqiqotlarga koʻra, ular taxminan 1,5–2 million yil avval Afrika qit’asida paydo boʻlgan. Ularning eng yaqin qarindoshlari – boʻrilar va afrika shoqollari hisoblanadi. Zamonaviy shoqol turlari orasida eng keng tarqalgani — oltin shoqol. Shoqollar bilan boʻrilar oʻrtasida genetik aralashish holatlari ham kuzatilgan. Masalan, ayrim mintaqalarda “boʻri-shoqol gibridi” mavjud boʻlib, u har ikki turning xususiyatlarini oʻzida mujassam etgan. Insonlar qadimdan shoqollarni turli ma’noda qabul qilgan. Ba’zi xalqlarda ular yovuzlik timsoli sifatida tasvirlangan, boshqalar ularni donolik, ayyorlik yoki jasorat belgisi deb bilgan. Markaziy Osiyoda shoqollar haqida koʻplab maqollar va afsonalar mavjud. Masalan, “Shoqol hiylakor, lekin yurak yoʻq” degan ibora xalq ogʻzaki ijodida keng qoʻllaniladi."
+  },
+  {
+   "id": "ms_1v_20",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Matn toʻrt qismga boʻlingan (I–IV). Qaysi qismda matnning mazmuniy tuzilishida uslubiy xatolikni yuzaga keltirgan gap berilgan?",
+   "options": [
+    "IV",
+    "II",
+    "I",
+    "III"
+   ],
+   "correct_option_id": 2,
+   "explanation": "I qismdagi «chiroyli, yumshoq va yaltir junli» degan baho ilmiy-ommabop bayonga mos kelmaydi.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan",
+   "parcha": "Shoqollar — yirtqich sutemizuvchilar turkumiga mansub boʻlib, itlar oilasiga kiradi. Ular asosan Yevropa janubi, Osiyo, Shimoliy Afrika va Yaqin Sharq hududlarida keng tarqalgan. Shoqol qadim zamonlardan buyon inson bilan yaqin yashab kelgan yirtqich hayvon boʻlidir. Shoqollar tashqi koʻrinishidan ham koʻp jihatdan itlarga oʻxshaydi. Ularning tana uzunligi oʻrtacha 70–85 sm, dumi esa 25 sm atrofida boʻladi. Boʻyi yelkada 40–50 sm gacha yetadi. Voyaga yetgan shoqolning ogʻirligi 8 dan 12 kilogrammgacha oʻzgaradi. Yelka qismi baland, orqa tomonga qarab pasaygan. Quloqlari tik, uchlari oʻtkir, burni choʻziq va qora rangda boʻladi. Koʻzlari biroz choʻziq, diqqatli nigohga ega. Ularning jun qoplami mavsumga qarab oʻzgaradi. Yoz oylarida jun yupqalashadi va sargʻish-jigarrang tusga kiradi, qishda esa qalinroq, ochroq rangli boʻlib qoladi. Bu oʻzgarishlar hayvonning issiqlikka moslashuvini ta’minlaydi. Shoqollar boshqa yirtqichlardan farqli ravishda chiroyli, yumshoq va yaltir junli boʻladi.\n\nShoqollar asosan tungi hayvonlardir, ammo ayrim hollarda erta tongda yoki kechqurun ham ov qiladi. Ular juft-juft boʻlib yoki kichik guruhlar holida yashaydi. Shoqollar nihoyatda chaqqon, hushyor va ehtiyotkor hayvonlardir. Ularning yugurish tezligi 40–45 km/soatgacha yetadi. Oziqlanish jihatidan shoqollar oportunistik yirtqichlar sirasiga kiradi, ya’ni ular mavjud sharoitga qarab turli xil ozuqalar bilan oziqlana oladi. Ularning asosiy ovi – mayda sutemizuvchilar, kemiruvchilar, qushlar, sudralib yuruvchilar, hasharotlar hamda ba’zan meva va ildizmevalardir. Ba’zi hollarda shoqollar yirtqich hayvonlarning oʻljalaridan qolgan qismlarini ham iste’mol qiladi. Shu sababli ular tabiatda tozalovchi vazifasini ham bajaradi. Shoqollar oʻziga xos “ijtimoiy” hayvonlardir. Ular oʻz juftlariga juda sodiq boʻlib, odatda umrining oxirigacha bir juftlikda yashaydi. Nasl davrida erkak va urgʻochi birgalikda in quradi. Urgʻochi shoqol yiliga bir marta, asosan bahor oylarida bolalaydi. Homiladorlik davri 60–63 kun davom etadi. Bitta urgʻochi odatda 4–6 ta bola tugʻadi. Bolalar dastlab onasining suti bilan oziqlanadi, keyinchalik ota-onasi ovdan olib kelgan goʻsht bilan boqiladi. Shoqollar oʻz hududini maxsus hidli belgilar orqali himoya qiladi. Ularning uvillashi – muhim aloqa vositasi boʻlib, bu orqali ular bir-birlari bilan masofa orqali “muloqot” qiladi. Ayniqsa kechasi oʻrmonda eshitiladigan shoqol uvillashi tabiatdagi eng tanish ovozlardan biridir.\n\nShoqollar iqlimga nisbatan bardoshli hayvonlar boʻlib, choʻl, dasht, oʻrmon, togʻ etaklari va qishloq atroflarida yashay oladi. Ular suv manbalariga yaqin joylarni afzal koʻradi, ammo uzoq vaqt suvsiz ham yashay oladi. Markaziy Osiyo, xususan, Oʻzbekiston hududida shoqollar Qizilqum, Qoraqum, Surxondaryo va Zarafshon vodiysi atrofida keng tarqalgan. Shoqollar tabiiy ekotizimda muvozanatni saqlashda muhim rol oʻynaydi. Ular kemiruvchilar sonini nazorat qiladi, shuningdek, chirigan goʻsht va oʻlik hayvonlarni yeyish orqali infeksiya tarqalishining oldini oladi. Shu sababdan ular “tabiat tozalovchisi” sifatida ham e’tirof etiladi.\n\nGenetik tadqiqotlarga koʻra, ular taxminan 1,5–2 million yil avval Afrika qit’asida paydo boʻlgan. Ularning eng yaqin qarindoshlari – boʻrilar va afrika shoqollari hisoblanadi. Zamonaviy shoqol turlari orasida eng keng tarqalgani — oltin shoqol. Shoqollar bilan boʻrilar oʻrtasida genetik aralashish holatlari ham kuzatilgan. Masalan, ayrim mintaqalarda “boʻri-shoqol gibridi” mavjud boʻlib, u har ikki turning xususiyatlarini oʻzida mujassam etgan. Insonlar qadimdan shoqollarni turli ma’noda qabul qilgan. Ba’zi xalqlarda ular yovuzlik timsoli sifatida tasvirlangan, boshqalar ularni donolik, ayyorlik yoki jasorat belgisi deb bilgan. Markaziy Osiyoda shoqollar haqida koʻplab maqollar va afsonalar mavjud. Masalan, “Shoqol hiylakor, lekin yurak yoʻq” degan ibora xalq ogʻzaki ijodida keng qoʻllaniladi."
+  },
+  {
+   "id": "ms_1v_21",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Matn mazmunida toʻgʻri ifodalangan ma’lumotni aniqlang.",
+   "options": [
+    "Shoqollarning hidlari ularning maxsus aloqa vositasi hisoblanadi.",
+    "Shoqollar suv koʻp boʻlgan joylarni yoqtirsalar-da, ularning junlari issiq joylarda yashashga ham imkon beradi.",
+    "Shoqollarning junlari barcha yirtqich hayvonlar bilan deyarli oʻxshash.",
+    "Ushbu hayvonlar barcha insonlar orasida bir xil ramzda ifodalanadi."
+   ],
+   "correct_option_id": 1,
+   "explanation": "Matnda: suv manbalariga yaqin joylar afzal koʻrilishi va jun oʻzgarishi issiqlikka moslashuvni ta’minlashi aytilgan.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan",
+   "parcha": "Shoqollar — yirtqich sutemizuvchilar turkumiga mansub boʻlib, itlar oilasiga kiradi. Ular asosan Yevropa janubi, Osiyo, Shimoliy Afrika va Yaqin Sharq hududlarida keng tarqalgan. Shoqol qadim zamonlardan buyon inson bilan yaqin yashab kelgan yirtqich hayvon boʻlidir. Shoqollar tashqi koʻrinishidan ham koʻp jihatdan itlarga oʻxshaydi. Ularning tana uzunligi oʻrtacha 70–85 sm, dumi esa 25 sm atrofida boʻladi. Boʻyi yelkada 40–50 sm gacha yetadi. Voyaga yetgan shoqolning ogʻirligi 8 dan 12 kilogrammgacha oʻzgaradi. Yelka qismi baland, orqa tomonga qarab pasaygan. Quloqlari tik, uchlari oʻtkir, burni choʻziq va qora rangda boʻladi. Koʻzlari biroz choʻziq, diqqatli nigohga ega. Ularning jun qoplami mavsumga qarab oʻzgaradi. Yoz oylarida jun yupqalashadi va sargʻish-jigarrang tusga kiradi, qishda esa qalinroq, ochroq rangli boʻlib qoladi. Bu oʻzgarishlar hayvonning issiqlikka moslashuvini ta’minlaydi. Shoqollar boshqa yirtqichlardan farqli ravishda chiroyli, yumshoq va yaltir junli boʻladi.\n\nShoqollar asosan tungi hayvonlardir, ammo ayrim hollarda erta tongda yoki kechqurun ham ov qiladi. Ular juft-juft boʻlib yoki kichik guruhlar holida yashaydi. Shoqollar nihoyatda chaqqon, hushyor va ehtiyotkor hayvonlardir. Ularning yugurish tezligi 40–45 km/soatgacha yetadi. Oziqlanish jihatidan shoqollar oportunistik yirtqichlar sirasiga kiradi, ya’ni ular mavjud sharoitga qarab turli xil ozuqalar bilan oziqlana oladi. Ularning asosiy ovi – mayda sutemizuvchilar, kemiruvchilar, qushlar, sudralib yuruvchilar, hasharotlar hamda ba’zan meva va ildizmevalardir. Ba’zi hollarda shoqollar yirtqich hayvonlarning oʻljalaridan qolgan qismlarini ham iste’mol qiladi. Shu sababli ular tabiatda tozalovchi vazifasini ham bajaradi. Shoqollar oʻziga xos “ijtimoiy” hayvonlardir. Ular oʻz juftlariga juda sodiq boʻlib, odatda umrining oxirigacha bir juftlikda yashaydi. Nasl davrida erkak va urgʻochi birgalikda in quradi. Urgʻochi shoqol yiliga bir marta, asosan bahor oylarida bolalaydi. Homiladorlik davri 60–63 kun davom etadi. Bitta urgʻochi odatda 4–6 ta bola tugʻadi. Bolalar dastlab onasining suti bilan oziqlanadi, keyinchalik ota-onasi ovdan olib kelgan goʻsht bilan boqiladi. Shoqollar oʻz hududini maxsus hidli belgilar orqali himoya qiladi. Ularning uvillashi – muhim aloqa vositasi boʻlib, bu orqali ular bir-birlari bilan masofa orqali “muloqot” qiladi. Ayniqsa kechasi oʻrmonda eshitiladigan shoqol uvillashi tabiatdagi eng tanish ovozlardan biridir.\n\nShoqollar iqlimga nisbatan bardoshli hayvonlar boʻlib, choʻl, dasht, oʻrmon, togʻ etaklari va qishloq atroflarida yashay oladi. Ular suv manbalariga yaqin joylarni afzal koʻradi, ammo uzoq vaqt suvsiz ham yashay oladi. Markaziy Osiyo, xususan, Oʻzbekiston hududida shoqollar Qizilqum, Qoraqum, Surxondaryo va Zarafshon vodiysi atrofida keng tarqalgan. Shoqollar tabiiy ekotizimda muvozanatni saqlashda muhim rol oʻynaydi. Ular kemiruvchilar sonini nazorat qiladi, shuningdek, chirigan goʻsht va oʻlik hayvonlarni yeyish orqali infeksiya tarqalishining oldini oladi. Shu sababdan ular “tabiat tozalovchisi” sifatida ham e’tirof etiladi.\n\nGenetik tadqiqotlarga koʻra, ular taxminan 1,5–2 million yil avval Afrika qit’asida paydo boʻlgan. Ularning eng yaqin qarindoshlari – boʻrilar va afrika shoqollari hisoblanadi. Zamonaviy shoqol turlari orasida eng keng tarqalgani — oltin shoqol. Shoqollar bilan boʻrilar oʻrtasida genetik aralashish holatlari ham kuzatilgan. Masalan, ayrim mintaqalarda “boʻri-shoqol gibridi” mavjud boʻlib, u har ikki turning xususiyatlarini oʻzida mujassam etgan. Insonlar qadimdan shoqollarni turli ma’noda qabul qilgan. Ba’zi xalqlarda ular yovuzlik timsoli sifatida tasvirlangan, boshqalar ularni donolik, ayyorlik yoki jasorat belgisi deb bilgan. Markaziy Osiyoda shoqollar haqida koʻplab maqollar va afsonalar mavjud. Masalan, “Shoqol hiylakor, lekin yurak yoʻq” degan ibora xalq ogʻzaki ijodida keng qoʻllaniladi."
+  },
+  {
+   "id": "ms_1v_22",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Shoqollar ... uchun turli joylarda, hududlarda, hatto odamlarga yaqin manzillarda ham yashashlari mumkin. Nuqtalar oʻrniga mos jumlani qoʻying.",
+   "options": [
+    "Juftiga sadoqatli boʻlganligi.",
+    "Boʻri hamda shoqol xususiyatini oʻzida jamlaganligi.",
+    "Chidamli hayvon boʻlganligi.",
+    "Boshqa yirtqichlarga qaraganda odamlarga yaqin boʻlganligi."
+   ],
+   "correct_option_id": 2,
+   "explanation": "Matnda: shoqollar iqlimga nisbatan bardoshli hayvonlar.",
+   "manba": "Ona tili va adabiyot, 1-variant (29.11.2026), Milliy sertifikat namunaviy test topshiriqlari",
+   "javob_turi": "yechilgan",
+   "parcha": "Shoqollar — yirtqich sutemizuvchilar turkumiga mansub boʻlib, itlar oilasiga kiradi. Ular asosan Yevropa janubi, Osiyo, Shimoliy Afrika va Yaqin Sharq hududlarida keng tarqalgan. Shoqol qadim zamonlardan buyon inson bilan yaqin yashab kelgan yirtqich hayvon boʻlidir. Shoqollar tashqi koʻrinishidan ham koʻp jihatdan itlarga oʻxshaydi. Ularning tana uzunligi oʻrtacha 70–85 sm, dumi esa 25 sm atrofida boʻladi. Boʻyi yelkada 40–50 sm gacha yetadi. Voyaga yetgan shoqolning ogʻirligi 8 dan 12 kilogrammgacha oʻzgaradi. Yelka qismi baland, orqa tomonga qarab pasaygan. Quloqlari tik, uchlari oʻtkir, burni choʻziq va qora rangda boʻladi. Koʻzlari biroz choʻziq, diqqatli nigohga ega. Ularning jun qoplami mavsumga qarab oʻzgaradi. Yoz oylarida jun yupqalashadi va sargʻish-jigarrang tusga kiradi, qishda esa qalinroq, ochroq rangli boʻlib qoladi. Bu oʻzgarishlar hayvonning issiqlikka moslashuvini ta’minlaydi. Shoqollar boshqa yirtqichlardan farqli ravishda chiroyli, yumshoq va yaltir junli boʻladi.\n\nShoqollar asosan tungi hayvonlardir, ammo ayrim hollarda erta tongda yoki kechqurun ham ov qiladi. Ular juft-juft boʻlib yoki kichik guruhlar holida yashaydi. Shoqollar nihoyatda chaqqon, hushyor va ehtiyotkor hayvonlardir. Ularning yugurish tezligi 40–45 km/soatgacha yetadi. Oziqlanish jihatidan shoqollar oportunistik yirtqichlar sirasiga kiradi, ya’ni ular mavjud sharoitga qarab turli xil ozuqalar bilan oziqlana oladi. Ularning asosiy ovi – mayda sutemizuvchilar, kemiruvchilar, qushlar, sudralib yuruvchilar, hasharotlar hamda ba’zan meva va ildizmevalardir. Ba’zi hollarda shoqollar yirtqich hayvonlarning oʻljalaridan qolgan qismlarini ham iste’mol qiladi. Shu sababli ular tabiatda tozalovchi vazifasini ham bajaradi. Shoqollar oʻziga xos “ijtimoiy” hayvonlardir. Ular oʻz juftlariga juda sodiq boʻlib, odatda umrining oxirigacha bir juftlikda yashaydi. Nasl davrida erkak va urgʻochi birgalikda in quradi. Urgʻochi shoqol yiliga bir marta, asosan bahor oylarida bolalaydi. Homiladorlik davri 60–63 kun davom etadi. Bitta urgʻochi odatda 4–6 ta bola tugʻadi. Bolalar dastlab onasining suti bilan oziqlanadi, keyinchalik ota-onasi ovdan olib kelgan goʻsht bilan boqiladi. Shoqollar oʻz hududini maxsus hidli belgilar orqali himoya qiladi. Ularning uvillashi – muhim aloqa vositasi boʻlib, bu orqali ular bir-birlari bilan masofa orqali “muloqot” qiladi. Ayniqsa kechasi oʻrmonda eshitiladigan shoqol uvillashi tabiatdagi eng tanish ovozlardan biridir.\n\nShoqollar iqlimga nisbatan bardoshli hayvonlar boʻlib, choʻl, dasht, oʻrmon, togʻ etaklari va qishloq atroflarida yashay oladi. Ular suv manbalariga yaqin joylarni afzal koʻradi, ammo uzoq vaqt suvsiz ham yashay oladi. Markaziy Osiyo, xususan, Oʻzbekiston hududida shoqollar Qizilqum, Qoraqum, Surxondaryo va Zarafshon vodiysi atrofida keng tarqalgan. Shoqollar tabiiy ekotizimda muvozanatni saqlashda muhim rol oʻynaydi. Ular kemiruvchilar sonini nazorat qiladi, shuningdek, chirigan goʻsht va oʻlik hayvonlarni yeyish orqali infeksiya tarqalishining oldini oladi. Shu sababdan ular “tabiat tozalovchisi” sifatida ham e’tirof etiladi.\n\nGenetik tadqiqotlarga koʻra, ular taxminan 1,5–2 million yil avval Afrika qit’asida paydo boʻlgan. Ularning eng yaqin qarindoshlari – boʻrilar va afrika shoqollari hisoblanadi. Zamonaviy shoqol turlari orasida eng keng tarqalgani — oltin shoqol. Shoqollar bilan boʻrilar oʻrtasida genetik aralashish holatlari ham kuzatilgan. Masalan, ayrim mintaqalarda “boʻri-shoqol gibridi” mavjud boʻlib, u har ikki turning xususiyatlarini oʻzida mujassam etgan. Insonlar qadimdan shoqollarni turli ma’noda qabul qilgan. Ba’zi xalqlarda ular yovuzlik timsoli sifatida tasvirlangan, boshqalar ularni donolik, ayyorlik yoki jasorat belgisi deb bilgan. Markaziy Osiyoda shoqollar haqida koʻplab maqollar va afsonalar mavjud. Masalan, “Shoqol hiylakor, lekin yurak yoʻq” degan ibora xalq ogʻzaki ijodida keng qoʻllaniladi."
+  },
+  {
+   "id": "ms_r13_18",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Matn mazmuniga mos boʻlgan javobni aniqlang.",
+   "options": [
+    "Yulduzlar bir xil pallada boʻlsalar ham, ular tugʻiladi, yashaydi va yoʻq boʻlib ketadilar.",
+    "Ayrim sayyorlarda yerdagidek sharoitlar bor boʻlsa-da, olimlar u yerlarda hayot mavjud emas deb ta’kidlaydilar.",
+    "Osmon jismlarining ogʻirligi ham fazoga ta’sir qilib, vaqtni turli xil qilishi mumkin.",
+    "Qora tuynuklar yorugʻlikdan boshqa barcha jismlarni yutib yuborishga qodir."
+   ],
+   "correct_option_id": 2,
+   "explanation": "Matnda: ogʻir jismlar fazoni egib, vaqtning oʻtishini sekinlashtiradi.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan",
+   "parcha": "Koinot — fazo, vaqt, materiya va energiya jamlanmasidan iborat boʻlgan, cheksizlikka yaqin tuzilish. U ichiga barcha yulduzlar, sayyoralar, galaktikalar, chang va gaz bulutlari, qora tuynuklar, nurlar, hamda shu kungacha aniqlanmagan koʻzga koʻrinmas modda va energiyani oladi. Koinotning paydo boʻlishi haqida ilmiy jihatdan eng keng tarqalgan nazariya — Buyuk portlash nazariyasidir. [1] Bu nazariyaga koʻra, koinot taxminan 13,8 milliard yil avval bitta nuqtadan favqulodda zichlik va haroratda portlab, kengayishni boshlagan.\nKoinotning bugungi holati kengayishda davom etayotgan murakkab tizimdir. Galaktikalar bir-biridan uzoqlashmoqda. Bu jarayon ilmiy tajribalar va teleskop kuzatuvlari orqali isbotlangan. Astronom Edvin Xabbl XX asr boshlarida galaktikalar spektrining qizil tomonga siljishini aniqlab, koinot kengayayotganini koʻrsatdi. Koinotdagi barcha galaktikalar bu kengayish ichida oʻzaro joylashgan. Har bir galaktika millionlab yoki milliardlab yulduzlardan iborat. Masalan, biz yashayotgan Quyosh sistemasining galaktikasi — Somon yoʻli — taxminan 200 milliard yulduzga ega. Uning diametri 100 ming yorugʻlik yili atrofida. Quyosh Somon yoʻlining spiral tarmogʻida joylashgan kichik yulduzlardan biridir.\nKoinotning tarkibi haqida gap ketganda, faqat 5 foiz atrofida moddani biz sezamiz: yulduzlar, sayyoralar, asteroidlar va boshqalar. Qolgan 95 foiz koinotni qorongʻi modda (27%) va qorongʻi energiya (68%) tashkil qiladi. [2] Bu ikki komponent hali toʻliq oʻrganilmagan, lekin ularning mavjudligi koinotning harakat va tuzilmasini tushunishda muhim rol oʻynaydi. Qorongʻi modda oddiy modda bilan bevosita ta’sirlashmaydi, lekin tortishish kuchi orqali seziladi. Qorongʻi energiya esa koinotning kengayishini tezlashtiruvchi omil sifatida tushuniladi.\nKoinotda fizik qonuniyatlar juda aniq ishlaydi. Gravitatsiya, elektromagnit kuch, kuchli va kuchsiz yadro kuchlari — toʻrtta asosiy kuchlar hisoblanadi. Ular har bir yulduzning yoqilishi, galaktikalar harakati, modda tuzilishi va hatto atom darajasidagi jarayonlarni boshqaradi. Har bir yulduz yadro reaksiyasi orqali energiya ishlab chiqaradi. Masalan, Quyoshda har soniyada millionlab tonna vodorod geliyga aylanib, yorugʻlik va issiqlik chiqaradi. Ushbu energiya bizning hayotimizni ta’minlaydi. [3] Bundan kelib chiqadiki, biz koinotning 100 foizidan 10 foiz moddasinigina seza olamiz xolos.\nKoinotda yulduzlar turli bosqichlarda boʻladi. Yulduzlar tugʻiladi, yashaydi, keyin esa oʻz holatiga qarab portlaydi, choʻkadi yoki boshqa shaklga kiradi. Katta yulduzlar hayotining oxirida supernova tarzida portlab, qora tuynuk yoki neytron yulduzga aylanadi. Qora tuynuklar tortishish kuchi shu qadar kuchliki, hatto yorugʻlik ham undan qochib qutula olmaydi. Ular koinotdagi eng sirli va kuchli obyektlardan biridir. [4] NASA va boshqa kosmik agentliklar ularni oʻrganish uchun maxsus teleskoplar, sun’iy yoʻldoshlar va zondlar yuborib, ilmiy ma’lumotlarni yigʻmoqda.\nKoinotda vaqt va makon oʻzaro bogʻlangan. Bu tushuncha Albert Eynshteynning nisbiylik nazariyasida asoslab berilgan. Ogʻir jismlar fazoni egib, vaqtning oʻtishini ham sekinlashtiradi.\nKoinot faqat fizika bilan emas, hayotning kelib chiqishi va mavjudligi bilan ham bogʻliq. Astrobiologiya — boshqa sayyoralarda hayot izlash bilan shugʻullanadigan fan sohasidir. Hozirgacha Yer tashqarisida hayot topilmagan, lekin ilm-fan hayot uchun mos boʻlishi mumkin boʻlgan minglab ekzoplanetalarni aniqlagan. Bular orasida suv, atmosfera, oʻrtacha harorat kabi shartlarga ega boʻlganlari ham bor.\nKoinotni oʻrganishda insoniyat yutuqlari muhim ahamiyatga ega. 1990-yilda ishga tushirilgan Hubble teleskopi orqali koinotning uzoq burchaklari suratga olindi. 2021-yilda ishga tushirilgan James Webb teleskopi esa yanada chuqurroq koʻrish imkonini berdi. Bu qurilmalar yulduzlarning tugʻilishi, galaktikalar shakllanishi va eng qadimgi yorugʻliklar haqida yangi bilimlar beradi. Koinotdagi hodisalarni tushunish inson tafakkurining imkoniyatlarini kengaytiradi, mavjudlik, vaqt, hayot va kelajak haqida chuqur savollar tugʻdiradi. Shu sababli, koinot — insoniyat ilmiy, falsafiy va ruhiy izlanishlarining eng katta obyekti hisoblanadi."
+  },
+  {
+   "id": "ms_r13_19",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Moslashtiring.\n1) ... koinot kengayib borayotganini anglatadi.\n2) ... koinotning kengayib borishini tezlashtiruvchi omil hisoblanadi.\n\na) Yorugʻlik va issiqlik energiyasi...\nb) Qorongʻi energiya...\nc) Gravitatsiya...\nd) Galaktikalarning qizil tomonga siljishi...",
+   "options": [
+    "1-a; 2-d",
+    "1-a; 2-c",
+    "1-d; 2-b",
+    "1-b; 2-a"
+   ],
+   "correct_option_id": 2,
+   "explanation": "Xabbl: galaktikalar spektrining qizil siljishi — kengayish belgisi; qorongʻi energiya kengayishni tezlashtiradi.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan",
+   "parcha": "Koinot — fazo, vaqt, materiya va energiya jamlanmasidan iborat boʻlgan, cheksizlikka yaqin tuzilish. U ichiga barcha yulduzlar, sayyoralar, galaktikalar, chang va gaz bulutlari, qora tuynuklar, nurlar, hamda shu kungacha aniqlanmagan koʻzga koʻrinmas modda va energiyani oladi. Koinotning paydo boʻlishi haqida ilmiy jihatdan eng keng tarqalgan nazariya — Buyuk portlash nazariyasidir. [1] Bu nazariyaga koʻra, koinot taxminan 13,8 milliard yil avval bitta nuqtadan favqulodda zichlik va haroratda portlab, kengayishni boshlagan.\nKoinotning bugungi holati kengayishda davom etayotgan murakkab tizimdir. Galaktikalar bir-biridan uzoqlashmoqda. Bu jarayon ilmiy tajribalar va teleskop kuzatuvlari orqali isbotlangan. Astronom Edvin Xabbl XX asr boshlarida galaktikalar spektrining qizil tomonga siljishini aniqlab, koinot kengayayotganini koʻrsatdi. Koinotdagi barcha galaktikalar bu kengayish ichida oʻzaro joylashgan. Har bir galaktika millionlab yoki milliardlab yulduzlardan iborat. Masalan, biz yashayotgan Quyosh sistemasining galaktikasi — Somon yoʻli — taxminan 200 milliard yulduzga ega. Uning diametri 100 ming yorugʻlik yili atrofida. Quyosh Somon yoʻlining spiral tarmogʻida joylashgan kichik yulduzlardan biridir.\nKoinotning tarkibi haqida gap ketganda, faqat 5 foiz atrofida moddani biz sezamiz: yulduzlar, sayyoralar, asteroidlar va boshqalar. Qolgan 95 foiz koinotni qorongʻi modda (27%) va qorongʻi energiya (68%) tashkil qiladi. [2] Bu ikki komponent hali toʻliq oʻrganilmagan, lekin ularning mavjudligi koinotning harakat va tuzilmasini tushunishda muhim rol oʻynaydi. Qorongʻi modda oddiy modda bilan bevosita ta’sirlashmaydi, lekin tortishish kuchi orqali seziladi. Qorongʻi energiya esa koinotning kengayishini tezlashtiruvchi omil sifatida tushuniladi.\nKoinotda fizik qonuniyatlar juda aniq ishlaydi. Gravitatsiya, elektromagnit kuch, kuchli va kuchsiz yadro kuchlari — toʻrtta asosiy kuchlar hisoblanadi. Ular har bir yulduzning yoqilishi, galaktikalar harakati, modda tuzilishi va hatto atom darajasidagi jarayonlarni boshqaradi. Har bir yulduz yadro reaksiyasi orqali energiya ishlab chiqaradi. Masalan, Quyoshda har soniyada millionlab tonna vodorod geliyga aylanib, yorugʻlik va issiqlik chiqaradi. Ushbu energiya bizning hayotimizni ta’minlaydi. [3] Bundan kelib chiqadiki, biz koinotning 100 foizidan 10 foiz moddasinigina seza olamiz xolos.\nKoinotda yulduzlar turli bosqichlarda boʻladi. Yulduzlar tugʻiladi, yashaydi, keyin esa oʻz holatiga qarab portlaydi, choʻkadi yoki boshqa shaklga kiradi. Katta yulduzlar hayotining oxirida supernova tarzida portlab, qora tuynuk yoki neytron yulduzga aylanadi. Qora tuynuklar tortishish kuchi shu qadar kuchliki, hatto yorugʻlik ham undan qochib qutula olmaydi. Ular koinotdagi eng sirli va kuchli obyektlardan biridir. [4] NASA va boshqa kosmik agentliklar ularni oʻrganish uchun maxsus teleskoplar, sun’iy yoʻldoshlar va zondlar yuborib, ilmiy ma’lumotlarni yigʻmoqda.\nKoinotda vaqt va makon oʻzaro bogʻlangan. Bu tushuncha Albert Eynshteynning nisbiylik nazariyasida asoslab berilgan. Ogʻir jismlar fazoni egib, vaqtning oʻtishini ham sekinlashtiradi.\nKoinot faqat fizika bilan emas, hayotning kelib chiqishi va mavjudligi bilan ham bogʻliq. Astrobiologiya — boshqa sayyoralarda hayot izlash bilan shugʻullanadigan fan sohasidir. Hozirgacha Yer tashqarisida hayot topilmagan, lekin ilm-fan hayot uchun mos boʻlishi mumkin boʻlgan minglab ekzoplanetalarni aniqlagan. Bular orasida suv, atmosfera, oʻrtacha harorat kabi shartlarga ega boʻlganlari ham bor.\nKoinotni oʻrganishda insoniyat yutuqlari muhim ahamiyatga ega. 1990-yilda ishga tushirilgan Hubble teleskopi orqali koinotning uzoq burchaklari suratga olindi. 2021-yilda ishga tushirilgan James Webb teleskopi esa yanada chuqurroq koʻrish imkonini berdi. Bu qurilmalar yulduzlarning tugʻilishi, galaktikalar shakllanishi va eng qadimgi yorugʻliklar haqida yangi bilimlar beradi. Koinotdagi hodisalarni tushunish inson tafakkurining imkoniyatlarini kengaytiradi, mavjudlik, vaqt, hayot va kelajak haqida chuqur savollar tugʻdiradi. Shu sababli, koinot — insoniyat ilmiy, falsafiy va ruhiy izlanishlarining eng katta obyekti hisoblanadi."
+  },
+  {
+   "id": "ms_r13_20",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Raqamlab ajratib koʻrsatilgan jumlalarning qaysi biri matn mazmunida uslubiy gʻalizlikni keltirib chiqarmoqda?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct_option_id": 2,
+   "explanation": "[3] jumlada «100 foizdan 10 foiz» deyilgan, matnda esa 5 foiz atrofidagi modda sezilishi aytilgan — mantiqiy xato.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan",
+   "parcha": "Koinot — fazo, vaqt, materiya va energiya jamlanmasidan iborat boʻlgan, cheksizlikka yaqin tuzilish. U ichiga barcha yulduzlar, sayyoralar, galaktikalar, chang va gaz bulutlari, qora tuynuklar, nurlar, hamda shu kungacha aniqlanmagan koʻzga koʻrinmas modda va energiyani oladi. Koinotning paydo boʻlishi haqida ilmiy jihatdan eng keng tarqalgan nazariya — Buyuk portlash nazariyasidir. [1] Bu nazariyaga koʻra, koinot taxminan 13,8 milliard yil avval bitta nuqtadan favqulodda zichlik va haroratda portlab, kengayishni boshlagan.\nKoinotning bugungi holati kengayishda davom etayotgan murakkab tizimdir. Galaktikalar bir-biridan uzoqlashmoqda. Bu jarayon ilmiy tajribalar va teleskop kuzatuvlari orqali isbotlangan. Astronom Edvin Xabbl XX asr boshlarida galaktikalar spektrining qizil tomonga siljishini aniqlab, koinot kengayayotganini koʻrsatdi. Koinotdagi barcha galaktikalar bu kengayish ichida oʻzaro joylashgan. Har bir galaktika millionlab yoki milliardlab yulduzlardan iborat. Masalan, biz yashayotgan Quyosh sistemasining galaktikasi — Somon yoʻli — taxminan 200 milliard yulduzga ega. Uning diametri 100 ming yorugʻlik yili atrofida. Quyosh Somon yoʻlining spiral tarmogʻida joylashgan kichik yulduzlardan biridir.\nKoinotning tarkibi haqida gap ketganda, faqat 5 foiz atrofida moddani biz sezamiz: yulduzlar, sayyoralar, asteroidlar va boshqalar. Qolgan 95 foiz koinotni qorongʻi modda (27%) va qorongʻi energiya (68%) tashkil qiladi. [2] Bu ikki komponent hali toʻliq oʻrganilmagan, lekin ularning mavjudligi koinotning harakat va tuzilmasini tushunishda muhim rol oʻynaydi. Qorongʻi modda oddiy modda bilan bevosita ta’sirlashmaydi, lekin tortishish kuchi orqali seziladi. Qorongʻi energiya esa koinotning kengayishini tezlashtiruvchi omil sifatida tushuniladi.\nKoinotda fizik qonuniyatlar juda aniq ishlaydi. Gravitatsiya, elektromagnit kuch, kuchli va kuchsiz yadro kuchlari — toʻrtta asosiy kuchlar hisoblanadi. Ular har bir yulduzning yoqilishi, galaktikalar harakati, modda tuzilishi va hatto atom darajasidagi jarayonlarni boshqaradi. Har bir yulduz yadro reaksiyasi orqali energiya ishlab chiqaradi. Masalan, Quyoshda har soniyada millionlab tonna vodorod geliyga aylanib, yorugʻlik va issiqlik chiqaradi. Ushbu energiya bizning hayotimizni ta’minlaydi. [3] Bundan kelib chiqadiki, biz koinotning 100 foizidan 10 foiz moddasinigina seza olamiz xolos.\nKoinotda yulduzlar turli bosqichlarda boʻladi. Yulduzlar tugʻiladi, yashaydi, keyin esa oʻz holatiga qarab portlaydi, choʻkadi yoki boshqa shaklga kiradi. Katta yulduzlar hayotining oxirida supernova tarzida portlab, qora tuynuk yoki neytron yulduzga aylanadi. Qora tuynuklar tortishish kuchi shu qadar kuchliki, hatto yorugʻlik ham undan qochib qutula olmaydi. Ular koinotdagi eng sirli va kuchli obyektlardan biridir. [4] NASA va boshqa kosmik agentliklar ularni oʻrganish uchun maxsus teleskoplar, sun’iy yoʻldoshlar va zondlar yuborib, ilmiy ma’lumotlarni yigʻmoqda.\nKoinotda vaqt va makon oʻzaro bogʻlangan. Bu tushuncha Albert Eynshteynning nisbiylik nazariyasida asoslab berilgan. Ogʻir jismlar fazoni egib, vaqtning oʻtishini ham sekinlashtiradi.\nKoinot faqat fizika bilan emas, hayotning kelib chiqishi va mavjudligi bilan ham bogʻliq. Astrobiologiya — boshqa sayyoralarda hayot izlash bilan shugʻullanadigan fan sohasidir. Hozirgacha Yer tashqarisida hayot topilmagan, lekin ilm-fan hayot uchun mos boʻlishi mumkin boʻlgan minglab ekzoplanetalarni aniqlagan. Bular orasida suv, atmosfera, oʻrtacha harorat kabi shartlarga ega boʻlganlari ham bor.\nKoinotni oʻrganishda insoniyat yutuqlari muhim ahamiyatga ega. 1990-yilda ishga tushirilgan Hubble teleskopi orqali koinotning uzoq burchaklari suratga olindi. 2021-yilda ishga tushirilgan James Webb teleskopi esa yanada chuqurroq koʻrish imkonini berdi. Bu qurilmalar yulduzlarning tugʻilishi, galaktikalar shakllanishi va eng qadimgi yorugʻliklar haqida yangi bilimlar beradi. Koinotdagi hodisalarni tushunish inson tafakkurining imkoniyatlarini kengaytiradi, mavjudlik, vaqt, hayot va kelajak haqida chuqur savollar tugʻdiradi. Shu sababli, koinot — insoniyat ilmiy, falsafiy va ruhiy izlanishlarining eng katta obyekti hisoblanadi."
+  },
+  {
+   "id": "ms_r13_21",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Matn mazmuniga xos boʻlmagan javobni belgilang.",
+   "options": [
+    "Yulduzlarning yoʻq boʻlib ketishi turli jarayonlarda yuz berishi mumkin.",
+    "Koinotda fizika qonunlari aniq ishlasa-da, koinot faqat u soha bilan bogʻliq emas.",
+    "Qorongʻi modda oddiy modda bilan oʻzaro reaksiyaga kirishib, katta yulduzlarni shunchaki yutib yuborishi mumkin.",
+    "Koinot hali ham kengayishda davom etmoqda."
+   ],
+   "correct_option_id": 2,
+   "explanation": "Matnda qorongʻi modda oddiy modda bilan bevosita ta’sirlashmasligi aytilgan.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan",
+   "parcha": "Koinot — fazo, vaqt, materiya va energiya jamlanmasidan iborat boʻlgan, cheksizlikka yaqin tuzilish. U ichiga barcha yulduzlar, sayyoralar, galaktikalar, chang va gaz bulutlari, qora tuynuklar, nurlar, hamda shu kungacha aniqlanmagan koʻzga koʻrinmas modda va energiyani oladi. Koinotning paydo boʻlishi haqida ilmiy jihatdan eng keng tarqalgan nazariya — Buyuk portlash nazariyasidir. [1] Bu nazariyaga koʻra, koinot taxminan 13,8 milliard yil avval bitta nuqtadan favqulodda zichlik va haroratda portlab, kengayishni boshlagan.\nKoinotning bugungi holati kengayishda davom etayotgan murakkab tizimdir. Galaktikalar bir-biridan uzoqlashmoqda. Bu jarayon ilmiy tajribalar va teleskop kuzatuvlari orqali isbotlangan. Astronom Edvin Xabbl XX asr boshlarida galaktikalar spektrining qizil tomonga siljishini aniqlab, koinot kengayayotganini koʻrsatdi. Koinotdagi barcha galaktikalar bu kengayish ichida oʻzaro joylashgan. Har bir galaktika millionlab yoki milliardlab yulduzlardan iborat. Masalan, biz yashayotgan Quyosh sistemasining galaktikasi — Somon yoʻli — taxminan 200 milliard yulduzga ega. Uning diametri 100 ming yorugʻlik yili atrofida. Quyosh Somon yoʻlining spiral tarmogʻida joylashgan kichik yulduzlardan biridir.\nKoinotning tarkibi haqida gap ketganda, faqat 5 foiz atrofida moddani biz sezamiz: yulduzlar, sayyoralar, asteroidlar va boshqalar. Qolgan 95 foiz koinotni qorongʻi modda (27%) va qorongʻi energiya (68%) tashkil qiladi. [2] Bu ikki komponent hali toʻliq oʻrganilmagan, lekin ularning mavjudligi koinotning harakat va tuzilmasini tushunishda muhim rol oʻynaydi. Qorongʻi modda oddiy modda bilan bevosita ta’sirlashmaydi, lekin tortishish kuchi orqali seziladi. Qorongʻi energiya esa koinotning kengayishini tezlashtiruvchi omil sifatida tushuniladi.\nKoinotda fizik qonuniyatlar juda aniq ishlaydi. Gravitatsiya, elektromagnit kuch, kuchli va kuchsiz yadro kuchlari — toʻrtta asosiy kuchlar hisoblanadi. Ular har bir yulduzning yoqilishi, galaktikalar harakati, modda tuzilishi va hatto atom darajasidagi jarayonlarni boshqaradi. Har bir yulduz yadro reaksiyasi orqali energiya ishlab chiqaradi. Masalan, Quyoshda har soniyada millionlab tonna vodorod geliyga aylanib, yorugʻlik va issiqlik chiqaradi. Ushbu energiya bizning hayotimizni ta’minlaydi. [3] Bundan kelib chiqadiki, biz koinotning 100 foizidan 10 foiz moddasinigina seza olamiz xolos.\nKoinotda yulduzlar turli bosqichlarda boʻladi. Yulduzlar tugʻiladi, yashaydi, keyin esa oʻz holatiga qarab portlaydi, choʻkadi yoki boshqa shaklga kiradi. Katta yulduzlar hayotining oxirida supernova tarzida portlab, qora tuynuk yoki neytron yulduzga aylanadi. Qora tuynuklar tortishish kuchi shu qadar kuchliki, hatto yorugʻlik ham undan qochib qutula olmaydi. Ular koinotdagi eng sirli va kuchli obyektlardan biridir. [4] NASA va boshqa kosmik agentliklar ularni oʻrganish uchun maxsus teleskoplar, sun’iy yoʻldoshlar va zondlar yuborib, ilmiy ma’lumotlarni yigʻmoqda.\nKoinotda vaqt va makon oʻzaro bogʻlangan. Bu tushuncha Albert Eynshteynning nisbiylik nazariyasida asoslab berilgan. Ogʻir jismlar fazoni egib, vaqtning oʻtishini ham sekinlashtiradi.\nKoinot faqat fizika bilan emas, hayotning kelib chiqishi va mavjudligi bilan ham bogʻliq. Astrobiologiya — boshqa sayyoralarda hayot izlash bilan shugʻullanadigan fan sohasidir. Hozirgacha Yer tashqarisida hayot topilmagan, lekin ilm-fan hayot uchun mos boʻlishi mumkin boʻlgan minglab ekzoplanetalarni aniqlagan. Bular orasida suv, atmosfera, oʻrtacha harorat kabi shartlarga ega boʻlganlari ham bor.\nKoinotni oʻrganishda insoniyat yutuqlari muhim ahamiyatga ega. 1990-yilda ishga tushirilgan Hubble teleskopi orqali koinotning uzoq burchaklari suratga olindi. 2021-yilda ishga tushirilgan James Webb teleskopi esa yanada chuqurroq koʻrish imkonini berdi. Bu qurilmalar yulduzlarning tugʻilishi, galaktikalar shakllanishi va eng qadimgi yorugʻliklar haqida yangi bilimlar beradi. Koinotdagi hodisalarni tushunish inson tafakkurining imkoniyatlarini kengaytiradi, mavjudlik, vaqt, hayot va kelajak haqida chuqur savollar tugʻdiradi. Shu sababli, koinot — insoniyat ilmiy, falsafiy va ruhiy izlanishlarining eng katta obyekti hisoblanadi."
+  },
+  {
+   "id": "ms_r13_22",
+   "type": "quiz",
+   "bolim": "O‘qish savodxonligi",
+   "question": "Qaysi omil koinotni yanada yaxshiroq oʻrganish asosi boʻlib xizmat qildi?",
+   "options": [
+    "Yerga oʻxshagan sayyoralarning aniqlanishi.",
+    "Jeyms Web teleskopining ishga tushirilishi.",
+    "Buyuk portlash nazariyasini oʻrtaga olib chiqilishi.",
+    "Koinotda makon va zamonning oʻzaro bogʻliqligi."
+   ],
+   "correct_option_id": 1,
+   "explanation": "Matnda: James Webb teleskopi koinotni yanada chuqurroq koʻrish imkonini berdi.",
+   "manba": "RASH TESTI-13 (22.10.2026), O. To‘lanboyev / J. Norqulov",
+   "javob_turi": "yechilgan",
+   "parcha": "Koinot — fazo, vaqt, materiya va energiya jamlanmasidan iborat boʻlgan, cheksizlikka yaqin tuzilish. U ichiga barcha yulduzlar, sayyoralar, galaktikalar, chang va gaz bulutlari, qora tuynuklar, nurlar, hamda shu kungacha aniqlanmagan koʻzga koʻrinmas modda va energiyani oladi. Koinotning paydo boʻlishi haqida ilmiy jihatdan eng keng tarqalgan nazariya — Buyuk portlash nazariyasidir. [1] Bu nazariyaga koʻra, koinot taxminan 13,8 milliard yil avval bitta nuqtadan favqulodda zichlik va haroratda portlab, kengayishni boshlagan.\nKoinotning bugungi holati kengayishda davom etayotgan murakkab tizimdir. Galaktikalar bir-biridan uzoqlashmoqda. Bu jarayon ilmiy tajribalar va teleskop kuzatuvlari orqali isbotlangan. Astronom Edvin Xabbl XX asr boshlarida galaktikalar spektrining qizil tomonga siljishini aniqlab, koinot kengayayotganini koʻrsatdi. Koinotdagi barcha galaktikalar bu kengayish ichida oʻzaro joylashgan. Har bir galaktika millionlab yoki milliardlab yulduzlardan iborat. Masalan, biz yashayotgan Quyosh sistemasining galaktikasi — Somon yoʻli — taxminan 200 milliard yulduzga ega. Uning diametri 100 ming yorugʻlik yili atrofida. Quyosh Somon yoʻlining spiral tarmogʻida joylashgan kichik yulduzlardan biridir.\nKoinotning tarkibi haqida gap ketganda, faqat 5 foiz atrofida moddani biz sezamiz: yulduzlar, sayyoralar, asteroidlar va boshqalar. Qolgan 95 foiz koinotni qorongʻi modda (27%) va qorongʻi energiya (68%) tashkil qiladi. [2] Bu ikki komponent hali toʻliq oʻrganilmagan, lekin ularning mavjudligi koinotning harakat va tuzilmasini tushunishda muhim rol oʻynaydi. Qorongʻi modda oddiy modda bilan bevosita ta’sirlashmaydi, lekin tortishish kuchi orqali seziladi. Qorongʻi energiya esa koinotning kengayishini tezlashtiruvchi omil sifatida tushuniladi.\nKoinotda fizik qonuniyatlar juda aniq ishlaydi. Gravitatsiya, elektromagnit kuch, kuchli va kuchsiz yadro kuchlari — toʻrtta asosiy kuchlar hisoblanadi. Ular har bir yulduzning yoqilishi, galaktikalar harakati, modda tuzilishi va hatto atom darajasidagi jarayonlarni boshqaradi. Har bir yulduz yadro reaksiyasi orqali energiya ishlab chiqaradi. Masalan, Quyoshda har soniyada millionlab tonna vodorod geliyga aylanib, yorugʻlik va issiqlik chiqaradi. Ushbu energiya bizning hayotimizni ta’minlaydi. [3] Bundan kelib chiqadiki, biz koinotning 100 foizidan 10 foiz moddasinigina seza olamiz xolos.\nKoinotda yulduzlar turli bosqichlarda boʻladi. Yulduzlar tugʻiladi, yashaydi, keyin esa oʻz holatiga qarab portlaydi, choʻkadi yoki boshqa shaklga kiradi. Katta yulduzlar hayotining oxirida supernova tarzida portlab, qora tuynuk yoki neytron yulduzga aylanadi. Qora tuynuklar tortishish kuchi shu qadar kuchliki, hatto yorugʻlik ham undan qochib qutula olmaydi. Ular koinotdagi eng sirli va kuchli obyektlardan biridir. [4] NASA va boshqa kosmik agentliklar ularni oʻrganish uchun maxsus teleskoplar, sun’iy yoʻldoshlar va zondlar yuborib, ilmiy ma’lumotlarni yigʻmoqda.\nKoinotda vaqt va makon oʻzaro bogʻlangan. Bu tushuncha Albert Eynshteynning nisbiylik nazariyasida asoslab berilgan. Ogʻir jismlar fazoni egib, vaqtning oʻtishini ham sekinlashtiradi.\nKoinot faqat fizika bilan emas, hayotning kelib chiqishi va mavjudligi bilan ham bogʻliq. Astrobiologiya — boshqa sayyoralarda hayot izlash bilan shugʻullanadigan fan sohasidir. Hozirgacha Yer tashqarisida hayot topilmagan, lekin ilm-fan hayot uchun mos boʻlishi mumkin boʻlgan minglab ekzoplanetalarni aniqlagan. Bular orasida suv, atmosfera, oʻrtacha harorat kabi shartlarga ega boʻlganlari ham bor.\nKoinotni oʻrganishda insoniyat yutuqlari muhim ahamiyatga ega. 1990-yilda ishga tushirilgan Hubble teleskopi orqali koinotning uzoq burchaklari suratga olindi. 2021-yilda ishga tushirilgan James Webb teleskopi esa yanada chuqurroq koʻrish imkonini berdi. Bu qurilmalar yulduzlarning tugʻilishi, galaktikalar shakllanishi va eng qadimgi yorugʻliklar haqida yangi bilimlar beradi. Koinotdagi hodisalarni tushunish inson tafakkurining imkoniyatlarini kengaytiradi, mavjudlik, vaqt, hayot va kelajak haqida chuqur savollar tugʻdiradi. Shu sababli, koinot — insoniyat ilmiy, falsafiy va ruhiy izlanishlarining eng katta obyekti hisoblanadi."
   }
  ]
 }
