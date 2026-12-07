@@ -2500,6 +2500,534 @@
    "explanation": "33 — uyushiq toʻldiruvchili gap (E); 34 — «bolam, yolgʻizim» undalmali gap (C); 35 — «yosh avlod uchun» ajratilgan boʻlakli gap (B).",
    "manba": "RASH TESTI-10 (11.10.2026), O. Toʻlanboyev / J. Norqulov",
    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_1",
+    "type": "quiz",
+    "bolim": "Imlo",
+    "question": "Imloviy jihatdan barcha soʻzlar toʻgʻri yozilgan qatorni aniqlang.",
+    "options": [
+      "labirent, valine'mat, tafakkur",
+      "masxara, madaniyatparvar, begʻubor",
+      "ruxoniy, sarbador, inflyatsiya",
+      "tahmin, gegemon, lovullamoq"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Toʻgʻri javob: B (masxara, madaniyatparvar, begʻubor). A variantda «labirint», C variantda «ruhoniy, sarbador», D variantda «taxmin» boʻlishi kerak.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_2",
+    "type": "quiz",
+    "bolim": "Imlo",
+    "question": "Gapdagi mantiq va imlo qoidalariga koʻra, nuqtalar oʻrniga mos keluvchi soʻzlarni aniqlang.\n\n\"Ijtimoiy tarmoqlarda, xususan, (1) va (2) orqali axborot tez tarqaladi. Rasmiy yangiliklar esa (3) orqali e'lon qilinadi.\"",
+    "options": [
+      "(1) Instagram (2) Facebook - (3) Oʻzbekiston milliy axborot agentligi",
+      "(1) Instagram (2) facebook - (3) Oʻzbekiston Milliy axborot agentligi",
+      "(1) instagram (2) Facebook - (3) Oʻzbekiston Milliy Axborot agentligi",
+      "(1) Instagram (2) Facebook - (3) Oʻzbekiston Milliy axborot agentligi"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: C.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_3",
+    "type": "quiz",
+    "bolim": "Leksikologiya",
+    "question": "Qaysi javobdagi soʻzlarning ma'nosi oʻzaro muvofiqlashtirilmagan?",
+    "options": [
+      "depozit -> omonat",
+      "limit -> cheklov",
+      "interaktiv -> qiziqarli",
+      "kommentariy -> sharh"
+    ],
+    "correct_option_id": 2,
+    "explanation": "«Interaktiv» soʻzi «oʻzaro faol, muloqotga asoslangan» degan ma'noni anglatadi, «qiziqarli» emas.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_4",
+    "type": "quiz",
+    "bolim": "Leksikologiya",
+    "question": "Oʻzaro ma'nodoshlik hosil qila oladigan soʻzlar berilgan qatorni belgilang.",
+    "options": [
+      "adad — son — miqdor",
+      "pok — toza — iffat",
+      "oʻch — qasos — intiqom",
+      "jodu — sehr — tilsim"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Adad, son, miqdor soʻzlari oʻzaro sinonimik qatorni tashkil etadi.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_5",
+    "type": "quiz",
+    "bolim": "Uslubiyat",
+    "question": "Qaysi javobda qoʻshimcha qoʻllash bilan bogʻliq uslubiy xatolik mavjud emas?",
+    "options": [
+      "Sening shunchalik olihimmatli bola ekanligingni bilmagan ekanman.",
+      "Omma orasida qanchalik obroʻ yigʻmasin, baribir rais uning koʻziga kamsavlatroq koʻrinaveradi.",
+      "Hatto uni ham mehnatda botir, yuragi sof va samimiy \"oshiqlari\" ham bor.",
+      "Bu faqat bizning asrimiz kishilarini aql-zakovati, kuch-qudratiga xos inshoot."
+    ],
+    "correct_option_id": 1,
+    "explanation": "A da «olihimmatli» (-li ortiqcha), C da «uni» (uning), D da «kishilarini» (kishilarining) tarzida xatolik mavjud. B javobda uslubiy xato yoʻq.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_6",
+    "type": "quiz",
+    "bolim": "Uslubiyat",
+    "question": "Qaysi javobda soʻz qoʻllash bilan bogʻliq uslubiy xatolik mavjud?",
+    "options": [
+      "Nigoraning eng katta boshligʻi ham, eng yaqin sirdoshi ham eri, eng katta quvonchi esa bolalari.",
+      "Oʻtmishda saroy ayonlari muloqot va siyosiy mahorat bilan oʻz kuchini namoyon qilgan.",
+      "Yuksak fikr, yorugʻ oʻy boʻlmas tuban odamda, Derlarki, past togʻning boshida qori boʻlmas.",
+      "Muallim yetakchi, rahnamo, ustoz — Har orzu, har tilak, har bir xohishga."
+    ],
+    "correct_option_id": 1,
+    "explanation": "B javobda «ayon» (ravshan, ma'lum) va «a'yon» (amaldorlar) paronimlari farqlanmay xato qoʻllangan.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_7",
+    "type": "quiz",
+    "bolim": "Morfologiya",
+    "question": "Berilgan parchaning morfem tarkibiga oid toʻgʻri mulohazani aniqlang.\n\nTushida u brigada traktoriga minib, qabriston chekkasidan ariq oʻtkazish niyatida goʻristonga yoʻl olganmish.",
+    "options": [
+      "Ushbu parchada soʻz yasovchi qoʻshimchalar oʻzaro shakldoshlik hosil qilgan.",
+      "Ushbu parchada fe'lning ikki xil nisbat shakli yonma-yon qoʻllangan.",
+      "Ushbu parchada koʻmakchi bilan ma'nodosh boʻla oladigan kelishik shakli qoʻllangan.",
+      "Ushbu parchada sifatdosh qoʻshimchasi toʻliqsiz fe'l bilan birikib kelgan."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Parchadagi joʻnalish kelishigi (-ga: traktoriga, goʻristonga) koʻmakchi (tomon/sari) bilan ma'nodoshlik hosil qila oladi.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_8",
+    "type": "quiz",
+    "bolim": "Morfologiya",
+    "question": "Mazkur parchada ishtirok etmagan fe'l shaklini belgilang.\n\nYoʻqolgan moddiy boylikning oʻrnini toʻldirish mumkin, lekin ma'naviy boylikdan judo boʻlish — fojia.\n\n1) qoʻshma shakldagi harakat nomi\n2) oʻtimli sof fe'l\n3) bosh boʻlak vazifasidagi fe'l\n4) orttirma nisbatdagi tub fe'l",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Parchada oʻtimli sof fe'l (tuslangan fe'l) ishtirok etmagan: «yoʻqolgan» (sifatdosh), «toʻldirish» (harakat nomi), «judo boʻlish» (qoʻshma harakat nomi).",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_9",
+    "type": "quiz",
+    "bolim": "Morfologiya",
+    "question": "Har uchala parchada ham ishtirok etgan sifatlar haqidagi toʻgʻri mulohazani aniqlang.\n\n1. Shirinsuxan, oqkoʻngil odamlar mevali daraxtga oʻxshaydi: hamma ulardan bahra oladi.\n2. Markaziy Osiyoning erksevar, mard va jasur xalqi dushmanga qarshi mardonavor kurashdi.\n3. Balandparvoz, quruq gapirgan odamning gapi bemaza qovunga oʻxshaydi.",
+    "options": [
+      "Faqat yasama sifatlar teng munosabatda uyushib kelgan.",
+      "Faqat aniqlovchi vazifasidagi nisbiy sifatlar qoʻllangan.",
+      "Kompozitsiya usulida hosil qilingan yasama sifatlar qatnashgan.",
+      "Faqat hol vazifasida kelgan asliy sifatlar qoʻllangan."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Har uchala gapda qoʻshma (kompozitsiya usulida yasalgan) sifatlar mavjud: 1) shirinsuxan, oqkoʻngil; 2) erksevar; 3) balandparvoz.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_10",
+    "type": "quiz",
+    "bolim": "Sintaksis",
+    "question": "Ushbu gapdagi soʻzlarning mazmun va grammatik jihatdan bogʻlanishiga oid notoʻgʻri mulohazani belgilang.\n\nYaqin kunlarda siz soʻragan barcha iltimosnomalaringiz yuqoridagilar tomonidan koʻrib chiqilib, albatta, birma-bir amalga oshiriladi.",
+    "options": [
+      "Tobe qismi takroriy soʻz bilan ifodalangan soʻz birikmasi qatnashgan.",
+      "Ham hokim ham tobe qism vazifasini bajargan yasama soʻz qatnashgan.",
+      "Soʻz birikmalari faqat kelishik va ohang yordamida hosil boʻlgan.",
+      "Gapdagi boʻlaklar kesimga ham bilvosita, ham bevosita tobelangan."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Gapda «yuqoridagilar tomonidan» birikmasi koʻmakchi yordamida bogʻlangan, shu sababli «faqat kelishik va ohang yordamida» degan fikr notoʻgʻri.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_11",
+    "type": "quiz",
+    "bolim": "Sintaksis",
+    "question": "Berilgan parcha haqidagi hukmlardan nechtasi toʻgʻri ifodalangan?\n\n\"Mening kompozitor boʻlib yetishuvimda bosh murabbiy xalq kuylari, klassik maqomlardir, — deydi Yunus Rajabiy. — Xalq yaratgan xushohang kuylar meni maftun etdi, u menga ozuqa berdi, hayajonlantirdi. Shuning uchun kuy yaratganimda, xalq uslubini toʻla saqlab qolishga intilaman\".\n\n1) Ega vazifasidagi olmosh ishtirok etgan;\n2) Uyushiq boʻlaklar kesimga bevosita tobelangan;\n3) Muallif gapida sodda fe'l kesim qoʻllangan;\n4) Ushbu parchada egalar uyushib kelgan;\n5) Shaxsi (egasi) ma'lum gap ishtirok etgan;\n6) Aniqlovchi vazifasida qoʻllangan ot qatnashgan.",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "toʻrttasi"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: D (toʻrttasi).",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_12",
+    "type": "quiz",
+    "bolim": "Punktuatsiya",
+    "question": "Ushbu gapdagi ikki nuqtaning qoʻllanish sababi qaysi javobda toʻgʻri izohlangan?\n\nSurayyoning peshonasiga qoʻlimni qoʻyib qoʻrqib ketdim: isitmasi nihoyatda baland ekan.",
+    "options": [
+      "Qoʻshma gap qismlari orasida oʻxshatish munosabati ifodalangani uchun.",
+      "Uyushiq boʻlaklardan oldin umumlashtiruvchi boʻlak qoʻllanganligi uchun.",
+      "Qoʻshma gap qismlari orasida izohlash munosabati ifodalangani uchun.",
+      "Oʻzidan oldin kelgan boʻlak ma'nosini izohlab kelgan ajratilgan boʻlak qoʻllangani uchun."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Ikkinchi soda gap birinchi gapdagi qoʻrqib ketish sababini izohlab kelgan (bogʻlovchisiz qoʻshma gapda izohlash munosabati).",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_13",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "\"Oq kema\" asaridan olingan quyidagi parcha mazmuni qaysi javobda toʻgʻri izohlangan?\n\n\"Koʻpni koʻrgan kishilar keksa Moʻminni Moʻmin chaqqon deb atashardi. Bu atrofda uni hamma tanirdi, u ham hammani tanirdi, u hammani bilardi. U ochiqkoʻngil, hatto sal-pal biladigan odamiga ham biron yaxshilik qilishga tayyorligi, har kimning xizmatiga hozir-u nozirligi, hammaga sadoqatli va xushmuomalaligi tufayli shunday laqab olgandi. Ammo tillani tekin tarqatishganda hech kim uchun qadri qolmaganidek, uning jonbozligi qadriga ham hech kim yetmasdi\"",
+    "options": [
+      "Insonlar orasida mehr-oqibat tuygʻularining yoʻqolib borishi tasvirlangan.",
+      "Insoniy fazilatlar jamiyat tomonidan yetarlicha baholanmasligi, qadrsizlanishi tasvirlangan.",
+      "Urf-odatlarga amal qilinmasligidan ranjiydigan cholning ayanchli holati ochib berilgan.",
+      "Jamiyat a'zolari orasidagi ijtimoiy tengsizlik va uning oqibatlari aks ettirilgan."
+    ],
+    "correct_option_id": 1,
+    "explanation": "Parchada Moʻmin cholning fidoyiligi va yaxshiliklari odamlar tomonidan oddiy holdek qabul qilinib, qadrsizlanishi aks ettirilgan.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_14",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "Onore de Balzakning \"Sagʻri teri tilsimi\" asarida qahramonlariga toʻgʻri ta'rif berilgan qatorni aniqlang.\n\n1. Rafael olim, ziyoli, oq-qorani tanigan oʻqimishli inson boʻlsa-da, hech qachon eskirmaydigan aqlga tayanib nafs uchun iblisga oʻz qalbini sotib yashagan obraz;\n2. Rastinyak hayotning falsafiy qonunlarini tushuntiradigan, jamiyatda muvaffaqiyat qozonishga intiluvchi vakili;\n3. Tayfer boylik orttirish yoʻlida vijdon, adolat, insoniylikni qurbon qilgan hatto qotillikka qoʻl urgan manfaatparast shaxs;",
+    "options": [
+      "1,2",
+      "faqat 3",
+      "2,3",
+      "faqat 2"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (faqat 3).",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_15",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "\"Kecha va kunduz\" romanidan olingan quyidagi parcha haqida berilgan toʻgʻri fikrni toping.\n\n\"Toʻra yerli xalqning til va adabiyotini juda yaxshi biladigan ma'murlardan edi. Ayniqsa, fors tili va adabiyotini yaxshi bilar, Turkiston tarixiga oid qoʻlyozma asarlarni har yoʻl bilan qoʻlga tushirishga tirishardi. Uning bu havasini bilgandan keyin Miryoqub har qayerdan qoʻlyozma asarlar topib keltiradigan boʻldi\".",
+    "options": [
+      "Ziyolilarning madaniy merosni asrash masasidagi befarqligi tanqid ostiga olingan.",
+      "Ma'naviy boyliklarning shaxsiy manfaat evaziga begonalarga berib yuborilishi tasvirlangan.",
+      "Oʻz madaniyati va tarixini bilmagan xalqning fojiaviy holati ochib berilgan.",
+      "Mustabid tuzum tazyiqi ostida yashayotgan yerli xalqning adabiyotdan yiroq tutilishi tasvirlangan."
+    ],
+    "correct_option_id": 1,
+    "explanation": "Miryoqubning oʻz manfaati yoʻlida nodir qoʻlyozmalarni mustamlakachi amaldorga (Toʻraga) tortiq qilishi tasvirlangan.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_16",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "\"Temir xotin\" dramasidan olingan quyidagi parcha haqida berilgan toʻgʻri fikrni toping.\n\nAlomat: Gʻurur, qadrqimmatingiz-chi? Mundoq oʻylab koʻring, biron tirik jon siz bilan hisoblashadimi? Yoʻq, axir! Toʻy-ma'rakalarda poygakda oʻtirasiz. \"Ulugʻlar\"ga tayyorlangan dasturxonga yaqinlasholmaysiz, iloji boricha oʻsha tomonga qaramaslikka tirishasiz. Shlyapa kiyib, galstuk taqqan ketmondasta ham sizni haqoratlashi, tahqirlashi mumkin! Alam qilmaydimi?\nQoʻchqor: Ha, endi, rahbar boʻlgandan keyin koyiydi-da.\nAlomat: Bayram kunlari rayondagi namoyishdan bayroqcha koʻtarib oʻtganingizga xursand boʻlib yuraverasiz. Majlislarda qoʻl koʻtarish-u, chapak chalishni bilasiz, boshqa baloni ham bilmaysiz! Koʻpincha oʻsha majlisda nima hal boʻlayotganini tushunmaysiz!\nQoʻchqor: (Ta'sirlanib.) Gapingiz notoʻgʻri, Alomatxon. \"Hurmat taxta\"sida suratimiz turipti.",
+    "options": [
+      "Oʻz haq-huquqlari uchun kurasha olmaydigan odamlar jamiyati tanqid qilingan.",
+      "Madaniyat va san'atdan yiroq tutilgan yerli xalqning holati tasvirlangan.",
+      "Ijtimoiy muammolarni niqoblash totalitar tuzumning nayranglaridan biri ekanligi ochib berilgan.",
+      "Moddiy holati yomon boʻlgan aholining qashshoqlikka tushib qolish sabablari koʻrsatib berilgan."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Oddiy mehnatkashning haq-huquqsizligi «Hurmat taxtasi» kabi soxta ragʻbatlar bilan xaspoʻshlanishi (totalitar tuzum nayrangi) fosh etilgan.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_17",
+    "type": "quiz",
+    "bolim": "Adabiyot",
+    "question": "She'riy parcha mazmuniga xos toʻgʻri javobni belgilang.\n\nOyogʻimga botmon toshlarni,\nbolalikdan bogʻlab qoʻydi kim?\nEndi xalos boʻlmoqqa yetmas,\nyovuzlardan asragan umrim.\nXudo bergan soniyalarni,\nxarob qildi qaysi gʻalamis.\nAgarda shu togʻlar boʻlmasa,\nUchar edik samolarda biz.",
+    "options": [
+      "She'rda kurashchan insonning shijoati tasvirlangan.",
+      "Orzularidan judo boʻlgan kishi hasrati ifoda etilgan.",
+      "Bolalik sogʻinchi, begʻubor damlar tasviri aks etgan.",
+      "Bolalikdagi xatosi sabab orzulari armon boʻlgan shaxs holati tasvirlangan."
+    ],
+    "correct_option_id": 1,
+    "explanation": "She'rda yuksak parvozlarga intilgan, biroq toʻsiqlar («botmon toshlar», «togʻlar») sabab orzulariga yeta olmagan inson armoni aks etgan.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_18",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Matn («Mars») mazmuniga mos shakllantirilmagan javobni aniqlang.\n\nMatndan parcha: «[1] Mars Quyosh atrofida 687 yer kunida bir marta toʻliq aylana qiladi. Uning diametri taxminan 6790 kilometr, ya'ni Yer diametridan ikki barobar kichik. Marsning atmosferasi juda siyrak va asosan karbonat angidrid gazidan iborat. Harorati esa juda sovuq boʻlib, -140°C dan 20°C gacha boʻlishi mumkin... [2] Marsning atmosferasi juda siyrak boʻlib, u hayot uchun qulay emas. Havo bosimi past, kislorod esa deyarli yoʻq...»",
+    "options": [
+      "Marsda harorat yerga nisbatan juda sovuq boʻladi.",
+      "Ushbu sayyorada qisman kislorod boʻlsa ham, havo bosimi deyarli past koʻrsatkichda boʻladi.",
+      "XXI asr boshlarida ham Marsga inson qadami yetib bormagan.",
+      "Ushbu sayyora shakl jihatidan tekis boʻlmagan tabiiy yoʻldoshlariga ega."
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (Matnda «kislorod esa deyarli yoʻq» deyilgan, «qisman kislorod boʻlsa ham» tarzida notoʻgʻri talqin qilingan).",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_19",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Matn («Mars») mazmuniga xos boʻlgan javobni aniqlang.\n\nMatndan parcha: «Mars yuzasi choʻllarga oʻxshaydi, ammo u yerda qadimiy daryo izlari va muzli togʻlar mavjud. Sayyorada eng baland vulqon — Olympus Mons joylashgan. Bu vulqon Quyosh sistemasidagi eng katta togʻ hisoblanadi, balandligi 21 kilometrga yetadi.»",
+    "options": [
+      "Marsdagi sharoit insonlarni u yerga qadam bosishlari uchun eng katta turtki boʻlib kelmoqda.",
+      "XXI asr boshlaridan boshlab odamlar Marsga dastlab ilk robotlarni, keyin esa insonlarni yuborishni reja qilishmoqda.",
+      "Marsda vulqonlarning otilishi natijasida eng katta togʻlar shakllangan.",
+      "Qadimiy togʻlar va muzdan erish orqali hosil boʻlgan togʻlar Mars sayyorasini ma'lum qismini qoplagan."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Matnda Quyosh sistemasidagi eng katta togʻ — Olympus Mons vulqoni ekanligi qayd etilgan.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_20",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Ajratib koʻrsatilgan jumlalarning qaysi biri matn mazmunida uslubiy gʻalizlikni keltirib chiqarmoqda?\n\n[1] Mars Quyosh atrofida 687 yer kunida bir marta toʻliq aylana qiladi.\n[2] Marsning atmosferasi juda siyrak boʻlib, u hayot uchun qulay emas.\n[3] Ular Mars yuzasini oʻrganish, tuproq namunalarini tahlil qilish va hayot izlarini topish bilan shugʻullanmoqda.\n[4] Marsni oʻrganish orqali biz nafaqat kosmosni, balki oʻzimizni ham chuqurroq anglay boshlaymiz.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B (2-jumla).",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_21",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Matn («Mars») asosida moslashtiring.\n\n1) Mars oʻzining rangi bilan ham boshqa sayyoralardan farq qilishi mumkin.\n2) Sayyorani oʻrganish qisman yakunlanganiga qaramay, koʻplab olimlar unga hamon qiziqish bildirishadi.\n3) Marsda yashash uchun turli tizimlar zarurligi ushbu sayyoraga odamlarni yuborish bilan chambarchas bogʻliq.\n4) Sayyora ulkan daralar tizimiga ega boʻlish bilan bir qatorda ularda kuchli shamollar ham boʻlib turadi.\n\na) toʻgʻri   b) notoʻgʻri",
+    "options": [
+      "a: 1,3,4; b: 2",
+      "a: 2,4; b: 1,3",
+      "a: 1,2; b: 3,4",
+      "a: 4; b: 1,2,3"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Matnda sayyorani oʻrganish yakunlangani emas, balki davom etayotgani aytilgan (2 — notoʻgʻri; 1, 3, 4 — toʻgʻri).",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_22",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Matn («Mars») mazmuni asosida jumlani toʻldiring.\n\n... Marsda hayot boʻlganligi farazini yana mustahkamlaydi.",
+    "options": [
+      "Yerga oʻxshashlik jihatidan eng yaqin nomzodligi",
+      "Sun'iy yoʻldoshlarni va maxsus laboratoriyalarni yuborilishi",
+      "Bir vaqtlar suyuq suvning mavjud boʻlganligi",
+      "Atmosferasining siyrakligi"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Matnda: «u yerda bir vaqtlar suyuq suv mavjud boʻlgan degan xulosaga kelishgan. Bu esa Marsda hayot boʻlgan yoki boʻlishi mumkin degan fikrlarni kuchaytirgan».",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_23",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "Anton Chexovning «Latta» hikoyasi umumiy xulosasiga mos kelgan javobni belgilang.",
+    "options": [
+      "Birovlarga hiyla ishlatish insonni sharmanda qilishi va uning obroʻsini tushirib yuborishi xulosa qilingan.",
+      "Boshga kelgan har qanday ishlarni ogʻir-bosiqlik va sabr bilan yengish haqida umumiy xulosa bor.",
+      "Oʻziga qilingan har qanday yomonlikni ichiga yutish va oʻrni kelganda ularni tashqariga chiqarish aks etgan.",
+      "Birovlarga qilingan zulm, albatta, insonning oʻziga tashvish olib kelishi haqida xulosa yuritilgan."
+    ],
+    "correct_option_id": 1,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: B.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_24",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "«Latta» hikoyasida [1] raqami bilan ajratib koʻrsatilgan jumla («— Boshqa joylarda menga shuni ham berishmas edi...») orqali toʻgʻri ifodalangan fikrni belgilang.",
+    "options": [
+      "Qahramonning avval hech qayerda ishi yurishmagani va bunday ishlar bilan oldin shugʻullanmaganligiga ishora mavjud.",
+      "Ishni puxta va taxt qilmaganligi uchun oldingi ish joylaridan haydalganligiga ishora bor.",
+      "Jamiyatdagi ogʻir vaziyat va yoʻqchilik uni shu pulni olishga majbur qilganiga ishora bor.",
+      "Jamiyatdagi odamlar uning soddadilligi va samimiyligidan foydalanib, uni doim aldab kelishganiga ishora mavjud."
+    ],
+    "correct_option_id": 3,
+    "explanation": "Yuliya Vasilevnaning haddan tashqari koʻngilchanligi va haqini talab qilolmasligi sabab avvalgi ish joylarida ham uni aldab, umuman haq berishmagani anglashiladi.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_25",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "«Latta» hikoyasi qahramoni Yuliya Vasilevna haqida toʻgʻri hukmni toping.",
+    "options": [
+      "Harchand jahl otiga minmasin, oʻzining gʻazabini va nafratini ichga yuta olgan va barcha vaziyatni yengillik bilan hal qilgan asar qahramoni.",
+      "Oʻzining mehnatiga yarasha pul olganligini va bundan u mamnun ekanligini bot-bot takrorlagan qahramon.",
+      "Qat'iyat bilan 3 soʻm pul olganligini ta'kidlay olgan hamda shundan boshqa xizmat haqi olmaganligini ta'kidlagan obraz.",
+      "Oʻzining muloyimligi va sabrliligi bilan uy boshligʻining maqtoviga sazovor boʻlgan bosh obraz."
+    ],
+    "correct_option_id": 0,
+    "explanation": "Kalit boʻyicha toʻgʻri javob: A.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_26",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "«Latta» hikoyasi haqida bildirilgan fikrlarning qaysi biri toʻgʻri shakllantirilgan?",
+    "options": [
+      "Yuliya Vasilevna juda ham soddaligi hamda uyatchanligi tufayli uni kabinetga chaqirib, maosh berildi.",
+      "U oylik maoshi oʻttiz soʻm ekanini eshitsa ham indamay oʻtirgani bolaning otasini jahlini chiqardi.",
+      "Kolya bilan 8 yakshanba mashgʻulot oʻtkazmagani tufayli ham oylik maoshidan ushlab qolindi.",
+      "Oʻquvchining otasi uch kun bayram ekanini ta'kidlaganda Yuliya Vasilevna asabiylashib yoʻtaldi, ammo gʻing demadi."
+    ],
+    "correct_option_id": 0,
+    "explanation": "Hikoya boshida muallif: «Sizga pul kerak boʻlsa ham, soddadilligingizdan oʻzingiz soʻragani uyalasiz...» deb uni kabinetga chaqirganini aytadi.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_27",
+    "type": "quiz",
+    "bolim": "Oʻqish savodxonligi",
+    "question": "«Latta» hikoyasida [2] raqami bilan ajratib koʻrsatilgan jumla («Bechora qiz!») orqali qanday ma'no anglashilmoqda?",
+    "options": [
+      "Kinoya ma'nosi",
+      "Achinish ma'nosi",
+      "Piching ma'nosi",
+      "Boʻrttirish ma'nosi"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Koʻzlari jiqqa yoshga toʻlib, chorasiz qolgan murabbiyaga nisbatan roviyning achinish hissi ifodalangan.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_28",
+    "type": "quiz",
+    "bolim": "Mumtoz adabiyot",
+    "question": "Alisher Navoiyning «Vasl shomi xilvatimda yoqsalar nogoh sham'...» gʻazali matla'si haqida toʻgʻri hukmni toping.\n\nVasl shomi xilvatimda yoqsalar nogoh sham',\nRashkdin jonimni gohe soya oʻrtar, goh sham'.",
+    "options": [
+      "Baytda oshiq oʻzining qalbini shamga tashbeh etadi.",
+      "Oshiq muhabbatidan soyaning ham rashki kelishi aytilgan.",
+      "Rashk yorni shamdan ham qizgʻonganidan ekanligi aytilgan.",
+      "Yorsizlik sham va uning soyasidan bilinib qolishi ta'kidlangan."
+    ],
+    "correct_option_id": 2,
+    "explanation": "Oshiq yor bilan xilvatda qolganida yonib turgan sham va uning shu'lasidan tushgan soyadan ham yorni qizgʻanib rashk qiladi.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_29",
+    "type": "quiz",
+    "bolim": "Mumtoz adabiyot",
+    "question": "Gʻazal baytlari izohi notoʻgʻri berilgan qatorni aniqlang.",
+    "options": [
+      "2-baytda oshiq yoridan boshqa insonning vaslini istamasligi tag ma'no bilan ifoda qilgan.",
+      "3-baytda yor hajrida oshiq ohi eng kuchli oh ekani, bunga tun toqat qilmagani aytilgan.",
+      "4-baytda shamning ham yor ishqida kuyishi bayon qilingan (oshiqdek kuymasa ham).",
+      "5-baytda Iso quyoshdan sham yoqmaganida oshiq ohi tutunidan oʻzini topolmay qolishi ta'kidlangan."
+    ],
+    "correct_option_id": 2,
+    "explanation": "4-baytda shamning kuyishi yor ishqida emas, balki oshiqning qorongʻi hijron tuni zulmidan ogoh boʻlib achinishidan ekani aytilgan.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_30",
+    "type": "quiz",
+    "bolim": "Mumtoz adabiyot",
+    "question": "Gʻazal baytlarida qaysi oʻxshatish mavjud emas?",
+    "options": [
+      "Oshiq oʻzini va koʻnglini gado va shohga qiyos etadi.",
+      "Quyosh kichik bir shamga tashbih qilib oʻtiladi.",
+      "Shamning erishi koʻz yosh toʻkishga qiyoslangan.",
+      "Yor oshiqning suyukli shami deya e'tirof etilgan."
+    ],
+    "correct_option_id": 1,
+    "explanation": "5-baytda quyosh shamga oʻxshatilmagan, balki Iso quyoshdan sham yoqishi (quyosh — oʻt manbai sifatida) tasvirlangan.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_31",
+    "type": "quiz",
+    "bolim": "Mumtoz adabiyot",
+    "question": "Quyidagi nechta she'riy san'at(lar) gʻazalda mavjud emas?\n\n1) Mukarrar — soʻzlarni chiziqcha bilan takror qoʻllash;\n2) Kalomi jome' — baytni nasihat yoki shikoyat shaklida bitish;\n3) Tashbih — oʻxshatish;\n4) Tazod — zid ma'noli soʻzlarni qoʻllash.",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "toʻrttasi"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Gʻazalda faqat 1-banddagi mukarrar (chiziqcha bilan takrorlangan soʻz) mavjud emas; qolgan uchtasi bor.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_32",
+    "type": "quiz",
+    "bolim": "Mumtoz adabiyot",
+    "question": "Gʻazalda qoʻllangan badiiy san'atlar boʻyicha notoʻgʻri mulohazani aniqlang.",
+    "options": [
+      "Baytda soʻzlarni oʻrinli takrorlash orqali epifora san'ati shakllantirilgan.",
+      "Oshiq oʻzining koʻnglini shom deya atab, istiora san'atini shakllantirgan.",
+      "Tun haqida shikoyat qilish orqali oshiq kalomi jome' san'atini yaratgan.",
+      "Ohining tutuni borasidagi jumla orqali mubolagʻa san'ati hosil qilingan."
+    ],
+    "correct_option_id": 1,
+    "explanation": "Gʻazalda «shom» soʻzi oshiqning koʻngliga nisbatan istiora qilinmagan.",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
+  },
+  {
+    "id": "ms_r9_33",
+    "type": "quiz",
+    "bolim": "Sintaksis",
+    "question": "Gaplar (33, 34, 35) va sintaktik tahlilga oid izohlar (A–F) ni oʻzaro toʻgʻri moslashtiring.\n\n33. Cheksiz dasht, yassi tepaliklar... Me'morning magʻrib tomonda, tepaliklar ustida yarqirab turgan yarim oy oʻrogʻiga koʻzi tushdi.\n34. — Esonmisiz? Sarupolar muborak! Kumushbibining qizlargʻa bergan javobi eshitilar-eshitilmaslik edi: — Qutlugʻ...\n35. Tahammul aylakim, besabrligʻ achchiq etar komingni, boʻlur, sabr etsang, rafiq, achchiq gʻoʻradin shirin-u shakar paydo.\n\nA) Atov gap; B) Ajratilgan boʻlakli gap; C) Undalmali gap; D) Kiritma gap; E) Koʻchirma gapli qoʻshma gap; F) Soʻz gap",
+    "options": [
+      "33-A; 34-F; 35-C",
+      "33-B; 34-E; 35-C",
+      "33-A; 34-E; 35-D",
+      "33-B; 34-F; 35-C"
+    ],
+    "correct_option_id": 0,
+    "explanation": "33 — «Cheksiz dasht, yassi tepaliklar...» atov gap (A); 34 — «Qutlugʻ...» soʻz gap (F); 35 — «rafiq» undalmali gap (C).",
+    "manba": "RASH TESTI-9 (08.10.2026), O. Toʻlanboyev / J. Norqulov",
+    "javob_turi": "kalit"
   }
  ]
 }
