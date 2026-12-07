@@ -2,6 +2,11 @@
 
 Bot **100% offline baza** asosida ishlaydi: hech qanday sun'iy intellekt yoki tashqi API'ga bog'liq emas. Savollar `src/data/baza.json` dan olinadi.
 
+## Nima o'zgardi (v15.3)
+
+- Milliy sertifikat bazasida **uzun matnli savollar**: savolga ixtiyoriy `parcha` maydoni qo'shildi. Matn avval alohida xabar bo'lib (kerak bo'lsa bo'linib) yuboriladi, so'ng qisqa savol va variantlar keladi. Matnli savollar kanal/musobaqa pollariga chiqmaydi.
+- Milliy bazada bir xil sarlavhali, lekin variantlari boshqa savollar (masalan, «Imloviy jihatdan to'g'ri yozilgan qatorni toping») endi takror deb tashlab yuborilmaydi.
+
 ## Nima o'zgardi (v15.2)
 
 - **🎓 Milliy sertifikat testi uchun alohida baza**: `src/data/milliy_test.json`. Foydalanuvchi 🎓 Milliy sertifikat → «Milliy sertifikat testi»ni tanlaydi, savollar sonini (10 / 20 / 30 / 50) yoki bo'limni belgilaydi — savollar faqat shu bazadan olinadi (ilgari ko'rmaganlari birinchi navbatda). Asosiy `baza.json` ga tegilmaydi.

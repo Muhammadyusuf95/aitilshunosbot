@@ -8,8 +8,9 @@ import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { makeCtx, priv, cb } from "./helpers.mjs";
 import { handleUpdate } from "../src/router.js";
-import { buildPool } from "../src/bank.js";
-import { milliyCount, milliyTimeLimit, MILLIY_COUNTS } from "../src/milliy_bank.js";
+import { buildPool, validateQuestion, isPollSafe } from "../src/bank.js";
+import { sendQuestion } from "../src/handlers/quiz.js";
+import { milliyCount, milliyTimeLimit, MILLIY_COUNTS, MILLIY_SECTIONS } from "../src/milliy_bank.js";
 import { certMenu, milliyCountKb } from "../src/keyboards.js";
 import { parseMaterials } from "../src/content_data.js";
 
@@ -33,13 +34,13 @@ test("menyu: «Milliy sertifikat testi» tugmasi bor, son tanlash va bo'lim tugm
   assert.equal(milliyTimeLimit(25), 1800);
 });
 
-test("milliy baza bo'sh bo'lsa: tugma o'lik bo'lmaydi (asosiy bazadan), noto'g'ri son e'tiborga olinmaydi", async () => {
-  assert.equal(milliyCount(), 0, "repoda milliy_test.json hozircha bo'sh bo'lishi kerak (savollarni siz joylaysiz)");
+test("milliy test tugmalari ishlaydi (baza bo'sh bo'lsa — asosiy bazadan, to'ldirilgan bo'lsa — milliy bazadan)", async () => {
   const { ctx, sent } = makeCtx();
   await handleUpdate(ctx, priv(901, "/start"));
   await handleUpdate(ctx, cb(901, "cert:mn"));
   assert.match(sent.at(-1).text, /Milliy sertifikat testi/);
-  assert.ok(!sent.at(-1).markup.inline_keyboard.flat().some(b => b.callback_data === "cert:mb"));
+  const hasSections = sent.at(-1).markup.inline_keyboard.flat().some(b => b.callback_data === "cert:mb");
+  assert.equal(hasSections, milliyCount() > 0 && MILLIY_SECTIONS.length > 1);
   await handleUpdate(ctx, cb(901, "cert:mc:10"));
   assert.match(sent.at(-1).text, /Savol 1\/10/);
   const n = sent.length;
@@ -162,4 +163,30 @@ console.log("RESULT:" + JSON.stringify(out));
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
+});
+
+test("uzun matnli savol: matn alohida xabar bo'lib yuboriladi, savol xabari qisqa qoladi, pollga chiqmaydi", async () => {
+  const parcha = "Birinchi jumla. ".repeat(500); // ~8000 belgi
+  const q = validateQuestion({ question: "Matn mazmuniga mos javobni aniqlang.", parcha, options: ["bir", "ikki", "uch", "to‘rt"], correct_option_id: 1, bolim: "O‘qish savodxonligi" });
+  assert.equal(q.parcha, parcha.trim());
+  assert.equal(isPollSafe(q), false);
+  const longs = [];
+  const { ctx, sent } = makeCtx({ tg: { async sendLong(chat, text, markup, html) { longs.push({ text, markup, html }); } } });
+  const s = { mode: "cert_full", title: "Sinov", retry_cb: "cert:mn", questions: [q], idx: 0, correct: 0, results_log: [], started: Date.now() / 1000, time_limit: 0, cur_correct: 0, cur_opts: [], meta: {} };
+  await sendQuestion(ctx, 777, 777, s);
+  assert.equal(longs.length, 1);
+  assert.match(longs[0].text, /^📖 <b>Matn<\/b>/);
+  assert.equal(longs[0].html, true);
+  assert.match(sent.at(-1).text, /Savol 1\/1/);
+  assert.match(sent.at(-1).text, /Matn yuqoridagi xabarda/);
+  assert.ok(!sent.at(-1).text.includes("Birinchi jumla"));
+  assert.ok(sent.at(-1).text.length < 1000);
+});
+
+test("bir xil sarlavhali, lekin variantlari boshqa savollar milliy bazada takror hisoblanmaydi", () => {
+  const mk = (opts) => ({ question: "Imloviy jihatdan to‘g‘ri yozilgan so‘zlar qatorini aniqlang.", options: opts, correct_option_id: 0, bolim: "Imlo" });
+  const a = buildPool({ tests: [mk(["a1", "b1", "c1", "d1"]), mk(["a2", "b2", "c2", "d2"])] }, true);
+  assert.equal(a.all.length, 2);
+  const b = buildPool({ tests: [mk(["a1", "b1", "c1", "d1"]), mk(["a2", "b2", "c2", "d2"])] });
+  assert.equal(b.all.length, 1, "asosiy baza eski qoidada qoladi");
 });

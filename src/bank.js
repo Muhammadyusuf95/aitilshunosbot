@@ -86,24 +86,30 @@ export function validateQuestion(q) {
 
   if (correct < 0 || correct >= options.length) correct = 0;
 
+  // Ixtiyoriy: uzun matn/she'r — savoldan oldin alohida xabar bo'lib yuboriladi (Telegram 4096 belgi chegarasi uchun)
+  const parcha = String(q.parcha ?? "").trim();
+
   return {
     question,
     options,
     correct_option_id: correct,
     explanation: String(q.explanation ?? q.izoh ?? q.tushuntirish ?? q.comment ?? "").trim(),
     bolim: String(q.bolim ?? q.section ?? q.category ?? q.mavzu ?? "Umumiy").trim() || "Umumiy",
+    ...(parcha ? { parcha } : {}),
   };
 }
 
 /** Savollar ro'yxatini tekshirib, takrorlarsiz hovuz quradi: { all, bySec, sections }. Asosiy va Milliy sertifikat bazalari uchun umumiy. */
-export function buildPool(input) {
+export function buildPool(input, keyWithOptions = false) {
   const all = [];
   const bySec = {};
   const seen = new Set();
   for (const q of extractRawList(input)) {
     const v = validateQuestion(q);
     if (!v) continue;
-    // Bir xil savol matni ikki marta kirib qolmasin (bazada takrorlar bor)
+    // Bir xil savol matni ikki marta kirib qolmasin (bazada takrorlar bor).
+    // keyWithOptions: «Imloviy jihatdan to'g'ri yozilgan qatorni toping» kabi bir xil sarlavhali, lekin variantlari boshqa savollar takror hisoblanmasin.
+    if (keyWithOptions) v.kopt = 1;
     const key = questionKey(v);
     if (seen.has(key)) continue;
     seen.add(key);
@@ -258,7 +264,7 @@ export function dailyQuestion(today = null) {
 }
 
 export function questionKey(q) {
-  const s = (q.question || "").trim().toLowerCase();
+  const s = ((q.question || "").trim() + (q.kopt && Array.isArray(q.options) ? "||" + q.options.join("|") : "")).toLowerCase();
   let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
   for (let i = 0; i < s.length; i++) {
     const ch = s.charCodeAt(i);
@@ -275,7 +281,7 @@ export function questionKey(q) {
 
 /** Telegram quiz-poll cheklovlari: savol <= 300 (prefiks uchun 8 belgi zaxira), variant <= 100, 2-4 ta, takrorsiz. */
 export function isPollSafe(q) {
-  if (!q || !q.question || q.question.length > 292) return false;
+  if (!q || !q.question || q.question.length > 292 || q.parcha) return false; // matnli savol pollga sig'maydi
   if (!Array.isArray(q.options) || q.options.length < 2 || q.options.length > 10) return false;
   if (q.options.some(o => !o || o.length > 100)) return false;
   const low = q.options.map(o => o.trim().toLowerCase());

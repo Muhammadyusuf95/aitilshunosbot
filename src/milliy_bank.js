@@ -3,7 +3,7 @@
 import MILLIY from "./data/milliy_test.json";
 import { buildPool, pickNonRepeating, shuffle } from "./bank.js";
 
-const POOL = buildPool(MILLIY);
+const POOL = buildPool(MILLIY, true);
 
 /** Bir martalik testda tanlash mumkin bo'lgan savollar soni. */
 export const MILLIY_COUNTS = [10, 20, 30, 50];

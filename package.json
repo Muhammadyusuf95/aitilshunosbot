@@ -1,6 +1,6 @@
 {
   "name": "aitilshunosbot-cloudflare",
-  "version": "15.2.0",
+  "version": "15.3.0",
   "private": true,
   "description": "AI Tilshunos Telegram Bot — Cloudflare Workers + D1 + Durable Objects",
   "main": "src/index.js",

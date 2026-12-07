@@ -96,7 +96,11 @@ export async function sendQuestion(ctx, chatId, uid, s) {
   const markup = { inline_keyboard: [ansRow, ...ctrl.inline_keyboard] };
 
   await ctx.db.setState(uid, "quiz", s);
-  await ctx.tg.sendHtml(chatId, text, markup);
+  if (q.parcha) {
+    // Uzun matn/she'r: avval alohida xabar (bo'lib yuboriladi), keyin savol va variantlar
+    await ctx.tg.sendLong(chatId, `📖 <b>Matn</b>\n\n${esc(q.parcha)}`, null, true);
+  }
+  await ctx.tg.sendHtml(chatId, q.parcha ? text.replace("\n\n", "\n📖 <i>Matn yuqoridagi xabarda</i>\n\n") : text, markup);
 }
 
 export async function handleAnswer(ctx, chatId, messageId, user, mode, idx, chosen) {
