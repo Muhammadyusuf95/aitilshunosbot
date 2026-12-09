@@ -15728,6 +15728,2482 @@
     "answer": "a) qit'a; b) tanbal insonlar",
     "manba": "1-Rash testi, IQRO jamoasi",
     "javob_turi": "yechilgan"
-  }
- ]
-}
+  },
+  {
+  "meta": {
+    "title": "O'zbek tili va adabiyot fanidan Milliy sertifikat (RASH) testlari to'plami",
+    "total_variants": 5,
+    "format": "Milliy test tizimi (45 ta topshiriq har bir variantda)",
+    "generated_by": "AI Tilshunos / Gemini"
+  },
+  "variants": [
+    {
+      "variant_id": 1,
+      "name": "7 ta ustozdan RASH TEST (Kitob raqami: 8008715)",
+      "authors": [
+        "Umid Shukurov",
+        "Furqat Mo'minov",
+        "Sevara Yalgashova",
+        "Umidjon Qodirov",
+        "Umid Shomurodov",
+        "Javlonbek Norqulov",
+        "Ortiqali To'lanboyev"
+      ],
+      "answer_source": "1-35 savollar mustaqil yechildi, 36-44 savollar kalit asosida tasdiqlandi",
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "question": "Imloviy jihatdan to'g'ri yozilgan so'zlar qatorini aniqlang.",
+          "options": {
+            "A": "bilag'on, hamroh, luyk",
+            "B": "har tomonlama, ko'ppartiyaviy, hamd-san",
+            "C": "har tomon, mansabparas, mushfiqona",
+            "D": "kamchil, qanoat, shafaqrang"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "question": "Imloviy jihatdan to'g'ri yozilgan so'zlar qatorini aniqlang.",
+          "options": {
+            "A": "Shimoliy kavkaz, Ramazon hayiti",
+            "B": "Misr Arab Respublikasi, O'zbekiston Respublikasi Oliy Sudining raisi",
+            "C": "Yozuvchilar uyushmasi, Fanlar akademiyasi",
+            "D": "Tilshunoslik Instituti, O'zbekiston Milliy tiklanish demokratik partiyasi"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 3,
+          "type": "mcq",
+          "question": "Berilgan so'zlar va ularning ma'nolari xato izohlangan javobni aniqlang.",
+          "options": {
+            "A": "Bodikamera — cho'ntak kamerasi",
+            "B": "Karving — o'ymabezak",
+            "C": "Parol — o'ron",
+            "D": "Razmer — o'lcham"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 4,
+          "type": "mcq",
+          "question": "O'zaro sinonimlik hosil qila oladigan javobni aniqlang.",
+          "options": {
+            "A": "ehtiyoj, muhtojlik, zarurat",
+            "B": "erka, arzanda, tanti",
+            "C": "farq, ayirmachi, tafovut",
+            "D": "xiyla, nayrang, makr"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 5,
+          "type": "mcq",
+          "question": "Qaysi qatorda qo'shimcha qo'llash bilan bog'liq uslubiy xatolik mavjud EMAS?",
+          "options": {
+            "A": "Ey farzand, sening ota-onang hayot ekan, sog'-salomat ekan, ularni qadriga yet, yashab turganini g'animat bil.",
+            "B": "Ota-onangiz sizlarni parvarish qilishda issiq-sovuqqa chalintirmay, sog'-salomat, odoblik va ilmlik bo'lishingizda ko'p harakat qilishgan.",
+            "C": "Ular sizlarni qadrli va hurmatli, ulug' kishilar bo'lishingizni hamisha umid bilan kutib turadilar.",
+            "D": "Beruniy asarlari avlodni tarbiyalashda mulohakorligi bilan qolgan adiblardan ajralib turadi."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 6,
+          "type": "mcq",
+          "question": "Berilgan gapda so'z qo'llash bilan bog'liq xatolik bor javobni aniqlang.",
+          "options": {
+            "A": "Evaziga narsa kutib qilingan yaxshilik yaxshilik hisoblanmaydi, balki u oddiy oldi-berdidan iborat, xolos.",
+            "B": "Kiyim qo'yiladigan joy odamning ko'zi tushmaydigan, masalan, shkaf ichida bo'lgani afzal.",
+            "C": "Menimcha, bu ishlardan bir natija chiqmasligi aniq edi.",
+            "D": "Inson hayoti davomida qiyinchilik va mashaqqatlarga duch kelganida iroda kuchi juda kerak bo'ladi."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 7,
+          "type": "mcq",
+          "question": "Parchada qatnashgan qo'shimchalar haqida berilgan hukmlarning nechtasi to'g'ri? 'Shu sababli o'quvchilar uyqu soatlariga e'tiborli bo'lib, me'yorida va vaqtida uxlab dam olishlari kerak.'",
+          "options": {
+            "A": "bittasi",
+            "B": "ikkitasi",
+            "C": "uchtasi",
+            "D": "to'rttasi"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 8,
+          "type": "mcq",
+          "question": "Berilgan parchada fe'llar haqida to'g'ri birliklar berilgan qatorni aniqlang. 'Daryolarning doim dengizga qo'shilishi uning suviga ta'sir qilmaganidek, amal va lazzat haqiqiy ilm oluvchiga ta'sir ko'rsata olmasligi kerak.' 1) Ko'makchi fe'lli so'z qo'shilmasi; 2) Qo'shma fe'l; 3) Sof fe'l; 4) Ravishdosh; 5) Orttirma nisbat.",
+          "options": {
+            "A": "1, 2, 4",
+            "B": "1, 2, 5",
+            "C": "1, 3, 5",
+            "D": "2, 3, 5"
+          },
+          "answer": "B"
+        },
+        {
+          "id": 9,
+          "type": "mcq",
+          "question": "Berilgan parchada // belgi o'rniga qaysi yordamchini qo'yish mumkin? 'O'chirilgan chiroqning yog'i xazinanikidir, // davlatniki. U davlat ishlari ko'rilayotgan paytda yonsa, menga halol bo'ladi.'",
+          "options": {
+            "A": "va",
+            "B": "balki",
+            "C": "yoki",
+            "D": "ya'ni"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 10,
+          "type": "mcq",
+          "question": "Berilgan parcha haqidagi to'g'ri hukmlarni aniqlang. 'Agar tarozidan urmasdan biron narsa kamaytirmay berayotgan tijoratchini ko'rsang, demak, u omonatga vafodor tijoratchidir.'",
+          "options": {
+            "A": "1, 2, 5",
+            "B": "1, 4, 5",
+            "C": "2, 3, 5",
+            "D": "2, 3, 4"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 11,
+          "type": "mcq",
+          "question": "Gapdagi so'zlarning mazmun va grammatik jihatdan bog'lanishi to'g'ri ko'rsatilgan javobni aniqlang. 'Til milliy madaniyatning shakli sifatida tafakkurning mevalari va ma'naviy boyliklarini zamon va makonda abadiylashtiradi.'",
+          "options": {
+            "A": "madaniyatning sifatida; til milliy",
+            "B": "zamon va makon; tafakkurning mevalari",
+            "C": "makonda abadiylashtiradi; shakli ma'naviy",
+            "D": "mevalari va boyliklarini; til shakli"
+          },
+          "answer": "B"
+        },
+        {
+          "id": 12,
+          "type": "mcq",
+          "question": "Berilgan parchada qatnashgan tinish belgilar haqida xato fikrni aniqlang. 'Rejissor buyurdi: endi men — shayton... Yo'q, yo'q — farishtaman, hali farishta...'",
+          "options": {
+            "A": "Ushbu parchada tire tinish belgisi bir xil punktuatsion qoida asosida qo'yilgan.",
+            "B": "Ushbu parchada ko'p nuqta davomlik uchun qo'yilgan.",
+            "C": "Ushbu parchada vergul tinish belgisi bir xil punktuatsion qoida asosida qo'yilgan.",
+            "D": "Ushbu parchada ikki nuqta izohlash uchun qo'yilgan."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 13,
+          "type": "mcq",
+          "question": "Abdulla Qahhorning 'O'g'ri' hikoyasidan olingan parchada ifodalangan mazmunni aniqlang.",
+          "options": {
+            "A": "Insofli va adolatli rahbarlarning xalq uchun jon kuydirishi ifodalangan.",
+            "B": "Jamiyatda qallobliklar va o'g'riliklar ko'paygani ifodalangan.",
+            "C": "Mansab vazifasidan o'z manfaati yo'lida foydalangan amaldor qoralangan.",
+            "D": "Millatning xalq dardini xolis eshituvchi asl farzandlari madh etilgan."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 14,
+          "type": "mcq",
+          "question": "Sharof Boshbekovning 'Temir xotin' tragediyasidan olingan parchadagi lokator tushunchasi qanday badiiy maqsadni ifodalash uchun xizmat qilgan?",
+          "options": {
+            "A": "hukumatning xalq dardini tinglamayotganligini ifodalash uchun",
+            "B": "hukumatga qattiqqo'l boshqaruvchi lozimligini ta'kidlash uchun",
+            "C": "bu davrda ilm-fan yaxshi rivojlanmaganligini ko'rsatish uchun",
+            "D": "hukumatning iqtisodiy qashshoqligini ko'rsatish uchun"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 15,
+          "type": "mcq",
+          "question": "Tog'ay Murodning 'Otamdan qolgan dalalar' asari haqida TO'G'RI hukmni aniqlang.",
+          "options": {
+            "A": "Asarda bosh qahramonning quvonch va sho'xliklarga to'la bolalik xotiralari yurt mustamlaka bo'lgandan so'ng o'z yakuniga yetadi.",
+            "B": "Turmush o'rtog'ining xiyonati sabab o'ziga o't qo'yib, halok bo'lgan ayol obrazi ishtirok etgan.",
+            "C": "Rus istilosiga qarshi kurashib, vodiydagi posyolkalar qurilishiga norozilik bildirgani uchun Sibirga jo'naltilgan obraz uchraydi.",
+            "D": "Xalq orasida bosmachi sifatida tanilgan, lekin o'lkani mustaqil bo'lishi uchun jonini tikkan qahramon obrazi qatnashgan."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 16,
+          "type": "mcq",
+          "question": "'Ha, odam bolasidan faqat yaxshilik qolarkan bu dunyoda! Boshqa hamma narsa: shon-shuhrat istagi, yuksak lavozim yo'lidagi kurashlar...' parcha qaysi asardan olingan?",
+          "options": {
+            "A": "'Oltin zanglamas' asaridagi Sodiq obrazi",
+            "B": "'Diyonat' romanidagi Otaqo'zi obrazi",
+            "C": "'Nur borki, soya bor' asaridagi Sayfi Soqiyevich obrazi",
+            "D": "'Ikki eshik orasi' Umar zakunchi obrazi"
+          },
+          "answer": "B"
+        },
+        {
+          "id": 17,
+          "type": "mcq",
+          "question": "Cho'lponning 'Kecha va kunduz' romanidan olingan parchada qaysi tarixiy voqea haqida so'z borgan?",
+          "options": {
+            "A": "mash'um qatag'on siyosati",
+            "B": "ikkinchi jahon urushi voqealari",
+            "C": "quloqlashtirish siyosati",
+            "D": "mardikorlikka safarbar qilish siyosati"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 18,
+          "type": "mcq",
+          "passage": "Chaqmoq haqida ilmiy-ommabop matn",
+          "question": "Matn mazmuniga mos noto'g'ri shakllantirilgan gapni aniqlang.",
+          "options": {
+            "A": "Chaqmoq elektr zaryadi yordamida hosil bo'ladi.",
+            "B": "Chaqmoq vaqtida bulutda zaryad paydo bo'ladi.",
+            "C": "Chaqmoq qolgan tabiiy hodisalardan farq qiladi.",
+            "D": "Chaqmoqning yarimigina bulut sabab yerga yetib keladi."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 19,
+          "type": "mcq",
+          "question": "Matn mazmunida aks etmagan ma'lumotni aniqlang.",
+          "options": {
+            "A": "Chaqmoqdan energiya olish usuli yo'lga qo'yildi.",
+            "B": "Chaqmoq yerga juda tez fursatda yetib keladi.",
+            "C": "Chaqmoq faqat tabiiy yo'l bilan hosil bo'ladi.",
+            "D": "Chaqmoq faqat bulutlar ichida hosil bo'ladi."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 20,
+          "type": "mcq",
+          "question": "Matn mazmuni to'g'ri ifodalangan ma'lumotni aniqlang.",
+          "options": {
+            "A": "Chaqmoq tabiatdagi tovush hodisasi hisoblanadi.",
+            "B": "Chaqmoq dunyoning barcha hududlarida chaqadi.",
+            "C": "Chaqmoq dunyodagi yorug'lik hodisasi hisoblanadi.",
+            "D": "Chaqmoq insonlar uchun unchalik xavf tug'dirmaydi."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 21,
+          "type": "mcq",
+          "question": "Matn mazmunida qaysi ma'lumot aks etmaganini aniqlang.",
+          "options": {
+            "A": "Chaqmoqdan energiya olish mumkinligi",
+            "B": "Chaqmoq kuchli haroratda chaqishi",
+            "C": "Chaqmoqning inson uchun zararligi",
+            "D": "Chaqmoq yorug'lik hodisasi bo'lishi"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 22,
+          "type": "mcq",
+          "question": "Matn mazmuni to'g'ri ifodalangan ma'lumotni aniqlang.",
+          "options": {
+            "A": "Chaqmoq ko'proq issiq mintaqalarda chaqadi.",
+            "B": "Chaqmoq chaqqanda ko'p hollar o'lim holati sodir bo'ladi.",
+            "C": "Chaqmoqni sun'iy yo'l bilan ham hosil qilish mumkin.",
+            "D": "Chaqmoq dasht va dengizlarda ko'proq chaqadi."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 23,
+          "type": "mcq",
+          "passage": "Dino Butssati — 'O'liklar nega tirilmaydi'",
+          "question": "Amedeo Torti obraziga to'g'ri ta'rif berilgan qatorni aniqlang.",
+          "options": {
+            "A": "Do'stiga bo'lgan muhabbati ijtimoiy mas'uliyat bilan to'qnash kelganda chekinadi.",
+            "B": "U jamiyatdagi diniy va axloqiy me'yorlarni qat'iy ustuvor qo'yadi.",
+            "C": "Appasherning qaytishini ong ostida kutgani sababli ichki qo'rquvga tushadi.",
+            "D": "Bolalarining ruhiy holatini bahona qilib, aslida o'z qulayligini himoya qiladi."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 24,
+          "type": "mcq",
+          "question": "Toni Appasher obraziga xato ta'rif berilgan qatorni aniqlang.",
+          "options": {
+            "A": "U tiriklar dunyosida qolishni tabiiy va vaqtinchalik holat deb biladi.",
+            "B": "U o'z holatini fojiadan ko'ra maishiy noqulaylik sifatida qabul qiladi.",
+            "C": "U tiriklarning rad etishidan so'ng ularga nisbatan ochiq nafrat bildiradi.",
+            "D": "U o'zining sharpalikka xos xususiyatlarini kinoya bilan qabul qiladi."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 25,
+          "type": "mcq",
+          "question": "Hikoya mazmunida to'g'ri ifodalangan ma'lumotni aniqlang.",
+          "options": {
+            "A": "O'lim biologik emas, ijtimoiy hodisa bo'lib, jamiyat uni qayta ko'tara olmaydi.",
+            "B": "O'liklarning tirilishi diniy aqidalarga zid bo'lgani uchun inkor etiladi.",
+            "C": "Tiriklar rahm-shafqatni faqat marosim darajasida namoyon eta oladi.",
+            "D": "Jamiyat insonni tirikligida qadrlamaganidek, o'limidan keyin ham unutadi."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 26,
+          "type": "mcq",
+          "question": "Hikoya mazmunida xato ifodalangan ma'lumotni aniqlang.",
+          "options": {
+            "A": "Jamiyat tartibi individual vijdondan ustun qo'yiladi.",
+            "B": "Insoniylik sinovi favqulodda holatlarda fosh bo'ladi.",
+            "C": "Diniy institutlar ham insoniy qo'rquvdan holi emas.",
+            "D": "O'liklarning tirilishi insoniyat uchun ma'naviy najot yo'lidir."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 27,
+          "type": "mcq",
+          "question": "Hikoyadan olingan parcha haqida to'g'ri fikrni aniqlang: 'Dafn marosimidan so'ng o'tgan vaqt mobaynida Tortining qalbidagi ezgu tuyg'ular zaxirasi tugab bitgan...'",
+          "options": {
+            "A": "Tortining do'stiga nisbatan muhabbati sun'iy bo'lgani tasvirlangan.",
+            "B": "Qayg'u va hamdardlikning ham chegarasi borligi tasvirlangan.",
+            "C": "Inson hissiyotlari vaqt o'tishi bilan mexanik tus olishi tasvirlangan.",
+            "D": "Tortining ruhiy holati Appasherning paydo bo'lishi bilan o'zgargani tasvirlangan."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 28,
+          "type": "mcq",
+          "passage": "Alisher Navoiy g'azali ('Lolaning g'unchasidek ko'nglum o'luptur to'la qon...')",
+          "question": "G'azal matla'si xato tahlil qilingan qatorni belgilang.",
+          "options": {
+            "A": "Baytda Iltifot san'ati qo'llangan.",
+            "B": "Oshiq ko'ngli g'unchaga qiyoslangan.",
+            "C": "Elning bexabarligi oshiqni kuydirgan.",
+            "D": "Baytda Tanosub san'ati qo'llangan."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 29,
+          "type": "mcq",
+          "question": "Berilgan baytlarning qaysi birida Tamsil san'ati qo'llanmagan?",
+          "options": {
+            "A": "2-bayt",
+            "B": "3-bayt",
+            "C": "6-bayt",
+            "D": "8-bayt"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 30,
+          "type": "mcq",
+          "question": "Baytlar mazmuni to'g'ri izohlangan qatorni belgilang.",
+          "options": {
+            "A": "2-bayt: Oshiq hajrning zahridan ichish uchun yor ishqini tark etishi bayon qilingan.",
+            "B": "4-bayt: Oshiq ishq sirini yashirganini, el esa uni raqiblariga yoyib yuborgani aks etgan.",
+            "C": "7-bayt: Nuqsonli kishilargina o'zlariga quyosh nuri tushganiga kibrlanishi bayon qilingan.",
+            "D": "5-bayt: Yor maktublaridagi nuqtalar xolga qiyoslangan."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 31,
+          "type": "mcq",
+          "question": "Quyidagi she'riy san'atlarning qaysi(lari) g'azalda ishtirok etmagan? 1. Mukarrar; 2. Kitobat; 3. Tajnis; 4. Ishtiqoq.",
+          "options": {
+            "A": "faqat 1",
+            "B": "3, 4",
+            "C": "2, 3",
+            "D": "1, 2"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 32,
+          "type": "mcq",
+          "question": "G'azalda quyida qaysi o'xshatish mavjud EMAS?",
+          "options": {
+            "A": "Oshiq holi bemorning ahvoliga qiyoslangan.",
+            "B": "Oshiq labi 'jim' harfiga qiyoslangan.",
+            "C": "Oshiq ko'nglidagi dog' dasturxonga qiyoslangan.",
+            "D": "Navoiy o'zini girdobga qiyoslagan."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 33,
+          "type": "matching",
+          "question": "Luvrda muzeyning bag'rida sokin. Ming yillik ashyolar turibdi qator.",
+          "answer": "D"
+        },
+        {
+          "id": 34,
+          "type": "matching",
+          "question": "Tog'ay Murod! Uning nomini eshitsam, butun odamzotga qoldirgan merosi xayolimga keladi.",
+          "answer": "A"
+        },
+        {
+          "id": 35,
+          "type": "matching",
+          "question": "Ey ko'hna Sharqimizning hech so'nmas mash'alasi, noming kabi mustahkam bo'l.",
+          "answer": "F"
+        },
+        {
+          "id": 36,
+          "type": "open",
+          "question": "Daraxtning bir turi / Kasallik, yallig'lanish, shish / Shamol, yel ma'nolarini ifodalaydigan shakldosh so'zni yozing.",
+          "answer": "dod"
+        },
+        {
+          "id": 37,
+          "type": "open",
+          "question": "Berilgan gapda noto'g'ri qo'llangan tinish belgini toping va to'g'risini qo'ying ('Bir ko'rdim — tushdamas o'ngda').",
+          "answer": {
+            "xato": "tire (-)",
+            "togri": "vergul (,)"
+          }
+        },
+        {
+          "id": 38,
+          "type": "open",
+          "question": "Berilgan gapda noto'g'ri qo'llangan qo'shimchani toping va to'g'risini qo'ying ('O'quvchilarni ... olib kelinishi').",
+          "answer": {
+            "xato": "-ni",
+            "togri": "-ning"
+          }
+        },
+        {
+          "id": 39,
+          "type": "open",
+          "question": "Gapda tinish belgi bilan ajratiladigan so'zni aniqlang va yozing ('O'tkan kunlar, siz bu romanni o'qigansiz, albatta...').",
+          "answer": "O'tkan kunlar"
+        },
+        {
+          "id": 40,
+          "type": "open",
+          "question": "Selen mushak va biriktiruvchi to'qimalarning oziqlanishi, [1]rivojlanishi va faoliyatiga katta ta'sir ko'rsatadi. Bu modda yodning [2]organizm tomonidan so'rilishiga... a) 1-so'z kimga tobelangan? b) 2-so'z kimga tobelangan?",
+          "answer": {
+            "a": "ta'sir ko'rsatadi",
+            "b": "so'rilishiga"
+          }
+        },
+        {
+          "id": 41,
+          "type": "open",
+          "question": "Ko'nglingni bu zaminda keng qil, azizim, bu dunyoda qolmas, katta ham kichik. a) 'ham' o'rniga qaysi yordamchini qo'yish mumkin? b) Qanday mazmuniy munosabat hosil bo'ladi?",
+          "answer": {
+            "a": "va",
+            "b": "teng"
+          }
+        },
+        {
+          "id": 42,
+          "type": "open",
+          "question": "Dema, hijronimda chekmaysen fig'on-u nola ko'p, / Jism aylarmu fig'on bo'lg'an nafas jondin judo!? a) jon va jism tasviri orqali qaysi san'at yuzaga kelgan? b) sintaktik birlikni yozing.",
+          "answer": {
+            "a": "tajohuli orif",
+            "b": "ritorik so'roq gap"
+          }
+        },
+        {
+          "id": 43,
+          "type": "open",
+          "question": "Yo'qlikdan pok kelib, nopok bo'ldik biz, / Sho'xu quvnoq kelib, g'amnok bo'ldik biz... a) raviy; b) qofiya turi.",
+          "answer": {
+            "a": "k",
+            "b": "muqayyad"
+          }
+        },
+        {
+          "id": 44,
+          "type": "open",
+          "question": "Naqdni guldek dog'i sovurmag'il, / G'uncha kibi dog'i girih urmag'il. a) gulga o'xshatilgan xususiyat; b) g'uncha timsolidagi xususiyat.",
+          "answer": {
+            "a": "isrof",
+            "b": "baxillik"
+          }
+        },
+        {
+          "id": 45,
+          "type": "essay",
+          "question": "Maktablarda fanlarni nazariy o'qitish yoki hayot ko'nikmalariga doir amaliy darslar o'qitilishi haqida esse.",
+          "answer": "Ijodiy yozma ish (publitsistik uslubda, 3 qismdan iborat esse)"
+        }
+      ]
+    },
+    {
+      "variant_id": 2,
+      "name": "Umidjon Qodirov — Milliy sertifikat uchun repetitsion test",
+      "authors": [
+        "Umidjon Qodirov (@onatilikurslariqodirov)"
+      ],
+      "answer_source": "Barcha 1-44 savollar to'liq yechildi",
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "question": "Imloviy jihatdan barchasi TO'G'RI yozilgan so'zlar qatorini aniqlang.",
+          "options": {
+            "A": "abraziv, bittama-bitta, ekstrakit",
+            "B": "abrinayson, borishli-kelishli, galakonsert",
+            "C": "annotatsiya, burg'i, jakuzi",
+            "D": "bemani, darveshtabiat, obidiyda"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "question": "Qaysi javobda faqat chiziqcha bilan yozish qoidasiga muvofiq keladigan so'zlar berilgan?",
+          "options": {
+            "A": "ob-tob, ortiq-kamlik, so'fi-to'rg'ay",
+            "B": "peshma-pesh, so'm-kupon, var-varizmlar",
+            "C": "(kesilgan variant)",
+            "D": "qoqib-suqib, g'ulom-gardish, zulm-bedod"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 3,
+          "type": "mcq",
+          "question": "Qaysi javobda 'dunyo' so'zining leksik tahlili to'g'ri berilgan? 1. omonimi - boylik, davlat; 2. antonimi - nochorlik; 3. ko'chma ma'nosi - kishining ma'naviy, ruhiy olami.",
+          "options": {
+            "A": "1, 2",
+            "B": "1, 3",
+            "C": "2, 3",
+            "D": "1, 2, 3"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 4,
+          "type": "mcq",
+          "question": "O'zaro sinonimlik hosil qila oladigan javobni aniqlang.",
+          "options": {
+            "A": "alam, bayroq, yalov",
+            "B": "erka, arzanda, tanti",
+            "C": "fahm, farosat, bilim",
+            "D": "husn, chiroy, go'zal"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 5,
+          "type": "mcq",
+          "question": "Qaysi qatordagi javobda uslubiy xato qo'llangan qo'shimcha qatnashgan gap berilgan?",
+          "options": {
+            "A": "Ammo uning yig'idan namlangan ko'zlari po'lat tig'ning sovuq jilosini eslatib nafrat bilan yaltirab ketganini hech kim ko'rmadi.",
+            "B": "U o'g'lini so'nggi marta ko'rishni istar, uning jasadining o'z qo'li bilan tuproqqa qo'yib, qabrini quchoqlab yig'lasa ko'ngli xiyol taskin topadiganga o'xshar edi.",
+            "C": "Malikaning kanizlari va xizmatkorlari ko'cha-ko'ydan unga taskin beradigan gaplar topib kelishardi.",
+            "D": "Nevarasi kelganda malika Bayda daryo bo'yidagi marmar ko'shkning nimqorong'i ichki xonasida xastalarday shiftga tikilib yotgan edi."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 6,
+          "type": "mcq",
+          "question": "'Bir kimsani ko'rdim, aziz yoronlar, / Firib bersa, chap berolmas shaytonlar, / Yig'mish dunyo, qurmish turli oshyonlar, / Go'yo bu zot o'lmaydiganday.' Parchada qanday bo'laklar ishtirok etmagan?",
+          "options": {
+            "A": "1, 2, 3, 4",
+            "B": "2, 4",
+            "C": "faqat 5 (hol)",
+            "D": "4, 5"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 7,
+          "type": "mcq",
+          "question": "Qaysi qatordagi javobda lug'aviy shakl yasovchi bilan omonim bo'la oladigan fe'l yasovchi qo'shimcha ismlar guruhiga kiruvchi birlik tarkibida kelgan?",
+          "options": {
+            "A": "Rasul boshidanoq Oqbo'yinga ayricha mehr qo'ygan... Bahor kelib yerlar ko'kardi.",
+            "B": "Janoblari aqlli odamlar...",
+            "C": "Zora qaytib ketsa degan umidda Malla yer tirnab jon-jahdi bilan hurdi...",
+            "D": "Itning ahvoli kundan kunga yomonlasha bordi..."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 8,
+          "type": "mcq",
+          "question": "Qaysi gapda mavzu ma'nosini bildirgan vazifadosh ko'makchi qatnashgan?",
+          "options": {
+            "A": "Ayniqsa, uning odob va axloq haqida 'Turkiy Guliston' asari...",
+            "B": "Kecha bo'lib o'tgan voqealar to'g'risida gapirib berishdan charchamayotgan edi.",
+            "C": "Shahar ichida bo'layotgan katta qurilish xususida hech kim churq etmadi.",
+            "D": "Nigora yaxshi xulqi, chiroyli muomalasi bilan ham obro'ga erishishi mumkin edi-ku."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 9,
+          "type": "mcq",
+          "question": "'Sizga ba'zilarning shunday vijdonsizlarcha ishlatgan hiylayi nayranglarini aytib berishim mumkinki, odamlarga nisbatan nafratingiz oshib ketadi.' Sintaktik tahlilga oid hukmlarning nechtasi to'g'ri?",
+          "options": {
+            "A": "bitta",
+            "B": "uchta",
+            "C": "ikkita",
+            "D": "to'rtta"
+          },
+          "answer": "B"
+        },
+        {
+          "id": 10,
+          "type": "mcq",
+          "question": "Har uchala gapda ishtirok etgan fe'l shakllarini aniqlang.",
+          "options": {
+            "A": "1, 2, 3, 6",
+            "B": "1, 4, 5, 6",
+            "C": "1, 2, 4, 6, 8",
+            "D": "1, 2, 4, 5, 6"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 11,
+          "type": "mcq",
+          "question": "'Sizdan boshqa har qanday odam bo'lganda ham qoidadan chekinmasdik... Yangi vazifangizni qachondan e'tiboran ado eta boshlashingiz mumkin?' Mazmun va grammatik bog'lanishlar to'g'ri ko'rsatilgan qatorni aniqlang.",
+          "options": {
+            "A": "vazifangizni ado eta boshlamoq, shunday odam",
+            "B": "har qanday odam, ado eta boshlamoq",
+            "C": "shunday soch, odamni qo'llab-quvvatlash",
+            "D": "yangi vazifa, har qanday"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 12,
+          "type": "mcq",
+          "question": "Tinish belgilari qaysi qoidalar bo'yicha qo'yilgani xato ko'rsatilgan?",
+          "options": {
+            "A": "1, 3",
+            "B": "1, 4",
+            "C": "2, 4",
+            "D": "1, 2"
+          },
+          "answer": "B"
+        },
+        {
+          "id": 13,
+          "type": "mcq",
+          "question": "'Jimjitlik' romanidagi Mirvali obraziga to'g'ri ta'rif berilmagan javobni belgilang.",
+          "options": {
+            "A": "Juda sho'x, mushtlashishga o'ch...",
+            "B": "Urgutlik bir tojik qizni yaxshi ko'rib qolib...",
+            "C": "Davlat xavfsizligi, ichki ishlar sohalarida o'n yetti yoshidan xizmat qila boshlagan, o'ta bosiq...",
+            "D": "Buqachining iti talab, kiyim-boshlarini burda-burda qilib yuborganda..."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 14,
+          "type": "mcq",
+          "question": "'Asrga tatigulik kun' asari qahramonlariga berilgan to'g'ri ta'riflarni aniqlang. 1) Sobitjon; 2) Kazangap; 3) Elizarov.",
+          "options": {
+            "A": "1, 2",
+            "B": "faqat 1",
+            "C": "2, 3",
+            "D": "1, 3"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 15,
+          "type": "mcq",
+          "question": "'O'tgan kunlar' romani mazmuni haqida berilgan to'g'ri ma'lumotni aniqlang.",
+          "options": {
+            "A": "Voqealar rivoji mahalliy hukmdorlarning hokimiyat uchun qonli kurashlari muhitida kechadi.",
+            "B": "Asar mutolaasi davomida butun umri Vatan ishqida yonib... 'Jonimdan o'zga vafodor yor topmadim...'",
+            "C": "Romanda muallif yengil hazil-mutoyiba... Solih maxdumning tabiatiga xos...",
+            "D": "Asarda mehnatkash xalqning, xususan, xotin-qizlarning og'ir kulfati..."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 16,
+          "type": "mcq",
+          "question": "'Ulug'bek xazinasi' asaridan keltirilgan quyidagi qaysi voqea nisbatan avvalroq yuz bergan?",
+          "options": {
+            "A": "Mirzo Abdulatifni qatl qilgan fitnachilar...",
+            "B": "Amir Temurning bobosi O'rol sohillarida To'xtamishxon bilan jang qilganida...",
+            "C": "Shohruh Mirzo vafoti to'g'risida mash'um xabar tarqalgandan so'ng...",
+            "D": "Mirzo Ulug'bek Samarqandda qolganida o'g'li Abdulaziz..."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 17,
+          "type": "mcq",
+          "question": "'Ufq' romanidan keltirilgan parcha kimning tilidan aytilgan? ('...aziz birodarlar, men harbiy odamman...')",
+          "options": {
+            "A": "Zaychenko",
+            "B": "Xolmatjon Matkarimov",
+            "C": "Ikromjon",
+            "D": "Yunusali"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 18,
+          "type": "mcq",
+          "passage": "Tinch okean haqida ilmiy matn",
+          "question": "Matn mazmuniga mos to'g'ri shakllantirilgan gapni aniqlang.",
+          "options": {
+            "A": "Dunyo okeanlari ichida eng ko'p orollar aynan shu okeanda joylashgan.",
+            "B": "Tinch okeanining barcha joylaridagi cho'kindilarga vulqon jinslari aralashgan.",
+            "C": "Suvning sho'rligi Janubiy subtropik kengliklarga nisbatan ekvatorda juda yuqori.",
+            "D": "Tinch okeani o'rganilishining ikkinchi davrida okean chegaralari o'rganilgan."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 19,
+          "type": "mcq",
+          "question": "Raqamlab ko'rsatilgan qaysi qism matnning mazmuniy tuzilishida uslubiy xatolikni yuzaga keltirgan?",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 20,
+          "type": "mcq",
+          "question": "Matn mazmunida aks etgan TO'G'RI ma'lumotni aniqlang.",
+          "options": {
+            "A": "Dengizlar joylashuv miqdori okean bo'ylab bir xilda taqsimlangan.",
+            "B": "Cho'kindilarning qalinligi okeanning eng qadimgi okeanlardan biri ekanligini isbotlaydi.",
+            "C": "Shamol ta'sirida bo'ladigan sunamilarning balandligi ellik metrdan oshishi mumkin.",
+            "D": "Baliqlar turi tropik hududlarda mo'tadil kengliklarga nisbatan to'rt baravar ko'p."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 21,
+          "type": "mcq",
+          "question": "Matn mazmuniga mos TO'G'RI ifodalangan ma'lumotni aniqlang.",
+          "options": {
+            "A": "Tinch okeanini o'rganishning uchta bosqichi ham bitta asrda boshlangan.",
+            "B": "Tinch okeanida suv bug'lanishi yog'in miqdoridan kamroq.",
+            "C": "Tinch okeani tubida katta miqdorda olmos uchraydi.",
+            "D": "Tinch okeanining g'arbida Chukotka joylashgan."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 22,
+          "type": "mcq",
+          "question": "Quyidagi qaysi ma'lumot muqobil emas (noto'g'ri)?",
+          "options": {
+            "A": "Tinch okeanida yarim yopiq dengizlar ham mavjud.",
+            "B": "Tinch okeani to'rt tomondan harakatsiz vulqonlari ko'p bo'lgan burama tog'lar bilan o'ralgan.",
+            "C": "Tropik mintaqalarda tayfunlar ko'p bo'lib turadi.",
+            "D": "Tinch okeanini o'rganishning uchinchi bosqichida ilmiy muassasalar tashkil etilgan."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 23,
+          "type": "mcq",
+          "passage": "Sulton Raev — 'Suv' (hikoya)",
+          "question": "Asarda qanday badiiy maqsad ifoda etilgan?",
+          "options": {
+            "A": "Tabiatga mehrli bo'lish, insonlarning bir-biriga naqadar qadrli ekanligini uqtirish.",
+            "B": "Shahar hayotining juda ham noqulay ekanligi...",
+            "C": "Bolalarga mehnat va intizomni targ'ib qilib...",
+            "D": "Oila baxti va osoyishtalikni ideal hol sifatida tasvirlash."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 24,
+          "type": "mcq",
+          "question": "Jo'mard obraziga mos berilgan javobni aniqlang.",
+          "options": {
+            "A": "Otasining so'zlarini eshitib ulg'aygan... unutmagan.",
+            "B": "Shaharda yashash ta'sirida qishloq qadriyatlari va marosimlaridan asta-sekin begonalashgan, otasining dardi va ramzli gaplarini kech anglagan.",
+            "C": "Ota-onasiga doim sodiq bo'lgan, otasining so'nggi so'zlarini tinglab...",
+            "D": "Nabirasini tog' bag'rida ulg'aytirib..."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 25,
+          "type": "mcq",
+          "question": "Asardagi Jo'mardning otasiga mos ta'rif berilgan javobni aniqlang.",
+          "options": {
+            "A": "U umrining ko'p qismini shaharda o'tkazib...",
+            "B": "Oila a'zolari bilan muomala qilishdan qochgan...",
+            "C": "Qishloq urf-odatlariga mahkam bog'langan, tog' va suvni muqaddas bilgan, shaharda o'zini begona his qilgan, so'nggi damida ham 'suv' so'zini takrorlagan.",
+            "D": "Doimo xotini va farzandlariga tayanib yashagan..."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 26,
+          "type": "mcq",
+          "question": "[1] raqami bilan ajratib ko'rsatilgan qismda tasvirlangan qahramon holati qaysi javobda to'g'ri izohlangan?",
+          "options": {
+            "A": "nafrat va hayrat",
+            "B": "taajjub va so'roq",
+            "C": "jahl va quvonch",
+            "D": "qaysarlik va so'roq"
+          },
+          "answer": "B"
+        },
+        {
+          "id": 27,
+          "type": "mcq",
+          "question": "[2] raqami bilan ajratib ko'rsatilgan gapda qanday uslubiy ma'no ifoda etilgan?",
+          "options": {
+            "A": "O'g'liga quvonch bilan o'z hislarini yetkazmoqchi bo'lgan.",
+            "B": "Chol qalbidagi alamli holatni shu gapi bilan yashirmoqchi edi.",
+            "C": "Ota o'z o'g'liga qaysarlik bilan fikrlarini uqtirmoqchi edi.",
+            "D": "Farzandidan ko'ngli qolgan ota obrazi yoritilgan."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 28,
+          "type": "mcq",
+          "passage": "Alisher Navoiy — 'Favoyid ul-kibar', 221-g'azal ('Manga o'lmaklik erur hajrda oson sensiz...')",
+          "question": "G'azal matla'si haqidagi to'g'ri hukmni aniqlang.",
+          "options": {
+            "A": "Lirik qahramon yorsiz yashashni sabr-toqat bilan qabul qilmoqda...",
+            "B": "Oshiq uchun hijronda yashashdan ko'ra o'lish osonroq, ammo bir nafas ham yorsiz qolmoqqa rozi emas.",
+            "C": "Oshiq jonidan ham kechib, lekin yorsiz baxtli yashamoqni istaydi.",
+            "D": "Matla'da oshiq yor vaslidan umid uzganini bildiradi..."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 29,
+          "type": "mcq",
+          "question": "3-bayt mazmuni haqida to'g'ri hukmni toping.",
+          "options": {
+            "A": "Bu baytda oshiqning tunlari chekkan oh-u nolalari tog' ustida chaqmoq va momaqaldiroq yanglig' jaranglab, uning iztiroblarining naqadar kuchli ekanligi badiiy tasvir orqali ochib berilgan.",
+            "B": "Baytda lirik qahramonning kechalar tinchib...",
+            "C": "Baytda oshiqning quvonchi va shodligi tasvirlanib...",
+            "D": "Baytda oshiqning oh-u faryodlari o'zining ichida berkinib qolib..."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 30,
+          "type": "mcq",
+          "question": "5-bayt mazmuni haqida xato hukmni toping.",
+          "options": {
+            "A": "Baytda shoir shunday fikrni bayon etadi: agar jism jonsiz bo'lib qolsa...",
+            "B": "Mazkur misrada Navoiy ajaldan keladigan azob bilan ajralishning mashaqqatini solishtirib...",
+            "C": "Baytda shoir o'lim va hijronni bir-biriga mutanosib, teng og'irlikdagi azoblar sifatida ko'rsatadi...",
+            "D": "Ushbu baytda Navoiy so'zlar orqali hayot va o'lim muammolarini falsafiy tarzda yoritib..."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 31,
+          "type": "mcq",
+          "question": "G'azalda quyidagi qaysi hukm mavjud emas?",
+          "options": {
+            "A": "Oshiqning fikricha, ayriliq davom etaversa, falak oshiq boshiga qulab tushishi mumkin.",
+            "B": "Yorning vasliga erishgan oshiqqa ajal kelmasligi eslatilgan.",
+            "C": "G'azalda shoir dunyoviy ishq va ma'shuqa visoli haqida, yor husniga oshiq bo'lish azoblari haqida so'z yuritadi.",
+            "D": "Oshiq yorsiz qolib ketgan o'z holiga o'zi hayron qolganligini aytadi."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 32,
+          "type": "mcq",
+          "question": "G'azalda mavjud bo'lgan san'atlar to'g'ri berilgan qatorni aniqlang.",
+          "options": {
+            "A": "takrir, mukarrar, mubolag'a, tasbe'",
+            "B": "takrir, tarse, mubolag'a, iyhom",
+            "C": "talmeh, tashbeh, mubolag'a, tardi aks",
+            "D": "takrir, tashbeh, mubolag'a, tasbe'"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 33,
+          "type": "matching",
+          "question": "Ish vaqtida siz idoramizda yoki idoramiz joylashgan binoda bo'lishingiz kerak.",
+          "answer": "B"
+        },
+        {
+          "id": 34,
+          "type": "matching",
+          "question": "Iqtidorli odamlar bilan tenglashmoqchi bo'lganlar hech nimaga erisha olmaydilar, aksincha, ularning noshudligi boshqalarning kulgisini keltiradi.",
+          "answer": "A"
+        },
+        {
+          "id": 35,
+          "type": "matching",
+          "question": "Sen bizni kechirgin, ey Navro'zimiz, g'aflatda chalg'idi ul kun ko'zimiz.",
+          "answer": "C"
+        },
+        {
+          "id": 36,
+          "type": "open",
+          "question": "Salimdan katta chipqon chiqdi / Qassobdan lahm go'sht so'radim / Gavdali yigitlarni ko'rib qo'rqib ketdi — shakldosh so'zni yozing.",
+          "answer": "et"
+        },
+        {
+          "id": 37,
+          "type": "open",
+          "question": "Oybek shunday deydi Xalqning chin o'g'illari uchun xalqqa samimiy xizmatdan ko'ra yuksakroq muqaddasroq narsa yo'q — tinish belgilari ketma-ketligi.",
+          "answer": ": \" , \"."
+        },
+        {
+          "id": 38,
+          "type": "open",
+          "question": "'Ko'pchilik insonlar besabrsizlik orqasidan...' — uslubiy xato qo'shimcha turining raqamini yozing.",
+          "answer": "2"
+        },
+        {
+          "id": 39,
+          "type": "open",
+          "question": "'...nomni ham, qiyofani ham, fe'l-atvorni, hatto taqdirni ham o'zgartira oladi.' — qaysi gap bo'laklari uyushgan?",
+          "answer": "to'ldiruvchi"
+        },
+        {
+          "id": 40,
+          "type": "open",
+          "question": "'U ozg'in tizzalarini yig'ishtirib... qora sopol trubkasini tishlagancha uzoq o'tirdi.' a) birinchi ajratilgan so'zga tobe so'z; b) ikkinchi ajratilgan so'z tobe bo'lgan so'z.",
+          "answer": {
+            "a": "tizzalarini",
+            "b": "tishlagancha"
+          }
+        },
+        {
+          "id": 41,
+          "type": "open",
+          "question": "1. Shuni biling. 2. Bitta so'zning tig'i yuzta shamshirdan o'tkirroqdir. a) grammatik vosita; b) qo'shma gap turi.",
+          "answer": {
+            "a": "ki",
+            "b": "ergash gapli qo'shma gap"
+          }
+        },
+        {
+          "id": 42,
+          "type": "open",
+          "question": "O'tar dunyoni o'tarini o'yladi, / Tanqa tashlab Olatog'ni yoyladi. a) birinchi misradagi san'at; b) ikkinchi misradagi san'at.",
+          "answer": {
+            "a": "tajnis",
+            "b": "talmeh"
+          }
+        },
+        {
+          "id": 43,
+          "type": "open",
+          "question": "Sochining savdosi tushti boshima boshdin yana, / Tiyra bo'ldi ro'zg'orim ul qaro qoshdin yana. a) raviy; b) qofiya turi.",
+          "answer": {
+            "a": "sh",
+            "b": "muqayyad"
+          }
+        },
+        {
+          "id": 44,
+          "type": "open",
+          "question": "Navoiy qit'asi ('Og'zinga kirgan takallum rishtasin chekma uzun...'). A) ulug'langan sifat; B) illat egalari nimaga qiyoslangan?",
+          "answer": {
+            "a": "kamgaplik",
+            "b": "o'rgimchak"
+          }
+        },
+        {
+          "id": 45,
+          "type": "essay",
+          "question": "Klassik adabiyot asarlarini qisqartirib, zamonaviy talqinda taqdim etish haqida esse.",
+          "answer": "Ijodiy yozma ish (publitsistik uslubda, 3 qismdan iborat esse)"
+        }
+      ]
+    },
+    {
+      "variant_id": 3,
+      "name": "RASH TESTI (7-variant) — IQRO onlayn ta'lim jamoasi",
+      "authors": [
+        "Umid Shukurov",
+        "Furqat Mo'minov",
+        "Hamid Qurbonboyev",
+        "Sevara Yalgashova",
+        "Temur Davletov",
+        "Umidjon Qodirov",
+        "Javlonbek Norqulov",
+        "Ortiqali To'lanboyev"
+      ],
+      "answer_source": "Rasmiy kalit rasmi (image_cf7745.jpg) asosida kiritildi",
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "question": "Imloviy jihatdan barcha so'zlar to'g'ri yozilgan qatorni aniqlang.",
+          "options": {
+            "A": "bepoyon, davlatpanox, g'uvullamoq",
+            "B": "buyurtmachi, debyutant, xushtakkalluf",
+            "C": "bo'rdoqi, dofamin, to'ng'iztaroq",
+            "D": "bankrot, daxldor, sug'irta"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "question": "Quyidagi berilgan gapda imloviy xatoliklarning qaysi tur(lar)i kuzatilgan? ('...qilishibdiya... shunchlar...')",
+          "options": {
+            "A": "1, 2",
+            "B": "faqat 2",
+            "C": "faqat 3",
+            "D": "2, 4"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 3,
+          "type": "mcq",
+          "question": "Raqamlab ko'rsatilgan qaysi so'zlar 'marta' so'zi bilan nutqda o'zaro ma'nodosh bo'la oladi? [1] bor, [2] karra, [3] qayta, [4] ko'p, [5] hissa, [6] takror.",
+          "options": {
+            "A": "1, 2, 3",
+            "B": "1, 2, 5",
+            "C": "1, 4, 6",
+            "D": "1, 2, 6"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 4,
+          "type": "mcq",
+          "question": "Berilgan so'zlar va ularning ma'nolari xato izohlangan javobni aniqlang.",
+          "options": {
+            "A": "Obkash",
+            "B": "Odat",
+            "C": "Obraz",
+            "D": "Ohor — bir-biriga ulangan, uyg'unlashgan yoqimli tovushlar oqimi."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 5,
+          "type": "mcq",
+          "question": "Qaysi javobda qo'shimcha qo'llash bilan bog'liq uslubiy xatolik mavjud?",
+          "options": {
+            "A": "Jo'xori non yeb o'tirgan kunlarimizda...",
+            "B": "Yoshlar uchun yaratilayotgan imkoniyatlar iqtisodiyotchiligimizning mustahkamlanib borayotganidan dalolat bermoqda.",
+            "C": "Safura tantiqona bir qiliq bilan...",
+            "D": "Tabibiyning yumaloq, rangpar yuzi..."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 6,
+          "type": "mcq",
+          "question": "Qaysi javobda so'z qo'llash bilan bog'liq uslubiy xatolik mavjud?",
+          "options": {
+            "A": "Krezis sharoitida davlat siyosatini barqarorlashtirish...",
+            "B": "Ekspeditsiya rahbari yopiq kanal orqali...",
+            "C": "Amal baland bir minora...",
+            "D": "Charchamayman. Muhabbat bilan yashagan odam..."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 7,
+          "type": "mcq",
+          "question": "Ushbu parchaning morfem tarkibi haqidagi hukm(lar)dan nechtasi to'g'ri izohlangan? ('Dalalar va adirlarda, o'rib olingan bug'doyzorlarda...')",
+          "options": {
+            "A": "ikkitasi",
+            "B": "uchtasi",
+            "C": "to'rttasi",
+            "D": "beshtasi"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 8,
+          "type": "mcq",
+          "question": "Berilgan parchada qatnashgan fe'llar haqida to'g'ri mulohazani belgilang.",
+          "options": {
+            "A": "Barcha fe'llar bir xil nisbat shaklida ifodalangan",
+            "B": "Tub va yasama fe'llar barchasi o'timsiz fe'l hisoblanadi",
+            "C": "Sof fe'llar bir xil sintaktik vazifada qo'llangan",
+            "D": "Ikki xil mayl shaklida ifodalangan fe'llar qatnashgan"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 9,
+          "type": "mcq",
+          "question": "Ushbu gaplarda qo'llangan 'uchun' ko'makchisiga oid mulohazalarni muvofiqlashtiring.",
+          "options": {
+            "A": "1-b; 2-d; 3-c",
+            "B": "1-c; 2-b; 3-a",
+            "C": "1-b; 2-d; 3-a",
+            "D": "1-b; 2-c; 3-d"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 10,
+          "type": "mcq",
+          "question": "Ushbu gapdagi so'zlarning mazmun va grammatik jihatdan bog'lanishiga oid mos bo'lmagan mulohazani belgilang.",
+          "options": {
+            "A": "Tobe qismi qo'shma so'z bilan ifodalangan so'z birikmasi qatnashgan",
+            "B": "Ham hokim ham tobe qism vazifasini bajargan tub so'z qatnashgan",
+            "C": "Kelishik va ohang yordamida hosil bo'lgan tobe bog'lanishlar qatnashgan",
+            "D": "Ushbu gapdagi bo'laklar kesimga faqat bilvosita tobelangan."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 11,
+          "type": "mcq",
+          "question": "Berilgan parcha haqida noto'g'ri hukmni aniqlang.",
+          "options": {
+            "A": "Ushbu parchada ega vazifasida qo'llangan olmosh qatnashgan",
+            "B": "Ushbu parchada so'z qo'shilmasini yuzaga keltirgan ikkinchi darajali bo'laklar qatnashgan",
+            "C": "Kesimning ifodalanishi va tuzilishiga ko'ra ikki turi qo'llanishi kuzatilgan",
+            "D": "Ushbu parchada har xil so'z turkumining bir xil gap bo'lagi vazifasida kelishi kuzatilgan"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 12,
+          "type": "mcq",
+          "question": "Ushbu parchada tinish belgilarining qo'llanilishiga oid TO'G'RI mulohazani aniqlang.",
+          "options": {
+            "A": "Qo'shtirnoqdan faqat ko'chirma gaplarni shakllantirishda foydalanilgan",
+            "B": "Verguldan faqat bir xil maqsadda foydalanilgan",
+            "C": "Ikki nuqtadan umumlashtiruvchi bo'lakni shakllantirishda foydalanilgan",
+            "D": "Tiredan ko'chirma gapli qo'shma gaplarni shakllantirishda foydalanilgan"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 13,
+          "type": "mcq",
+          "question": "'Oltin zanglamas' asari voqealari to'g'ri keltirilgan javobni aniqlang.",
+          "options": {
+            "A": "Asarda jadidlarning qatag'on qilinishi...",
+            "B": "Asarda 80-yillardagi qayta qurish siyosati...",
+            "C": "Dilovarxo'ja sho'ro hukumati oldida gunohini yuvish uchun...",
+            "D": "Sodiq bo'htonlar bilan qamalgan bo'lsa-da, frontda ham jasorat bilan jang qildi."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 14,
+          "type": "mcq",
+          "question": "'Tushda kechgan umrlar' asaridan olingan parcha haqidagi to'g'ri hukmni aniqlang.",
+          "options": {
+            "A": "Huquq va erkinliklari toptalgan mazlum xalqning...",
+            "B": "Rustam Shomatovning qamalishiga sabab bo'lgan, unga qo'yilgan ayblovlarning asl ildizlari haqidagi haqiqat aks etgan.",
+            "C": "Madaniyat va taraqqiyotdan uzoq tutilgan...",
+            "D": "Afg'on urushining yuzaga kelish sabablari..."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 15,
+          "type": "mcq",
+          "question": "Ikkinchi jahon urushining halokatli oqibatlari tasvirlangan ushbu parcha qaysi asardan olingan? ('Durust, sen samolyot yasolmaysan...')",
+          "options": {
+            "A": "'Oltin zanglamas'",
+            "B": "'Otamdan qolgan dalalar'",
+            "C": "'Asror bobo'",
+            "D": "'Ikki eshik orasi'"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 16,
+          "type": "mcq",
+          "question": "Jek Londonning 'Hayotga muhabbat' asari haqidagi xato hukmni aniqlang.",
+          "options": {
+            "A": "Eng mashaqqatli damlarda ham insoniylikni saqlab qola olish...",
+            "B": "Qo'rquv tuyg'usi inson uchun uni mahv etuvchi kuch sifatidagina tasvirlangan.",
+            "C": "Haqiqiy kurash mag'lubiyatdan so'ng qayta oyoqqa tura olish...",
+            "D": "Yashash istagi har qanday mavjudot uchun eng qudratli qurol..."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 17,
+          "type": "mcq",
+          "question": "Said Ahmadning 'Jimjitlik' romani qahramonlari haqida xato fikrni toping?",
+          "options": {
+            "A": "faqat 2",
+            "B": "faqat 3",
+            "C": "2 va 3",
+            "D": "1 va 2"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 18,
+          "type": "mcq",
+          "passage": "Otlar haqida ilmiy-ommabop matn",
+          "question": "Matn mazmuniga XOS ma'lumotni aniqlang.",
+          "options": {
+            "A": "Har bir otning turlari muayyan iqlim va vazifaga mos yaratilgan.",
+            "B": "Otlarning kalta oyoqlari yugurishni yengillashtiradi.",
+            "C": "Shag'ir oti yengil tuzilishi bilan tezlikka moslashgan.",
+            "D": "Otlarning eshitish qobiliyati juda ham past bo'lib..."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 19,
+          "type": "mcq",
+          "question": "Matn mazmuniga mos shakllantirilmagan ma'lumotni aniqlang.",
+          "options": {
+            "A": "Otning yurak hajmi kichik bo'lmagani uchun kislorod sekin aylanadi.",
+            "B": "Otlarning xotirasi kuchli...",
+            "C": "Otlar gala-gala bo'lib yashaydi...",
+            "D": "Otlarning hazm tizimi o'ziga xos..."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 20,
+          "type": "mcq",
+          "question": "Moslashtiring (Otlar matni).",
+          "options": {
+            "A": "a: 2; b: 1, 3, 4",
+            "B": "a: 1; b: 2, 3, 4",
+            "C": "a: 3; b: 1, 2, 4",
+            "D": "a: 4; b: 1, 2, 3"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 21,
+          "type": "mcq",
+          "question": "Raqamlab ajratib ko'rsatilgan qaysi gap matnning mazmuniy qurilishida uslubiy g'alizlikni keltirib chiqarmoqda?",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 22,
+          "type": "mcq",
+          "question": "Quyidagilardan qaysi biri otlarning muloqot vositasiga kirmaydi?",
+          "options": {
+            "A": "quloqlari",
+            "B": "ijtimoiy signallari",
+            "C": "tovushlari",
+            "D": "tana harakatlari"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 23,
+          "type": "mcq",
+          "passage": "Aziz Nesin — 'Dahshatli tush'",
+          "question": "Matn mazmuniga xos shakllantirilgan javobni belgilang.",
+          "options": {
+            "A": "Matnda vaziyatni yaxshi anglamay, surishtirmay olib borilgan fikrlar inson uchun manfaat keltirmasligi ilgari surilgan.",
+            "B": "Mamlakatdagi mavjud vaziyatni bir insonning tushidagi voqealarga joylash...",
+            "C": "Vazifalarni o'z vaqtida va ixlos bilan bajarmaslik...",
+            "D": "Mas'uliyat yuklangan inson ana shu vazifalarni..."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 24,
+          "type": "mcq",
+          "question": "Hikoyaga mos javobni aniqlang.",
+          "options": {
+            "A": "Asar qahramonining tushi ekanligini hamma bilar edi...",
+            "B": "Qahramonni yig'latgan voqealar ko'p bo'lishiga qaramay...",
+            "C": "Qahramon tushi davomida o'zining yozganlariga ham qarshi chiqishga majbur bo'ldi va bundan u onda afsus chekmadi.",
+            "D": "Ishsizlar haqidagi savol qahramonni biroz g'azablantirsa-da..."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 25,
+          "type": "mcq",
+          "question": "Moslashtiring ('Dahshatli tush').",
+          "options": {
+            "A": "a: 1, 2; b: 3, 4",
+            "B": "a: 1, 4; b: 2, 3",
+            "C": "a: 2; b: 1, 3, 4",
+            "D": "a: 1, 2, 3; b: 4"
+          },
+          "answer": "B"
+        },
+        {
+          "id": 26,
+          "type": "mcq",
+          "question": "1 raqami bilan ajratib ko'rsatilgan jumla orqali qanday ma'no anglashilmoqda?",
+          "options": {
+            "A": "So'ralgan savolga haqiqiy javobni berish qahramon uchun har tomonlama yomon oqibatlarga sabab bo'lishi mumkin.",
+            "B": "O'zini kimligini hali bilmagan shaxsga...",
+            "C": "Har qanday savolning ham o'z o'rni borligi.",
+            "D": "Qahramonning o'z yurti haqida aytilgan yomon xabarlar..."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 27,
+          "type": "mcq",
+          "question": "2 raqami bilan ajratib ko'rsatilgan jumlada qanday tag ma'no yashirilgan?",
+          "options": {
+            "A": "Haqiqatni ayta olmagan inson hech qachon uyg'oqlikka da'vo qila olmaslik ma'nosi.",
+            "B": "Jamiyatda har kim o'z vazifasini ado etishi haqida ma'no.",
+            "C": "Qahramonga qo'yilgan shart ma'nosida.",
+            "D": "U to'g'ri gapirmaganini bilgan holatda to'g'ri javobni qayta so'rash ma'nosida."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 28,
+          "type": "mcq",
+          "passage": "Alisher Navoiy g'azali ('Kema og'zi demakim, ishqingda ko'ksum chokidur...')",
+          "question": "G'azalning 1- va 2-baytlari noto'g'ri izohlangan qatorni belgilang.",
+          "options": {
+            "A": "Har ikki baytda ham Tashbih san'ati qo'llangan.",
+            "B": "Baytlarning birida yor mehri suvda aks etmagani oshiq bag'rini olov qilgani bayon qilingan.",
+            "C": "Oshiq ko'ngli ishqdan chok bo'lgani bayon qilingan.",
+            "D": "Yor hajrida oshiq qalbidagi olov daryoga ham o'tgani bayon qilingan."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 29,
+          "type": "mcq",
+          "question": "G'azalda quyidagi qaysi o'xshatish mavjud emas?",
+          "options": {
+            "A": "Oshiq jismi xashakka o'xshatilgan.",
+            "B": "Ko'ngil baliqqa qiyoslanadi.",
+            "C": "Ko'piklar yulduzga qiyoslanadi.",
+            "D": "Oshiq ko'nglidan otilgan o'qlar kema o'qlariga qiyoslanadi."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 30,
+          "type": "mcq",
+          "question": "Quyidagi baytlarning qaysi birida Husni ta'lil san'ati qo'llanmagan?",
+          "options": {
+            "A": "1-bayt",
+            "B": "2-bayt",
+            "C": "3-bayt",
+            "D": "4-bayt"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 31,
+          "type": "mcq",
+          "question": "Quyidagi she'riy san'atlarning qaysi bir(lar)i g'azalda mavjud emas?",
+          "options": {
+            "A": "1, 4",
+            "B": "faqat 2",
+            "C": "faqat 4",
+            "D": "1, 2, 3"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 32,
+          "type": "mcq",
+          "question": "G'azal haqida to'g'ri hukmni aniqlang.",
+          "options": {
+            "A": "G'azalda muqayyad qofiya qo'llangan.",
+            "B": "G'azal an'anaviy baytlardan birida bitilgan.",
+            "C": "G'azal ramali musammani solim vaznida bitilgan.",
+            "D": "G'azalda yoyiq radif qo'llangan."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 33,
+          "type": "matching",
+          "question": "Xalqini bor vujudi bilan sevgan qaysi farzand u uchun kurashga kirmaydi?",
+          "answer": "A"
+        },
+        {
+          "id": 34,
+          "type": "matching",
+          "question": "Uning o'ychan boqadigan qora ko'zlari, uzun kipriklari...",
+          "answer": "F"
+        },
+        {
+          "id": 35,
+          "type": "matching",
+          "question": "Zokir qo'ng'iroq chaldi (u katta-kichik hamma majlislarni qo'ng'iroq bilan olib borardi)...",
+          "answer": "D"
+        },
+        {
+          "id": 36,
+          "type": "open",
+          "question": "Tok poyalarini bog'lash uchun ishlatiladigan novda / Ehtiyoj his-sezgisi; xohish, mayl — shakldosh so'zni yozing.",
+          "answer": "istak"
+        },
+        {
+          "id": 37,
+          "type": "open",
+          "question": "Men birinchi galda vijdonim buyrug'iga quloq solaman dedi Latifjon sening buyrug'ingga emas — tushirib qoldirilgan tinish belgilarni qo'ying.",
+          "answer": "\" , - , - \"."
+        },
+        {
+          "id": 38,
+          "type": "open",
+          "question": "Har uchala ko'makchi shakli bilan ma'nodoshlik hosil qila oladigan kelishik qo'shimchasini yozing (bilan, uchun, haqida).",
+          "answer": "-dan"
+        },
+        {
+          "id": 39,
+          "type": "open",
+          "question": "'...bu yerda hurriyat, ozodlik to'g'risida gapirildi...' — qaysi gap bo'lagi uyushgan?",
+          "answer": "ega"
+        },
+        {
+          "id": 40,
+          "type": "open",
+          "question": "'Havo shunday dim, issiq ediki, ko'zini yumib turgan kishi o'zini olov guvillab yonayotgan tandir oldida turgandek his qilar edi.' a) tobelanib bog'langan so'z; b) sintaktik vazifasi.",
+          "answer": {
+            "a": "his qilar edi",
+            "b": "hol (ravish holi)"
+          }
+        },
+        {
+          "id": 41,
+          "type": "open",
+          "question": "1. Nihoyat, bir qarorga keldim: 2. Bahorda o'sha siz aytgan radiopryomnikni olaman 3. Men orzu qilib yurgan 'IJ' mototsikilni... a) bog'lovchi vosita; b) qo'shma gap turi.",
+          "answer": {
+            "a": "va",
+            "b": "bog'langan qo'shma gap"
+          }
+        },
+        {
+          "id": 42,
+          "type": "open",
+          "question": "Kirsang, ey jonu jahonim tushga sen, / Lutf etib ko'nglum uyiga tushgasen, / Kelayin deding tong otqach kelmading, / Bu dag'i xushturki, kelsang tushga sen. a) ajratilgan jumladagi san'at; b) qofiyadosh so'zlardagi san'at.",
+          "answer": {
+            "a": "ruju",
+            "b": "tajnis"
+          }
+        },
+        {
+          "id": 43,
+          "type": "open",
+          "question": "...ey oromijon, ko'nglum qani? / ...rasvoi jahon ko'nglum qani? a) raviy; b) qofiya turi.",
+          "answer": {
+            "a": "n",
+            "b": "muqayyad"
+          }
+        },
+        {
+          "id": 44,
+          "type": "open",
+          "question": "Quloqda asra garonmoya so'zniyu fikr et... a) nimaga targ'ib qilingan? b) qaysi so'z orqali inson ko'ngliga ishora qilingan?",
+          "answer": {
+            "a": "kamgaplik / sukut saqlash",
+            "b": "sadaf / durj"
+          }
+        },
+        {
+          "id": 45,
+          "type": "essay",
+          "question": "Jamoat joylarida videokuzatuv kameralari o'rnatish masalasi haqida esse.",
+          "answer": "Ijodiy yozma ish (publitsistik uslubda, 3 qismdan iborat esse)"
+        }
+      ]
+    },
+    {
+      "variant_id": 4,
+      "name": "RASH TESTI (8 ustoz) — IQRO onlayn ta'lim jamoasi",
+      "authors": [
+        "IQRO onlayn ta'lim jamoasi (8 ustoz)"
+      ],
+      "answer_source": "1-35 rasmiy kalit rasmi (image_cfc959.jpg) asosida, 36-44 yechildi",
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "question": "Imloviy jihatdan barcha so'zlar to'g'ri yozilgan qatorni aniqlang.",
+          "options": {
+            "A": "xeshtek, holesterin, xanuz",
+            "B": "feldsher, appenditsit, diabet",
+            "C": "grasmaster, prodyusser, rejissor",
+            "D": "prezintatsiya, infliatsiya, ssenarist"
+          },
+          "answer": "B"
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "question": "Quyidagi gapda qanday turdagi imloviy xatolik(lar) kuzatilganini aniqlang ('Sun'iy Intelekt... taxlil qilish...').",
+          "options": {
+            "A": "1, 3",
+            "B": "1, 2, 3, 4",
+            "C": "1, 2",
+            "D": "2, 3, 4"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 3,
+          "type": "mcq",
+          "question": "Raqamlab ko'rsatilgan qaysi so'zlar nutqda 'juda' so'zi bilan ma'nodoshlik hosil qila oladi? 1. g'oyat; 2. g'irt; 3. kiroyi; 4. butunlay; 5. qariyb; 6. yomon.",
+          "options": {
+            "A": "1, 2, 4",
+            "B": "1, 3, 6",
+            "C": "1, 4, 5",
+            "D": "1, 4, 6"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 4,
+          "type": "mcq",
+          "question": "So'zning leksik ma'nosi to'g'ri berilgan javobni aniqlang.",
+          "options": {
+            "A": "Taassub — afsuslanish, achinish, afsus chekish.",
+            "B": "Taaddi — o'z ichiga olish, qamrash, yeyish, ichish.",
+            "C": "Taammul — ko'rib chiqish, muhokama, mushohada.",
+            "D": "Taarruz — arz qilish, shikoyat qilish."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 5,
+          "type": "mcq",
+          "question": "Quyidagi qaysi gapda so'z qo'llash bilan bog'liq uslubiy xatolik mavjud?",
+          "options": {
+            "A": "Bilki, ona judo bo'ldi jigarbandidan...",
+            "B": "Shoh avom ahvolin o'ylaydi mudom...",
+            "C": "Boshing xam qilma ko'p bekor...",
+            "D": "Texnikalarga yonilg'i yetkazib beruvchi firma ochdik."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 6,
+          "type": "mcq",
+          "question": "Qaysi gapda qo'shimcha qo'llash bilan bog'liq uslubiy xatolik mavjud?",
+          "options": {
+            "A": "Sherbek sholchaning bir chekkasida uzoqlarga tikilgancha xayolchan o'tirardi.",
+            "B": "Obid Yo'ldoshevich bu tabrikning qanchalik samimiyligini bilmoqchi bo'lganday...",
+            "C": "Nogahon falakka urgan kabi do'q...",
+            "D": "Haydar azaldan gapchan bo'lsa ham..."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 7,
+          "type": "mcq",
+          "question": "Ushbu gap haqida berilgan noto'g'ri ma'lumotni belgilang ('Nopok qalbli odamlarning...').",
+          "options": {
+            "A": "Ushbu gapda sifat va fe'l yasovchi qo'shimchalar bilan shakldoshlik...",
+            "B": "Ushbu gapda bir xil sifat yasovchi qo'shimchaning...",
+            "C": "Ushbu gapda asosi ot va sifat turkumi doirasida shakldoshlik hosil qilgan yasama sifatlar mavjud.",
+            "D": "Ushbu gapda harakat nomi shaklidagi qo'shma fe'llarning..."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 8,
+          "type": "mcq",
+          "question": "Ushbu parchadagi fe'llar haqida berilgan nechta fikr to'g'ri emas?",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "B"
+        },
+        {
+          "id": 9,
+          "type": "mcq",
+          "question": "Qaysi qatordagi juftlikda bir xil gap bo'lagini shakllantirish uchun xizmat qilgan ko'makchilar ishtirok etgan?",
+          "options": {
+            "A": "Jahl ustida... / futbol ustida...",
+            "B": "Qunt bilan... / Bola bilan...",
+            "C": "qiz kabi... / sher kabi...",
+            "D": "Ko'zlaringga qarab... / O'zlaringga qarab..."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 10,
+          "type": "mcq",
+          "question": "Berilgan parcha haqida noto'g'ri hukmni aniqlang ('Vatandan nolib yashayotgan insonlarning ko'pchiligi...').",
+          "options": {
+            "A": "Ravish holini tobelantirgan sifatlovchi aniqlovchi egaga tobelangan",
+            "B": "Olmoshlar barcha holatlarda o'rin hollariga ishora qilgan",
+            "C": "Harakat nomi shaklidagi fe'llarning 3 o'rinda ot kesim vazifasini bajarishi kuzatilgan",
+            "D": "Ravish holini tobelantirgan sifatlovchi aniqlovchi qaratqich aniqlovchiga tobelangan."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 11,
+          "type": "mcq",
+          "question": "Ushbu gapdagi grammatik bog'lanishlar qaysi qatorda to'g'ri berilmagan?",
+          "options": {
+            "A": "qoralash g'oyalari // urushlarni qo'zg'ashni qoralash",
+            "B": "yovuzlikni qoralash // adolatni sharaflab",
+            "C": "yovuzlik, adolatsizlik, munofiqlik // insonparvarlikni sharaflab",
+            "D": "tashkil etish // g'oyalari ham aks etadi"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 12,
+          "type": "mcq",
+          "question": "Qaysi qatordagi gaplarda vergul bir xil punktuatsion vazifa bajarmoqda?",
+          "options": {
+            "A": "5, 6",
+            "B": "4, 5",
+            "C": "1, 4",
+            "D": "2, 3"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 13,
+          "type": "mcq",
+          "question": "Ikkinchi jahon urushining halokatli oqibatlari tasvirlangan ushbu parcha qaysi asardan olingan? ('Durust, sen samolyot yasolmaysan...')",
+          "options": {
+            "A": "'Oltin zanglamas'",
+            "B": "'Otamdan qolgan dalalar'",
+            "C": "'Asror bobo'",
+            "D": "'Ikki eshik orasi'"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 14,
+          "type": "mcq",
+          "question": "Abdulla Qahhorning 'Ming bir jon' hikoyasi mazmuniga mos to'g'ri shakllantirilgan javobni toping.",
+          "options": {
+            "A": "Ushbu hikoyada bilimsizlik, johillik kabi illatlar qoralangan.",
+            "B": "Ushbu hikoyada hayotdan umidini butunlay uzib...",
+            "C": "Ushbu hikoyada manman, faqat o'z manfaatini...",
+            "D": "Ushbu hikoyada dunyoda yashab qolish uchun harakat qilayotgan, umidsizlikka berilmay taqdirning barcha sinovlariga dosh berayotgan kishi hayoti qalamga olingan."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 15,
+          "type": "mcq",
+          "question": "'Tushda kechgan umrlar' asari qahramoni Vasilyev Grigoriy Stepanovich haqida noto'g'ri ma'lumotni toping.",
+          "options": {
+            "A": "Qiziga aliment to'lashdan bosh tortgani uchun tergovga chaqirilib turardi.",
+            "B": "U Rustam bilan bir mavzeda, Qatortolda, yashaydi.",
+            "C": "Yashash tarzi xuddi qavmi kabi ichkilikka ruju qo'ygan, tartibli qoidalar bilan yashaydi.",
+            "D": "Akasining yordamiga ehtiyoj sezib turadigan odatiy ukalardan biri edi."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 16,
+          "type": "mcq",
+          "question": "Jek Londonning 'Hayotga muhabbat' asari haqidagi xato hukmni aniqlang.",
+          "options": {
+            "A": "Eng mashaqqatli damlarda ham insoniylikni saqlab qola olish...",
+            "B": "Haqiqiy kurash mag'lubiyatdan so'ng qayta oyoqqa tura olish...",
+            "C": "Yashash istagi har qanday mavjudot uchun eng qudratli qurol...",
+            "D": "Qo'rquv tuyg'usi inson uchun uni mahv etuvchi kuch sifatidagina tasvirlangan."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 17,
+          "type": "mcq",
+          "question": "'Qiyomat' romani haqidagi noto'g'ri hukmni aniqlang.",
+          "options": {
+            "A": "Ober Kandalov sobiq harbiy bo'lib...",
+            "B": "Avdiy Kallistratov diniy seminariyadan haydalgach...",
+            "C": "Akbara va Toshchaynar juftligining 2-nasli Issiqko'lda cho'kib halok bo'ladi.",
+            "D": "Pontiy Pilatdan Isoni qatl qilmaslikni xotini o'tinib so'raydi va bu hol noibning jahlini chiqaradi."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 18,
+          "type": "mcq",
+          "passage": "Vodorod haqida ilmiy matn",
+          "question": "Matn mazmuniga mos to'g'ri shakllantirilgan gapni aniqlang.",
+          "options": {
+            "A": "Vodorod atomi bitta musbat zaryadli proton va bitta neytrondan...",
+            "B": "Vodorod yonilg'i elementlarida energiya hosil bo'lish jarayoni...",
+            "C": "Sanoatda eng toza vodorod olish usuli tabiiy gazni bug'li konversiya...",
+            "D": "Vodorod koinot massasining asosiy qismini tashkil etsa-da, Yerda erkin holdagi gaz shaklida juda kam uchraydi va asosan suv va organik birikmalar tarkibida bo'ladi."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 19,
+          "type": "mcq",
+          "question": "Raqamlab ko'rsatilgan qaysi qism matnning mazmuniy tuzilishida uslubiy xatolikni yuzaga keltirgan?",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 20,
+          "type": "mcq",
+          "question": "Matn mazmunida aks etgan to'g'ri ma'lumotni aniqlang.",
+          "options": {
+            "A": "Vodorod gazining zichligi havonikidan...",
+            "B": "Sanoatda vodorod olishning ko'mirni gazlashtirish usuli...",
+            "C": "Vodorod yuqori harorat sharoitida metall oksidlaridan sof metallarni ajratib olishda qaytaruvchi vosita sifatida qatnashadi.",
+            "D": "Suyuq vodorod o'ta past haroratga egaligi tufayli..."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 21,
+          "type": "mcq",
+          "question": "Matn mazmuniga mos noto'g'ri ifodalangan ma'lumotni aniqlang.",
+          "options": {
+            "A": "Sanoatda metanni bug'li konversiya qilish...",
+            "B": "Vodorod energetikasi tizimida...",
+            "C": "'Vodorod iqtisodiyoti' strategiyasi metallurgiya sanoatida vodoroddan toza sovituvchi sifatida foydalanishni nazarda tutadi.",
+            "D": "Vodorodni tashish va maxsus tanklarda saqlash..."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 22,
+          "type": "mcq",
+          "question": "Quyidagi mulohazalarni matn mazmunidan kelib chiqib to'g'ri (a) yoki noto'g'ri (b) javoblari bilan moslashtiring.",
+          "options": {
+            "A": "a-1, 2; b-3, 4",
+            "B": "a-3, 4; b-1, 2",
+            "C": "a-2, 3; b-1, 4",
+            "D": "a-1, 3; b-2, 4"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 23,
+          "type": "mcq",
+          "passage": "O'Genri — 'Kishanlangan qo'llar'",
+          "question": "Asarning umumiy mazmuni to'g'ri ifodalangan qatorni toping.",
+          "options": {
+            "A": "Boshqalarning qadr-qimmatini, tuyg'ularini asrash insoniy fazilat ekani bayon qilingan.",
+            "B": "Kasb mas'uliyati qanchalik kuchli ekani...",
+            "C": "Jamiyatdagi ayrim voqealar...",
+            "D": "Muvaffaqiyat yosh tanlamasligi..."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 24,
+          "type": "mcq",
+          "question": "1 raqami bilan ajratib ko'rsatilgan jumla orqali anglashilgan ma'noni aniqlang.",
+          "options": {
+            "A": "O'rtadagi sukunatni yo'qotish...",
+            "B": "Xushmuomala yigitni o'zaro suhbatga tortish.",
+            "C": "Eski tanishiga o'zini eslatish va uni o'ziga jalb qilish.",
+            "D": "Ikki shaxsning muomalasini aniqlab olish."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 25,
+          "type": "mcq",
+          "question": "Iston obraziga mos ta'rif berilgan javobni aniqlang.",
+          "options": {
+            "A": "O'z vazifasini barcha narsadan ustun biluvchi obraz.",
+            "B": "Vaziyatdan tezda chiqib keta oladigan uddaburon shaxs.",
+            "C": "Yurtiga qaytishni istasa-da...",
+            "D": "Oddiy bir tovlamachining iltimosini..."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 26,
+          "type": "mcq",
+          "question": "2 raqami bilan ajratib ko'rsatilgan parchada qanday ma'no yashirilgan.",
+          "options": {
+            "A": "Ayrim insonlarning qay darajada qallob ekanligi ta'kidlangan.",
+            "B": "O'z kasbining ustasi qanday bo'lishi kerakligi...",
+            "C": "Alam va nafratni aks ettirish.",
+            "D": "Tan olish va ayrimlarning zukko ekanini ta'kidlash."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 27,
+          "type": "mcq",
+          "question": "Istonning hamrohiga mos ta'rif berilgan javobni aniqlang.",
+          "options": {
+            "A": "Qo'lga tushganini tan olgan...",
+            "B": "Ikki yaqin kishilarning bir-biridan hijolat bo'lib qolmasligiga uringan obraz.",
+            "C": "Ko'p suhbatdan betoqat bo'lgan firibgar.",
+            "D": "O'z aybini qolganlar qilmasligi uchun..."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 28,
+          "type": "mcq",
+          "passage": "Alisher Navoiy g'azali ('Telba ko'nglum, vahki, har soat birov sori borur...')",
+          "question": "G'azalning matla'si noto'g'ri izohlangan qatorni belgilang.",
+          "options": {
+            "A": "Baytda Tashxis san'ati qo'llangan.",
+            "B": "Oshiq ko'ngli yor ishqida telba bo'lgani bayon qilingan.",
+            "C": "Ko'ngil qayergadir ketishi, bag'ri esa uning qaytishini so'rab yolvorishi bayon qilingan.",
+            "D": "Oshiq ko'ngliga cheklovlar qo'yishi ta'kidlangan."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 29,
+          "type": "mcq",
+          "question": "Quyidagi baytlarning qaysi birida Istiora san'ati qo'llangan?",
+          "options": {
+            "A": "3-bayt",
+            "B": "4-bayt",
+            "C": "5-bayt",
+            "D": "7-bayt"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 30,
+          "type": "mcq",
+          "question": "Quyida keltirilgan badiiy san'atlarning qaysi(lari) g'azalda mavjud emas?",
+          "options": {
+            "A": "faqat 1",
+            "B": "2, 3, 4",
+            "C": "1, 2, 3",
+            "D": "1, 4"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 31,
+          "type": "mcq",
+          "question": "G'azal haqida noto'g'ri hukmni aniqlang.",
+          "options": {
+            "A": "Oshiq ko'ngli balo yog'diruvchi deya ta'kidlanadi.",
+            "B": "Oshiq chanqoq holda ekani bayon qilingan.",
+            "C": "Ko'ngil olovli deya ta'kidlangan.",
+            "D": "Oshiqning ko'ngilga iltimos qilishi bayon qilingan."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 32,
+          "type": "mcq",
+          "question": "Baytlar tahlili noto'g'ri izohlangan qatorni belgilang.",
+          "options": {
+            "A": "3-bayt: Oshiq ko'ngildan jonini qutqaruvchilardan minnatdor ekani...",
+            "B": "4-bayt: Oshiq yolg'iz ko'nglini qoldirishini...",
+            "C": "6-bayt: Insonning ikki yuzli bo'lmasligi, agar unday bo'lsa, u birda qizarishi, birda sarg'ayib ketishi mumkinligi ta'kidlangan.",
+            "D": "7-bayt: Navoiy ko'nglini vujudidan topa olmasliklari..."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 33,
+          "type": "matching",
+          "question": "Bu tarixiy voqea aynan bizning qishloqda sodir bo'ldi. Qorli tog'larning etagida! Tinch osuda maskanda.",
+          "answer": "F"
+        },
+        {
+          "id": 34,
+          "type": "matching",
+          "question": "To'g'risini aytsam, bu masala haqida bir hikoya yozmoqchi edim.",
+          "answer": "E"
+        },
+        {
+          "id": 35,
+          "type": "matching",
+          "question": "Tosh!.. Buncha yumshoqsan?! Boshimni urgani hech narsa qolmadi dunyoda.",
+          "answer": "B"
+        },
+        {
+          "id": 36,
+          "type": "open",
+          "question": "Muz, oyna, chinni kabi narsalarning sinishidan chiqadigan tovushlar haqida / Shartaki, to'rs, o'jar; betgachopar — shakldosh so'zni yozing.",
+          "answer": "qars"
+        },
+        {
+          "id": 37,
+          "type": "open",
+          "question": "Payg'ambardan bir kishi so'rabdi: «Ey Rasululloh, Men kimni hurmat qilay?» — qaysi tinish belgisi xato qo'llangan?",
+          "answer": "vergul (,)"
+        },
+        {
+          "id": 38,
+          "type": "open",
+          "question": "Har uchala ko'makchi bilan ma'nodoshlik hosil qila oladigan kelishik qo'shimchasini yozing (uzra, haqida, bilan).",
+          "answer": "-da"
+        },
+        {
+          "id": 39,
+          "type": "open",
+          "question": "'Marhabo, — dedi kelgan notanish mehmonni uyiga kiritar ekan, — fikri ojizimcha, siz Asadbekdirsiz, a?' — ajratilgan sintaktik birlik turi.",
+          "answer": "kirish so'z (modal so'z)"
+        },
+        {
+          "id": 40,
+          "type": "open",
+          "question": "'Yashil iqtisodiyotni rivojlantirish va atrof-muhitni tozaligi...' a) birinchi ajratilgan so'z tobelanib bog'langan so'z; b) teng munosabatda bog'langan so'z.",
+          "answer": {
+            "a": "ta'kidlab o'tish joiz",
+            "b": "ta'minlash"
+          }
+        },
+        {
+          "id": 41,
+          "type": "open",
+          "question": "'Bo'lib o'tgan ma'ruzada faqat ta'lim sifatini oshirish xususida so'z yuritilmadi, balki muammoning yuzaga kelish sabablari hamda uni bartaraf etish usullari ham atroflicha tahlil qilindi.' a) tobelantirib bog'lagan yordamchi; b) teng bog'lagan yordamchi.",
+          "answer": {
+            "a": "xususida",
+            "b": "balki"
+          }
+        },
+        {
+          "id": 42,
+          "type": "open",
+          "question": "Zahri hajr ichkali dermenki, qilay ishqin tark, / Aytgandek kishi muhlik maraz ichra hazayon. a) umumiy mazmundagi badiiy san'at; b) ajratilgan so'zlardagi san'at.",
+          "answer": {
+            "a": "tamsil",
+            "b": "tazod"
+          }
+        },
+        {
+          "id": 43,
+          "type": "open",
+          "question": "...ohi otashnokidur. / ...jismining xoshokidur. a) raviy; b) qofiya turi.",
+          "answer": {
+            "a": "k",
+            "b": "muqayyad"
+          }
+        },
+        {
+          "id": 44,
+          "type": "open",
+          "question": "Siymni sochquchi mingdin birdur, / O'zgalarning ishi keldi termak... a) qanday fazilat ulug'langan? b) 'siym' so'zi ma'nosi.",
+          "answer": {
+            "a": "saxiylik",
+            "b": "kumush, pul, boylik"
+          }
+        },
+        {
+          "id": 45,
+          "type": "essay",
+          "question": "Maktab yoshidan moliyaviy savodxonlikni o'rgatish masalasi haqida esse.",
+          "answer": "Ijodiy yozma ish (publitsistik uslubda, 3 qismdan iborat esse)"
+        }
+      ]
+    },
+    {
+      "variant_id": 5,
+      "name": "DIAGNOSTIK TEST-1 — Mo'minov & Xalilov (2026)",
+      "authors": [
+        "Furqat Mo'minov",
+        "Xalilov (@Dehqonobod_filologiya & @Til_va_adabiyot_Xalilov)"
+      ],
+      "answer_source": "Barcha 1-44 savollar to'liq yechildi",
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "question": "Imloviy jihatdan to'g'ri yozilgan so'zlarni ko'rsating.",
+          "options": {
+            "A": "klaviyatura, internet, auditoriya",
+            "B": "kislorod, kompozitor, akkaunt",
+            "C": "diogramma, biologiya, olimpiada",
+            "D": "anomal, notariyus, intellekt"
+          },
+          "answer": "B"
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "question": "Imloviy jihatdan to'g'ri yozilgan so'zlar qatorini toping.",
+          "options": {
+            "A": "sarf-qil, aytdi-qo'ydi, veb-sahifa",
+            "B": "dam-badam, darbadar, ro'baro'",
+            "C": "issiqsevar, multi-media, qizigandan qizidi",
+            "D": "bo'yinbog', oyinayi-jahon, bir qancha"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 3,
+          "type": "mcq",
+          "question": "Nutqda 'oshmoq' so'zi bilan o'zaro almasha oladigan ma'nodosh so'zlarni ko'rsating. 1. O'tmoq, og'moq; 2. Qimmatlamoq; 3. Zo'raymoq, kuchaymoq; 4. Sakramoq; 5. Achimoq; 6. Ketmoq.",
+          "options": {
+            "A": "1, 3, 4, 5",
+            "B": "2, 3, 4, 5",
+            "C": "1, 2, 3, 6",
+            "D": "1, 2, 3, 5"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 4,
+          "type": "mcq",
+          "question": "O'zaro ma'nodoshlik hosil qila oladigan so'zlarni belgilang.",
+          "options": {
+            "A": "chakana, ulgurji, ko'tara",
+            "B": "jajji, shirin, yuzaki",
+            "C": "arang, tor, kalta",
+            "D": "sekin, asta"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 5,
+          "type": "mcq",
+          "question": "Qaysi qatorda so'z qo'llash bilan bog'liq uslubiy xatolik mavjud?",
+          "options": {
+            "A": "Insof va adolat bilan ishla, haqlikni nohaqlikdan farqla.",
+            "B": "Boshingga tushajak savdoga sabrsizlik qilma, toqatli bo'l.",
+            "C": "U musobaqada baxslashdi va birinchi o'rinni oldi.",
+            "D": "Boshlagan ishingni sobitlik bilan yakunla, serg'ayrat bo'l."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 6,
+          "type": "mcq",
+          "question": "Berilgan so'zlar va ularning ma'nolari xato izohlangan javobni aniqlang.",
+          "options": {
+            "A": "Sazoyi — vatanidan uzoqda darbadar kezuvchi g'arib",
+            "B": "Savdoyi — biror kimsa yoki narsa dardida esdan oqqan",
+            "C": "Sazo — qilmishiga yarasha oladigan tanbeh, ta'zir, dashnom",
+            "D": "Sargardon — bekorga ovorayi sarson bo'lib yurgan..."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 7,
+          "type": "mcq",
+          "question": "Quyidagi gapda ishtirok etgan qo'shimchalar haqidagi to'g'ri hukmni toping ('Sabr toqatli odamning istagan narsaga erishishiga ham bardoshi yetadi...').",
+          "options": {
+            "A": "So'z yasovchi qo'shimchalarning barchasi bir xil so'z turkumlariga qo'shilgan.",
+            "B": "O'zaro omonim bo'lgan fe'lning munosabat qo'shimchalari qatnashgan.",
+            "C": "Faqat uch o'rinda fe'lning vazifa shakllarining qo'shimchalari qatnashgan.",
+            "D": "Munosabat shakllarining to'rt turi qatnashgan."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 8,
+          "type": "mcq",
+          "question": "Har uchala gapda ishtirok etgan fe'l shakllarini toping.",
+          "options": {
+            "A": "2 va 6",
+            "B": "1, 2, 3",
+            "C": "3, 4",
+            "D": "1, 2, 5"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 9,
+          "type": "mcq",
+          "question": "Gapdagi otlar haqidagi to'g'ri hukmni toping ('Muzey va ko'rgazmada koshinkorlar tomonidan nafis qilib bezatilgan mis ko'za, lagan va sopol buyumlar...').",
+          "options": {
+            "A": "Otlarning tuzilishiga ko'ra ikki turi qatnashgan.",
+            "B": "Barcha yasama otlar shaxs va faoliyat-jarayon otlari ishtirok etgan.",
+            "C": "Sodda va yasama narsa otlari qatnashgan.",
+            "D": "Faqat shaxs va narsa otlari qatnashgan."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 10,
+          "type": "mcq",
+          "question": "Gapdagi so'zlarning mazmun va grammatik jihatdan bog'lanishi to'g'ri ko'rsatilgan javobni aniqlang.",
+          "options": {
+            "A": "Osuda o'rmonlar, tasvirlangan suratlar",
+            "B": "Suratlarda jilolanadi, tog'lar jilolanadi",
+            "C": "Tabiat jozibasi, azim tog'lar",
+            "D": "Daryolar va tog'lar, tabiat jilolanadi"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 11,
+          "type": "mcq",
+          "question": "Quyidagi gap haqidagi xato hukmni toping ('Yashamoq va so'zlamoq yeyishdan maqsad, / Yeyish maqsad emas yashashdan minba'd.').",
+          "options": {
+            "A": "Har ikkala sodda gapda ega ishtirok etgan.",
+            "B": "Har ikkala gapda ot kesim qatnashgan.",
+            "C": "Ega uyushgan bo'lakka tobelangan.",
+            "D": "Kesimlar bir xil so'z turkumidagi so'z bilan ifodalangan."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 12,
+          "type": "mcq",
+          "question": "Quyidagi nechta gaplarda tinish belgisining xato qo'llanilishi kuzatiladi?",
+          "options": {
+            "A": "1, 2, 3",
+            "B": "1, 2",
+            "C": "2, 3",
+            "D": "1, 3"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 13,
+          "type": "mcq",
+          "question": "Bayt haqidagi to'g'ri hukmni aniqlang ('Xasta ko'nglum za'farin angla afg'onim ko'rub, / Hajr aro g'am chekib bu holi giryonim ko'rub...').",
+          "options": {
+            "A": "r undoshi raviy vazifasida kelgan.",
+            "B": "Baytda muqayyad qofiya qo'llangan.",
+            "C": "Yoyiq radif ishtirok etgan.",
+            "D": "n undoshi raviy bo'lib kelgan."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 14,
+          "type": "mcq",
+          "question": "Quyidagi she'riy parcha haqidagi to'g'ri hukmni toping ('Ikki zulfung to'lg'onur har dam sabo tahrikidin, / Ikki hindu nag'ma birla zohir etgandek usul.').",
+          "options": {
+            "A": "Sabo, ya'ni shamol jonlantirilgan.",
+            "B": "Yorning zulfi hinduga o'xshatilgan.",
+            "C": "Zulf va sabo bir-biriga qarshilantirilgan.",
+            "D": "Yorning zulfi tong shamoliga o'xshatilgan."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 15,
+          "type": "mcq",
+          "question": "Chexovning 'Garov' hikoyasining asosiy g'oyasiga mos keladigan fikrni ko'rsating.",
+          "options": {
+            "A": "muallif asar orqali inson hayot ekan, o'zligini anglashga, komillik sari intilishga undaydi.",
+            "B": "Yozuvchi asari bilan o'lim jazosi va umrbod qamoq jazosining tengligini ko'rsatadi.",
+            "C": "muallif insonni umrbod erkinligidan mahrum qiluvchi jazolar eng vahshiy jazolar ekanligini ta'kidlaydi.",
+            "D": "Yozuvchi asar g'oyasi orqali insonni erkidan ayiruvchi qonunlarni joriy qilgan hukumatdan norozi ekanligini ifodalaydi."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 16,
+          "type": "mcq",
+          "question": "'Asror bobo' hikoyasi haqidagi xato hukmni toping.",
+          "options": {
+            "A": "Ikkinchi jahon urushi sabablari, oddiy insonlarning o'y-xayolida tasvirlanadi.",
+            "B": "Front ortida zahmat chekib xizmat qilayotgan, o'z insoniylik burchini bajarayotgan odam obrazi yoritilgan.",
+            "C": "Oqpodshoning mardikorlik siyosati tufayli boshiga turli qiyinchiliklar tushgan inson taqdiri tasvirlangan.",
+            "D": "urush hali yetib kelmagan bo'lsa-da, uning zararlaridan mosuvo qolmagan odamlar hayoti tasvirlangan."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 17,
+          "type": "mcq",
+          "question": "'Garov' hikoyasi haqidagi noto'g'ri hukmni toping.",
+          "options": {
+            "A": "tutqunlik va mutolaa orqali huquqshunos boy bo'lish va obro'ga erishish mumkinligini tushunib yetdi.",
+            "B": "Huquqshunos qamoqdan belgilangan vaqtdan oldin qochib ketgani uchun garov pulidan mahrum bo'ldi.",
+            "C": "Tutqunlikda ko'p mutolaa qilib, aqlli odam darajasiga ko'tarilgan.",
+            "D": "Tutqunlikning birinchi yillarida huquqshunos vaqt o'tkazish uchun mutolaa qilgan."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 18,
+          "type": "mcq",
+          "passage": "Qunduz haqida ilmiy-ommabop matn",
+          "question": "Matn mazmuniga mos to'g'ri fikrni toping.",
+          "options": {
+            "A": "Qunduzlar suvda yashashga moslashgan.",
+            "B": "Ular o'ljalariga quruqlikda hujum qilishadi.",
+            "C": "Qunduzlarning uzunligi yarim metrdan oshadi.",
+            "D": "Qunduzlar faqat kasal baliqlarni tutib yeydi."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 19,
+          "type": "mcq",
+          "question": "Matn mazmunida aks etmagan ma'lumotni toping.",
+          "options": {
+            "A": "Ayrim mamlakatlarda qunduz go'shti ko'p iste'mol qilinadi.",
+            "B": "Qunduzlar hayoti davomida doimiy bir joyda yashamaydilar.",
+            "C": "Qunduzlarni haqiqiy suv sanitarlari deyish mumkin.",
+            "D": "Ovchilarning qunduzlar haqidagi fikri noto'g'ri bo'lib chiqqan."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 20,
+          "type": "mcq",
+          "question": "Matnda aks etgan ma'lumotni aniqlang.",
+          "options": {
+            "A": "Qunduzlar umri davomida bir marta ko'payadi.",
+            "B": "Qunduzlarning ko'zi yaxshi ko'rgani bois tunda ov qiladi.",
+            "C": "Qunduzlar yirik baliqlarni quruqlikda yeydi.",
+            "D": "Baliqlar bo'lmagan joyda qunduzlar yo'q bo'lib ketgan."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 21,
+          "type": "mcq",
+          "question": "Matn asosida keltirilgan to'g'ri fikrni belgilang.",
+          "options": {
+            "A": "Ona qunduz ma'lum davr bolalarini bir o'zi muhofaza qiladi.",
+            "B": "Qunduz bolalari nimjon bo'lgani uchun ularning ko'pi halok bo'ladi.",
+            "C": "Hozirgi kunda qunduzlarni ko'paytirish uchun maxsus sun'iy havzalar tashkil etilgan.",
+            "D": "Qunduzlar tunda ov qilgani uchun kunduzi inlariga berkinib dam oladi."
+          },
+          "answer": "A"
+        },
+        {
+          "id": 22,
+          "type": "mcq",
+          "question": "Raqamlab ko'rsatilgan qaysi qismda matnning mazmuniy tuzilishida uslubiy xatolikni yuzaga keltirgan jumla mavjud?",
+          "options": {
+            "A": "1",
+            "B": "4",
+            "C": "3",
+            "D": "2"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 23,
+          "type": "mcq",
+          "passage": "Aziz Nesin — 'Adabiyotsevar' (hikoya)",
+          "question": "Matn mazmuniga mos to'g'ri shakllantirilgan ma'lumotni toping.",
+          "options": {
+            "A": "Hukumat tomonidan bo'layotgan siyosiy bosim qoralanadi.",
+            "B": "Jamiyat kishilarining adabiyotga nopisandligi tanqid qilinadi.",
+            "C": "Har bir soha vakillarining adabiyotga yaqin bo'lishi ta'kidlanadi.",
+            "D": "Adabiyotdan yiroqlik insonni jaholatga yetaklashi ko'rsatilgan."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 24,
+          "type": "mcq",
+          "question": "Qaysi vaziyat Mo'min Akramning yolg'on gapirganini bilishga sabab bo'ldi?",
+          "options": {
+            "A": "Mo'min Akramning ayoli suhbatga aralashgani",
+            "B": "Rashod Nurining 'Choliqushi' asari haqidagi fikrlari",
+            "C": "Mo'min Akramning mualliflik asarlari haqidagi suhbati",
+            "D": "Aslida o'zining kasbi tadbirkorlik ekanligini aytgani"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 25,
+          "type": "mcq",
+          "question": "Naima Tarixiy kitobi bilan bog'liq parcha haqidagi to'g'ri hukmni toping.",
+          "options": {
+            "A": "Hashan Yektash bilan Naima Tarixiyning yaqin do'st ekanligi ko'rsatilgan.",
+            "B": "Hashan Yektash o'z suhbatdoshiga kim ekanligini ko'rsatib qo'ymoqchi bo'lgan.",
+            "C": "Hashan Yektashning kibrli va maqtanchoq insonligi ta'kidlangan.",
+            "D": "Naima Tarixiyning iste'dodli ijodkor ekanligi tasvirlangan."
+          },
+          "answer": "B"
+        },
+        {
+          "id": 26,
+          "type": "mcq",
+          "question": "Qanday sabab Mo'min Akram va Hashan Yektashni ichki ishlar komissari 'siyosiy jinoyatchilar' deb o'ylashiga olib keldi?",
+          "options": {
+            "A": "Komissarning adabiyot ilmidan yiroqligi",
+            "B": "Hashan Yektashning g'ayritabiiy ko'rinishi",
+            "C": "Mo'min Akramning ajnabiy nutqi",
+            "D": "Komissarning o'z kasbiga sinchkovligi, kasbiga sadoqati"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 27,
+          "type": "mcq",
+          "question": "Muallif Mo'min Akram O'zaner obrazini qanday badiiy unsur bilan ochib bergan?",
+          "options": {
+            "A": "Buyuk yozuvchilarning asarlari",
+            "B": "Qahramonning o'ziga xos nutqi",
+            "C": "Mualliflarning samimiy avtograflari",
+            "D": "Qahramonning hashamatli xonadoni va kutubxonasi"
+          },
+          "answer": "B"
+        },
+        {
+          "id": 28,
+          "type": "mcq",
+          "passage": "Alisher Navoiy g'azali ('Dema, ul chehrayi gulrang uzra chashmi jodudur...')",
+          "question": "G'azal matla'si haqidagi xato hukmni aniqlang.",
+          "options": {
+            "A": "Yorning ko'zlari ohuga tashbeh qilingan.",
+            "B": "Yorning Xo'tan yurtidan ekanligiga ishora qilingan.",
+            "C": "Ishtiqoq badiiy san'atining yuksak namunasi ifodalangan.",
+            "D": "Tanosub san'ati ma'no bo'yoqdorligini oshirishga xizmat qilgan."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 29,
+          "type": "mcq",
+          "question": "2-bayt mazmunida aks etmagan fikrni aniqlang.",
+          "options": {
+            "A": "Yorning qoshi ovchi qushga tashbeh qilingan.",
+            "B": "Qosh va ko'z tanosiblari baytdagi mazmunni yanada boyitgan.",
+            "C": "Yorning qoshlari ohuga qiyoslangan.",
+            "D": "Yor qoshining ov qilishi orqali tashxisning ajoyib namunasi yuzaga kelgan."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 30,
+          "type": "mcq",
+          "question": "G'azaldagi baytlar mazmuni xato ifodalangan javobni aniqlang.",
+          "options": {
+            "A": "Yorning kipriklari jonga qasd qiluvchi o'qlarga qiyoslangan.",
+            "B": "Yorning jonni oluvchi o'qlariga oshiqning ko'ngli nishon ekani mubolag'a qilingan.",
+            "C": "Yor labidan chiqqan so'zlar yoqut qutichasidan tushgan durlarga o'xshatilgan.",
+            "D": "Yorning parishon sochlari sunbullar chirmashib o'sayotgan daraxtga qiyoslangan."
+          },
+          "answer": "D"
+        },
+        {
+          "id": 31,
+          "type": "mcq",
+          "question": "6-baytda qatnashgan badiiy san'atlarni aniqlang.",
+          "options": {
+            "A": "tashbeh va tanosub",
+            "B": "ishtiqoq va tazod",
+            "C": "istiora va tashxis",
+            "D": "tazod va tashbeh"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 32,
+          "type": "mcq",
+          "question": "8-bayti haqidagi to'g'ri hukmni aniqlang.",
+          "options": {
+            "A": "Oshiqning yuzi ko'zgu kabi tiniq ekani bayon qilingan.",
+            "B": "Yorning go'zal chehrasi oshiqning tunini tongga aylantirishi ta'kidlangan.",
+            "C": "Oshiqning qalbi ko'zguga qiyoslangan.",
+            "D": "Yor taqdim etadigan tong ko'zgu kabi yorug' ekani bayon qilingan."
+          },
+          "answer": "C"
+        },
+        {
+          "id": 33,
+          "type": "matching",
+          "question": "Vatan! Bu so'z qalbiga titroq solmagan kishi bormi?!",
+          "answer": "F"
+        },
+        {
+          "id": 34,
+          "type": "matching",
+          "question": "Vatan — muqaddas zamin, shonli o'tmish, yorug' kelajakdir Vatan!",
+          "answer": "E"
+        },
+        {
+          "id": 35,
+          "type": "matching",
+          "question": "Vatan tuprog'ini ko'zga to'tiyo qilish lozim, uni sevish kerak ko'proq.",
+          "answer": "B"
+        },
+        {
+          "id": 36,
+          "type": "open",
+          "question": "Biror jihatdan birlashgan turarjoy va yordamchi binolar guruhi yoki shaharning alohida bir qismi / Shaharliklarga oid, mos — shakldosh so'zni yozing.",
+          "answer": "mavze"
+        },
+        {
+          "id": 37,
+          "type": "open",
+          "question": "'“Dunyo xudoning mulki, degan edi mashhur shoir, - Atrofing to'la tulki...”' — qaysi tinish belgisi xato qo'llangan?",
+          "answer": "tire (-)"
+        },
+        {
+          "id": 38,
+          "type": "open",
+          "question": "'Men kitobdagi masalani senga aytdim, ammo chivindek ham ta'sir qilmadi.' — qaysi qo'shimchani ko'makchi bilan almashtirib qo'llash mumkin?",
+          "answer": "-ni"
+        },
+        {
+          "id": 39,
+          "type": "open",
+          "question": "'O'rta Osiyo aholisi azaldan katta suv manbalari – daryo va anhorlar bo'ylab yoki bo'liq o'tloqli vodiylarda yashagan...' a) tobelanib bog'langan so'z; b) teng bog'langan so'z.",
+          "answer": {
+            "a": "yashagan",
+            "b": "bo'ylab"
+          }
+        },
+        {
+          "id": 40,
+          "type": "open",
+          "question": "'Bugun men sening uyingda qolsam maylimi? — Mayli, senikiga nima bo'ldi?' — ajratib ko'rsatilgan birlikning sintaktik nomini yozing.",
+          "answer": "kirish so'z (modal so'z)"
+        },
+        {
+          "id": 41,
+          "type": "open",
+          "question": "'Tushga yaqin yomg'ir tindi-yu, bulutlar orasidan ko'm-ko'k osmon va issiq yoz oftobi ko'rindi.' a) tobe bog'lashdagi yordamchi so'z; b) qo'shma gap bog'lovchisining grammatik ma'nosi.",
+          "answer": {
+            "a": "yaqin, orasidan",
+            "b": "zidlov bog'lovchisi"
+          }
+        },
+        {
+          "id": 42,
+          "type": "open",
+          "question": "Lablaringdin jon olurda barcha el quldur sanga, / Jon berurda bir qulung yo'q... a) sinonim so'zlar orqali yuzaga kelgan san'at; b) so'zlarni almashtirib qo'llash san'ati.",
+          "answer": {
+            "a": "tanosub",
+            "b": "tardi aks"
+          }
+        },
+        {
+          "id": 43,
+          "type": "open",
+          "question": "Yo'l necha tuz, yo'lchig'a maqsad qariyb / tushsa yiroq, yo'q ajib. a) raviy; b) qofiya turi.",
+          "answer": {
+            "a": "b",
+            "b": "muqayyad"
+          }
+        },
+        {
+          "id": 44,
+          "type": "open",
+          "question": "Navoiy qit'asi ('Navoiy, tiling asrag'il zinhor...'). a) O'q obrazi orqali bayon qilingan xususiyat; b) Xo'roz obrazi orqali bayon qilingan xususiyat.",
+          "answer": {
+            "a": "tilni tiyish (kamgaplik)",
+            "b": "bemavrid gapirish (o'rinsiz so'zlash)"
+          }
+        },
+        {
+          "id": 45,
+          "type": "essay",
+          "question": "Milliylik kunining joriy qilinishi va milliy liboslarning omma orasida tatbiq qilinishi haqida esse.",
+          "answer": "Ijodiy yozma ish (publitsistik uslubda, 3 qismdan iborat esse)"
+        }
+      ]
+    }
