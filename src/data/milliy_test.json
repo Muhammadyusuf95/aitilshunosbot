@@ -11423,6 +11423,621 @@
   "answer": "a) tobut; b) kasal",
   "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
   "javob_turi": "yechilgan"
- } 
+ },
+ {
+    "id": "ms_rash9ap_1",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Imloviy jihatdan to'g'ri yozilgan so'zlar qatorini toping.",
+    "options": [
+      "dovruq, kuydurgi, sovuqmijoz",
+      "antivirus, margimush, sehr-jodu",
+      "gastrit, talluqli, pingvin",
+      "kulliyot, mavxumlik, qo'raboshi"
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_2",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Imloviy jihatdan xato yozilgan so'z qatnashgan gapni toping.",
+    "options": [
+      "Xalqaro Olimpiya Qo'mitasi sport orqali xalqlar o'rtasida do'stlik va tinchlikni mustahkamlashni asosiy maqsad qilib qo'ygan.",
+      "Ichki ishlar vazirligi hamda Madaniyat va sport ishlari vazirligi yoshlar o'rtasida sog'lom turmush tarzini targ'ib qilish bo'yicha hamkorlikda tadbirlar o'tkazmoqda.",
+      "Mudofaa Vazirligi mamlakat xavfsizligini ta'minlash va harbiy xizmatchilarning tayyorgarligini oshirish bilan shug'ullanadi.",
+      "\"Kamalak\" matbaa birlashmasi darsliklar, bukletlar va boshqa bosma mahsulotlarni zamonaviy texnologiyalar asosida chop etadi."
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_3",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Qaysi javobdagi so'zlar o'zaro muvofiqlashtirilmagan?",
+    "options": [
+      "A (baland/balo, usta, epchil)",
+      "B (ayon, ravshan, raso)",
+      "C (notanish, noo'rin, notavon)",
+      "D (o'ksiz, ojiz, zabun)"
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_4",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "O'zaro ma'nodoshlik hosil qila oladigan so'zlar berilgan qatorni belgilang.",
+    "options": [
+      "A (Koridor — yo'lak)",
+      "B (Marshrut — yo'nalish)",
+      "C (Smart — yetakchi)",
+      "D (Chellenj — chorlov)"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_5",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Qaysi javobda qo'shimcha qo'llash bilan bog'liq uslubiy xatolik mavjud emas?",
+    "options": [
+      "Yoz mahali esimda: moshi siyrakli dukkaklab, qovog'i kech gullagan.",
+      "Hoy birodar, butun qishlog'imizda bitta Rajabiyimiz bor, xolos.",
+      "Abdulla birdan qutidonning og'zida ko'ringan yorug'likka qarab intildi.",
+      "Jonajon o'rtog'i Karima bilan hujralarida yuzma-yuz qolishga Munavvarni yuragi betlamas edi."
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_6",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Quyida keltirilgan gaplarning nechtasida uslubiy xatolik kuzatilmagan?\n\n1) Bundan qirq yilcha ilgari qishlog'imizda faqat bitta savodli kishi bor edi...\n2) Men shu yerdan lahm kovlab, besh kecha-yu besh kunduzda chiqaman, debdi.\n3) Mashina goh o'ngga, goh chapga sirg'anib, kutilmaganda chuqurchaga tushib qoldi.\n4) Huv anov, qoq tepadagi katta oq yulduzni Oltin qoziq deydilar.\n5) Go'sht so'rab kelganda, puling qani? deb surishtirmay, go'shtning satta yumshoq, lahim joyidan kesib berganman.",
+    "options": [
+      "bittasida",
+      "ikkitasida",
+      "uchtasida",
+      "to'rttasida"
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_7",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Quyidagi gapda ishtirok etgan so'zlarning morfem tarkibi haqidagi xato hukmni aniqlang.\n\nBilimli kishi zarur gapni so'zlaydi, so'zlaganda ham o'rnida so'zlaydi, keraksizini aslo gapirmaydi. Nodon esa karnaychining karnayiga o'xshaydi.",
+    "options": [
+      "Ushbu parchada lug'aviy shakl yasovchi qo'shimcha bilan shakldosh bo'la oladigan so'z yasovchi ishtirok etgan.",
+      "Ismlarning munosabat shakllari uch xil turkumdagi so'zlarga qo'shilgan.",
+      "Parchadagi so'z yasovchilarning barchasi bir xil turkumdagi asoslarga qo'shilgan",
+      "Ushbu parchada qo'shimchalarning uchala turi ham qatnashgan so'z ishtirok etgan."
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_8",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan parchada qatnashgan fe'llar haqida to'g'ri mulohazani belgilang.\n\nBeruniy, garchi umrida hech qachon ilmi nujum bilan shug'ullanmasa ham, sultonning iltimosini qaytarmadi. Saroydan qaytgach, munajjimlar yo'l-yo'rig'idan foydalanib, zoyicha tuzdi, hatto unga jinday tuzatishlar kiritib, sultonning ko'ngliga tasalli beruvchi so'zlar yozib yubordi.",
+    "options": [
+      "Barcha fe'llar bir xil nisbat shaklida ifodalangan",
+      "Tub va yasama fe'llar barchasi o'timsiz fe'l hisoblanadi",
+      "Fe'l vazifa shakllarining barcha turlari ishtirok etgan",
+      "Barcha fe'llar bir xil mayl shaklida ifodalangan"
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_9",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan gapda // belgisi o'rnida qaysi bog'lovchi vositani qo'llash mumkin?\n\nEkologiya tabiatni o'rganadigan fan // atrof-muhit va tirik organizmlar o'rtasidagi bog'liqlikni tahlil qiladi.",
+    "options": [
+      "ya'ni",
+      "balki",
+      "yoki",
+      "hamda"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_10",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Ushbu gapdagi so'zlarning mazmun va grammatik jihatdan bog'lanishiga oid mos bo'lmagan mulohazani belgilang.\n\nQish yomg'iri tun bo'yi tinimsiz yog'ib, ko'chalarni suvga to'ldirdi, daraxtlar va uylar ustini oppoq tomchilar bilan qoplab, havoga yangi, musaffo hid bag'ishladi, odamlarning yuragida esa sokinlik va iliqlik hissini uyg'otdi.",
+    "options": [
+      "Tub va yasama so'zlar ham ohang ham bog'lovchi vosita yordamida so'z qo'shilmasini yuzaga keltirgan",
+      "Ham hokim ham tobe qism vazifasini bajargan to'ldiruvchi qatnashgan.",
+      "Faqat kelishik va ohang yordamida hosil bo'lgan tobe bog'lanishlar qatnashgan.",
+      "Ushbu gapdagi bo'laklar kesimga ham bilvosita, ham bevosita tobelangan."
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_11",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan parcha haqidagi hukmlardan nechtasi to'g'ri ifodalangan?\n\nLatipov: \"Uni tezroq oyoqqa turg'izmasak bo'lmaydi. Aprelda Chimqo'rg'on komandasi bilan musobaqa qilamiz. Eshmat darvozabonsiz komandamizning changi chiqadi\", - deyapti.\n\n1) Ega vazifasida qo'llangan atoqli ot qatnashgan;\n2) Uyushiq bo'laklarning kesimga bevosita tobelanishi kuzatilgan;\n3) Muallif gapida sodda fe'l kesim qo'llangan;\n4) Ushbu parchada ibora bilan ifodalangan kesim qatnashgan;\n5) Shaxsi (egasi) ma'lum gap ishtirok etgan;\n6) Aniqlovchi vazifasida qo'llangan ravish qatnashgan.",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "to'rttasi"
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_12",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Ushbu parchada tinish belgilarining qo'llanilishiga oid to'g'ri mulohazani aniqlang.\n\n\"Tatyana to'g'ri aytadi, dedi Komiljon Ernazar akaga \"jiddiy\" qarab, Dadajon akaning ishi chorva, joyi - yaylov!\"",
+    "options": [
+      "Tiredan ajratilgan bo'lakni hosil qilishda ishlatilgan.",
+      "Verguldan faqat bir xil maqsadda foydalanilgan.",
+      "Qo'shtirnoq ikki xil maqsadda ifodalangan",
+      "Undov belgisidan so'roq-buyruq gapni ifodalashda foydalanilgan."
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_13",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "\"Ot egasi\" hikoyasi haqida berilgan NOTO'G'RI hukmni aniqlang.",
+    "options": [
+      "Asarda ayanchli taqdir tufayli yostig'i qurigan qahramon iztiroblari tasvirlangan",
+      "Hukumat qonunlarini ro'kach qilib, o'z qishloqdoshini qadrli otidan judo qilgan leytenatning qilmishlari qoralangan.",
+      "Qadrdonlardan judo bo'lgach, qalb jarohatlariga tug'ilgan qishlog'i, kasbiga bo'lgan muhabbati bilan malham topgan qahramon holati tasvirlangan",
+      "Leytenentdan alamini olish uchun o'z otini o'ldirgan va uyidan bosh olib chiqib ketgan obraz tasvirlangan."
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_14",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "\"Oltin zanglamas\" romanidan olingan Sodiq hamda qo'rboshi Dilovarxo'janing suhbati keltirilgan parchani o'qing.\n\nsiz bilan bitta-yarimta ola emas, xalq kurashgan, butun xalq. Xalq nima ekanini bilasizmi? dovul! har qanday to'siqni yo'lidan olib tashlashga qodir! hali ichimizdan ola chiqib yengilganmiz deng? ha, to'p, xalq kurashgan ekan, xalq bilan birga ekansiz, nega endi bu yerda o'tiribsiz?\n\nUshbu parchaning mazmuni qaysi javobda to'g'ri izohlangan?",
+    "options": [
+      "Agar xalq bir maqsad yo'lida birlashsa, hech qanday kuch unga qarshi chiqa omasligi tasvirlangan",
+      "Bosmachilarning oddiy xalqqa bo'lgan nafrati ochib berilgan.",
+      "Dilovarxo'janing nutqidan sho'ro tuzumining ikkiyuzlamachiligini, xalq boshiga solgan kulfatlarni bilib olish mumkin.",
+      "Milliy ozodlik kurashining g'oyaviy maqsadini tushunmagan shaxslarning davlatga qarshi isyoni tanqid qilingan"
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_15",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "Abdulla Oripovning \"Ranjkom\" asari haqidagi noto'g'ri ma'lumotni toping.",
+    "options": [
+      "Rais-ijodkor davr siyosatini ushbu obraz orqali ochib bergan",
+      "Farrosh to'dadagilarga qarshi turolgan, ularning qilayotgan ishlari noto'g'ri ekanligini bilgan obraz",
+      "Ranjkom-bu nom ostida siyosat biz o'ylagandek qotil emasligi, insonlarning dardini eshitadiganlar borligi asar mazmunini yoritgan",
+      "asarda barqaror hukumatning shaxslarga ko'rsatgan \"ishlari\" yoshlarning kelajagiga ta'sir etishi olim misolida namoyon bo'ladi"
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_16",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "Qaysi javobdagi badiiy talqin \"Tushda kechgan umrlar\" asariga xos emas?",
+    "options": [
+      "Afg'on urushining odamlar boshiga solgan kulfati va uning ayanchli oqibatlari ochib berilgan",
+      "Mamlakatimiz mustaqillikka erishgan keyingi yillardagi ijtimoiy hayot yirik planda tasvirlanadi",
+      "\"o'zbek ishi\" bilan xaspo'shlagan jinoyatning asl ildizlari fosh qilingan",
+      "Vaqti kelganda millatdoshlarini ayamay qatag'on qilgan o'zi muhabbat qo'ygan tuzumga xizmat qilgan"
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_17",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "\"Molxona\" asarida inqilobning boshlanishiga asosiy turtki bo'lgan omil nima edi?",
+    "options": [
+      "Oziq-ovqat tanqisligi",
+      "Tenglik haqidagi mafkuraviy da'vat",
+      "Ularga qilingan tashqi tahdid",
+      "Hayvonlar o'rtasidagi ichki nizo"
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_18",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "matn": "Fil sutemizuvchilar ichida eng yirik quruqlik hayvoni hisoblanadi. Uning tanasi kuchli, suyaklari yo'g'on, mushaklari rivojlangan. Filning uchta asosiy turi mavjud: Afrika savanna fili, Afrika o'rmon fili va Osiyo fili. Ularning har biri tuzilish, tarqalish va ekologik xatti-harakatlari bilan farqlanadi. 1) Afrika savanna fili eng yirigi bo'lib, erkaklarining bo'yi 3,3 metrdan oshadi. Osiyo filining quloqlari kichikroq, boshi dumaloqroq, o'rmon filining tanasi esa ixchamroq bo'ladi.\n\nFilning eng muhim anatomiya xususiyati - bolg'acha shaklidagi o'zgargan burun, ya'ni xartumdir. 2) Xartum minglab nerv uchi va mushaklardan tashkil topgan. U nafas olish, hid bilish, suv ichish, buyum ko'tarish va hatto o'zaro muloqotda foydalaniladi. Fil xartumi yordamida katta shoxlarni sindirishi yoki yerda yotgan mayda narsani olishi mumkin.\n\nFilning yana bir o'ziga xos a'zosi marvarid tusli uzun shoxlari. Bu shoxlar aslida o'zgargan o't tishlardir. Ular bilan daraxt po'stlog'ini kavlash, yer qazish, himoyalanish va ijtimoiy mavqe ifodalash mumkin. Afrika filining erkak va urg'ochilarida shox bo'lishi mumkin, Osiyo filida esa ko'pincha faqat erkaklarda uchraydi.\n\n3) Filning miyaning hajmi ham juda katta. Bu ularga murakkab ijtimoiy munosabatlarni boshqarish, uzoq masofalardagi suv manbalarini eslab qolish va guruh ichida ro'y beradigan hodisalarni idrok etish imkonini beradi. Tadqiqotlar fillarning murakkab xotiraga ega ekanini ko'rsatadi. Ular yillar davomida ko'rmagan joyni eslab, qurg'oqchilik davrida aynan o'sha hududga qayta oladi.\n\nFillar katta oilaviy guruhlarda yashaydi. Ularning ijtimoiy tuzilmasi matriarxal bo'lib, guruh boshida tajribali urg'ochi - matriarx turadi. U yo'l tanlash, xavfsizlikni ta'minlash va guruh harakatini boshqarishda muhim rol o'ynaydi. Erkak fillar balog'atga yetgach, ko'pincha guruhni tark etadi va yakka yoki kichik erkaklar guruhlari tarkibida yashaydi.\n\nFilning asosiy ozuqasi o'simliklar. Ular kuniga 150 kilogramm atrofida oziq iste'mol qilishi mumkin. Ratsioniga o't, barg, shoxcha, daraxt po'stlog'i va mevalar kiradi. Suv esa fil hayotida muhim ahamiyatga ega. Ularning kattaligi sababli tanani sovutish, terini nam saqlash va ovqat hazmini yaxshilash uchun ko'p suv talab etiladi. Kattalar bir kunda 150 litrgacha suv ichishi kuzatilgan (National Geographic).\n\nFillar ko'payish jarayonida uzoq homiladorlik davriga ega. Urg'ochi fil 22 oy davomida homila ko'taradi. Bu sutemizuvchilar ichida eng uzun muddatlardan biridir. Tug'ilgan bolalar kuchli bo'lib, tez bir oy ichida yurishni mukammal o'rganadi. 4) Fillar katta-katta oila guruhlari bo'lgan holda yashashadi.\n\nEkologik jihatdan fil o'rmon va savanna tizimlarida muhim rol o'ynaydi. U daraxtlarni yiqitib yoki po'stlog'ini yeyish orqali landshaftning qayta shakllanishiga ta'sir qiladi. Bu esa boshqa hayvonlar yashashi uchun muhit yaratadi. Shuning uchun filni \"ekotizim muhandisi\" deb baholashadi.\n\nBugungi kunda fillar aholisi kamayib bormoqda. Asosiy xavf omillari yashash hududlarining qisqarishi, noqonuniy ov va fil suyagi savdosidir. IUCN ma'lumotlariga ko'ra, Afrika filining ko'p turlari xavf ostida turibdi. Muhofaza tadbirlari ularning tabiiy muhitini saqlash, ovni nazorat qilish va mahalliy jamoalarga ekologik tushunchalar berishni o'z ichiga oladi.",
+    "question": "Matn mazmuniga XOS ma'lumotni aniqlang.",
+    "options": [
+      "Filning o'ziga xos a'zolaridan biri marvarid tusli uzun shoxlari.",
+      "Fillar kichik guruhlarda yashaydi.",
+      "Uning xartumi baquvvat, suyaklari yo'g'on, mushaklari rivojlangan.",
+      "Har bir fil kuniga 150 litrgacha suv icha oladi."
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_19",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Matn mazmuniga mos shakllantirilmagan ma'lumotni aniqlang.",
+    "options": [
+      "Afrika savanna fili eng kichigi hisoblanib, uning bo'yi 3,3 metrga yetadi.",
+      "Fillar murakkab xotiraga ega bo'lib, qurg'oqchilik paytida yillar davomida ko'rmagan joyiga bora oladi.",
+      "Fillar daraxtlarni yiqitib yoki po'stlog'ini yeyish orqali landshaftning qayta shakllanishiga ta'sir qiladi.",
+      "Filning tug'ilgan bolalari bir oy ichida yurishni mukammal o'rgana oladi."
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_20",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Moslashtiring.\n\n1) Filning ovqatlanish ratsioniga o't, barg, shoxcha, daraxt po'stlog'i va mevalar kiradi.\n2) Fillar aholisi kamayishining asosiy omillaridan biri yashash hududlarining qisqarishidir.\n3) Osiyo filining faqat erkaklarida shoxlar uchraydi.\n4) Erkak fillar voyaga yetgach, ayrim hollarda guruhni tark etadi.\n\na) to'g'ri; b) noto'g'ri",
+    "options": [
+      "a: 1, 2; b: 3, 4",
+      "a: 1, 2, 3; b: 4",
+      "a: 1, 3; b: 2",
+      "a: 2, 4; b: 3"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_21",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Raqamlab ajratib ko'rsatilgan qaysi gap matnning mazmuniy qurilishida uslubiy g'alizlikni keltirib chiqarmoqda?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_22",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Fillar nima sababdan ko'p suv ichishmaydi? (Matn asosida: ko'p suv talab etilish sabablaridan birini aniqlang)",
+    "options": [
+      "Ko'p ovqat yegani uchun",
+      "Tanani sovutish uchun",
+      "Terini namlash uchun",
+      "Ovqat hazmini yaxshilash uchun"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_23",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "matn": "O'.Genri. So'nggi barg (hikoya)\n\nSuye va Jonsi dugonalar. Ular Nyu-Yorkda katta uyda yashashadi. Suye Meyn shtatidan, Jonsi Kaliforniya shtatidan kelishgan. Suye Jonsiga qaraganda qoruvli. Jonsining jussasi kichkina, qarashlari o'ychan, ko'zlari katta, sochlari uzun, qorachadan kelgan qiz. Ular san'at va musiqaning, she'riyatning shaydosi, orzu qilishni, xayol surishni yoqtirishadi. Biri rasm chizishga, biri esa mashhur artist bo'lishga qaror qilishgan. Pullari ko'p bo'lmasa-da, lekin o'zlari yosh va orzulari bisyor. Kuz kunlarining birida Jonsi kasal bo'lib qoldi. Uni goh isitma zaptiga olar, goh sovuqdan \"qalt-qalt\" titrardi. U tez-orada cho'pday ozib ketdi. Bir hafta o'rnidan turmadi. Bir kuni doktor Suyega: \"Men sen bilan gaplashmoqchiman. Dahlizga chiqib tur\", dedi. Suye dahlizga chiqqach, doktor unga dedi: \"Suye, dugonangning ahvoli yomon. Bu dori-darmonlar yordam bermayapti. U tushkunlikka tushib ketgan. Sening yordaming kerak\". Shunday deb doktor ketdi. Suye xonaga kirdi. Jonsi derazadan tashqariga, kulrang devorli uyga qarab yotardi. Uni hech narsa qiziqtirmas, \"churq\" etib og'iz ochmas, kun sayin ko'zlaridagi umid so'nib borayotgandi.\n\nDoktor ko'proq sho'rva, iliq sut ichishing, mevalardan yeyishing kerakligini aytdi, dedi Suye. Lekin Jonsi uni eshitmadi. U sanardi: \"O'n ikki\". Birozdan so'ng \"O'n bir\", dedi. Keyin: \"O'n, to'qqiz...\".\n\nSuye Jonsi nimanidir sanayotganini angladi. U derazadan tashqariga qaradi, lekin tashqarida sanaladigan hech narsani ko'rmadi. Tashqarida bog' va tosh devor bor, xolos. Daraxtlarda esa sariq va jigarrang barglar diydirab turibdi.\n\nSakkiz, dedi Jonsi. Uch kun ilgari yuztacha edi, men ularni sanay olmasdim. Ammo hozir men ularni ko'rayapman. Sakkizta qoldi.\n\nSakkizta nima, azizim? Ayt menga!\n\nBarglar, pechak gulniki. Qachon so'nggi barg uzilsa, mening jonim ham uziladi.\n\nLekin sen tezda tuzalib ketasan. Jonsi, kel, iltimos, shu barglar haqida o'ylamaslikka harakat qil. Men rasmingni chizib tugatdim. Agar sota olsam, senga yaxshi mevalar olib kelaman.\n\n1] Yo'q meva sotib olma, men ularni yeyishni xohlamayman, dedi Jonsi. O'ylashni ham, kutishni ham xohlamayman, faqat o'lishni istayman.\n\nJonsi, iltimos, unday dema.\n\nHa, Suye, bilaman. Men qachon so'nggi barg uzilsa, jonim ham uzilishini bilaman. Suye hech narsa demadi. U nima deb javob berishini bilmasdi. U unsiz yig'lardi. Keyin dahlizga chiqdi va ovozini chiqarib yig'lab yubordi. Uning yig'laganini qari Berman ko'rib qoldi. Qiz Bermanga Jonsi haqida so'zlay ketdi. Berman ham kambag'al edi. U mashhur rassom bo'lish orzusida yurar, ammo qirq yil o'tibdiki, orzusi ushalmadi. Hozir yoshi oltmishda. Ba'zida rasmlarini sotib kun ko'radi, hech biri ikki bo'lmagan. U Suye va Jonsini yaxshi ko'rardi.\n\nUlarga yordam bergisi keldi. 2]\"Men unga shoh asarimni tuhfa etaman\", dedi ichida Berman va kichkina xonaga, Jonsining oldiga kirib ketdi...\n\nU betob, dedi Suye. Hali o'ziga kelgani yo'q, ahvoli og'ir. U tugab borayotgan pechakgul barglarini sanayapti. Qachon so'nggi barg uzilsa, mening ham jonim uziladi, deb o'ylayapti.\n\nSuye va Berman xonaga kirganlarida Jonsi uxlab yotardi. Berman pechakgulga tikilib qoldi va hech narsa demay chiqib ketdi.\n\nTun bo'yi yomg'ir yog'di, kuchli shamol turdi. Suye uxlayotgan Jonsiga yaqinroq o'tirdi, u tongga qadar uxlamadi. Jonsi uyg'onib, tashqariga qaradi. U ham derazadan tashqariga boqdi. Bittagina pechakgul bargi qolganini ko'rdi.\n\nBu eng so'nggisi, dedi Jonsi. Men kechasi qattiq shamol bo'lganini sezdim, lekin nimaga uzilib ketmaganiga hayronman. Buni hozir tushundim, mening umrim tugashiga ozroq vaqt bor hali.\n\nOh, Jonsi, dedi Suye. Men sensiz nima qilaman? Ammo Jonsi hech narsa demadi.\n\nKun sekin o'tardi. Har daqiqa bir soatdek. Kun botgach, yana shamol turdi, sovuq kuz yomg'iri yog'a boshladi. Tun bo'yi yomg'ir yog'di, ertalab ikkala qiz derazadan tashqariga qarashdi. Barg bor edi!\n\nJonsi uzoq tikildi.\n\nMen tuni bilan shamol bo'lganini sezdim, ammo bu mittigina jasur barg shamol bilan kurashdi. Suye, meni kechir. Bu so'nggi barg mening hayotim uchun kurashganga o'xshaydi, dedi Jonsi.\n\nPeshindan so'ng doktor keldi: \"Jonsi, agar qattiq kurashsang, albatta, dardni yengasan. Men hozir bir rassomning oldidan kelayapman. Uning ismi Berman, u keksayib qolgan, lekin tetik ekan\", dedi doktor.\n\nBir necha kundan keyin Suye Jonsining yotog'iga kirdi va yoniga borib o'tirdi.\n\nMen senga hozir bir narsa aytaman, azizim, dedi u. Janob Berman bugun kasalxonada vafot etibdi. Xonasida uning sariq va yashil rangda chizgan rasmlarini ko'rdim. O'sha qorong'i tunda Berman devorning orqasiga pechak gul rasmini chizgan ekan. Bu so'nggi barg uning shoh asari!",
+    "question": "Asarning umumiy mazmuniga mos javobni belgilang.",
+    "options": [
+      "Jamiyatda san'at ahlini, haqiqiy iste'dod egalarini qanchalik qadrsizlanishi bosh g'oya sifatida olingan.",
+      "Insonning qanchalik o'z kasbining mohir ustasi ekanligini birgina kichik hodisa ochib berilgan.",
+      "Yashashga bo'lgan umidsizlik aslida insonni tamom qilishi, arzimas narsalar ham insonga hayot uchun ilinj berishi asl mazmun sifatida olingan.",
+      "Yashashga bo'lgan umidning sababchisi kimdir bo'lishi mumkinligi, insoning o'zi esa hech narsaga harakat qilmasa ham, qayerdandir, albatta, najot kutishi kerakligi."
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_24",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Berman obraziga mos bo'lmagan javobni aniqlang.",
+    "options": [
+      "O'zining oliy maqsadini hech qachon unutmagan va so'nggi damda bu maqsadini uddasidan chiqqan asar qahramoni.",
+      "Kim uchundir jonini qurbon qilishdan qo'rqmaydigan, o'zi uchun maqsadlaridan biri insonlarni jonini saqlab qolishligini ko'p ta'kidlagan shaxs.",
+      "Kimlargadir rasm sotish orqali o'z hayotini o'tkazib yuradigan obraz.",
+      "Qirq yil mo'y qalam tebratib ham omadi kelmagan asar qahramoni."
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_25",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "1] raqami bilan ajratib ko'rsatilgan jumla orqali anglashilgan ma'noni toping.",
+    "options": [
+      "O'zini hech narsa xohlamayotgandek ko'rsatishga urinishi.",
+      "Hayot unga qanday zarba berganini, u qanday ahvolda ekanini dugonasiga bildirish.",
+      "Dunyoda umidsizlikning eng yuqori pallasiga kelgan qahramon iztirobi.",
+      "Dunyoga to'ymay, eng katta orzusini amalga oshirolmay dunyodan o'tish alami."
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_26",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Syudi (Suye) obrazi haqida to'g'ri ta'rif berilgan qatorni aniqlang.",
+    "options": [
+      "Dugonasini umidsizlik o'chog'idan olib chiqish uchun harakat qilgan, ammo oxirlariga borib o'zi ham biroz umidsizlikka tushib horg'in holatga kelib qolgan qahramon.",
+      "Dugonasining sog'ligi uchun Bermen bilan til biriktirib, u uchun rasm chizib berishini iltimos qilgan obraz.",
+      "Jamiyatning turli sinovlaridan o'tgan va qiyinchilik hamda hukumat bee'tiborligidan aziyat chekkan san'at vakillaridan biri.",
+      "Yaqin insoni uchun o'zi uchun eng qadrli rasmni chizib, uni katta pulga pullash orqali yordam berishni istagan obraz."
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_27",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "2] raqami bilan ajratib ko'rsatilgan jumla orqali anglashilgan ma'noni toping.",
+    "options": [
+      "Asar qahramoning o'zining eng buyuk orzusini amalga oshirish vaqti kelganini sezish",
+      "Syudining jumlasidan kuchli ta'sirlanish va yordam uchun shoshish.",
+      "Qizlarni doim himoya qilib yurishdek mas'uliyatni qalban his qilish.",
+      "Kim uchundir kerakli bo'lish (manekenlik qilish orqali) u uchun zavq bag'ishlagani"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_28",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "matn": "Qildim ul oy ollida oshiqlig'im izhorini,\nMen anga sirrim dedim bilman aning asrorini.\n\nKo'z qarosin hal qilib ul oyg'a yozg'um nomaye,\nBore bu tazvir ila ko'rgay ko'zum ruxsorini.\n\nKo'zidin to jong'a yetman la'lidin bermas hayot,\nUl Masih o'ldum deganda tirgizur bemorini.\n\nHayfdurkim, rishtayi tasbih qilg'ay ahli zuhd,\nKufr zulfi ichra o'lgan xalqning zunnorini.\n\nOrazing davrin chekarda go'yiyo naqqoshi sun',\nMehr davri birla teng ochmish edi pargorini.\n\nTo'kma jominkim, balo sayli jahonni buzmasun,\nMast ko'rsang, zohido, dayri fano xammorini.\n\nEy Navoiy, shavqidin o'lsam imorat qilg'asen,\nTufrog'im birla muhabbat ko'yining devorini.",
+    "question": "G'azal matla'si haqida noto'g'ri hukmni toping.",
+    "options": [
+      "Baytda oshiq yorini erkalab nomlash orqali Istiora san'atini shakllantirgan.",
+      "Har ikki misrasida ham Ishtiqoq san'ati qo'llangan.",
+      "Oshiq sirlardan bexabarligidan shikoyati bayon qilingan.",
+      "Oshiq o'z muhabbatini yashirmay bayon qilgani izohlangan."
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_29",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "G'azalda qaysi o'xshatish mavjud emas?",
+    "options": [
+      "Ikki o'rinda yor oyga qiyoslangan.",
+      "Ma'shuqa Isoga qiyoslangan.",
+      "Yor yuzining aylanasi Quyosh aylanasiga o'xshatilgan.",
+      "Oshiq o'zini may ichuvchi, ichkilikka berilgan deya ta'riflaydi."
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_30",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "6-baytda quyidagi qaysi she'riy san'at mavjud emas?",
+    "options": [
+      "Tanosub",
+      "Istiora",
+      "Kalomi jome'",
+      "Nido"
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_31",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Quyidagi she'riy san'atlarning nechtasi g'azalda mavjud emas?\n\n1) Apostrofa - jonsiz narsaga murojaat qilish;\n2) Ruju - qaytish;\n3) Tashbih - biror narsani boshqa bir narsaga qiyoslash, o'xshatish.\n4) Takrir - so'zlarni takror qo'llash.",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "to'rttasi"
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_32",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Baytlar izohi to'g'ri tahlil qilingan qatorni belgilang.",
+    "options": [
+      "2-bayt: Oshiq yoriga yozilajak maktubga ko'z qorasini ishlatishi bayon qilingan.",
+      "3-bayt: Ko'zi tufayli jonidan to'ygan oshiqqa yor labi davo bo'lishi ta'kidlangan.",
+      "4-bayt: Kufr yo'lida o'lganlarga zohidlar afsus qilishi bayon qilingan.",
+      "6-bayt: Zohidlar o'z qo'lidagi sharobni to'kmasliklari ta'kidlangan."
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_33",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring:\n\nOfarin! Mavlononing fikrlari yana bir bor o'z isbotini topdi",
+    "options": [
+      "Ajratilgan bo'lak ishtirok etgan",
+      "Undalmali gap ishtirok etgan",
+      "So'z-gap ishtirok etgan",
+      "Uyushiq bo'lak ishtirok etgan",
+      "Atov gap ishtirok etgan",
+      "Kirish gap ishtirok etgan."
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_34",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring:\n\nYonib kirib kelsam (Yurishim-sarbast!), Fasod davralarda g'iybat tinadi.",
+    "options": [
+      "Ajratilgan bo'lak ishtirok etgan",
+      "Undalmali gap ishtirok etgan",
+      "So'z-gap ishtirok etgan",
+      "Uyushiq bo'lak ishtirok etgan",
+      "Atov gap ishtirok etgan",
+      "Kirish gap ishtirok etgan."
+    ],
+    "correct_option_id": 5,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_35",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring:\n\nTosh!.. Buncha yumshoqsan?! Boshimni urgani hech narsa qolmadi dunyoda.",
+    "options": [
+      "Ajratilgan bo'lak ishtirok etgan",
+      "Undalmali gap ishtirok etgan",
+      "So'z-gap ishtirok etgan",
+      "Uyushiq bo'lak ishtirok etgan",
+      "Atov gap ishtirok etgan",
+      "Kirish gap ishtirok etgan."
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_36",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Quyida berilgan har ikkala izohga ham mos kela oladigan shakldosh so'zni yozing.\n\n1) Mato, qog'oz va shu kabilardan uchburchak shaklda qiyib olingan parcha\n2) Belga bog'lash uchun atrofiga gul tikilgan to'rtburchak mato..",
+    "answer": "qiyiq",
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_37",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Ushbu parchada qaysi tinish belgisi xato qo'llanganini va uning o'rnida qo'yilishi lozim bo'lgan tinish belgisini yozing.\n\nXusrav qog'ozning orqasiga shunday javob yozibdi: \"Bu qilmishing uchun senga aytadigan arzon tahsin ofarinim yo'q- ammo u odamni podshohlar yeydigan taomni pishirgani uchun emas, balki yomonlikni ravo ko'radigan ko'rnamakni mehmon qilgani uchun jazolayman\".",
+    "answer": "tire, vergul",
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_38",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Berilgan gapda qo'shimcha qo'llash bilan bog'liq xatolik ro'y bergan so'zni toping va o'sha so'zning to'g'ri variantini yozing.\n\nAgarda yaxshi kitoblar bo'lganida edi, insonlarning holiga maymunlar yig'lagan bo'lar edi",
+    "answer": "bo'lmaganida",
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_39",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Berilgan gapda tinish belgisi bilan ajratilishi kerak bo'lgan so'z(lar) ni toping va javoblar varaqasiga yozing.\n\nChaqirilganlar hozircha ular ko'p emasdi yetib kelgunga qadar Sanam odatiga ko'ra tashabbusni o'z qo'liga oldi, davrani qizitib turdi",
+    "answer": "hozircha ular ko'p emasdi",
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_40",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapdagi so'zlarning mazmun va grammatik jihatdan bog'lanishini tahlil qiling.\n\nDavlatimiz rahbari o'z nutqida tobora kuchayib borayotgan global ziddiyatlarga qaramay, [1] sport davlatlar va xalqlar o'rtasidagi muloqot, o'zaro anglashuv hamda hamkorlikni mustahkamlashning universal vositasi sifatida o'rin tutishini alohida ta'kidladi.\n\na) gapda ajratib ko'rsatilgan so'z tobelanib bog'langan so'zni yozing.\nb) gapda ajratib ko'rsatilgan so'z qanday sintaktik vazifa bajarganini yozing.",
+    "answer": "a) o'rin tutishini; b) aniqlovchi",
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_41",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Parchadagi yordamchi so'zlarning grammatik vazifasini tahlil qiling.\n\nChumoli yoz bo'yi yig'ar yemak-don,\nToki qishda uyi bo'lsin farovon.\n\na) parchadagi qaysi yordamchi so'z bir gap bo'lagini boshqasiga tobelantirib bog'lashga xizmat qilgan?\nb) parchadagi qaysi yordamchi so'z bir sodda gapni boshqasiga tobelantirib bog'lashga xizmat qilgan?",
+    "answer": "a) bo'yi; b) toki",
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_42",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "She'riy parchada aks etgan she'riy san'at(lar)ni aniqlang va yozing.\n\nKelgil, ey o'tlug ko'ngil, eski chopong'a qone' o'l\nKim, hamisha jismiga kuldin qilur axgar libos.\n\na) baytda ajratib ko'rsatilgan so'z orqali qanday badiiy san'at shakllantirilgan?\nb) ushbu badiiy san'atni shakllantirgan so'z gapda qanday sintaktik vazifani bajarib kelgan?",
+    "answer": "a) apostrofa; b) undalma",
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_43",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "She'riy parchaning qofiyasini tahlil qiling va yozing.\n\nVahki, ul kishtiyda daryokash, manga xud yo'q hayot\nEl degandinkim, falonning kofiri bebokidur.\nUl balig' tutqanda solib shastu aning rashkidin,\nSudin ayrilg'an balig yanglig ko'ngul topokidur.\n\na) qofiyadosh so'zlar tarkibidagi raviyni aniqlang.\nb) raviyning o'rniga ko'ra qofiyaning qaysi turi hosil qilingan?",
+    "answer": "a) k; b) mutlaq",
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash9ap_44",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Quyidagi parchani o'qing va savollarga javob yozing.\n\nKo'zlaring bodomi hajridin bo'lub jismim saqim,\nChiqti jonim ey qorako'z, baski hajring berdi biym.\nBu vasiyat qilmishamkim, mushfiqu yoru nadim,\nNa'shima ul ko'y tufrog'ini qilg'aylar karim\nChun qaro bodom tobut uzra rasmedur qadim,\nKo'z janozam sori solkim, sensizin bo'ldum qatl.\n\na) berilgan she'riy parchada bodom nimaga qiyoslangan?\nb) parchadagi ajratib ko'rsatilgan so'z qanday ma'noda qo'llangan?",
+    "answer": "a) tobut; b) kasal",
+    "manba": "RASH TESTI (9-aprel), Milliy sertifikat namunaviy test",
+    "javob_turi": "yechilgan"
+  }
  ]
 }
