@@ -13883,6 +13883,1851 @@
     "answer": "a) qit'a; b) tanbal inson",
     "manba": "RASH TESTI - 3 (aprel), Milliy sertifikat namunaviy test",
     "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_1",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Imloviy jihatdan noto'g'ri yozilgan so'zlar qatorini aniqlang.",
+    "options": [
+      "ma'buda, miqyos, qobiliyat",
+      "sazovor, sazoyi, sanoat",
+      "munojat, zafaron, releyf",
+      "taomil, tanovar, tanovul"
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_2",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Imloviy jihatdan to'g'ri yozilgan so'zlardan tashkil topgan gap berilgan qatorni toping.",
+    "options": [
+      "\"Sog'lom avlod uchun\" ordeni jismonan va axloqan sog'lom avlodni tarbiyalashdagi xizmatlari uchun beriladi.",
+      "Sog'liqni Saqlash Vazirligi pandemiya vaqtida virusni yengib o'tgan bemorlar soni haqida ma'lumot berdi",
+      "Mehmonlar sayohatni \"Temuriylar Tarixi Davlat Muzeyi\"ni tomosha qilishdan boshlashdi",
+      "\"O'zbekiston Qahramoni\" unvoni bilan taqdirlangan shaxsga \"Oltin yulduz\" medali topshiriladi."
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_3",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Qaysi javobdagi so'zlar o'zaro muvofiqlashtirilmagan?",
+    "options": [
+      "progress — taraqqiyot",
+      "sanksiya — jazo chorasi",
+      "link — uzatma",
+      "progressiv — ilg'or"
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_4",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "O'zaro ma'nodoshlik hosil qila oladigan so'zlar berilgan qatorni belgilang.",
+    "options": [
+      "ahvol, vaziyat, sharoit",
+      "aks, qarshi, ziddiyat",
+      "aniq, tayin, gumon",
+      "tutun, yolqin, alanga"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_5",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Qaysi javobda qo'shimcha qo'llash bilan bog'liq uslubiy xatolik mavjud?",
+    "options": [
+      "Qishloq xo'jalik organlari rahbarlari haybarakallachilikdan amaliy ishga o'tishlari kerak.",
+      "Vohadagi istiqomatgohlarning mustahkamlanganligi hududning ijtimoiy-iqtisodiy ahamiyatini belgilab beradi.",
+      "Baland, serbezak shiftda kattakon qandil hisobsiz chiroqlari bilan gavharday tovlanib turar edi",
+      "Qiz bolaning xushxulqli, epchil va uquvli bo'lib tarbiyalanishi ko'pincha unga ona tomonidan o'tadi."
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_6",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Qaysi javobda so'z qo'llash bilan bog'liq uslubiy xatolik mavjud?",
+    "options": [
+      "Xon tabobat, muolaja masalalarida O'tar boboga tez-tez maslahat solar, uning gapini inobatsiz qoldirmas edi.",
+      "Ta'lim tizimida yangi innovatsion texnologiyalardan foydalanilayotgani o'quvchi yoshlarda ilmga bo'lgan ishtiyoqni kuchaytirmoqda.",
+      "\"Bu ishlaring insongarchilikdan emas, bizlarni to'xtatishga haqlaring yo'q\", - deb o'shqirar edi.",
+      "Frontning uncha ham katta bo'lmagan bir yerida to'plangan minglarcha zambarak gumburlashidan haybatli bir guvullash hosil bo'ldi."
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_7",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan gapning morfem tarkibi haqidagi noto'g'ri mulohazani belgilang.\n\nMa'mun Pomir tog'laridan Ispaniyagacha cho'zilgan o'lkalarga hukmdor bo'lib, o'zini xalifa deb e'lon qilganidan keyin bir qo'li bilan u yer-bu yerda boshlangan xalq qo'zg'olonlarini bostira boshladi.",
+    "options": [
+      "Otdan ot yasashga xizmat qilgan so'z yasovchi qo'llangan.",
+      "Atoqli ot tarkibida otlarning chegara shakli qo'llangan.",
+      "Fe'l tarkibida nisbat va sifatdosh shakli yonma-yon qo'llanishi kuzatilgan.",
+      "Egalik va ko'plik shakli faqat ot turkumiga oid so'zlarga qo'shilib kelgan."
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_8",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Ushbu parchada ishtirok etgan fe'l shakllarini aniqlang.\n\nMextiyev, master va Rajab aka uchovi shosha-pisha maslahat qilishdi. Rajab aka idoraga xabar berish uchun budkadagi ratsiyaga yugurdi. Mextiyev haligi yuk mashinasiga minib, yaqin orada bor texnikani boshlab kelgani ketdi. Potr Petrovich qolganlarimizni to'pladi-da, buyruq berdi, ovozi shovqinda zo'rg'a eshitildi: «Nasoslar, dizellar, hamma qimmatli mexanizmlar demontaj qilinsin! Zarur bo'lsa qutqaramiz!\"\n\n1) harakat nomining bo'lishsiz shakli qo'llangan;\n2) o'zlik nisbatdagi sof fe'l qatnashgan;\n3) orttirma nisbat shaklidagi o'timsiz fe'l qo'llangan;\n4) maqsad ravishdoshi qo'llangan;\n5) birgalik nisbatdagi ko'makchi fe'lli so'z qo'shilmasi qo'llangan;\n6) buyruq maylidagi qo'shma fe'l qo'llangan",
+    "options": [
+      "1, 4, 5",
+      "2, 3, 4",
+      "2, 4, 6",
+      "1, 2, 6"
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_9",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan gapda // belgisi o'rnida qaysi bog'lovchi vositani qo'llash mumkin?\n\nBaytul-hikmat // donishmandlar uyini tashkil etib, hind, yunon, suroniy tillarida yozilgan ko'hna kitoblarni yig'dira boshladi.",
+    "options": [
+      "ya'ni",
+      "balki",
+      "yoki",
+      "hamda"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_10",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Gapdagi so'zlarning mazmun va grammatik jihatdan bog'lanishi noto'g'ri ko'rsatilgan javobni aniqlang.\n\nAytish joizki, farzandlarimizning har qanday illatga ruju qo'yishlarida, avvalo, ota-ona, mahalla-ko'y, bir so'z bilan aytganda, o'zimizning bilib-bilmay qilgan xatti-harakatimiz bosh omil bo'lib xizmat qiladi.",
+    "options": [
+      "Kelishiklar yordamida hosil bo'lgan tobe bog'lanish mavjud.",
+      "Ushbu parchada so'z qo'shilmasi faqat sanash ohangi orqali vujudga kelgan.",
+      "Parchada gap bo'laklari bilan aloqaga kirishmaydigan birliklar qatnashgan.",
+      "So'zlarning bir-biriga bilvosita tobelanishida yordamchi so'zlar ham ishtirok etgan."
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_11",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan parcha haqidagi to'g'ri hukmni aniqlang.\n\nYomg'ir suvidan bahra olib yashnayotgan sahro giyohlari, endigina bosh ko'targan tuyaqorin ham asta badaniga kuch yig'a boshladi.",
+    "options": [
+      "Ushbu parchada egalar uyushib kelgan.",
+      "Barcha bo'laklarning kesimga bevosita tobelanishi kuzatilgan.",
+      "Ushbu parchada sodda fe'l kesim qo'llangan.",
+      "Shaxsi (egasi) ma'lum gap ishtirok etgan."
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_12",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Ushbu parchada tinish belgilarning qo'llanilishiga oid to'g'ri mulohazani aniqlang.\n\nArastu: \"Besavodlik kishining fojiasi, chala savodlik millatning, shu bois savodsizlikdan emas, chalasavodlikdan ko'proq qo'rqing\", deya o'git beradi.",
+    "options": [
+      "Tiredan ikki xil maqsadda foydalanilgan",
+      "Verguldan faqat ko'chirma gap va muallif gapi munosabati uchun foydalanilgan",
+      "Qo'shtirnoqdan muallif gapini hosil qilishda foydalanilgan",
+      "Ikki nuqtadan bog'lovchisiz qo'shma gapni hosil qilishda foydalanilgan"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_13",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "Abdulla Oripov qalamiga mansub quyidagi she'riy parchaning mazmuni qaysi javobda to'g'ri izohlangan?\n\nQaylardadir hamon kezar zulmat timsoli,\nQaylardadir hamon tinmay oqmoqda-ku qon.\nKo'zlarimga goh ko'rinar telba misoli\nMen bir vaqtlar sajda qilgan hazrati inson.\nQaylardadir fisq-u fasod, hasad, xusumat\nInsoniyat farzandlarin tortmoqda dorga.\nGar bor bo'lsang javob ber, ey ilohiy qudrat,\nNahot go'dak ishonchini yozibsan qorga?!",
+    "options": [
+      "Shoir insoniyatdagi zulm va adolatsizlikni tasvirlash orqali hayotning murakkabligini falsafiy jihatdan anglatadi.",
+      "She'rda insoniyatning ma'naviy inqirozi, adolat va o'zaro ishonchning yo'qolganini tanqid qilinadi.",
+      "Shoir bashariyatdagi axloqiy buzilishlarni tasvirlar ekan, ilgari mavjud bo'lgan insoniylikning va o'zi muqaddas deb bilgan tushunchalarning yemirilishidan iztirob chekadi.",
+      "Asarda tarixiy va zamonaviy muammolar qiyoslanib, insoniyatning doimiy kurashi ko'rsatib beriladi."
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_14",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "\"Hukumat xudo degani emas, modomiki, u istagan taqdirda ham tortib olgan narsani egasiga qaytarib berolmaydi-ku!\"\n\n\"Garov\" hikoyasidan olingan parchadagi ajratib ko'rsatilgan so'zda nima nazarda tutilgan?",
+    "options": [
+      "vaqt",
+      "olam",
+      "hayot",
+      "erkinlik"
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_15",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "\"Molxona\" asarida yakuniy manzara qanday xulosaga yetaklaydi?",
+    "options": [
+      "Inqilob muvaffaqiyatli yakunlanib, baxtli hayot manzarasi tasvirlangan edi.",
+      "Adolat qaror topib, ijtimoiy tenglik ta'minlangan edi.",
+      "Zulm shakli o'zgargan, mohiyati o'zgarmagan edi.",
+      "O'zaro hurmatga asoslangan demokratik jamiyat qaror topgan edi."
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_16",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "\"O'tkan kunlar\" romanida Homid: \"Otabekning bu so'ziga qutidor va Akram hojilar qo'shilishib, unga bu yo'lda yordamlashmakchi bo'ldilar. Ammo men bo'lsam, bu gapka qarshi tushib, sizlarning bu fikrlaringiz yanglishdir, dedim\" deya Otabekka bo'hton qiladi.\n\nOtabekni dor ostiga yetaklagan ushbu bo'hton nima ekanligini aniqlang.",
+    "options": [
+      "Toshkent ahlini Azizbekka qarshi qo'yish",
+      "qipchoqlarga qarshi isyonga da'vat etish",
+      "Normuhammad qo'shiniga qarshilik qilish",
+      "rus istilochilariga yon bosish"
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_17",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "\"Qiyomat\" romani haqida berilgan noto'g'ri hukmni aniqlang.",
+    "options": [
+      "Asarda ota-onasini ko'rmagan, bolalar uyida o'sib, keyinchalik bir kapitan oilasi asrab olgan Pasha obrazining narkotik moddaga berilib, buning orqasidan qamalishi tasvirlangan.",
+      "Hayot tarzi Hazrati Isoga yaqin bo'lgan Avdiy Kallistratov o'zini jamiyatning oldi kishilari deb bilgan, aslida esa ma'nan nopok kishilarga qarshi SO'Z aytgani uchun Mo'yimqum dashtida daraxtga chormix qilib tortilgan edi.",
+      "Roman voqealari asosida ezgulik, insoniylik, yaxshilik va to'g'rilik, adolat va haqgo'ylikning qiyomat qoyim darajasiga tushayotgan holatlari tabiat, jamiyat, inson va iymon muammolari orqali ochib berilgan.",
+      "Ola Mo'ng'u dovonida muz yorig'iga tiqilib qolib halok bo'lgan Ernazarning jasadini yaqin do'sti Bo'ston qishloqqa amallab olib keladi."
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_18",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "matn": "Fil sutemizuvchilar ichida eng yirik quruqlik hayvoni hisoblanadi. Uning tanasi kuchli, suyaklari yo'g'on, mushaklari rivojlangan. Filning uchta asosiy turi mavjud: Afrika savanna fili, Afrika o'rmon fili va Osiyo fili. Ularning har biri tuzilish, tarqalish va ekologik xatti-harakatlari bilan farqlanadi. 1)Afrika savanna fili eng yirigi bo'lib, erkaklarining bo'yi 3,3 metrdan oshadi. Osiyo filining quloqlari kichikroq, boshi dumaloqroq, o'rmon filining tanasi esa ixchamroq bo'ladi. Filning eng muhim anatomiya xususiyati bolg'acha shaklidagi o'zgargan burun, ya'ni xartumdir. 2) Xartum minglab nerv uchi va mushaklardan tashkil topgan. U nafas olish, hid bilish, suv ichish, buyum ko'tarish va hatto o'zaro muloqotda foydalaniladi. Fil xartumi yordamida katta shoxlarni sindirishi yoki yerda yotgan mayda narsani olishi mumkin. Filning yana bir o'ziga xos a'zosi marvarid tusli uzun shoxlari. Bu shoxlar aslida o'zgargan o't tishlardir. Ular bilan daraxt po'stlog'ini kavlash, yer qazish, himoyalanish va ijtimoiy mavqe ifodalash mumkin. Afrika filining erkak va urg'ochilarida shox bo'lishi mumkin, Osiyo filida esa ko'pincha faqat erkaklarda uchraydi. 3) Filning miyaning hajmi ham juda katta. Bu ularga murakkab ijtimoiy munosabatlarni boshqarish, uzoq masofalardagi suv manbalarini eslab qolish va guruh ichida ro'y beradigan hodisalarni idrok etish imkonini beradi. Tadqiqotlar fillarning murakkab xotiraga ega ekanini ko'rsatadi. Ular yillar davomida ko'rmagan joyni eslab, qurg'oqchilik davrida aynan o'sha hududga qayta oladi. Fillar katta oilaviy guruhlarda yashaydi. Ularning ijtimoiy tuzilmasi matriarxal bo'lib, guruh boshida tajribali urg'ochi matriarx turadi. U yo'l tanlash, xavfsizlikni ta'minlash va guruh harakatini boshqarishda muhim rol o'ynaydi. Erkak fillar balog'atga yetgach, ko'pincha guruhni tark etadi va yakka yoki kichik erkaklar guruhlari tarkibida yashaydi.\nFilning asosiy ozuqasi o'simliklar. Ular kuniga 150 kilogramm atrofida oziq iste'mol qilishi mumkin. Ratsioniga o't, barg, shoxcha, daraxt po'stlog'i va mevalar kiradi. Suv esa fil hayotida muhim ahamiyatga ega. Ularning kattaligi sababli tanani sovutish, terini nam saqlash va ovqat hazmini yaxshilash uchun ko'p suv talab etiladi. Kattalar bir kunda 150 litrgacha suv ichishi kuzatilgan (National Geographic).\nFillar ko'payish jarayonida uzoq homiladorlik davriga ega. Urg'ochi fil 22 oy davomida homila ko'taradi. Bu sutemizuvchilar ichida eng uzun muddatlardan biridir. Tug'ilgan bolalar kuchli bo'lib, tez bir oy ichida yurishni mukammal o'rganadi. 4) Fillar katta-katta oila guruhlari bo'lgan holda yashashadi.\nEkologik jihatdan fil o'rmon va savanna tizimlarida muhim rol o'ynaydi. U daraxtlarni yiqitib yoki po'stlog'ini yeyish orqali landshaftning qayta shakllanishiga ta'sir qiladi. Bu esa boshqa hayvonlar yashashi uchun muhit yaratadi. Shuning uchun filni \"ekotizim muhandisi\" deb baholashadi. Bugungi kunda fillar aholisi kamayib bormoqda. Asosiy xavf omillari yashash hududlarining qisqarishi, noqonuniy ov va fil suyagi savdosidir. IUCN ma'lumotlariga ko'ra, Afrika filining ko'p turlari xavf ostida turibdi. Muhofaza tadbirlari ularning tabiiy muhitini saqlash, ovni nazorat qilish va mahalliy jamoalarga ekologik tushunchalar berishni o'z ichiga oladi.",
+    "question": "Matn mazmuniga xos ma'lumotni aniqlang.",
+    "options": [
+      "Filning o'ziga xos a'zolaridan biri marvarid rangli uzun shoxlari.",
+      "Fillar kichik guruhlarda yashaydi.",
+      "Uning xartumi baquvvat, suyaklari yo'g'on, mushaklari rivojlangan.",
+      "Har bir fil kuniga 150 litrgacha suv icha oladi."
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_19",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Matn mazmuniga mos shakllantirilmagan ma'lumotni aniqlang.",
+    "options": [
+      "Afrika savanna fili eng kichigi hisoblanib, uning bo'yi 3,3 metrga yetadi.",
+      "Fillar murakkab xotiraga ega bo'lib, qurg'oqchilik paytida yillar davomida ko'rmagan joyiga bora oladi.",
+      "Fillar daraxtlarni yiqitib yoki po'stlog'ini yeyish orqali landshaftning qayta shakllanishiga ta'sir qiladi.",
+      "Filning tug'ilgan bolalari bir oy ichida yurishni mukammal o'rgana oladi."
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_20",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Moslashtiring.\n\n1) Filning ovqatlanish ratsioniga o't, barg, shoxcha, daraxt po'stlog'i va mevalar kiradi.\n2) Fillar aholisi kamayishining asosiy omillaridan biri yashash hududlarining qisqarishidir.\n3) Osiyo filining faqat erkaklarida shoxlar uchraydi.\n4) Erkak fillar voyaga yetgach, ayrim hollarda guruhni tark etadi.\n\na) to'g'ri; b) noto'g'ri",
+    "options": [
+      "a: 1,2,3; b: 4",
+      "a: 1,2; b: 3,4",
+      "a: 1,3; b: 2",
+      "a: 2,4; b: 3"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_21",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Raqamlab ajratib ko'rsatilgan qaysi gap matnning mazmuniy qurilishida uslubiy g'alizlikni keltirib chiqarmoqda?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_22",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Fillarning ko'p suv ichishlarining izohi qaysi javobda noto'g'ri izohlangan?",
+    "options": [
+      "Ko'p ovqat yegani uchun",
+      "Tanani sovutish uchun",
+      "Terini namlash uchun",
+      "Ovqat hazmini yaxshilash uchun"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_23",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "matn": "O'GENRI. Kishanlangan \"qo'llar\" (hikoya)\n\nDenverda Baltimor yo'nalishidagi ekspressga yo'lovchilar bir-biriga navbat bermay, shoshilgancha chiqishardi. Odatdagi shinam vagonlarning biriga nozik did bilan kiyingan, xushro'ygina qiz ham joylashdi. Endigina poyezdga o'tirganlar orasida ikkita yosh yigit ham bo'lib, biri kelishgan, dadil, ochiq yuzli; ikkinchisi nimadandir tashvishlanayotgani yuzidan bilinib turgan, badqovoq, beso'naqay, oddiy kiyimda edi. Birining o'ng qo'li ikkinchisining chap bilagiga kishanlangan holda turardi. Ikkovlon sohibjamolning ro'parasidagi bo'sh o'rindiqlarga duch kelmagunlaricha vagon bo'ylab yurishdi. Ajralmas do'stlar qizning ro'parasiga, poyezd yo'nalishiga qarama-qarshi tarzda o'tirishdi. Qizning yotsiragan, loqayd nigohi ular tomonga sirg'aldi, birdan uning chehrasida go'zal tabassum jilvalandi, yumaloq yonoqlariga qizillik yugurdi, kulrang qo'lqopdagi nozikkina qo'lini oldinga cho'zdi. Uning yoqimli va qat'iy ovozi kishini o'ziga rom qilar va barcha uni jimgina tinglardi, qiz ham bunga odatlanib qolgandi.\nXo'sh, janob Iston, ruxsatingiz bilan birinchi bo'lib so'z boshlasam. 1) Agar siz eski do'stlaringizni G'arb tomonlarda uchratib qolsangiz, ularni atay tanimaganlikka olasizmi?\nUning bu gapidan yigitlarning yoshrog'i seskanib tushdi, sarosimadan bir zum qotib qoldi, biroq o'sha zahoti o'zini qo'lga oldi va qizning qo'lini chap qo'li bilan ushlab so'rashdi.\nQanday tanimay, -dedi u tirjayib. Miss Ferchayld! Chap qo'lim bilan so'rashayotganligim uchun ma'zur tuting, o'ng qo'lim ayni damda band. U hamrohining chap bilagiga ajoyib \"bilaguzuk\" bilan kishanlangan o'ng qo'lini salgina ko'tarib qo'ydi. Qizning ko'zlaridagi quvonch kuchli hayrat bilan almashdi. Yonoqlaridagi qizillik ham qochdi. Lablari pirpirab ketdi. Iston qiziq holatni ko'rganday miyig'ida kulib qo'ydi, endi gap boshlamoqchi edi, sherigi uning so'zini og'zidan oldi. Shu paytgacha badqovoq yo'lovchining o'tkir, ziyrak ko'zlari qizning yuz ifidasini zimdan kuzatib kelardi.\nAvf etasiz, miss, ko'rib turibmanki, siz sherif bilan tanish ekansiz. Balki, undan qamoqxonaga yetib borganimizda men uchun yengillik berishlarini so'rab ko'rarsiz. U iltimosingizni rad etmaydi. Axir, u meni Livenuord qamog'iga olib ketyapti. Yetti yilga, firibgarlik uchun.\nHa, gap bu yoqda ekan-da!- dedi qiz chuqur tin olib, uning yuzi biroz qizardi.- Mana nimalar bilan mashg'ul ekansiz! Sherif bo'libsiz-da?\nMiss Ferchayld, azizam, nimadir qilishim kerak-ku,- dedi Iston xotirjam. Pullarni havoga sovurish juda ham oson. Vashingtonda siz va men kabilarni aqchasiz biror nimaga erishishi dargumon. G'arbda shunday tasodiflar yuz berdi-ki, mana men bu yerda...albatta, oddiy sherif uchun bular...eh-he...lekin, har holda...\nBuning bizga keragi ham yo'q, tezda javob qaytardi qiz. Bularni bilishingiz kerak edi. Demak, endi siz yovvoyi G'arbning chinakam qahramoni, ot choptirasiz, o'q uzasiz va har bir qadamda sizni xavf-xatar kutib yotadi. Ha, Vashingtonda hayot o'zgacha. Eski tanishlar orasida faqat siz yetishmayapsiz. Qiz yana sehrlangandek yarqirayotgan kishanga tikildi.\nSiz bu kishanlar haqida o'ylamay qo'ya qoling, miss, dedi Istonning hamrohi.- Sheriflar doim hibsga olinganlarni qochib ketmasliklari uchun o'zlari bilan kishanlab yurishadi. 2) Mister Iston o'z ishining ustasi.\nVashingtonga qachon qaytasiz?- so'radi qiz.\nTez orada emas, deb qo'rqaman, dedi Iston.- Ko'rib turibsizki, betashvish hayot men uchun\nG'arb menga juda yoqadi dedi qiz. Uning ko'zlari muloyim yiltiradi. Qiz nigohini vagon oynasiga qaratdi. U to'g'ridan to'g'ri, soda va ravon ohangda so'zlay boshladi:\nBu yozni oyim bilan Denverda o'tkazdik. Bir hafta avval oyim uyga qaytib ketdi, chunki, otamning toblari qochib qoldi. G'arbda maza qilib yashashim mumkin edi. Menimcha, bu yerning havosi sog'liq uchun juda foydali. Qolaversa, ba'zi odamlar shunchalik ahmoqki, ular noto'g'ri o'ylashadi...\nQuloq soling, bu insofdan emas, sherif, to'ng'illadi mahbus, Tomog'im qurib ketdi, buning ustiga ertalabdan beri chekkim kelyapti. Nahot, suhbatlaring hali-beri tugamaydi. Meni chekuvchilar vagoniga olib o'tsangiz bo'lardi. Tamakisiz o'lib qolaman. Bir-biriga kishanlangan hamrohlar o'rnilaridan turishdi. Istonning yuzida avvalgidek yengil tabassum paydo bo'ldi.\nBunday iltimosni rad etish gunoh, dedi u beparvo.- Barcha narsadan mahrum bo'lganlar uchun tamakidan yaxshi do'st topilmaydi. Ko'rishguncha, miss Ferchayld. Nima ham qilardik, xizmatchilik. U xayrlashish uchun qo'lini uzatdi.\nAfsus, yo'lingiz Sharq tomonga emas ekan, dedi qiz muloyimlik bilan. Lekin, siz, albatta, Livenuortga borishingiz shartmi?\nHa, dedi Iston,- borishim shart. Ikkovlon yelkadosh bo'lib kashandalar vagoniga o'ta boshlashdi.\nOrqa o'rindiqdagi ikki yo'lovchi suhbatni deyarli boshdan-oyoq eshitib o'tirishardi. Ulardan biri dedi:\nBu sherif juda samimiy ekan. Bu yerlarda G'arbda yaxshi odamlarni ko'plab uchratish mumkin.\nBunday lavozim uchun yoshlik qilmasmikan?- so'radi ikkinchisi.\nNima uchun yoshlik qilar ekan?- ovozini balandlatdi sherigi.\nMenimcha... To'xtang, siz nahot tushunmadingiz? O'zingiz o'ylab ko'ring, qaysi sherif mahbusni o'zining o'ng qo'liga kishanlaydi?",
+    "question": "Asarning umumiy mazmuni to'g'ri ifodalangan qatorni toping.",
+    "options": [
+      "Boshqalarning qadr-qimmatini, tuyg'ularini asrash insoniy fazilat ekani bayon qilingan.",
+      "Kasb mas'uliyati qanchalik kuchli ekani bosh g'oya sifatida olingan.",
+      "Jamiyatdagi ayrim voqealar insonning yaqinlaridan ham uzoqda qilib yuborishi bayon qilingan.",
+      "Muvaffaqiyat yosh tanlamasligi, aslida inson harakati buni belgilashi aks etgan."
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_24",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "1 raqami bilan ajratib ko'rsatilgan jumla orqali anglashilgan ma'noni aniqlang.",
+    "options": [
+      "O'rtadagi sukunatni yo'qotish va ikki do'st orasini yaxshilash.",
+      "Xushmuomala yigitni o'zaro suhbatga tortish.",
+      "Eski tanishiga o'zini eslatish va uni o'ziga jalb qilish.",
+      "Ikki shaxsning muomalasini aniqlab olish."
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_25",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Iston obraziga mos ta'rif berilgan javobni aniqlang.",
+    "options": [
+      "O'z vazifasini barcha narsadan ustun biluvchi obraz.",
+      "Vaziyatdan tezda chiqib keta oladigan uddaburon shaxs.",
+      "Yurtiga qaytishni istasa-da, kasbi tufayli buni inkor qilgan obraz.",
+      "Oddiy bir tovlamachining iltimosini hurmat qilgan holda bajargan shaxs."
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_26",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "2 raqami bilan ajratib ko'rsatilgan parchada qanday ma'no yashirilgan.",
+    "options": [
+      "Ayrim insonlarning qay darajada qallob ekanligi ta'kidlangan.",
+      "O'z kasbining ustasi qanday bo'lishi kerakligi bayon etilgan.",
+      "Alam va nafratni aks ettirish.",
+      "Tan olish va ayrimlarning zukko ekanini ta'kidlash."
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_27",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Istonning hamrohiga mos ta'rif berilgan javobni aniqlang.",
+    "options": [
+      "Qo'lga tushganini tan olgan va taqdiriga tan bergan qahramon.",
+      "Ikki yaqin kishilarning biri biridan hijolat bo'lib qolmasligiga urungan obraz.",
+      "Ko'p suhbatdan betoqat bo'lgan firibgar.",
+      "O'z aybini qolganlar qilmasligi uchun baralla ovozda ta'kidlagan qahramon."
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_28",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "matn": "Har tikan bu g'unchadek ko'nglumda paykon bog'ladi,\nEy jigar pargolasi, sensiz ichim qon bog'ladi.\nSendin ayrilmoq ko'ngulga mumkin ermas to abad,\nChun sening birla azaldin ahd-u paymon bog'ladi.\nLablaringning shavqidin har qatra qonkim, to'kti ko'z,\nSovug ohimdin ham ul dam la'l-u marjon bog'ladi.\nDedi aql-u fahm ani ko'rgach, shikibe ko'zlali,\nVahki, tun bog'in yana ul sho'x chaspon bog'ladi.\nQondin o'ldi dard bog'ining guli har paxtakim,\nDog'ima sabr ilgi marham birla har yon bog'ladi.\nSovurub tifli xazon tufrog ila teng qilmag'an\nQaysi bir guldasta bu bog'ichra dehqon bog'ladi?\nIshtiyoqingdin Navoiy o'ldiyu yetmas sanga,\nGo'yiyo bu nav' oyog'in bandi hijron bog'ladi.\n\nLug'at:\n1) Pargola parcha, bo'lak; 2) Paykon kamon o'qining uchi; 3) Qon bog'lamoq azoblanmoq; 4) Shavq havas; 5) Shikibe sabr, chidam; 6) Chaspon bog'lamoq mahkam bog'lamoq; 7) Marham- malham; 8) Tifl bola.",
+    "question": "G'azalning 1- va 2- baytlari to'g'ri izohlangan qatorni belgilang.",
+    "options": [
+      "Har ikki baytda ham Tazod san'ati mavjud.",
+      "Har ikki baytda ham Istiora san'ati qo'llangan.",
+      "Yorning ko'ngildan ayrilishi umuman mumkin emasligi bayon qilingan.",
+      "Undalmani qo'llash orqali oshiq o'z ko'ngliga ishora qilgan."
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_29",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "G'azalda qaysi o'xshatish mavjud emas?",
+    "options": [
+      "Oshiq ko'ngli g'unchaga qiyoslangan.",
+      "Tikan tig'ga qiyoslangan.",
+      "Oshiq oyog'i bog'langan kishidek ta'kidlangan.",
+      "Oshiq ko'z yoshi qonga qiyoslangan."
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_30",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Quyidagi she'riy san'at (lar)ning qaysilari g'azalda mavjud emas?\n\n1) Husni ta'lil — chiroyli dalillash;\n2) Kalomi jome' — nasihat yoki shikoyat qilish;\n3) Ta'did — sanash ohangida so'zlarni yoki jumlalarni keltirish.",
+    "options": [
+      "1,3",
+      "faqat 1",
+      "2,3",
+      "faqat 3"
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_31",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Baytlar tahlili noto'g'ri izohlangan qatorni belgilang.",
+    "options": [
+      "2-bayt: ko'ngil va ma'shuqa ahd qilgani bayon qilingan.",
+      "3-bayt: oshiq ko'ngli qonga to'lgani ta'kidlangan.",
+      "4-bayt: oshiqqa yor hech ham yorug' kunlarning xabarini bermagani bayon etilgan.",
+      "6-bayt: bolalar tuproq bilan teng qilgan gullarni yaxshi bog'bon yana tiklay olishi bayon qilingan."
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_32",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "G'azal haqida to'g'ri hukmni aniqlang.",
+    "options": [
+      "G'azalda mutlaq qofiya qo'llangan.",
+      "G'azal ramali musammani maqsur vaznida bitilgan.",
+      "Yoyiq radif qo'llangan.",
+      "G'azal an'anaviy baytda bitilgan."
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_33",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring:\n\n\"Biz, deb boshlardi nutqini nuqui\nLablarida kamtarona bir mamnuniyat.\nDerdi: \"Olam gultojidir maymuniyat!\nOh, insonlar. Qilolmasman ularga toqat\".",
+    "options": [
+      "Ajratilgan bo'lak ishtirok etgan",
+      "Undalmali gap ishtirok etgan",
+      "So'z-gap ishtirok etgan",
+      "Shaxsi noma'lum ishtirok etgan",
+      "Atov gap ishtirok etgan",
+      "Kiritma ishtirok etgan."
+    ],
+    "correct_option_id": 4,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_34",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring:\n\nAgar men o'rus bo'lsam (astag'furullo!), musulmonning qo'liga aslo yarog bermas edim",
+    "options": [
+      "Ajratilgan bo'lak ishtirok etgan",
+      "Undalmali gap ishtirok etgan",
+      "So'z-gap ishtirok etgan",
+      "Shaxsi noma'lum ishtirok etgan",
+      "Atov gap ishtirok etgan",
+      "Kiritma ishtirok etgan."
+    ],
+    "correct_option_id": 5,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_35",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring:\n\nSuvori ekansan - zahmating ezgu,\nZamona Barchini - mehnatkash, dildor.",
+    "options": [
+      "Ajratilgan bo'lak ishtirok etgan",
+      "Undalmali gap ishtirok etgan",
+      "So'z-gap ishtirok etgan",
+      "Shaxsi noma'lum ishtirok etgan",
+      "Atov gap ishtirok etgan",
+      "Kiritma ishtirok etgan."
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_36",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Quyida berilgan har ikkala izohga ham mos kela oladigan shakldosh so'zni yozing.\n\n1) Makr-hiylaga usta; ichidan pishgan\n2) Biror joy-makondan majburlab ketkazmoq; haydamoq",
+    "answer": "quv",
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_37",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Ushbu parchada qaysi tinish belgisi xato qo'llanganini va uning o'rnida qo'yilishi lozim bo'lgan tinish belgisini yozing.\n\n\"O'z fikrini mutlaqo mustaqil, ona tilida ravon, go'zal va lo'nda ifoda eta olmaydigan mutaxassisni: avvalambor, rahbar kursisida o'tirganlarni bugun tushunish ham, oqlash ham qiyin\", degan edi siyosat arboblaridan biri.",
+    "answer": ":/, yoki ikki nuqta / vergul",
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_38",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Berilgan gapda qo'shimcha qo'llash bilan bog'liq xatolik ro'y bergan so'zni toping va o'sha so'zning to'g'ri variantini yozing.\n\nOdob-axloq doirasiga sig'maydigan, umumiy tartibga munosib bo'lmagan nojo'yali ishlari uchun xijolatli holga tushib qolish saodatmand kishiga yarashmaydi.",
+    "answer": "nojo'ya",
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_39",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Berilgan gapda tinish belgisi bilan ajratilishi kerak bo'lgan so'z(lar)ni toping va javoblar varaqasiga yozing.\n\nTurishga Saodatlar uyi ortiq torlik qila boshlaganlikdan shu hovlini Jannat opa hovlisiga ishora qilib hozirgi qo'shnimizdan sotib olishga muvaffaq ham bo'ldim.",
+    "answer": "Jannat opa hovlisiga ishora qilib",
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_40",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapdagi so'zlarning mazmun va grammatik jihatdan bog'lanishini tahlil qiling.\n\nMustaqillik davrida qishloq xo'jaligi sohasini kompleks rivojlantirish, ushbu yo'nalishda muhim texnik va ilmiy asoslarni shakllantirishga qaratilgan keng qamrovli choralar tufayli hosildorlik ko'rsatkichlari sezilarli darajada oshmoqda.\n\na) gapda ajratib ko'rsatilgan so'z tobelanib bog'langan so'zni yozing.\nb) gapda ajratib ko'rsatilgan so'z bilan teng munosabatda bog'langan so'zni yozing.",
+    "answer": "a) choralar; b) shakllantirish",
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_41",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Berilgan sodda gaplarning mazmun va grammatik jihatdan bog'lanishini tahlil qiling.\n1. Dushmandan yashirganingni do'stingga aytma. 2. Tinchlik bizning eng bebaho va doimiy boyligimizdir 3. Faqat ugina sen bilan birga bo'la oladi 4. Biz uni qadrlashamiz va asrashimiz kerak 5. Hech bir do'stlikning abadiyligiga kafolat yo'q. 6. Unga erishish oson bo'lmagan\n\na) Raqamlangan gaplarning qaysilarini o'zaro mazmunan to'g'ri bog'lasa, qo'shma gap qismlari orasida sabab-oqibat munosabati vujudga keladi?\nb) Qo'shma gap qismlari orasida sabab-oqibat munosabatini vujudga keltirayotgan bog'lovchi vositani toping.",
+    "answer": "a) 2,4; b) shuning uchun",
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_42",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "She'riy parchada aks etgan she'riy san'at (lar)ni aniqlang va yozing.\n\nOg'zing bila pista o'chashur puchuqlug'idin,\nBilmonki, o'shul og'zi ochuq qayda bo'lubtur?\n\na) pistaga berilgan nisbat orqali qanday she'riy san'at shakllantirilgan?\nb) yor og'zini pistaga qiyoslash orqali Tashbih san'ati bilan yonma-yon yana qanday she'riy san'at shakllantirilgan?",
+    "answer": "a) tashxis; b) litota",
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_43",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "She'riy parchaning qofiyasini tahlil qiling va yozing.\n\nQatraye tomizma bizga tutqan asfar bodadin,\nSham' o'tidin, soqiyo, hargiz sharor ayrilmadi.\nIshqkim, har bir ishida yozdi yuz ming turfa xalq\nTurfaroq budurki, yuz mingdin biri yozilmadi.\n\na) qofiyadosh so'zlar tarkibidagi raviyni aniqlang.\nb) raviyning o'rniga ko'ra qofiyaning qaysi turi hosil qilingan?",
+    "answer": "a) l; b) mutlaq qofiya",
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1ap_44",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Quyidagi parchani o'qing va savollarga javob yozing.\n\nShahg'a muqarrab o'lsa birav barcha xayldin.\nEl barcha dushman o'lsa aning birla vajhi bor.\nKim xayl-u shoh oshiqu ma'shuq erur yaqin\nGulchehrayeki, oshiq anga bo'lsa beshumor.\nUl barchasidin o'lsa birisiga multafit,\nDushman bo'lurda o'zgalariga ne ixtiyor.\n\na) berilgan she'riy parchaning janrini aniqlang.\nb) parchadagi ajratib ko'rsatilgan so'z qanday ma'noda qo'llangan?",
+    "answer": "a) qit'a; b) sabab",
+    "manba": "RASH TESTI - 1 (aprel), IQRO jamoasi va Umid Shukurov",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_1",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Imloviy jihatdan to'g'ri yozilgan so'zlar qatorini aniqlang.",
+    "options": [
+      "dunyotalab, burjuaziya, aksil harakat",
+      "dorboz, radiostansiya, kavush",
+      "kalkulator, chapani, haziloomuz",
+      "zambur, qovog'ari, labirnt"
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_2",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Gapdagi mantiq va imlo qoidalariga ko'ra, nuqtalar o'rniga mos keluvchi so'zlarni aniqlang.\n\n\"Yaqinda nashr etilgan ... (1) kitobi barcha ...(2) xalqlarining umumiy merosi hisoblanadi. Ushbu tadqiqot ... (3) akademiyasining haqiqiy a'zolari tomonidan ma'qullangan\".",
+    "options": [
+      "(1) \"Qutadg'u bilik\" (2) Turkiy - (3) Fanlar",
+      "(1) \"Qutadg'u bilig\" (2) turkiy - (3) Fanlar",
+      "(1) Qutadg'u bilig (2) turkiy - (3) fanlar",
+      "(1) \"Qutadg'u Bilig\" (2) Turkiy - (3) fanlar"
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_3",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Qaysi javobdagi so'zlarning ma'nosi o'zaro muvofiqlashtirilmagan?",
+    "options": [
+      "reforma — islohot",
+      "investitsiya — sarmoya",
+      "lokal — umumjahon",
+      "galereya — ko'rgazma zali"
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_4",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "O'zaro nutqda ma'nodoshlik hosil qila oladigan so'zlar qatorini aniqlang.",
+    "options": [
+      "quyuq, zich, to'q",
+      "dovruq, shon, mashhur",
+      "subhon, madh, she'r",
+      "uzoq, olis, o'tmish"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_5",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Qaysi gapda qo'shimcha qo'llash bilan bog'liq uslubiy xatolik mavjud?",
+    "options": [
+      "Biz barpo etayotgan Yangi O'zbekiston sog'lom onalar, barkamol avlod va baxtli insonlar mamlakati sifatida dunyoga yuz tutishda davom etadi.",
+      "Bugun odamlarni ish bilan ta'minlash, biror faoliyat turiga jalb etishning eng samarali yo'li ularning kasb-hunarga o'qitish ekani mamlakatimiz tajribasida yaqqol namoyon bo'ldi.",
+      "2026-yildan boshlab raqamli platforma ishga tushadi, bunda O'zbekistondagi va xorijdagi ish beruvchilar bitiruvchilarning kasbiy ko'nikmalari haqidagi barcha ma'lumotlarni ko'rishlari mumkin bo'ladi.",
+      "Bugungi kunda barchamiz - qaysi soha yoki tarmoqda, qanday lavozimda ishlamaylik, Vatan himoyachisi bo'lishimiz zarur."
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_6",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Quyidagi gapda raqam bilan ko'rsatilgan o'rinlarga mazmunan mos so'zlarni aniqlang.\n\nJamiyat taraqqiyoti ko'p jihatdan shaxsning [1] darajasiga bog'liq, chunki u atrof-muhitdagi o'zgarishlarni to'g'ri baholash va ularga moslashish imkonini beradi; [2] esa o'z oldiga qo'yilgan maqsadlarga erishishda ichki barqarorlik va qat'iyatni ta'minlaydi. Har qanday faoliyatda muvaffaqiyatga erishish uchun resurslarni oqilona [3] muhim ahamiyat kasb etadi.",
+    "options": [
+      "1-salohiyat; 2-iroda; 3-taqsimlash",
+      "1-malaka; 2-tafovut; 3-tasdiqlash",
+      "1-e'tibor; 2-tashvish; 3-taqqoslash",
+      "1-tajriba; 2-tasalli; 3-tartiblash"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_7",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan gapda qatnashgan so'zlarning morfem tarkibi haqidagi hukmlardan nechtasi xato ekanini aniqlang.\n\nTa'lim do'stlikka o'xshaydi: u yordam, taskin, kuch-quvvat, imtiyoz va muvaffaqiyat olib keladi. Do'stlikning foydali ekani shubhasiz, albatta. Ammo odam hech qachon do'stlikni u keltiradigan foyda uchun qadrlamasligi kerak. Do'stlikka vosita sifatida qarash, do'st bo'la olish qobiliyatini yo'qotish demakdir. Do'stingizni manfaat tarozisida o'lchay boshlaganingizda u endi sizning do'stingiz bo'lmay qoladi.\n\n1) fonetik hodisa ta'sirida yozilgan lug'aviy shakl yasovchi mavjud;\n2) fe'l asosga sifat yasovchi qo'shimcha qo'shilgan;\n3) faqat fe'lning lug'aviy shakl yasovchi qo'shimchalari qatnashgan;\n4) ko'makchi fe'l o'rniga ko'makchini almashtirish mumkin;\n5) so'z yasovchi qo'shimchalarning asosga ketma-ket qo'shilishi yuz bergan.",
+    "options": [
+      "ikkitasi",
+      "bittasi",
+      "uchtasi",
+      "to'rttasi"
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_8",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Quyidagi parchada ishtirok etgan fe'llar haqida noto'g'ri hukmni aniqlang?\n\nOdamlar sizni qattiq hurmat qilishadi, opa, dedi Kamol astoydil kuyunib, sha'ningizga dog' tushiradigan bunaqa ishlarga izn bermang.",
+    "options": [
+      "Tuzilishiga ko'ra faqat sodda va qo'shma fe'llar ishtirok etgan.",
+      "Sodda yasama fe'llar ikki xil usulda yasalgan.",
+      "Fe'llar uch xil sintaktik vazifa bajargan.",
+      "Qo'shma fe'llar turli xil mayl shaklda ifodalangan."
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_9",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan gaplar (1,2)da ishtirok etgan ko'makchilar qanday ma'no anglatayotganini aniqlang?\n\n1. Qish o'tib, bahor kelishi bilan Qorabog'da o'tkazilgan qurultoyda tinchlikka qaror qilindi.\n2. Shunday yashar sokin, bezavol, Pastakkina tandiri bilan, Katta uyda kichkina bir chol, Kichkina bir kampiri bilan.",
+    "options": [
+      "(1)vosita, (2)payt",
+      "(1)payt, (2)vosita",
+      "(1)sabab, (2) birgalik",
+      "(1)payt, (2) birgalik"
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_10",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Ushbu gap haqida berilgan qaysi ma'lumot to'g'ri?\n\nAyollarning ta'lim olishiga to'siq bo'luvchi iqtisodiy, madaniy va institutsional omillarni yengib o'tish orqali rivojlanayotgan mamlakatlarda ham ijobiy o'zgarishlar kuzatilmoqda.",
+    "options": [
+      "Hokim qismi yasama sifat bilan ifodalangan aniqlovchili birikma qatnashgan.",
+      "Tobe qismi qo'shma fe'l bilan ifodalangan holli birikma qatnashgan.",
+      "Hokim va tobe qismi yasama so'z bilan ifodalangan so'z birikmasi qatnashgan.",
+      "Kelishik va ko'makchilarsiz bog'langan so'z birikmasi qatnashmagan."
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_11",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Quyida gap haqida hukmlarning nechtasi to'g'ri ekanligini aniqlang.\n\nNomard odamlardan qo'rq: ular o'ldirmaydilar va xiyonat qilmaydilar, ammo ularning indamay qilgan razilliklari tufayli, afsuski, yer yuzida haligacha sotqinlik va qotillik yashamoqda.\n\n1) faqat ikki bosh bo'lakli gaplar berilgan;\n2) kesimning ifodalanishiga ko'ra bir turi ishtirok etgan;\n3) holning ikki ma'no turi qatnashgan;\n4) egalar turli turkumlar bilan ifodalangan;\n5) aniqlovchilar turli gap bo'laklariga tobelangan;",
+    "options": [
+      "ikkitasi",
+      "bittasi",
+      "to'rttasi",
+      "uchtasi"
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_12",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Quyidagi berilgan qaysi gap(lar)da tinish belgisi bilan bog'liq xatolik kuzatilgan?\n\n1. Dunyo bir gulzordir - yana bilmadim, keng va betimsol, Yulduzlar g'unchadir uning ichida.\n2. Mehribonim, tanhoginam jonajonim, Boringizga shukr, ona, boringizga.\n3. \"Kenjatoyingiz qani? - deb so'radi u - Yordam bersa bo'lmasmidi?\"",
+    "options": [
+      "1,3",
+      "3",
+      "1, 2, 3",
+      "1"
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_13",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "Jonatan Sviftning \"Gulliverning sayohatlari\" asari haqidagi to'g'ri hukmni aniqlang.",
+    "options": [
+      "Asarda insonning o'z kamchiliklarini anglashi orqali axloqiy yuksaklikka erishishi g'oyasi ilgari surilgan.",
+      "Asar insonni na sof aql, na sof his qutqara olmasligini, balki u doimo o'z hayvoniy tabiatidan qochib quta olmasligi g'oyasi ifodalangan.",
+      "Asar katta va kichik, kuchli va zaif davlatlar o'rtasidagi munosabatlarni tahlil qilib, adolatli siyosiy tartibning qanday bo'lishi kerakligini ko'rsatib bergan.",
+      "Asar qahramoni o'z sayohatlari orqali turli xalqlarning urf-odatlarini qiyoslab, madaniy bag'rikenglikka da'vat etish kerakligini ko'rsatib bergan."
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_14",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "Abduqayum Yo'ldoshevning \"Puankare\" hikoyasi bosh qahramoniga oid to'g'ri ta'rif berilgan javobni aniqlang.",
+    "options": [
+      "Butun umr ilm bilan shug'ullangan, ammo amal ilmiga amal qilib yashamagan obraz.",
+      "Bir tomondan tafakkur qudratini his qilgan, ikkinchi tomondan insoniy ojizlikni anglab yetgan obraz.",
+      "Do'stlari xiyonatidan zarracha tashvishga tushmagan, har qanday vaziyatda ham ruhan tetik tura olgan obraz.",
+      "Orzulari ortidan quvishni hech qachon tark etmagan, hayot sinovlari uning qaddini hech buka olmagan obraz."
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_15",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "Abdulla Qodiriyning \"Mehrobdan chayon\" romanidan olingan ushbu parchani o'qing asarning umumiy mazmunidan kelib chiqib parchada qanday ma'no ifodalanganini aniqlang.\n\nPusulmonchiliq qig'ansan-da?\nAlbatta, dedi Anvar, boshqalar kishi gunohi uchun gunohsizni tutib pusulmonchiliqdan chiqqach, men pusulmonliq bilan o'lishni o'bdan bildim.\nSening qig'an ishing pusulmonchiliqda bormi, it uvli?\nMusulmonchiliqda yuzlab xotin ustiga, bir kambag'al uylanmakchi bo'lg'an qizg'a ham zo'rliq qilish bormi, qiblayi olam?",
+    "options": [
+      "Anvarning shariat qonunlarini Xudoyorxondan ko'ra mukammalroq bilishi tufayli saroy ulamolari oldida xonning savodsizligini isbotlab qo'ygani ifodalangan.",
+      "Xonlik istibdodi sharoitida din va \"musulmonchilik\" tushunchasi faqatgina hukmdor zulmini oqlash vositasiga aylanib, o'zining asl adolatli, insonparvar mohiyatidan butkul uzoqlashib ketgani ifodalangan.",
+      "Oddiy fuqarolar o'z huquqlarini talab qilishda faqatgina din peshvolari va islom qonunlaridan najot izlashga majbur bo'lgan ijtimoiy chorasizlik ifodalangan.",
+      "Anvarning hayotdan umidini uzgani sababli endi unga siyosiy tuzumning ham, xon g'azabining ham mutlaqo qizig'i qolmaganligidan kelib chiqqan shaxsiy isyoni ifodalangan."
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_16",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "Cho'lponning \"Ko'ngil\" she'ridan olingan ushbu parchada ajratib ko'rsatilgan qismga oid to'g'ri hukmni aniqlang.\n\nHaqorat dilni og'ritmas,\nTubanlik mangu ketmasmi?\nKishanlar parchalanmasmi,\nQilichlar endi sinmasmi?\nTiriksan, o'lmagansan,\nSen-da odam, sen-da insonsan;\nKishan kiyma, bo'yin egma,\nKi, sen ham hur tug'ilg'onsan!..",
+    "options": [
+      "Lirik qahramonning o'lmasdan tirik qolganiga shukr keltirib, hayotning o'zi ulkan ne'mat ekanligi ta'kidlangan.",
+      "Lirik qahramonning dunyoga kelganida hamma insonlar kabi erkin bo'lganini, ammo keyinchalik bu erkinlikni o'zi yo'qotib qo'ygani ta'kidlangan.",
+      "Kishanning aslida tashqi kuch tomonidan emas, balki taqdir tomonidan yuborgan sinov ekanligini ta'kidlangan.",
+      "Lirik qahramon azaldan erkin bo'lganligini eslatib, unga o'z qadr-qimmatini anglash va kishandan voz kechishga da'vat etilgani ifodalangan."
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_17",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "Chingiz Aytmatovning \"Oq kema\" asari qahramoni Qulibekka to'g'ri ta'rif berilgan qatorni aniqlang.",
+    "options": [
+      "Cho'tboyning o'g'li, harbiy xizmatdan (armiyadan) qaytib kelib, xo'jalikda shofyor bo'lib ishlayotgan oqko'ngil, mard yigit.",
+      "O'rmon xo'jaligida yordamchi ishchi bo'lib ishlaydigan, har qancha baquvvat bo'lmasin, yalqov va uyquni yaxshi ko'radigan yigit.",
+      "Turli kasb-hunar bilan shug'ullanadigan, o'z ishining ustasi, ammo kishilar oldida qadr-qimmati yo'q, xokisor va beozor inson.",
+      "O'rmon xo'jaligi boshlig'i bo'lib, o'zining amali bilan gerdayadigan, shafqatsiz va doimo xotiniga zulm o'tkazib keladigan amaldor."
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_18",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "matn": "Dengiz\nI\nDengiz dunyo okeanining bir qismi; okeandan, asosan, quruqlik yoki orollar, yarim orollar va suv osti relyefining ko'tarilgan joylari bilan ajralib turadi. O'zining gidrologik, meteorologik va iqlimiy rejimi bilan okeanning ochiq qismidan farq qiladi. Dengiz quruqlik bilan qanchalik ko'p o'ralgan bo'lsa, okeandan tafovuti shunchalik katta bo'ladi. Okeanlarning ayrim ochiq qismlari shartli ravishda dengiz deb ataladi, masalan, Sargasso dengizi va Filippin dengizi. Aslida ko'l, lekin maydoni ancha katta bo'lganligi sababli dengiz deb atalgan, dengizlarga esa qo'ltiq deyiladi. Dengizlar geografik o'rni va gidrologik rejimi xususiyatlariga ko'ra uch guruhga bo'linadi: materiklar orasidagi dengizlar, materik ichkarisidagi dengizlar va chekka dengizlar.\n\nII\nMateriklar orasidagi dengizlar juda chuqur bo'ladi. Bularga O'rta dengiz, Avstraliya va Osiyo orasidagi dengizlar, Karib dengizi va Qizil dengiz kiradi. Materik ichkarisidagi dengizlar biror materikning ichkarisida joylashgan bo'ladi. Bularga Oq dengiz, Boltiq dengizi, Qora dengiz, Azov dengizi va boshqalar kiradi. Chekka dengizlar okean va materiklarning chekkalarida joylashadi. Bularga Barens dengizi, Kara dengizi, Sharqiy Sibir dengizi, Chukotka dengizi, Bering dengizi, Yapon dengizi, Shimoliy dengiz va boshqalar kiradi. Dengiz atrofidagi quruqlik dengizning iqlimi, suv rejimi va suv osti yotqiziqlariga ulkan ta'sir ko'rsatadi. Bunday ta'sir ayniqsa materik ichkarisidagi va materiklar orasidagi dengizlarda katta bo'ladi. Dengizga quyiladigan daryolar chuchuk suv bilan birga loyqa jinslarni ham olib keladi. Dengiz tubining relyefi okeanlarning ochiq qismi tubiga qaraganda oddiyroq tuzilgan. Dengiz tubida uzoq masofaga cho'zilgan baland tizmalardan ko'ra, uncha chuqur bo'lmagan soylar, tepaliklar va sayozliklar ko'p uchraydi.\n\nIII\nDengiz iqlimiga quruqlikning ta'siri katta. Tropik mintaqalardagi dengizlarda haroratning o'rtacha yillik amplitudasi taxminan 15 daraja (Fors qo'ltig'i), o'rta kengliklarda esa 30 daraja va undan ortiq (Yapon dengizi) bo'ladi. Dengiz yuzasidagi suv haroratining amplitudasi o'rta va subtropik kengliklardagi dengizlarda eng katta (masalan, O'rta dengizda 17 darajagacha), ekvator atrofidagi dengizlarda esa eng kichik (masalan, Sulavesi dengizida 2 darajadan kam) bo'ladi. Geografik o'rniga qarab, ba'zi dengizlar yuzasining harorati qo'shni okean yuzasiga nisbatan yuqoriroq bo'ladi (masalan, Qizil dengiz), ba'zilarida esa pastroq bo'ladi (masalan, Oxota dengizi).\n\nIV\nDengiz suvining sho'rligi Dunyo okeanidan ancha farq qiladi. Agar bug'lanish dengizga quyiladigan chuchuk suvdan kam bo'lsa, sho'rlik darajasi past bo'ladi (masalan, Boltiq dengizida 6-8 promille). Bunda ortiqcha suv dengiz yuzasidan okeanga oqib chiqadi. Agar bug'lanish chuchuk suvdan ortiq bo'lsa, sho'rlik darajasi yuqori bo'ladi (masalan, Qizil dengizda 41,5 promille). Bunda dengiz sathi pasayadi va natijada okeandan suv oqib keladi. Dengizlarda sho'rlik va harorat turlicha taqsimlanganligi sababli suvning zichligi ham farq qiladi. Masalan, Boltiq dengizida 1,0100, Qizil dengizda 1,0287 (ochiq okeanda 1,0210-1,02725). Dengiz yuzasida zichlik mavsumlarga qarab sezilarli darajada o'zgaradi. Zichlikning mavsumiy o'zgarishi natijasida dengizlarda vertikal aylanish kuchli bo'ladi. Ba'zi dengizlarda bu aylanish dengiz tubigacha yetib boradi. Dengizlarda oqimlar kamroq uchraydi. Quruqlikdan quyiladigan suvlar, atmosfera hodisalari va Yerning aylanishi ta'sirida oqimlar aylanma harakat qiladi. Ularning yo'nalishi Shimoliy yarimsharda soat miliga qarshi, Janubiy yarim sharda esa soat mili yo'nalishida bo'ladi.",
+    "question": "Matn mazmuniga zid shakllantirilgan gapni aniqlang.",
+    "options": [
+      "Dengiz suvlari, ob-havosi va iqlimi bilan okeandan farq qiladi.",
+      "Dengizlar suv obyektlarining harakteri va joylashishiga ko'ra turlanadi.",
+      "Suvning zichligi dengizlarda bir-biriga nomutanosib.",
+      "Havo haroratining yuqori ekanligi dengizning sho'rlanishiga sabab bo'ladi."
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_19",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Matn mazmuniga mos to'g'ri shakllantirilgan gapni toping.",
+    "options": [
+      "Fasllarga qarab dengiz suvlarining vertikal aylanishi tezlashadi.",
+      "Dengiz aslida ko'l hisoblanadi.",
+      "Materik ichkarisidagi dengizlar biologik holatiga quruqlik ta'sir qiladi.",
+      "Yerning o'z o'qi atrofida aylanishi oqimlarning doirasimon harakatlanishiga ta'sir ko'rsatadi."
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_20",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Matnning qaysi qismida matn mazmuni bilan bog'liq uslubiy xatolik kuzatilgan?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_21",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Matnning umumiy mazmunidan kelib chiqib, qaysi mulohaza noto'g'ri berilganini aniqlang.",
+    "options": [
+      "Quruqliklar dengizlarning ob-havosi keskin farqlanishiga ta'sir ko'rsatadi.",
+      "Okeanga qaraganda dengiz suvlari tarkibi sababli sho'rroq bo'ladi.",
+      "Yer shari dengiz oqimlariga ta'sir qiladi.",
+      "Dengiz tubi okeanlarga qaraganda sayoz joylashgan."
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_22",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Matn mazmuniga mos to'g'ri shakllantirilgan gap berilgan qatorni aniqlang.",
+    "options": [
+      "Daryolar dengizga sho'rlikni va loyqa jinslarni olib keladi.",
+      "Issiq mamlakatlarda dengizdagi namlik pastroq bo'ladi.",
+      "Ko'llar maydoni kengayishi sababli dengiz deb atalishi mumkin.",
+      "Oq dengiz, Boltiq dengizi chuqur joylashgan."
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_23",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "matn": "Avliyo Onego bilan avliyo Sekretar tonggi ibodatni o'qib bo'lishgach, \"Miller\" firmasining qora charm qoplangan oromkursilariga yastanib olishdi. Ular Zaminga ko'z tikkancha, dunyoning ishiga sho'ng'ib ketishgan g'ofil bandalarni kuzatishni azm qildilar.\nMenga aytsinlar-chi, so'radi avliyo Onego, uzoq jimlikdan so'ng, hazrat foniy dunyoda baxtli yashaganmilar?\nGapingizni qarang! - jilmaygancha dedi birodari. - U dunyoda hech kim baxtli yashamasligini o'zlari yaxshi biladilar-ku!\nShunday deya u cho'ntagidan bir quti \"Malboro\" chiqardi.\nChekadilarmi?\nRahmat, bajonidil, dedi avliyo Onego, garchi saharmardondan humor bosdi qilmasak-da, dam olgani kelsak bitta tortsak nima qipti...\n- Balki o'zlari xushbaxt yashagandirlar?\n- Qayoqda. Ammo... aminmanki...\nUlarga bundoq sarasop solsangiz-chi! yerga ishora qildi avliyo Sekretar. Bir necha milliarddan oshib ketgan. Bugun yakshanba, kunning ajoyibligini-chi... Olamtob borliqni charog'on qilib yuborgan, tong nasimi tanangga xush yoqadi, gul-chechakka chulg'angan dov-daraxtlarni ko'rib ko'zing yayraydi. Boz ustiga hozir ularda \"Iqtisodiy mo'jiza\" ro'y bergan. Yana nimaniyam orzu qilish mumkin! Ana shu milliard-milliard odamlar orasidan loaqal bitta saodatmandini topib bering-chi menga, bittaginasini. Topsangiz, kechqurun oldingizga to'kin dasturxon yozaman.\nAvliyo Onego: Kelishdik, degancha Yer yuziga mo'r-malaxday sochilib ketgan odamlarga zingil qarash qildi. Bir boqishdayoq baxtli insonni izlab topish g'irt kulgili hol: buning uchun bir necha kun ularni sinchiklab kuzatishga to'g'ri kelardi. Shunga qaramasdan, avliyo gardkam qilishni lozim topdi. Uni kuzatib turgan avliyo Sekretar zimdan kulib qo'ydi, biroq bu samimiy, beg'ubor kulgi edi, yo'qsa, u avliyo bo'larmidi?!\n- Jin ursin, nazarimda topgandayman! - avliyo Onego qichqirgancha oromkursidan sapchib turib ketdi.\nQani, qani?\nHov ana, xiyobonda. U barmog'ini bigiz qilib adir yonbag'ridagi befayz shaharchani ko'rsatdi. Ibodatxonadan chiqib kelishayotgan odamlar orasidagi malakni ko'ryaptilarmi?\n- E, e, maymoq qizchani aytayaptilarmi?\n- Ha, o'shani. Ishqilib, nazaringizdan qochirmasangiz bo'lgani.\n***\nGo'dakligidan og'ir dardga chalingan to'rt yashar ramaqijon Noretta rostakamiga maymoq edi. Oyisi uni qo'lidan ushlab olgandi. Garchand qizcha onasiga anchaga tushgan to'r yoqali oq ko'ylak kiyib olgan bo'lsa-da, ularning g'arib-u g'uraboligi yaqqol bilinib turardi.\nIbodatgoh hovlisiga tumonat odam yig'ilgan: allaqanday marosim nishonlayotgandi; kimdir gul, kimdir avliyolarning surati solingan ikona va nishonlar sotadi, yana kimdir tarang shishirilgan rangli pufaklar shodasi bilan bola-baqrani o'ziga jalb etadi.\n[1] Xullas, qizcha pufaklarni ko'rib turgan joyida mixlanib qoldi, boyaqishning gung iltijoga limmo-lim ko'zlari onasiga umidvor termilgan. Bu nigohlarda bir dona pufakka ega bo'lishdek bag'oyat kuchli istak, bag'oyat teran ruhiy iztirob hamda beqiyos mehr-muhabbat zohir ediki, bu qarashlarga hattoki jahannam peshvolari ham dosh bera olmasdi. Zotan, bu qadar yovqur qarash kattalarning g'amxo'rligidan umidvorlik kichkintoylarda, miskinlar hamda ma'sumalarda (o'lasi qilib kaltaklangan itlardagina) bo'lishi mumkin.\nRuhshunoslikdan xabari bor avliyo Onego norasidaga tikilib qaradi: ayni shu damda qizchada pufakli bo'lish istagi shunchalik kuchli ediki, mabodo, xudo yorlaqab hozir oyisi uning xohishini bajarsa, shubhasiz, Noretta o'zini baxtiyor his etgan bo'larmidi...\nAvliyo Onego shaharcha xiyobonidagi voqeani ko'rib, unga shohid bo'layotganiga qaramasdan, oyisi bilan qizcha o'rtasidagi gap-so'zni mutlaqo eshita olmasdi. Nega shundayligini hech kim tushuntirib bera olmaydi. Ularning xuddi qudratli teleskoplari bordek, jannat egalari Yer yuzida yuz berayotgan jamiki voqea-yu hodisalarni ravshan ko'rib tursalar ham, ahyon-ahyonda quloqqa chalinib qoladigan ovozlarni aytmasa, \"tiq\" etgan tovushniyam eshitmas edilar. Aftidan, avliyo-yu anbiyolarning asablarini shahar va poytaxtlarning ko'chalarini tutib ketgan shovqin-suronlardan saqlash uchun shunday qilingan bo'lsa kerak.\nOyisi \"yursang-chi!\" deganday qizining qo'lidan siltab tortdi. Bechora og'zini ochib qolavermasa go'rga edi degan xavotirda avliyo Onego cho'chib tushdi. Noretta-ku matonatli edi-ya, lekin haqiqat osmonda, kaliti chervonda deganlaridek, qiz bechora bilan boshqalarning necha pullik ishi bor!\nQizcha hamon mijja qoqmay oyisiga tikilib turar va endi bu qarash, aytish joiz bo'lsa, avvalgisidan ham qat'iyatli, undan ham shiddatli tus olgandi. Ayol pufak sotuvchiga uch-to'rt tanga uzatganini, qizaloq bo'lsa, \"Ana unisini!\" degandek jajji qo'lchasini sariq pufakka cho'zganini avliyo ko'rdi. Sotuvchi pufaklardan eng chiroylisini Norettaga olib berdi.\nNoretta quvonganidan ko'zlariga ishonmas va ularni katta-katta ochgancha o'zining odimlashiga monand havoda o'ynoqlayotgan rangli pufakning ipidan mahkam tutgancha ketib borardi... Shunda avliyo Onego mug'ambirona jilmayib birodarining tirsagidan turtib qo'ydi, avliyo Sekretar ham uni ma'qullagan bo'lib kulimsiradi. Avliyo-anbiyolar xokisor bandalarning dilidan g'am-g'ussani arita olishsa, o'zlarini yengil his qilardilar.\n[2] Noretta aslida kim? Yakshanba tongida qadrdon shaharchasi xiyobonidan qo'lidagi rangli pufakning ipidan ushlagancha o'tib borayotgan shunchaki oddiy qizaloqmikan? Yo'q, yo'q, u sevinchi ichiga sig'may cherkovdan gul-gul yonib chiqib kelayotgan xushbaxt kelinchak, u qo'shinlari jangdan zafar quchib qaytayotgan mamlakat qirolichasi. U qo'shiqlaridan his-tuyg'ulari junbushga kelgan olomon boshi uzra ko'tarib olgan sehrli ovoz sohibasi, u go'zallikda yagona badavlat xonim, u suratiga-yu siyratiga muattar gul-chechaklar, ilohiy ohangga yo'g'rilgan kuy-qo'shiqlar, o'rmonlar-u ummonlar tarovati, shamsning hayotbaxsh tafti-yu hilolning betakror zeboligi, mehr-muhabbat, nazokat-u nafosat singib ketgan bir xilqatdirki, u oddiy pufakda toleyi mas'udlikka sazovor bo'ldi. Endi uning oyoqchalari xastalik va nogironlik illatlaridan qutulgan, u endi ohunikiday chaqqon, yo'lbarsnikidek baquvvt oyoqlari bilan Olimpiya o'yinlarida g'alaba qozonadi va ko'ksini chempionlik oltin nishoni bezab turadi.\nAvliyolar oromkurslarining yondoriga gavdalarini tashlab, ona-bolani kuzatishda davom etishdi. Ayol bolasining qo'lidan tutgancha butun boshli shaharchani kesib o'tib, kambag'allar yashaydigan mavzega yetib keldi. U ishi ko'pligidan uy yumushlariga sho'ng'ib ketdi. Noretta bo'lsa ovunchog'ini qo'lidan qo'ymay uyum toshlar ustiga o'tirib olib, go'yo hamma menga havas bilan qarayapti degan xayolda dunyolarga alishmaydigan pufagini o'tgan-ketganga ko'z-ko'z qila boshladi. Garchand befayz osmono'par uylar siqib qo'ygan bu ko'chaga oftob nurlari hamisha tushavermasa-da, qizchaning beo'xshov yuz-ko'zlari chor-atrofni charog'on qilib yuborgandi.\n[3] Uchiga chiqqan bezoriligi shundoq ko'rinib turgan uchta o'spirin Norettaning yonidan o'tib ketarkan, qizchaning xushholligidan hayron bo'lishdi. Ulardan bittasi og'zidagi sigaretasini olib, uni dabdurustdan pufakning qorniga bosdi. Pufak paqillab yorildi, shu damgacha epkinda ko'kka mag'rur talpinayotgan narsa lattaday g'ijimlanib, bujmaygancha boyaqishning tizzasiga kelib tushdi.\nNoretta hech narsaga tushunmay, bu yerdan chopgancha uzoqlashayotgan valakisalanglarning ortidan merayib bir muddat qarab qoldi. Sho'rlikning kaftdekkina chehrasi allanechuk tarzda burishib, murg'ak qalbi qattiq yaralandi.\nBamisoli chorasiz baloga yo'liqqandek qizchaning fig'oni falakni tutdi. Yuqorida ta'kidlanganidek, mudom osoyishta va so'lim ravzan jannatga na motorlarning gurullashi, na sirenalarning chiyillashi, na odamlarning dod-faryodi, na atom bombasining portlashi yetib borardi. Ammo-lekin yuraklarni larzaga soluvchi qizchaning achchiq faryodi jannatning har bir kunjidan jaranglab, hamma yoqni ostin-ustun qilib tashladi. Behishtni mangu rohat-farog'at hamda shod-u xurramlik ma'vosi deganlari ham bekor ekan. Shariat-u tariqat peshvolari odam bolasi chekayotgan jabr-u sitamlarga qanday befarq bo'la olishsin....\nPufak voqeasi avliyolarning boshiga xuddi to'qmoq bilan tushirgandek ta'sir qildi. Dor-u dunyoning narigi yog'ini ham zulmat qoplab, u yoqdagilarning-da dillari vayron bo'ldi. Sho'rlik qizaloqning ko'ksidagi g'am-g'ussani arita olmay ularning boshlari qotdi.\nAvliyo Sekretar avliyo Onegoga g'amgin nazar tashladi.\n- Bu ne razolat! asablari qaqshab ketgan avliyo Onego haligina cho'g' oldirgan sigaretasini pastga otib yubordi. Yerga uchib tushayotgan sigareta o'zidan pag'a-pag'a tugun hosil qilib borardi. Sigaretaga nogahon ko'zi tushgan odamlar bo'lsa yana uchar likopchalar haqida har xil hangomalarni bichib-to'qiy boshladilar.",
+    "question": "Hikoyaning umumiy mazmuni haqida to'g'ri mulohazani aniqlang.",
+    "options": [
+      "Insonning haqiqiy baxti katta boylik va ijtimoiy mavqeda emasligi, u oddiy, kichik lahzalarda yashiringanligi ko'rsatib berilgan.",
+      "Ilohiy kuchlar ham inson hayotida yuz beradigan adolatsizliklarni bartaraf eta olmasligiga qaramay insonning umidi so'nmasligi aks ettirilgan.",
+      "Jamiyatdagi befarqlik va zulm tufayli beg'ubor bolalikning sinishi hamda insoniy baxtning qanchalar mo'rt ekanligi ifodalangan.",
+      "Kambag'allik va kasallik qiyinchiligida yashovchi inson ham o'ziga xos ichki go'zallik va boylikka ega ekanligi, baxt esa barcha uchun teng emasligi ko'rsatib berilgan."
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_24",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "[1] raqami bilan ajratib ko'rsatilgan parcha orqali qanday ma'no ifodalangan?",
+    "options": [
+      "Bolalarning kattalardan yordam so'rashda so'zsiz muloqotga murojaat qilishi va bu muloqotning kattalarni qanchalik ta'sirlantirishi ifodalangan.",
+      "Nochor va ojiz kishilardagi umid va ishtiyoq ko'pincha kuchlilar hissiyotidan ham chuqur va qudratli bo'lishi badiiy aks ettirilgan.",
+      "Onaning farzand xohishiga befarq qolishi mumkin emasligi va ona mehr-muhabbatining cheksizligi ifodalangan.",
+      "Bola orzusining soddaligi va kattalarga qaraganda bolalar baxtga osongina erishishi aks ettirilgan."
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_25",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "[2] raqami bilan ajratib ko'rsatilgan parcha orqali qanday ma'no ifodalangan?",
+    "options": [
+      "Norettaning xayolot dunyosi va uning real ahvoli o'rtasidagi keskin ziddiyat orqali muallif bolalar psixologiyasining o'ziga xosligini ko'rsatib bergan.",
+      "Ijtimoiy jihatdan zaif va e'tibordan chetda qolgan insonning ham o'z ichida cheksiz boyligi va qadr-qimmati borligi, oddiy narsa ham unga ulug'vorlik bag'ishlashi ifodalangan.",
+      "Qizchaning kasal va maymoqligi uning baxtli bo'lishiga to'siq emas, chunki baxt tashqi ko'rinishga emas, ichki his-tuyg'uga bog'liqligi ko'rsatib berilgan.",
+      "Norettani ideallashtirish orqali unga nisbatan hamdardlik uyg'otishni va keyinchalik o'spirin harakatining fojiaviyligini kuchaytirish maqsadi ifodalangan."
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_26",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "[3] raqami bilan ajratib ko'rsatilgan parcha orqali qanday ma'no ifodalangan?",
+    "options": [
+      "Jamiyatda tarbiyasiz va mas'uliyatsiz yoshlar ko'payib borayotganligi va buning uchun kattalar javobgar ekanligi tanqid qilingan.",
+      "Sigareta va pufakning qarama-qarshiligi orqali yovuzlik va beg'uborlik o'rtasidagi abadiy kurash ramziy ifoda etilgan.",
+      "Kuchli tomonidan kuchsizga yetkaziladigan zarar muqarrar ekanligi va nochorlar hamisha jabr ko'rishi bayon etilgan.",
+      "Yovuzlik ko'pincha qasddan emas, balki beparvolik va befarqlikdan kelib chiqishi hamda shunday yovuzlik ham katta fojia keltirib chiqarishi aks ettirilgan."
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_27",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Hikoyada Norettaning faryodi Jannatgacha yetib borishi parchasi orqali qanday ma'no ifodalangan?",
+    "options": [
+      "Bolalar azobining kattalarnikidan farqli o'laroq, ilohiy kuchlar oldida ham alohida o'rin tutishi va adolatsizlikka befarq bo'lish mumkin emasligi aks ettirilgan.",
+      "Ilohiy dunyoning yer yuzidan tamoman ajralganligi va insonlarning dardiga davo topishning iloji yo'qligi ko'rsatib berilgan.",
+      "Hatto Jannatdagilar ham inson bolasining ko'z yoshiga befarq qololmasligi, adolat va ezgulik har qanday to'siqni yengib o'tishi ifodalangan.",
+      "Diniy e'tiqodning inson azobiga davo bo'la olmasligi, lekin undan yengil bo'lsa-da taskin topish mumkinligi aks ettirilgan."
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_28",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "matn": "Qatiq dardim zuloli ashk etar fosh,\nSuzuk su ichra qolmas yashurun tosh.\nHalokim vasl aro mingdin bir etting\nKi, bergay Tengri bir yoshingg'a ming yosh.\nDemakka fitna ta'limin bolub xam,\nQulog'ing sari bosh eltiptur ul qosh.\nMagar sochingni tiyding fitnadinkim,\nParishonhol ayog'ingg'a qo'yar bosh.\nYasar chog'da labing rangini go'yo\nEziptur obi hayvon birla naqqosh.\nQadah, ey mug'ki, jon aylay nisoring,\nNecha bo'lsam xarobot ichra qallosh.\nNavoiy joni sensiz dardisardur,\nBorurda ani ham olg'ay eding kosh.",
+    "question": "G'azal baytlari to'g'ri izohlangan qatorni belgilang.",
+    "options": [
+      "Maqta'da oshiq qattiq dardman ekanini tiniq suv fosh qilayotgani bayon qilingan.",
+      "2-baytda vaslga yetganlarning mingdan biri halok bo'lishi va oshiq shulardan ekani bayon qilingan.",
+      "3-baytda dunyodagi barcha fitnalar qoshing fitnasi oldida bosh egishi bayon qilingan.",
+      "5-baytda oshiq yor labining rangi yaratilayotganida tiriklik suvi bilan ishlov berilganiga ishora qiladi."
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_29",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "G'azalda quyidagi qaysi tasviriy holat mavjud emas?",
+    "options": [
+      "Soch parishon holatda bo'lgani bayon qilinadi.",
+      "Oshiq o'zini faqir bir kishiga qiyoslaydi.",
+      "Yorsiz oshiq joni dardisar holda ekani tasvirlangan.",
+      "Oshiq qoshlari fitnadan qaytaruvchi deya tasvirlangan."
+    ],
+    "correct_option_id": 3,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_30",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Quyidagi she'riy san'at (lar) ning qaysilari g'azalda mavjud emas?\n\n1. Tardi aks — so'zlarni teskari qilib takrorlash.\n2. Talmih — tarixiy shaxslar va asar qahramonlarining nomini keltirish. Tarixiy hodisalarga ishora qilish.\n3. Tashxis — shaxslantirish, jonlantirish.\n4. Tasdir — sadrning ajuzda qaytarilishi.",
+    "options": [
+      "1,2,4",
+      "2,4",
+      "faqat 4",
+      "faqat 2"
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_31",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Quyidagi qaysi baytda tazod san'ati qo'llangan?",
+    "options": [
+      "1-bayt",
+      "2-bayt",
+      "3-bayt",
+      "5-bayt"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_32",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "G'azal maqta'si to'g'ri izohlangan qatorni belgilang.",
+    "options": [
+      "Navoiy joni dardisar holatda. Bu holatda sen buni fosh qilib qo'ymasang bo'ldi.",
+      "Jonim Navoiy jonidek aqli past holatda. Koshki sen uni fosh qilib qo'ymasang edi.",
+      "Navoiyning joni sensizlikda bir dardisardir. Koshki sen ketar chog'ingda uning jonini olib ketsang.",
+      "Aslida, Navoiy joni dardisar holatda, sen uni ham olib qo'ymasang bo'ldi."
+    ],
+    "correct_option_id": 2,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_33",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring:\n\nHamisha qisqa va aniq so'zlash kerak, chunki mujmal nutqni anglab bo'lmaydi.",
+    "options": [
+      "So'z gap",
+      "Kiritma so'z",
+      "Kiritma gap",
+      "Ajratilgan bo'lakli gap",
+      "Shaxsi noma'lum gap",
+      "Shaxsi umumlashgan gap"
+    ],
+    "correct_option_id": 5,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_34",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring:\n\nErtaga maktabga borasanmi?\nAlbatta, tanlov bo'ladi-ku.",
+    "options": [
+      "So'z gap",
+      "Kiritma so'z",
+      "Kiritma gap",
+      "Ajratilgan bo'lakli gap",
+      "Shaxsi noma'lum gap",
+      "Shaxsi umumlashgan gap"
+    ],
+    "correct_option_id": 0,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_35",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring:\n\nMana, biz ham \"paxta terimiga\" degan gapni eshitishimiz bilan hamma ishimizni yig'ishtirib qo'yib, dalaga chiqib ketamiz.",
+    "options": [
+      "So'z gap",
+      "Kiritma so'z",
+      "Kiritma gap",
+      "Ajratilgan bo'lakli gap",
+      "Shaxsi noma'lum gap",
+      "Shaxsi umumlashgan gap"
+    ],
+    "correct_option_id": 1,
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_36",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Quyida berilgan har ikkala izohga ham mos kela oladigan shakldosh so'zni yozing.\n\n- Matematikada tenglamani tashkil etuvchi sonlarga oid birlik\n- Me'yor, chegara",
+    "answer": "Had",
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_37",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Berilgan gapda qo'llanishi lozim bo'lgan tinish belgilarini to'g'ri ketma-ketlikda yozing.\n\nArastu Tajriba yolg'izning ilmi san'at ko'pchilikning shuning uchun tajribali inson ko'pchilikka bosh bo'lgani maqul deydi",
+    "answer": "\": \" - , - \" , - .",
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_38",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Har uchala ko'makchi bilan ma'nodoshlik hosil qila oladigan kelishik qo'shimchasini yozing. (uchun, tomon, tufayli)",
+    "answer": "-ga",
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_39",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapdagi ajratib ko'rsatilgan sintaktik birlik turini toping.\n\nHukmdor (siz uni sifatlari haqida bilasiz) topshirig'i bilan dushmanga qarshi yordamchi kuch sifatida yo'lga tushgan sarkarda obrazi Idris Tarxon edi.",
+    "answer": "Kiritma gap",
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_40",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Berilgan qo'shma gapning mazmun va grammatik jihatdan bog'lanishini tahlil qiling.\n\nO'lim jazosi ham, umrbod qamoq jazosi ham bir xilda badaxloq choralardandir, biroq birini tanla deyishsa, men, albatta, olim jazosini tanlagan bo'lar edim\n\na) gapda ajratib ko'rsatilgan so'z tobelanib bog'langan so'zni yozing.\nb) gapda ajratib ko'rsatilgan so'z bilan teng munosabatda bo'lgan so'zni yozing.",
+    "answer": "a) choralardandir; b) qamoq jazosi",
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_41",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Berilgan gaplarni grammatik jihatdan to'g'ri bog'lang.\n1. Halol do'st xotirjam ko'ngil demakdir. 2. O'ziga xiyonat qiladi. 3. Senga ziyon yetkazishni o'ylaydi.\n\na) ikkinchi va uchinchi gapni qanday bog'lovchi vosita yordamida to'g'ri bog'lash mumkin?\nb) hosil bo'lgan qo'shma gap qanday mazmuniy munosabatni yuzaga chiqaradi?",
+    "answer": "a) na..., na...; b) inkor",
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_42",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Parchadagi she'riy san'atlarni aniqlang va yozing.\n\nOg'zing bila pista o'chashur puchuqlug'idin,\nBilmonki, o'shul og'zi ochuq qayda bo'lubtur?\n\na) pistaga berilgan nisbat orqali qanday she'riy san'at shakllantirilgan?\nb) yor og'zini pistaga qiyoslash orqali tashbeh san'ati bilan yonma-yon yana qanday she'riy san'at shakllantirilgan?",
+    "answer": "a) tashxis; b) litota",
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_43",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "She'riy parchaning qofiyasini tahlil qiling va yozing.\n\nTaammul bila kom paydo bo'lur,\nTahammul bila g'uradin halvo bo'lur.\n\na) qofiyadosh so'zlar tarkibidagi raviyni aniqlang.\nb) raviyning o'rniga ko'ra qofiyaning qaysi turi hosil qilingan?",
+    "answer": "a) o; b) muqayyad",
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash2ap_44",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "She'riy mazmunini tahlil qiling va savollarga javob yozing\n\nKo'zlaring bodomi hajridin bo'lub jismim sagim,\nChiqti jonim ey qorako'z, baski hajring berdi biym.\nBu vasiyat qilmishamkim, mushfiq-u, yor-u nadim,\nNa'shima ul ko'y tufrog'ini qilg'aylar karim.\nChun qaro bodom tobut uzra rasmedur qadim,\nKo'z janozam sori solkim, sensizin bo'ldum qatl..\n\na) berilgan she'riy parchada bodom nimaga qiyoslangan?\nb) parchadagi ajratib ko'rsatilgan so'z qanday ma'noda qo'llangan?",
+    "answer": "a) tobut; b) kasal",
+    "manba": "RASH TESTI - 2 (aprel), IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_1",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Imloviy jihatdan to'g'ri yozilgan so'zlar berilgan qatorni aniqlang?",
+    "options": [
+      "energetika, plastmassa, ovvora",
+      "konteyner, gidroinshoot, mubtolo",
+      "selofan, industriya, maza",
+      "ssenariy, kilovatt, melodrama"
+    ],
+    "correct_option_id": 3,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_2",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Imloviy qoidasiga muvofiq yozilgan so'zlar berilgan qatorni aniqlang.",
+    "options": [
+      "Buloqboshi, Qorovulbozor, Jar qo'rg'on",
+      "Sog'liqni Saqlash Vazirligi, O'zbekiston milliy universiteti, Toshkent traktor zavodi",
+      "Samarqand chinni zavodi, \"Turkiston\" saroyi, Madaniyat va sport ishlari vazirligi",
+      "Qurbon hayiti, 9-may- Xotira va Qadrlash kuni, Olot Tuman hokimligi"
+    ],
+    "correct_option_id": 2,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_3",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Qaysi javobdagi so'zlarning ma'nosi o'zaro muvofiqlashtirilmagan?",
+    "options": [
+      "audit — tekshiruv",
+      "bankrot — yutqiziq",
+      "dominant — yetakchi",
+      "rezerv — zaxira"
+    ],
+    "correct_option_id": 1,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_4",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Raqamlab ko'rsatilgan so'zlarning nechtasi galin (qalin) so'zi bilan nutqda o'zaro ma'nodosh bo'la olmaydi?\n\n(yaqin, quyuq, tig'iz, quyuq, zich)",
+    "options": [
+      "bittasi",
+      "ikkitasi",
+      "uchtasi",
+      "to'rttasi"
+    ],
+    "correct_option_id": 0,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_5",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Qaysi gapda qo'shimcha qo'llash bilan bog'liq uslubiy xatolik mavjud?",
+    "options": [
+      "Agar tabiat in'om etgan serobgarchilik oqilona boshqarilmasa, ba'zan ortiqcha hosil ham isrof bo'lishi mumkin.",
+      "Ustma-ust yog'gan qor ikki kunda tizza bo'yi bo'ldi, bu esa chorvadorchilarni gangitib qo'ydi.",
+      "Bu shaxsiyatparast vahshiylar faqat o'zlarini o'ylaydilar, shaxsiy o'chlarini olsalar, shu bas!",
+      "Tuppa-tuzuk ayolmand kosibning bolasi edim, menga hozir shu qilib turgan o'g'rilik kasbi yoqadi, deysizmi."
+    ],
+    "correct_option_id": 1,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_6",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Quyidagi gapda raqamlab ko'rsatilgan o'rinlarga qo'llanishi lozim bo'lgan so'zlarni aniqlang.\n\nInson qalbida [1] nuri uyg'onsa, u ilm va haqiqatni izlashga intiladi; [2] esa ana shu bilimni chuqur anglash orqali qalbni poklab, insonni ma'naviy kamolot sari yetaklaydi. Mustahkam [3] esa kishining hayotiy qarashlarining barqarorligini ta'minlaydi.",
+    "options": [
+      "1-irfon, 2-ma'rifat, 3-ixlos",
+      "1-ma'rifat, 2-irfon, 3-e'tiqod",
+      "1-e'tiqod, 2-ma'rifat, 3-irfon",
+      "1-irfon, 2-e'tiqod, 3-ma'rifat"
+    ],
+    "correct_option_id": 1,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_7",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan gapda qo'llangan qo'shimchalar haqida nechta hukm to'g'ri?\n\nInson hayoti davomida shunchaki kun kechirmaydi, balki o'zligini anglashga intiladi; agar u o'z oldiga yuksak maqsadlar qo'ymasa va doimiy ravishda bilimga chanqoqlik bilan yashamasa, vaqt o'tishi bilan nafaqat atrofdagilar, balki o'zi uchun ham qiziqarsiz shaxsga aylanib qoladi.\n\n1) Ot asosga sifat yasovchi qo'shimcha qo'shilgan;\n2) Sintaktik shakl yasovchi qo'shimcha bilan shakldoshlik hosil qiladigan so'z yasovchi qo'shimcha ishtirok etgan.\n3) Sintaktik shakl yasovchi qo'shimchaning belgisiz kelishi kuzatilgan.\n4) Lug'aviy shakl yasovchi va so'z yasovchi qo'shimcha shakldoshlik hosil qilgan.\n5) Ot va fe'l so'z turkumining lug'aviy shakl yasovchi qo'shimchalari qatnashgan.",
+    "options": [
+      "bittasi",
+      "uchtasi",
+      "ikkitasi",
+      "to'rttasi"
+    ],
+    "correct_option_id": 1,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_8",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Ushbu parchada ishtirok etgan fe'l shakllarini aniqlang.\n\nMextiyev, master va Rajab aka uchovi shosha-pisha maslahat qilishdi. Rajab aka idoraga xabar berish uchun budkadagi ratsiyaga yugurdi. Mextiyev haligi yuk mashinasiga minib, yaqin orada bor texnikani boshlab kelgani ketdi. Potr Petrovich qolganlarimizni to'pladi-da, buyruq berdi, ovozi shovqinda zo'rg'a eshitildi: «Nasoslar, dizellar, hamma qimmatli mexanizmlar demontaj qilinsin! Zarur bo'lsa qutqaramiz!\"\n\n1) harakat nomining bo'lishsiz shakli qo'llangan;\n2) o'zlik nisbatdagi sof fe'l ishtirok etgan;\n3) orttirma nisbat shaklidagi o'timsiz fe'l qo'llangan;\n4) maqsad ravishdoshi qo'llangan.\n5) birgalik nisbatdagi ko'makchi fe'lli so'z qo'shilmasi qo'llangan;\n6) buyruq maylidagi qo'shma fe'l qo'llangan.",
+    "options": [
+      "1, 4, 5",
+      "2, 3, 4",
+      "2, 4, 6",
+      "1, 2, 6"
+    ],
+    "correct_option_id": 2,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_9",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan gaplar (1,2)da // belgilari o'rniga qaysi yordamchilarni qo'yish mumkin?\n\n1. Fuqarolarga davlat // boshqa subyektlar qonunda belgilangan hollarda muntazam to'laydigan to'lovlar, ijtimoiy ta'minot shakli pensiyadir.\n2. Insonni maqsad sari harakat qilishga undovchi ichki // tashqi sabablar motivatsiyadir.",
+    "options": [
+      "1-ya'ni; 2-va",
+      "1-va; 2-va",
+      "1-va; 2-yoki",
+      "1-yoki; 2-yoki"
+    ],
+    "correct_option_id": 3,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_10",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Quyidagi ko'chirma gapli qo'shma gapni o'zlashtirma gapga aylantirganda yuz beradigan o'zgarishlar haqida berilgan noto'g'ri hukmni aniqlang?\n\nAbdulla Qahhor jilmayib: \"Ey ilm ahli, inson hasad qilmasligi kerak. Havas qilishi kerak. Havas qilgan odam murodiga yetadi\", - dedi.",
+    "options": [
+      "Ko'chirma gapning kesimi vositasiz to'ldiruvchiga aylanadi.",
+      "Ko'chirma gap tarkibidagi undalma vositali to'ldiruvchiga aylanadi.",
+      "Muallif gapining kesimi vositasiz to'ldiruvchiga aylanadi.",
+      "Muallif gapining egasi o'zgarishsiz qoladi."
+    ],
+    "correct_option_id": 2,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_11",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Gapdagi so'zlarning mazmun va grammatik jihatdan bog'lanishi noto'g'ri ko'rsatilgan javobni aniqlang.\n\nAytish joizki, farzandlarimizning har qanday illatga ruju qo'yishlarida, avvalo, ota-ona, mahalla-ko'y, bir so'z bilan aytganda, o'zimizning bilib-bilmay qilgan xatti-harakatimiz bosh omil bo'lib xizmat qiladi.",
+    "options": [
+      "Kelishiklar yordamida hosil bo'lgan tobe bog'lanish mavjud",
+      "Ushbu parchada so'z qo'shilmasi faqat sanash ohangi orqali vujudga kelgan",
+      "Parchada gap bo'laklari bilan aloqaga kirishmaydigan birliklar qatnashgan",
+      "So'zlarning bir-biriga bilvosita tobelanishida yordamchi so'zlar ham ishtirok etgan"
+    ],
+    "correct_option_id": 3,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_12",
+    "type": "quiz",
+    "bolim": "Tilshunoslik nazariyasi",
+    "question": "Berilgan parchada qatnashgan tinish belgilar haqida xato fikrni aniqlang?\n\nQo'ying, ovsin poshsha, hali ko'p yurasiz, deydi Bahri xola ming'irlab (qattiq sovuqda burni shamollab qolgandi).",
+    "options": [
+      "Bir o'rinda vazifadosh modal so'zdan so'ng vergul tinish belgisi qo'yilgan.",
+      "Kiritma gap qatnashgani uchun qavs tinish belgisi qo'yilgan.",
+      "Ko'chirma gap oldin muallif gapi keyin kelgani uchun verguldan so'ng tire tinish belgisi qo'yilgan.",
+      "Yoyiq undalma gap o'rtasida kelgani uchun vergul tinish belgisi qo'yilgan."
+    ],
+    "correct_option_id": 0,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_13",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "\"Graf Monte-Kristo\" asari voqealari haqidagi to'g'ri hukmni aniqlang.",
+    "options": [
+      "Danglar va Fernan qilmishlaridan pushaymon bo'lib, Dantes qamalganidan so'ng uning otasiga g'amxo'rlik qilishadi va uni moddiy jihatdan qo'llab-quvvatlashadi.",
+      "Abbat Faria Dantesga nafaqat turli ilm-fan sirlarini o'rgatadi, balki Monte-Kristo orolidagi xazina haqida ma'lumot berib, uning qamoqdan qochishiga zamin yaratadi.",
+      "Prokuror yordamchisi Vilfor Dantes olib kelgan maktubni o'qigach, uning aybsizligiga ishonch hosil qiladi va zudlik bilan ozod etishga qaror qiladi.",
+      "Dantes If qal'asida o'z kuchi bilan yolg'iz o'zi yerosti yo'lini qaziydi hamda qamoqxona soqchilari bilan kelishib, yashirincha qochishga muvaffaq bo'ladi."
+    ],
+    "correct_option_id": 1,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_14",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "Zulfiya Qurolboy qizining \"Tafakkur\" hikoyasidagi rais Eshboyev obrazi haqida to'g'ri hukmni aniqlang.",
+    "options": [
+      "Qishloq aholisi va ularning bolalari kelajagi haqida qayg'uradigan haqiqiy homiy.",
+      "Faqat o'z manfaatini ko'zlaydigan, xalqni mensimaydigan zolim rahbar.",
+      "Odamlarga yarqiroq tomoni bilan ko'rinadigan, ammo va'dalari ko'pincha puch bo'lgan \"oy\"simon shaxs.",
+      "Qishloqdagi suv muammosini hal qilish uchun tinimsiz harakat qilayotgan fidoyi inson."
+    ],
+    "correct_option_id": 2,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_15",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "Sadriddin Ayniyning \"Sudxo'rning o'limi\" qissasi haqidagi to'g'ri hukmni aniqlang.",
+    "options": [
+      "Qissadagi voqealar asosan Qo'qon xonligi saroyidagi tarixiy fitnalar va siyosiy o'zgarishlarni yoritishga qaratilgan.",
+      "Asar qahramoni o'zining butun boyligini el-yurt manfaati, ilm-ma'rifat tarqatish va maktablar qurish uchun sarflagan shaxs sifatida gavdalanadi.",
+      "Asar bosh qahramoni Qori Ishkamba obrazida ochko'zlik, xasislik va boylikka ortiqcha ruju qo'yish kabi illatlar o'tkir hajv ostiga olingan.",
+      "Qissada xalqning bosqinchilarga qarshi olib borgan mardona kurashi va jang maydonlaridagi qahramonliklari madh etilgan."
+    ],
+    "correct_option_id": 2,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_16",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "Abdulla Qodiriyning \"O'tkan kunlar\" romani xotimasida berilgan ushbu parcha haqidagi to'g'ri hukmni aniqlang.\n\nQanoatsho Avliyo otadan yozar edi: <<O'glingiz Otabek yana bir kishi bilan bizning qo'shunda edi. Olmaota ustidagi o'rus bilan to'qunishmamizda birinchi safimizni shu ikki yigit oldi va qahramonona urushib shahid bo'ldi. Men o'z qo'lim bilan ikkisini dafn etdim...>>",
+    "options": [
+      "Otabek Kumushning vafotidan so'ng shaxsiy alamlarini unutish uchun qasddan o'lim izlagani va siyosatdan qochgani ifodalangan.",
+      "Qo'qon xonligi baribir Rossiya armiyasi oldida taslim bo'lishga majbur ekanligini tarixiy tasdiqlash ma'nosi ifodalangan.",
+      "Otabek kabi millatparvar yoshlarning asl g'ayrati ichki taxt talashishlarda emas, balki Vatan ozodligini tashqi bosqinchilardan asrash yo'lida sarflanishi kerakligi g'oyasi ilgari surilgan.",
+      "Faqat harbiy qon to'kishlargina Otabekdek insonlarning ruhiy inqirozdan qutqara olish ifodalangan."
+    ],
+    "correct_option_id": 2,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_17",
+    "type": "quiz",
+    "bolim": "Adabiyot nazariyasi va tarixi",
+    "question": "Shavkat Rahmonning \"Jangda o'lgan emas\" she'ridan olingan ushbu parchani o'qing va unda ifodalangan asosiy g'oyani aniqlang.\n\nHar gal bahodirlar yiqilar ekan\nkurakka sanchilgan nomard tig'idan,\nqayta tirilganday bo'lardi nogoh\nhar bir bolakayning qorachig'ida.\nIshongil, hech qachon seni aldamas\nsofdil elatlarning asotirlari,\nbirorta bahodir olganmas jangda, qo'rqoqlar o'ldirgan bahodirlarni.",
+    "options": [
+      "Nomard tig'idan yiqilgan bahodirlarning fojiasi kelajak avlod qalbida dushmanga va xoinlarga nisbatan cheksiz nafrat va qasos o'tini uyg'otadi.",
+      "Sofdil xalq asotirlaridagi bahodirlar obrazi avloddan avlodga o'tib, yosh bolalarni jasorat hamda vatanparvarlik ruhida tarbiyalash uchun xizmat qiladi.",
+      "Qahramonlar xiyonat tufayli jismonan halok bo'lsa-da, ularning jasorati va mardlik ruhi kelajak avlod qalbida mangu yashaydi.",
+      "Haqiqiy bahodirlar ochiq jangda yengilmasligini kelajak avlod chuqur anglashi kerak, shundagina ular qahramonlarni qo'rqoqlardan farqlay oladilar."
+    ],
+    "correct_option_id": 2,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_18",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "matn": "Miya\nMiya inson organizmidagi eng murakkab va muhim organlardan biri hisoblanadi. U markaziy nerv tizimining asosiy qismi bo'lib, butun organizm faoliyatini boshqaradi va muvofiqlashtiradi. Miya bosh suyagi ichida joylashgan bo'lib, maxsus suyuqlik va pardalar bilan himoyalangan. Inson miyasi o'rtacha 1,3-1,5 kilogramm og'irlikka ega bo'lib, milliardlab nerv hujayralari neyronlardan tashkil topgan. 1) Ushbu hujayralar bir-biri bilan murakkab aloqalar hosil qilib, axborotni qabul qilish, qayta ishlash va uzatish vazifasini bajaradi.\nMiya tuzilish jihatidan bir necha asosiy qismlardan iborat: katta miya yarim sharlari, miyacha va miya so'g'oni. Katta miya yarim sharlari insonning ongli faoliyati, fikrlash, xotira, nutq va sezgi jarayonlari bilan bog'liq. 2) Aynan shu qism orqali inson tashqi muhitdan kelayotgan axborotni qabul qiladi, uni tahlil qiladi va tegishli javob reaksiyalarini shakllantiradi. Katta miya yarim sharlari o'ng va chap yarim sharlaridan iborat bo'lib, ular bir-biri bilan nerv tolalari orqali bog'langan.\nMiyaning tashqi qatlami miya po'stlog'i deb ataladi. Bu qatlam nerv hujayralarining juda zich joylashgan qismidan iborat bo'lib, unda insonning yuqori darajadagi aqliy faoliyati amalga oshadi. Miya po'stlog'ida turli funksiyalarni bajaruvchi maxsus zonalar mavjud. Masalan, ayrim hududlar ko'rish yoki eshitish signallarini qayta ishlaydi, boshqa hududlar esa harakatni boshqarish yoki nutq hosil qilish jarayonlarida ishtirok etadi.\nMiyacha esa harakatlarni muvofiqlashtirish va muvozanatni saqlashda muhim rol o'ynaydi. U mushaklarning uyg'un ishlashini ta'minlaydi hamda tananing aniq va muvofiqlashgan harakatlarini nazorat qiladi. 3) Agar miyacha faoliyati buzilsa, insonning yurishi yoki harakatlari notekis bo'lib qolishi mumkin.\nMiya so'g'oni esa organizm uchun hayotiy muhim bo'lgan jarayonlarni boshqaradi. U nafas olish, yurak urishi, qon bosimi va boshqa avtomatik jarayonlarni nazorat qiladi. Shu sababli miya so'g'oni inson hayoti uchun juda muhim hisoblanadi.\nMiyaning asosiy funksional birliklari neyronlardir. Inson miyasida taxminan 80-100 milliard neyron mavjud bo'lib, har bir neyron minglab boshqa hujayralar bilan sinapslar orqali bog'lanadi. Bu murakkab tarmoq orqali nerv impulslari uzatiladi va organizm tashqi ta'sirlarga tez javob qaytara oladi.\nMiya inson organizmining boshqaruv markazi bo'lib, barcha fiziologik va psixik jarayonlarni tartibga soladi. Uning murakkab tuzilishi va ko'p qirrali funksiyalari insonning fikrlashi, o'rganishi va atrof-muhitga moslashishida muhim ahamiyatga ega. 4) Shuning uchun miyaning tuzilishi, funksiyalari, nerv tizimi faoliyatini o'rganish biologiya, tibbiyot va fizika fanlarining eng muhim yo'nalishlaridan biri hisoblanadi.",
+    "question": "Matn mazmuniga xos bo'lgan ma'lumotni aniqlang.",
+    "options": [
+      "Tirik organizmlar miyasi 1300-1500 gramm keladi.",
+      "Katta miya yarimshari aqliy faoliyatni boshqaradi.",
+      "Miyacha ishlamasa, harakatlanish butunlay imkonsiz.",
+      "Katta miya signallarga zudlik bilan javob berish vazifasini bajaradi"
+    ],
+    "correct_option_id": 1,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_19",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Moslashtiring.\n\n1. Miya insonning harakatlarini boshqaruvchi organ.\n2. Idrok qilish qobiliyati katta miya yarimshari bilan bog'liq.\n3. Mutaxassislar miya tuzilishini to'liq o'rganmagan.\n4. Miya maxsus tizim orqali himoyalanmagan.\n\na) to'g'ri b) noto'g'ri",
+    "options": [
+      "1,2,3-a; 4-b.",
+      "1,3,4-a; 2-b.",
+      "1,2-a; 3,4-b",
+      "2,3-a; 1,4-b"
+    ],
+    "correct_option_id": 0,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_20",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Matn mazmuniga mos shakllantirilmagan ma'lumotni aniqlang.",
+    "options": [
+      "Miya so'g'oni insonning hayotiy jarayonlarini boshqaradi.",
+      "Sinapslar neyronlarning ma'lumot berish jarayonini ta'minlaydi.",
+      "Katta miya yarim shari ikki qismdan iborat.",
+      "Katta miya tashqi qismida nerv hujayralari tarqoq."
+    ],
+    "correct_option_id": 3,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_21",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Raqamlab ko'rsatilgan gaplardan qaysi biri matn mazmunida uslubiy xatolikni yuzaga keltirgan?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correct_option_id": 3,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_22",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Matn mazmuniga mos to'g'ri shakllantirilmagan gapni aniqlang.",
+    "options": [
+      "Miya miyacha, katta miya va miya so'g'onidan iborat.",
+      "Miya so'g'oni faoliyati buzilsa, inson hayoti xavf ostida qoladi.",
+      "Inson miyasi javob reaksiyalarini boshqaradi.",
+      "Inson miyasi 800 milliard neyronlardan iborat."
+    ],
+    "correct_option_id": 3,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_23",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "matn": "O'rtoqlar, endi so'z rayon xalq maorifi bo'limi mudiri, hammamiz uchun hurmatli va aziz o'rtoq Dadaboyevga! - deydi. Oppoq soch odam lo'nda-lo'nda so'zlaydi. Oppoq soch odam munis-munis so'zlaydi:\nAziz o'quvchilar! Sizlarni qutlashdan oldin o'rtoq direktorlaringizni alohida tabriklab qo'ymoqchi edim. Boisikim mana uch yildirkim, o'rtoq direktorlaringiz kommunistik partiya safiga o'tolmay yurib edi. Kuni kecha maktablaringiz Ko'chma Qizil Bayroqni qo'lga kiritishi bilanoq tegishli mutasaddi o'rtoqlar direktorlaringizni kommunistik partiya safiga qabul qildi. Ustiga-ustakkim, ayni shu kunlarda o'rtoq direktorlaringiz egizak qizaloq ko'rdi, egizak qizaloq! Buni qarangkim Ko'chma Qizil Bayroq kommunistik partbilet egizak qizaloq! Aziz o'quvchilar! Kelinglar, o'rtoq direktorlaringizni ana shu qo'sha-qo'sha zafarlar bilan bir muborakbod etib qo'yaylik!\nOppoq soch odam shunday deya chapak chaladi. Muallimlarimiz bilan bolalar-da qo'shilib chaladi. Men ichimni ushlab-ushlab tura beraman.\n- Qani, o'rtoq direktor, deydi oppoq sochli odam. Endi shu qora ko'zlarga qarata bir-ikki og'iz dil so'zlaringizni aytasiz endi. Sizning kommunistik partiya safiga o'tishingiz uchun bu qora ko'zlar ozmuncha ter to'kdimi!\nDirektorimiz bir odim oldinlaydi. O'ng qo'lini ko'ksiga qo'yadi. Havolanib-havolanib bosh irg'aydi.\n(1) O'rtoqlar! deydi. Haqiqatan ham, hammamiz uchun hurmatli va aziz o'rtoq Dadaboyev aytganlariday, kommunistik partiya safiga qabul qilinish sharafiga erishishim oson bo'lmadi! O'tgan ikki yil mobaynida maktabimiz o'quvchi-yordamchilari biror marta ham Qizil Bayroq olish sharafiga muyassar bo'lolmadi! Bunda ma'lum ma'noda o'zim aybdor bo'ldim! Paxta yig'im-terimiga mas'uliyat bilan yondashmadim! Qattiqqo'l bo'lmadim! Partiyaviy prinsipiallik ko'rsatmadim! O'rtoqlar, men ana shu yo'l qo'ygan xato-kamchiliklarimdan tegishli xulosa chiqarib oldim! Mana, ma'lum muvaffaqiyatlarga erishdim! Men bu muvaffaqiyatga rayon xalq maorifi mudiri, hammamiz uchun hurmatli va aziz o'rtoq Dadaboyevning bevosita va bilvosita rahnamoligi tufayli erishdim! Men siz o'quvchi-yordamchilar nomidan, qolaversa, o'zimning nomimdan ana shu muvaffaqiyatlarim bosh aybdori, hammamiz uchun hurmatli va aziz o'rtoq Dadaboyevga minnatdorchilik bildiraman!\nQars-qars qarsak bo'ladi. Direktorimiz qo'li ko'ksida ta'zim etadi.\nO'rtoqlar! deydi. Egizak farzandlarim otalari shonli kommunistik partiya safiga qabul etilgan ulug' ayyom kunlarda dunyoga keldi! Men shu ulug' sanaga bag'ishlab, egizak qizlarimga shonli kommunistik partiya asoschilaridan Roza Lyuksemburg bilan Klara Setkin otlarini qo'yaman! Bir qizimni Roza qo'yaman, bir qizimni Klara qo'yaman!\nChalp-chalp chapak bo'ladi. Muallimlarimiz: Uraaa, uraaa! deya chapak chaladi. Direktorimiz haminqadar havolanadi.\nIshonamanki, - deydi, egizak qizlarim Roza Lyuksemburg va Klara Setkinlarday buyuk marksistlar bo'lib yetishadilar!\nOppoq soch odam tantanali vaziyatda direktorimizga Qizil Bayroq topshiradi.\n(2) Oppoq soch odam bo'ysira bo'ylab yuradi. Old saf bolalar bilan qo'l berib ko'rishadi. Qutlayman, qutlayman! deydi.\nOppoq soch odam bolalar kiyim-boshlariga razm soladi. Bolalar yuz-ko'zlariga razm soladi. Nihoyat, oppoq soch odam men bilan muqobil bo'ladi. Menga qo'l uzatadi. Men qo'sh qo'limni-da cho'zaman. Oppoq soch odam qo'lini qo'shqo'llab ushlab olaman. Oppoq soch odam bosh-adog'im bo'ylab qaraydi. Bilinar-bilinmas bosh chayqaydi.\nQo'llaringizni qarang, qo'llaringizni, deydi. Bu qo'l emas kosov bo'libdi. Yelkalaringizni qarang, yelkalaringizni. Bir yelkangiz yuqori, bir yelkangiz quyi. Bu yelka emas, qing'ir-qiyshiq temir-tersak bo'libdi. Qurib ketgur paxtadan nimalar kelmaydi-ya.\nOppoq soch odam rangi o'chadi. Qizil Bayroq oldiga qaytib boradi. Oppoq soch odam bolalarga o'ychan-o'ychan boqib qoladi.\nBolalarim... - deydi. Oppoq soch odam lablarini cho'chchaytirib-cho'chchaytirib o'ylab qoladi. Bolalarim... - deydi. Men sizlarni bola deyishgayam tilim bormayapti. Sizlar kattalar hayotini boshdan kechiryapsiz. Siz ko'rayotgan kunlar bolalik emas - qarilik. Qachon boladay bo'lib kun ko'rasiz unisini paxtadan so'raysiz.\nOppoq soch odam direktorimizdan Qizil Bayroqni oladi.\n(3) Bolalarim, manovi Ko'chma Qizil Bayroq. O'z oti o'zi bilan Ko'chma, - deydi. Ko'chma. Qizil Bayroq shu vaqtgacha birovga vafo qilmadi sizgayam vafo qilmaydi. Bir kilo kam tersangiz bo'ldi qo'lingizdan boshqa birov qo'liga ko'chib o'tadi-ketadi. Shunday ekan, Qizil Bayroqqa ko'p sajda qila bermanglar. Qizil Bayroqni saqlab qolaman deb, ko'p kuchana bermanglar. Qo'llaringizdan kelganicha tera beringlar.\nOppoq soch odam Qizil Bayroqni direktorimizga qaytib beradi. Qo'llarini qorin qovushtirib-qorin qovushtirib turadi. Bolalarim, deydi, bizning yurtga Amir Temurlar kerak. Bizning yurtga Boburlar kerak. Bizning yurtga Ulug'beklar kerak. Juda, juda kerak! Ammo sizlar Temur bo'lolmaysizlar, sizlar Bobur bo'lolmaysizlar, sizlar Ulug'bek bo'lolmaysizlar. Lekin yurtga to'rt muchali bus-butun odamlar kerak. Lekin yurtga sog'lom-sog'lom odamlar kerak. Shunday ekan, o'zlaringizni-o'zlaringiz avaylangizlar, bolalarim!\nO'ninchi sinf yer tepib-yer tepib qarsak chaladi.\nPaxtakorlar yordamchilarga o'ligini tashlab oladi. Dalada nima ish bo'ladi brigadir direktorimizga keladi.\n- Paxta ortishga uchta bola bering.\n- Paxta tushirishga ikkita bola bering.\nDori sepishga bitta bola bering, deyda. Brigadir aytmish ishlar qiyin bo'ladi. Qiyin bo'lsa-da, bolalar men borayin-men borayin, deya talashadi. Boisi bolalar bir kun bo'lsa-da, paxta terishdan qutulayin, deydi. Direktorimiz bundaychikin ishlar uchun oz teruvchilarni jo'natadi.\nErtalab brigadir tag'in sarg'ayadi. Samolyotga yo'l ko'rsatuvchi bering, - deydi. Bu safar katta bolalar o'zlarini olib qochadi. Talashib-tortishmaydi.\n- Jamoliddinov! - deydi direktorimiz. - Olg'a! Men bo'ysiradan otilib oldinlayman. Direktorimiz qalami uchi bilan meni brigadirga ko'rsatadi.\n- Mana, manavnni oling! deydi. Brigadir meni bosh-oyoq qarab oladi.\n- Domla, buningiz g'o'zalar ichida ko'rinmaydi-yu? - deydi. Bo'ysira piq-piq kuladi.\n- Ko'rinadi! - deydi direktorimiz. Bayroqcha dastasini uzunroq qilasiz ko'rinadi!\nBrigadir meni ulkan tutkunda oldiga ergashtirib boradi. Tutkundada bir odam bayroq yasab o'tiradi. Sopini uzunroq qil, deydi brigadir. - Manavini bo'yiga qarab qil. Bayroqchi odam bo'y-bastimdan lab buradi. Jonlirog'i yo'qmidi? - deya to'ng'illaydi. Bayroqchi kaltarog'ini tashlaydi. Uzunroq xoda oladi. Xoda uchiga bir qulochlik cho'pni qoq belidan mixlab qoqadi. Uch qarichcha quyiroqdan tag'in bir cho'pni bel qilib mixlab qoqadi. Xoda bir tarafiga oppoq surp yoyib tikadi. Tag'in bir tarafiga qizil surp yoyib tikadi. Bayroq qovunpalak qo'riqlovchi misol bo'ladi.\nBayroqchi bayroqni oldimga do'qillatib qo'yadi. - Ana, daftar-qalam! - deydi.\nMen bayroqni ko'tarib-ko'tarib ko'raman. Bir qo'lim bilan ko'tarolmay, qo'shqo'llab arang ko'taraman. <<Og'ir bo'lsa-da mayli, deyman. O'lib paxta tergandan ko'ra, shuni ko'tarib yura beraman>>.\nBayroqchi meni dalama-dala ergashtiradi. Yurajak yo'llarimni tayinlaydi. Turajak joylarimni tayinlaydi. Bajarajak yumushlarimni bot-bot bayonlaydi.\nBayroqchi aji-buji dorilar bilan bulg'anmish janda chopon beradi. Manavi tanapo'sh, deydi. Jaydari tanapo'sh. Tanapo'sh chopon yirtiq-yirtiq bo'ladi. Tanapo'sh chopon qo'lansa is-qo'lansa is bo'ladi.\nSaharmardonda futbol maydon taraf chopaman. Fizika bilagimdan ushlab qoladi. Dalada... o'sha dalada... - deydi. O'sha dala taraf chopaman. Tutkunda ostidan bayroq bilan janda choponni olaman. O'qariq bo'ylab qadamlayman-qadamlayman dala qoq boshida oyoq ilaman. Salqin sabolar etimni uvushtiradi. Shunda, elas-elas samolyot ovozi eshitiladi. Xiyol o'tadi samolyot o'zi keladi. Samolyot dala uzra bir aylanib qaytadi. Samolyot endi meni mo'ljallab keladi. Men apil-tapil janda choponni yopinaman. Bayroqni oldin yelkamga olaman. Undan boshim uzra ko'taraman...",
+    "question": "Parcha mazmuni haqida berilgan to'g'ri hukmni aniqlang.",
+    "options": [
+      "Kelajak avlod hayotini qurbon qilish evaziga shuhrat cho'qqisiga intilayotgan rahbarlar qoralangan.",
+      "Millat ravnaqi yo'lida o'zligidan voz kechgan kimsalarning ayanchli qismati tasvirlangan.",
+      "Kommunistik partiyaga bo'lgan sadoqati tufayli hayotini mehnatga bag'ishlagan millat yoshlari ulug'langan.",
+      "Inson qadr-qimmatining oyoqosti qilinishiga sabab bo'lgan siyosiy tuzum tanqid qilingan."
+    ],
+    "correct_option_id": 3,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_24",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "(1) raqami bilan ajratib ko'rsatilgan parcha mazmuni haqidagi to'g'ri hukmni aniqlang.",
+    "options": [
+      "Ta'lim sohasidagi ilm-fandan yiroq kimsalarning faoliyati tanqid qilingan.",
+      "O'z qadriyatlari va e'tiqodini unutgan millat kimsalarining qiyofasi aks etgan.",
+      "Mansab va shon-shuhrat uchun o'zligidan kechgan rahbarlar tanqid qilingan.",
+      "Kommunistik partiya fidoyi rahbarlar xizmatiga befarq emasligi ifodalangan."
+    ],
+    "correct_option_id": 2,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_25",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "(2) raqami bilan ajratib ko'rsatilgan parcha mazmuni haqidagi to'g'ri hukmni aniqlang.",
+    "options": [
+      "Adolatsiz tuzum siyosatini anglashga qodir bo'lgan ziyoli kimsalar qiyofasi aks etgan.",
+      "Millat yoshlari taqdiriga befarq bo'lmagan kishining hukumat rahbarlariga nafrati aks etgan.",
+      "Millat boshiga yog'ilayotgan kulfatlarning yagona sababi paxta siyosati ekani tasvirlangan.",
+      "Kommunistik partiya xizmatiga bel bog'lagan vijdonli rahbarlar qiyofasi tasvirlangan."
+    ],
+    "correct_option_id": 0,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_26",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "(3) raqami bilan ajratib ko'rsatilgan parcha mazmuni haqidagi to'g'ri hukmni aniqlang.",
+    "options": [
+      "Millat himoyasi uchun hukumatga qarshi kurashga shaylangan kishining isyoni aks etgan.",
+      "Tuzum siyosati tufayli ajdodlari izidan bora olmagan avlodning qismati ifoda qilingan.",
+      "E'tiqodsizligi tufayli kommunizm siyosatiga aldangan millat kishilari tanqid qilingan.",
+      "Mustamlakachilik siyosatining abadiy emasligi, ro'shnolik kunlarga umidvorlik aks etgan."
+    ],
+    "correct_option_id": 1,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_27",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Asar parchasi haqidagi xato hukmni aniqlang.",
+    "options": [
+      "Ma'naviyatdan yiroq xalqning qullikka yuz tutishi tanqid qilingan.",
+      "Erkidan mahrum mustamlaka millatning fojiasi tasvirlangan.",
+      "Qadr-qimmati toptalayotgan xalqning ayanchli ahvoli aks etgan.",
+      "Tuzum siyosati tufayli hayoti barbod bo'layotgan yoshlar tasvirlangan."
+    ],
+    "correct_option_id": 0,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_28",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "matn": "Har tikan bu g'unchadek ko'nglumda paykon bog'ladi,\nEy jigar pargolasi, sensiz ichim qon bog'ladi.\nSendin ayrilmoq ko'ngulga mumkin ermas to abad,\nChun sening birla azaldin ahd-u paymon bog'ladi.\nLablaringning shavqidin har qatra qonkim, to'kti ko'z,\nSovug' ohimdin ham ul dam la'l-u marjon bog'ladi.\nDedi aql-u fahm ani ko'rgach, shikibe ko'zlali,\nVahki, tun bog'in yana ul sho'x chaspon bog'ladi.\nQondin oldi dard bog'ining guli har paxtakim,\nDog'ima sabr ilgi marham birla har yon bog'ladi.\nSovurub tifli xazon tufrog' ila teng qilmag'an\nQaysi bir guldasta bu bog' ichra dehqon bog'ladi?\nIshtiyoqingdin Navoiy o'ldi-yu yetmas sanga,\nGo'yiyo bu nav' oyog'in bandi hijron bog'ladi.\n\nLug'at:\n1. Pargola parcha, bo'lak; 2. Paykon kamon o'qining uchi; 3. Qon bog'lamoq azoblanmoq; 4. Shavq havas; 5. Shikibe- sabr, chidam; 6. Chaspon bog'lamoq mahkam bog'lamoq; 7. Marham - malham; 8. Tifl bola.",
+    "question": "G'azalning 1- va 2-baytlari to'g'ri izohlangan qatorni belgilang.",
+    "options": [
+      "Har ikki baytda ham tazod san'ati mavjud.",
+      "Har ikki baytda ham istiora san'ati qo'llangan.",
+      "Yorning ko'ngildan ayrilishi umuman mumkin emasligi bayon qilingan.",
+      "Undalmani qo'llash orqali oshiq o'z ko'ngliga ishora qilgan."
+    ],
+    "correct_option_id": 0,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_29",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Baytlar tahlili noto'g'ri izohlangan qatorni belgilang.",
+    "options": [
+      "2-baytda ko'ngil va ma'shuqa ahd qilgani bayon qilingan.",
+      "3-baytda oshiq ko'ngli qonga to'lgani ta'kidlangan.",
+      "4-baytda oshiqqa yor hech ham yorug' kunlarning xabarini bermagani bayon etilgan.",
+      "6-baytda bolalar tuproq bilan teng qilgan gullarni yaxshi bog'bon yana tiklay olishi bayon qilingan."
+    ],
+    "correct_option_id": 3,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_30",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "G'azalda qaysi o'xshatish mavjud emas?",
+    "options": [
+      "Oshiq ko'ngli g'unchaga qiyoslangan.",
+      "Tikan tig'ga qiyoslangan.",
+      "Oshiq oyog'i bog'langan kishidek ta'kidlangan.",
+      "Oshiq ko'z yoshi qonga qiyoslangan."
+    ],
+    "correct_option_id": 1,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_31",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "Quyidagi she'riy san'at (lar)ning qaysilari g'azalda mavjud emas?\n\n1. Husni ta'lil — chiroyli dalillash;\n2. Kalomi jome — nasihat yoki shikoyat qilish;\n3. Ta'did — sanash ohangida so'zlarni yoki jumlalarni keltirish.",
+    "options": [
+      "1,3",
+      "faqat 1",
+      "2,3",
+      "faqat 3"
+    ],
+    "correct_option_id": 3,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_32",
+    "type": "quiz",
+    "bolim": "O'qish savodxonligi",
+    "question": "G'azal haqidagi to'g'ri hukmni aniqlang.",
+    "options": [
+      "G'azalda mutlaq qofiya qo'llangan.",
+      "G'azal ramali musammani maqsur vaznida bitilgan.",
+      "Yoyiq radif qo'llangan.",
+      "G'azal an'anaviy baytda bitilgan."
+    ],
+    "correct_option_id": 3,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_33",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring:\n\nUlarning bir-birlari (bu holatni men avval ko'rmagan edim), kichkintoylarga bo'lgan mehrlari menga yoqdi.",
+    "options": [
+      "Ritorik so'roq gap",
+      "Ajratilgan bo'lakli gap",
+      "Undalmali gap",
+      "Kiritma gap",
+      "To'liqsiz gap",
+      "Uyushiq bo'lakli gap"
+    ],
+    "correct_option_id": 3,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_34",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring:\n\nDedi: Nedur senga olamda pesha?\nDedi: Ishq ichra majnunliq hamesha.",
+    "options": [
+      "Ritorik so'roq gap",
+      "Ajratilgan bo'lakli gap",
+      "Undalmali gap",
+      "Kiritma gap",
+      "To'liqsiz gap",
+      "Uyushiq bo'lakli gap"
+    ],
+    "correct_option_id": 4,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_35",
+    "type": "quiz",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapni sintaktik tahliliga oid izoh bilan moslashtiring:\n\nEy qorni och, sabr qil, hayotda har bir non bo'lagi mehnat bilan topiladi.",
+    "options": [
+      "Ritorik so'roq gap",
+      "Ajratilgan bo'lakli gap",
+      "Undalmali gap",
+      "Kiritma gap",
+      "To'liqsiz gap",
+      "Uyushiq bo'lakli gap"
+    ],
+    "correct_option_id": 2,
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_36",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Quyida berilgan har ikkala izohga ham mos kela oladigan shakldosh so'zni yozing.\n\n- On, payt, vaqt, davr\n- nafas, orom; issiq hovur",
+    "answer": "Dam",
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_37",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Ushbu parchada qaysi tinish belgisi xato qo'llanganini va uning o'rnida qo'yilishi lozim bo'lgan tinish belgisini yozing.\n\nAnovi kuni menga bir oyat aytib edingiz.\nXo'sh, xo'sh?\nIlkimdan kelguncha..., deb boshlanar edi.\n- Ha, ha, bo'tam, lekin bu oyat emas, hazrat Navoiyning hikmatlaridur.",
+    "answer": "Vergul - tire",
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_38",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Berilgan gapda qo'shimcha qo'llash bilan bog'liq xatolik ro'y bergan so'zni toping va o'sha so'zning to'g'ri variantini yozing.\n\nQushlarning sho'xlik bilan sayrashlari mayin va yoqimli bo'lsa-da, horg'inli tanamga taskin bo'lolmaydi. Daraxtlarning shitirlagan ovozi esa shunchaki qulog'imga yozning xayrlashuv qo'shig'idek eshitilardi.",
+    "answer": "Horg'in",
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_39",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Berilgan gapda tinish belgisi bilan ajratilishi kerak bo'lgan sintaktik birlikni toping va javoblar varaqasiga yozing.\n\nSamarqanddagi Ulug'bek rasadxonasida bir paytlar bu yerdan turib ulug bobomiz osmon ilmini o'rgangan edi katta ko'lamda ta'mirlash ishlari boshlab yuborildi.",
+    "answer": "Kiritma gap",
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_40",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Gapdagi so'zlarning mazmun va grammatik jihatdan bog'lanishini tahlil qiling.\n\nMustaqillik davrida qishloq xo'jaligi sohasini kompleks rivojlantirish, ushbu yo'nalishda muhim texnik va ilmiy asoslarni shakllantirishga qaratilgan keng qamrovli choralar tufayli hosildorlik ko'rsatkichlari sezilarli darajada oshmoqda.\n\na) gapda ajratib ko'rsatilgan so'z tobelanib bog'langan so'zni yozing.\nb) gapda ajratib ko'rsatilgan so'z bilan teng munosabatda bog'langan so'zni yozing.",
+    "answer": "a) choralar; b) shakllantirish",
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_41",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Berilgan qo'shma gapning mazmun va grammatik jihatdan bog'lanishini tahlil qiling.\n\nBiz uning qaysi pozitsiyada o'ynashini ham, o'sha pozitsiyada kim o'ynayotganini ham bilamiz. // bu vazifa siz o'ylagandek oson emas, ayniqsa, raqib jamoaning sifati juda yuqori.\n\na) // belgisi o'rniga qaysi bog'lovchi vositani qo'yish orqali gap mazmunini tiklash mumkin?\nb) hosil bo'lgan qo'shma gap qanday mazmuniy munosabatni yuzaga chiqaradi?",
+    "answer": "a) shuning uchun; b) sabab-oqibat",
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_42",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "Parchadagi she'riy san'atlarni aniqlang va yozing.\n\nKelgil, ey o'tlug' ko'ngil, eski chopong'a qone o'l\nKim, hamisha jismig'a kuldin qilur axgar libos.\n\na) baytda ajratib ko'rsatilgan so'z orqali qanday she'riy san'at shakllantirilgan?\nb) ushbu she'riy san'atni shakllantirgan so'z gapda qanday sintaktik vazifani bajarib kelgan?",
+    "answer": "a) apostrofa; b) undalma",
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_43",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "She'riy parchaning qofiyasini tahlil qiling va yozing.\n\nVahki, ul kishtiyda daryokash, manga xud yo'q hayot\nEl degandinkim, falonning kofiri bebokidur.\nUl balig' tutqanda solib shastu aning rashkidin,\nSudin ayrilg'an balig' yanglig ko'ngul topokidur.\n\na) qofiyadosh so'zlar tarkibidagi raviyni aniqlang.\nb) raviyning o'rniga ko'ra qofiyaning qaysi turi hosil qilingan?",
+    "answer": "a) k; b) mutlaq",
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
+  },
+  {
+    "id": "ms_rash1iq_44",
+    "type": "open",
+    "bolim": "Lingvistik va badiiy tahlil",
+    "question": "She'riy mazmunini tahlil qiling va savollarga javob yozing\n\nQobilg'a tarbiyat erur ul nav kim, guhar,\nTushsa najosat ichra yug'ay kimsa oni pok.\nGar it uzumig'a kishi may birla bersa suv,\nBu tarbiyat bila qila olg'aymu oni tok.\n\na) berilgan she'riy parchaning janrini aniqlang\nb) parchadagi it uzum so'zi qanday insonlarga nisbatan qo'llangan?",
+    "answer": "a) qit'a; b) tanbal insonlar",
+    "manba": "1-Rash testi, IQRO jamoasi",
+    "javob_turi": "yechilgan"
   }
  ]
 }
