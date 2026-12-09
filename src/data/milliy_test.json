@@ -9755,6 +9755,88 @@
    "explanation": "Masterklass — mahorat darsi; «sarayechim» unga mos emas.",
    "manba": "Diagnostik test sinovi-3, O. To‘lanboyev / J. Norqulov",
    "javob_turi": "yechilgan"
-  }
+  },
+ {
+  "id": "ms_rash_36",
+  "type": "open",
+  "bolim": "Leksikologiya",
+  "question": "Quyida berilgan har ikkala izohga ham mos kela oladigan shakldosh soʻzni yozing.\n\n1) Matematikada tenglamani tashkil etuvchi sonlarga oid birlik\n2) Me’yor, chegara",
+  "answer": "Had",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan",
+  "explanation": "Had — tenglama hadi (matematika) va me’yor, chegara ma’nolarini bildiradi."
+ },
+ {
+  "id": "ms_rash_37",
+  "type": "open",
+  "bolim": "Punktuatsiya",
+  "question": "Berilgan gapda qoʻllanishi lozim boʻlgan tinish belgilarini toʻgʻri ketma-ketlikda yozing.\n\nArastu Tajriba yolgʻizning ilmi san’at koʻpchilikning shuning uchun tajribali inson koʻpchilikka bosh boʻlgani ma’qul deydi",
+  "answer": "Arastu: “Tajriba – yolgʻizning ilmi, san’at – koʻpchilikning, shuning uchun tajribali inson koʻpchilikka bosh boʻlgani ma’qul”, – deydi.",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash_38",
+  "type": "open",
+  "bolim": "Morfologiya",
+  "question": "Har uchala koʻmakchi (uchun, tomon, tufayli) bilan ma’nodoshlik hosil qila oladigan kelishik qoʻshimchasini yozing.",
+  "answer": "-ga",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash_39",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Gapdagi ajratib koʻrsatilgan sintaktik birlik turini toping.\n\nHukmdor (siz uni sifatlari haqida bilasiz) topshirigʻi bilan dushmanga qarshi yordamchi kuch sifatida yoʻlga tushgan sarkarda obrazi Idris Tarxon edi.",
+  "answer": "Kiritma gap",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash_40",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Berilgan qoʻshma gapning mazmun va grammatik jihatdan bogʻlanishini tahlil qiling.\n\nOʻlim jazosi ham, umrbod qamoq jazosi ham bir xilda badaxloq choralardandir, biroq birini tanla deyishsa, men, albatta, oʻlim jazosini tanlagan boʻlar edim.\n\na) gapda ajratib koʻrsatilgan (oʻlim jazosi) soʻz tobelanib bogʻlangan soʻzni yozing.\nb) gapda ajratib koʻrsatilgan soʻz bilan teng munosabatda boʻlgan soʻzni yozing.",
+  "answer": "a) choralardandir; b) qamoq jazosi",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash_41",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Berilgan gaplarni grammatik jihatdan toʻgʻri bogʻlang.\n\n1. Halol doʻst xotirjam koʻngil demakdir.\n2. Oʻziga xiyonat qiladi.\n3. Senga ziyon yetkazishni oʻylaydi.\n\na) ikkinchi va uchinchi gapni qanday bogʻlovchi vosita yordamida toʻgʻri bogʻlash mumkin?\nb) hosil boʻlgan qoʻshma gap qanday mazmuniy munosabatni yuzaga chiqaradi?",
+  "answer": "a) na..., na...; b) inkor",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash_42",
+  "type": "open",
+  "bolim": "Adabiyot (she’riy san’atlar)",
+  "question": "Parchadagi she’riy san’atlarni aniqlang va yozing.\n\nOgʻzing bila pista oʻchashur puchuqlugʻidin,\nBilmonki, oʻshul ogʻzi ochuq qayda boʻlubtur?\n\na) pistaga berilgan nisbat orqali qanday she’riy san’at shakllantirilgan?\nb) yor ogʻzini pistaga qiyoslash orqali tashbeh san’ati bilan yonma-yon yana qanday she’riy san’at shakllantirilgan?",
+  "answer": "a) tashxis; b) litota",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash_43",
+  "type": "open",
+  "bolim": "Adabiyot (qofiya)",
+  "question": "She’riy parchaning qofiyasini tahlil qiling va yozing.\n\nTaammul bila kom paydo boʻlur,\nTahammul bila gʻuradin halvo boʻlur.\n\na) qofiyadosh soʻzlar tarkibidagi raviyni aniqlang.\nb) raviyning oʻrniga koʻra qofiyaning qaysi turi hosil qilingan?",
+  "answer": "a) o; b) muqayyad",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash_44",
+  "type": "open",
+  "bolim": "Adabiyot (she’riy parcha tahlili)",
+  "question": "She’riy parcha mazmunini tahlil qiling va savollarga javob yozing.\n\nKoʻzlaring bodomi hajridin boʻlub jismim saqim,\nChiqti jonim ey qorakoʻz, baski hajring berdi biym.\nBu vasiyat qilmishamkim, mushfiq-u, yor-u nadim,\nNa’shima ul koʻy tufrogʻini qilgʻaylar karim.\nChun qaro bodom tobut uzra rasmedur qadim,\nKoʻz janozam sori solkim, sensizin boʻldum qatl..\n\na) berilgan she’riy parchada bodom nimaga qiyoslangan?\nb) parchadagi ajratib koʻrsatilgan (saqim) soʻz qanday ma’noda qoʻllangan?",
+  "answer": "a) tobut; b) kasal",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
+ }
  ]
 }
