@@ -1,0 +1,32 @@
+import test from "node:test";
+import assert from "node:assert";
+import { makeCtx } from "./helpers.mjs";
+import MILLIY from "../src/data/milliy_test.json";
+import { buildPool } from "../src/bank.js";
+import { startQuiz, handleTextAnswer, handleSelfCheck, handleAnswer, handleQuizSkip } from "../src/handlers/quiz.js";
+import { answerParts, formatAnswer, needsSelfCheck, checkAnswer } from "../src/open_answer.js";
+
+test("ochiq, yozma, matnli va 6 variantli savollar", async () => {
+  const P = buildPool(MILLIY, true).all;
+  const t = P.filter(q => q.type === "text");
+  const auto = t.filter(q => !needsSelfCheck(answerParts(q.answer)));
+  for (const q of auto) assert.ok(checkAnswer(answerParts(q.answer), formatAnswer(answerParts(q.answer))), JSON.stringify(q.answer));
+  assert.ok(checkAnswer(["Dam"], "дам"));
+  assert.ok(!checkAnswer(["Dam"], "tor"));
+  const { ctx, sent } = makeCtx({ tg: { async sendLong() {} } });
+  const user = { id: 7, first_name: "Ali" };
+  await ctx.db.upsertUser?.(user);
+  const self = t.find(q => needsSelfCheck(answerParts(q.answer)));
+  await startQuiz(ctx, 7, user, [auto[0], self, auto[1], P.find(q => q.options?.length === 6)], "cert_full", "T");
+  assert.equal(await handleAnswer(ctx, 7, 1, user, "cert_full", 0, 0), false);
+  assert.ok(await handleTextAnswer(ctx, 7, 7, formatAnswer(answerParts(auto[0].answer))));
+  assert.ok(await handleTextAnswer(ctx, 7, 7, "javob"));
+  assert.equal(await handleTextAnswer(ctx, 7, 7, "yana"), false);
+  assert.ok(await handleSelfCheck(ctx, 7, 7, "cert_full", 1, true));
+  assert.ok(await handleQuizSkip(ctx, 7, 1, 7, "cert_full", 2));
+  const st = await ctx.db.getState(7);
+  assert.equal(st.data.correct, 2);
+  assert.equal(sent.at(-1).markup.inline_keyboard[0].length, 6);
+  assert.ok(await handleAnswer(ctx, 7, 1, user, "cert_full", 3, st.data.cur_correct));
+  assert.match(sent.at(-1).text, /3\/4/);
+});

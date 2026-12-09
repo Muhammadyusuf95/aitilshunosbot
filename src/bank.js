@@ -27,13 +27,27 @@ function extractRawList(input) {
   return combined;
 }
 
-export function validateQuestion(q) {
+export function validateQuestion(q, allowText = false) {
   if (!q || typeof q !== "object") return null;
 
   const question = String(
     q.question ?? q.savol ?? q.text ?? q.q ?? q.matn ?? q.title ?? ""
   ).trim();
   if (!question) return null;
+
+  // Ochiq va yozma savollar (variantsiz): javob foydalanuvchidan matn bo'lib olinadi
+  if (allowText && (q.type === "open" || q.type === "yozma")) {
+    if (!q.answer) return null;
+    const passage = String(q.parcha ?? "").trim();
+    return {
+      type: "text",
+      question,
+      answer: q.answer,
+      explanation: String(q.explanation ?? "").trim(),
+      bolim: String(q.bolim ?? "Umumiy").trim() || "Umumiy",
+      ...(passage ? { parcha: passage } : {}),
+    };
+  }
 
   let rawOpts = q.options ?? q.variantlar ?? q.variants ?? q.opts ?? q.answers ?? q.choices;
   if (!Array.isArray(rawOpts)) {
@@ -52,7 +66,7 @@ export function validateQuestion(q) {
   if (!Array.isArray(rawOpts) || rawOpts.length < 2) return null;
 
   const options = rawOpts
-    .slice(0, 4)
+    .slice(0, allowText ? 6 : 4) // 6 variant faqat Milliy bazada (asosiy baza tugmalari A–D)
     .map(o =>
       (typeof o === "object" && o !== null
         ? String(o.text ?? o.label ?? o.value ?? "")
@@ -68,7 +82,8 @@ export function validateQuestion(q) {
   let correct = 0;
 
   if (typeof rawAns === "number" && Number.isInteger(rawAns)) {
-    correct = rawAns >= 0 && rawAns <= 3 ? rawAns : rawAns >= 1 && rawAns <= 4 ? rawAns - 1 : 0;
+    if (options.length > 4 && rawAns >= 0 && rawAns < options.length) correct = rawAns;
+    else correct = rawAns >= 0 && rawAns <= 3 ? rawAns : rawAns >= 1 && rawAns <= 4 ? rawAns - 1 : 0;
   } else {
     const ansStr = String(rawAns).trim();
     const upper = ansStr.toUpperCase();
@@ -104,8 +119,16 @@ export function buildPool(input, keyWithOptions = false) {
   const all = [];
   const bySec = {};
   const seen = new Set();
-  for (const q of extractRawList(input)) {
-    const v = validateQuestion(q);
+  const list = extractRawList(input);
+  // Matnlar bloki: { "..._matn_...": "matn" } — savollar ularga matn_id orqali bog'lanadi
+  const passages = {};
+  for (const item of list) {
+    if (!item || item.question) continue;
+    for (const [k, val] of Object.entries(item)) if (k.includes("_matn_")) passages[k] = val;
+  }
+  for (const q of list) {
+    const text = q?.matn_id && !q.parcha ? passages[q.matn_id] : null;
+    const v = validateQuestion(text ? { ...q, parcha: text } : q, keyWithOptions);
     if (!v) continue;
     // Bir xil savol matni ikki marta kirib qolmasin (bazada takrorlar bor).
     // keyWithOptions: «Imloviy jihatdan to'g'ri yozilgan qatorni toping» kabi bir xil sarlavhali, lekin variantlari boshqa savollar takror hisoblanmasin.
@@ -264,7 +287,7 @@ export function dailyQuestion(today = null) {
 }
 
 export function questionKey(q) {
-  const s = ((q.question || "").trim() + (q.kopt && Array.isArray(q.options) ? "||" + q.options.join("|") : "")).toLowerCase();
+  const s = ((q.question || "").trim() + (q.type === "text" ? "||" + JSON.stringify(q.answer) : "") + (q.kopt && Array.isArray(q.options) ? "||" + q.options.join("|") : "")).toLowerCase();
   let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
   for (let i = 0; i < s.length; i++) {
     const ch = s.charCodeAt(i);

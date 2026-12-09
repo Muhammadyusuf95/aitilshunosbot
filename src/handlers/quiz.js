@@ -2,6 +2,7 @@ import {
   smartSampleQuestions, sampleBmb30, sampleAttestatsiya,
   SECTIONS, sectionCounts, totalCount, questionKey, dailyQuestion, shuffleOptions,
 } from "../bank.js";
+import { answerParts, formatAnswer, needsSelfCheck, checkAnswer } from "../open_answer.js";
 import { certMenuText } from "./cert.js";
 import { MATERIALS } from "../content_data.js";
 import {
@@ -11,7 +12,7 @@ import { esc, card, bar } from "../textfmt.js";
 import { badgeTitle } from "../levels.js";
 import { quizMenu, sectionsKb, countKb, quizControl, quizResultKb, certMenu, milliyCountKb, milliySectionsKb, milliySectionCountKb, btn } from "../keyboards.js";
 
-const LETTER = ["A", "B", "C", "D"];
+const LETTER = ["A", "B", "C", "D", "E", "F"];
 
 function shuffle(arr) {
   const a = arr.slice();
@@ -74,7 +75,9 @@ export async function sendQuestion(ctx, chatId, uid, s) {
   }
 
   const q = s.questions[s.idx];
-  const sh = shuffleOptions(q);
+  const isText = q.type === "text";
+  const sh = isText ? { options: [], correct: -1 } : shuffleOptions(q);
+  s.self_check = false;
   s.cur_opts = sh.options;
   s.cur_correct = sh.correct;
 
@@ -89,14 +92,23 @@ export async function sendQuestion(ctx, chatId, uid, s) {
   const text =
     `<b>Savol ${s.idx + 1}/${s.questions.length}</b>  ${bar(s.idx, s.questions.length, 8)}${timerNote}\n` +
     `<i>${esc(s.title)}${secTag}</i>\n\n` +
-    `${esc(q.question)}\n\n${optsText}`;
+    `${esc(q.question)}\n\n` +
+    (isText
+      ? "✍️ <b>Javobingizni xabar qilib yozing.</b>" +
+        (answerParts(q.answer).length > 1 ? "\n<i>Namuna: a) birinchi javob; b) ikkinchi javob</i>" : "")
+      : optsText);
 
   const ansRow = s.cur_opts.map((_, i) => btn(LETTER[i], `q_ans:${s.mode}:${s.idx}:${i}`));
   const ctrl = quizControl(s.mode, s.idx, s.questions.length);
-  const markup = { inline_keyboard: [ansRow, ...ctrl.inline_keyboard] };
+  // Ochiq savolda variant tugmalari va javobni ochib beradigan «Tushuntirish» yo'q
+  const markup = isText
+    ? { inline_keyboard: ctrl.inline_keyboard.map(r => r.filter(b => !b.callback_data.startsWith("q_hint:"))) }
+    : { inline_keyboard: [ansRow, ...ctrl.inline_keyboard] };
 
+  // Bir matnga bog'langan savollar ketma-ket kelsa, matn qayta yuborilmaydi
+  const passageSent = !!q.parcha && s.idx > 0 && s.questions[s.idx - 1].parcha === q.parcha;
   await ctx.db.setState(uid, "quiz", s);
-  if (q.parcha) {
+  if (q.parcha && !passageSent) {
     // Uzun matn/she'r: avval alohida xabar (bo'lib yuboriladi), keyin savol va variantlar
     await ctx.tg.sendLong(chatId, `📖 <b>Matn</b>\n\n${esc(q.parcha)}`, null, true);
   }
@@ -107,7 +119,7 @@ export async function handleAnswer(ctx, chatId, messageId, user, mode, idx, chos
   const st = await ctx.db.getState(user.id, 3600);
   if (!st || st.action !== "quiz") return false;
   const s = st.data;
-  if (s.mode !== mode || s.idx !== idx) return false;
+  if (s.mode !== mode || s.idx !== idx || s.questions[idx].type === "text") return false;
 
   const q = s.questions[idx];
   const qk = questionKey(q);
@@ -145,12 +157,73 @@ export async function handleAnswer(ctx, chatId, messageId, user, mode, idx, chos
   return true;
 }
 
+/** Natijani hisoblaydi, xatolar daftarini yangilaydi. */
+async function recordText(ctx, uid, s, q, ok) {
+  if (!Array.isArray(s.results_log)) s.results_log = [];
+  s.results_log.push(ok);
+  if (ok) {
+    s.correct += 1;
+    if (s.mode === "mistakes") await ctx.db.removeMistake(uid, questionKey(q));
+  } else {
+    await ctx.db.addMistake(uid, questionKey(q), q);
+  }
+}
+
+/** Ochiq/yozma savolga yozib yuborilgan javob. Savol kutilmayotgan bo'lsa false qaytaradi. */
+export async function handleTextAnswer(ctx, chatId, uid, text) {
+  const st = await ctx.db.getState(uid, 3600);
+  if (!st || st.action !== "quiz" || !text || text.startsWith("/")) return false;
+  const s = st.data;
+  const q = s.questions[s.idx];
+  if (!q || q.type !== "text" || s.self_check) return false;
+
+  const parts = answerParts(q.answer);
+  const expl = q.explanation ? `\n\n💡 <i>${esc(q.explanation)}</i>` : "";
+  const mine = `Sizning javobingiz: ${esc(text.slice(0, 500))}`;
+
+  if (needsSelfCheck(parts)) {
+    s.self_check = true;
+    await ctx.db.setState(uid, "quiz", s);
+    await ctx.tg.sendHtml(
+      chatId,
+      `${mine}\n\n📋 <b>Namunaviy javob:</b> ${esc(formatAnswer(parts))}${expl}\n\nJavobingizni solishtiring:`,
+      { inline_keyboard: [
+        [btn("✅ To'g'ri yozdim", `q_self:${s.mode}:${s.idx}:1`), btn("❌ Xato", `q_self:${s.mode}:${s.idx}:0`)],
+        [btn("⏹ Yakunlash", `q_stop:${s.mode}`)],
+      ] }
+    );
+    return true;
+  }
+
+  const ok = checkAnswer(parts, text);
+  await recordText(ctx, uid, s, q, ok);
+  const verdict = ok
+    ? "✅ <b>To'g'ri!</b>"
+    : `❌ <b>Xato.</b>\n✔️ To'g'ri javob: <b>${esc(formatAnswer(parts))}</b>`;
+  await ctx.tg.sendHtml(chatId, `${mine}\n\n${verdict}${expl}`);
+  s.idx += 1;
+  await sendQuestion(ctx, chatId, uid, s);
+  return true;
+}
+
+export async function handleSelfCheck(ctx, chatId, uid, mode, idx, ok) {
+  const st = await ctx.db.getState(uid, 3600);
+  if (!st || st.action !== "quiz" || st.data.mode !== mode || st.data.idx !== idx || !st.data.self_check) return false;
+  const s = st.data;
+  await recordText(ctx, uid, s, s.questions[idx], ok);
+  s.idx += 1;
+  await sendQuestion(ctx, chatId, uid, s);
+  return true;
+}
+
 export async function handleQuizSkip(ctx, chatId, messageId, uid, mode, idx) {
   const st = await ctx.db.getState(uid, 3600);
   if (!st || st.action !== "quiz" || st.data.mode !== mode || st.data.idx !== idx) return false;
   const s = st.data;
   const q = s.questions[idx];
-  const rightTxt = s.cur_opts[s.cur_correct] || "?";
+  const right = q.type === "text"
+    ? esc(formatAnswer(answerParts(q.answer)))
+    : `(${LETTER[s.cur_correct]}) ${esc(s.cur_opts[s.cur_correct] || "?")}`;
 
   if (!Array.isArray(s.results_log)) s.results_log = [];
   s.results_log.push(false);
@@ -160,7 +233,7 @@ export async function handleQuizSkip(ctx, chatId, messageId, uid, mode, idx) {
     chatId,
     messageId,
     `⏭ <b>O'tkazib yuborildi</b> (${idx + 1}/${s.questions.length})\n` +
-    `✔️ To'g'ri javob: <b>(${LETTER[s.cur_correct]}) ${esc(rightTxt)}</b>`
+    `✔️ To'g'ri javob: <b>${right}</b>`
   );
   s.idx += 1;
   await sendQuestion(ctx, chatId, uid, s);
@@ -434,6 +507,11 @@ export async function handleQuizCallback(ctx, cq, data) {
   if (data.startsWith("q_ans:")) {
     const [, mode, idxS, optS] = data.split(":");
     await handleAnswer(ctx, chatId, mid, cq.from, mode, Number(idxS), Number(optS));
+    return true;
+  }
+  if (data.startsWith("q_self:")) {
+    const [, mode, idxS, okS] = data.split(":");
+    await handleSelfCheck(ctx, chatId, uid, mode, Number(idxS), okS === "1");
     return true;
   }
   if (data.startsWith("q_skip:")) {

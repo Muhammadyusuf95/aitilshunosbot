@@ -6,7 +6,7 @@ import {
   BTN_RESEARCH, BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE, BTN_ADMIN,
   btn,
 } from "./keyboards.js";
-import { openQuizMenu, handleQuizCallback, openCertMenu, handleCertCallback, startQuiz } from "./handlers/quiz.js";
+import { openQuizMenu, handleQuizCallback, openCertMenu, handleCertCallback, startQuiz, handleTextAnswer } from "./handlers/quiz.js";
 import { openResearchMenu, handleResearchCallback, runResearch } from "./handlers/research.js";
 import { handleEssayCallback, runEssayReview, handleMaterialCallback } from "./handlers/cert.js";
 import { openTranslitMenu, handleTranslitCallback, runTranslit, openToolsMenu, handleToolCallback, runTool } from "./handlers/tools.js";
@@ -313,6 +313,9 @@ async function onPrivateMessage(ctx, msg) {
       return;
     }
   }
+
+  // Testdagi ochiq/yozma savolga javob
+  if (await handleTextAnswer(ctx, chatId, uid, text)) return;
 
   if (text) {
     const { questions, exactCount } = searchTopicQuestions(text, 3);
