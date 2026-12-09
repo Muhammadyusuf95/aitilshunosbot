@@ -9999,6 +9999,1262 @@
   "answer": "a) adolat; b) adolatsizlik",
   "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
   "javob_turi": "yechilgan"
- }
+ },
+ {
+  "id": "ms_rash6_01",
+  "type": "quiz",
+  "bolim": "Imlo",
+  "question": "Imloviy jihatdan faqat notoʻgʻri yozilgan soʻzlar qatorini aniqlang.",
+  "options": [
+   "hozirjavob, jarroxxona, innovatsiya",
+   "kalondimogʻ, olazarak, parhez",
+   "kvetansiya, chalasovod, vebsahifa",
+   "laganbardar, maqomot, pechakkul"
+  ],
+  "correct_option_id": 2,
+  "explanation": "C qatorida uchala soʻz ham xato: kvitansiya, chalasavod, veb-sahifa deb yozilishi kerak.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_02",
+  "type": "quiz",
+  "bolim": "Imlo",
+  "question": "Gapdagi mantiq va imlo qoidalariga koʻra nuqtalar oʻrniga mos keluvchi soʻzlarni aniqlang.\n\n“Oʻzbekiston Respublikasi ...(1) tomonidan qabul qilingan ...(2) hujjatlari barcha ...(3) tashkilotlar uchun majburiy xarakterga ega”.",
+  "options": [
+   "(1) Vazirlar Mahkamasi – (2) me’yoriy-huquqiy – (3) nodavlat",
+   "(1) vazirlar mahkamasi – (2) me’yoriy huquqiy – (3) Nodavlat",
+   "(1) Vazirlar mahkamasi – (2) me’yoriy-huquqiy – (3) nodavlat",
+   "(1) Vazirlar Mahkamasi – (2) me’yoriy huquqiy – (3) no-davlat"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Vazirlar Mahkamasi — davlat organi nomi bosh harfda; me’yoriy-huquqiy chiziqcha bilan; nodavlat qoʻshib yoziladi.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_03",
+  "type": "quiz",
+  "bolim": "Leksikologiya",
+  "question": "Berilgan soʻzlar va ularning oʻzbekcha muqobili moslashtirilgan javobni aniqlang.\n\n1) argument; 2) gipoteza; 3) korreksiya; 4) eksperiment\na) faraz; b) dalil; c) tuzatish; d) tajriba",
+  "options": [
+   "1-d, 2-b, 3-c, 4-a",
+   "1-b, 2-c, 3-d, 4-a",
+   "1-b, 2-a, 3-c, 4-d",
+   "1-a, 2-b, 3-c, 4-d"
+  ],
+  "correct_option_id": 2,
+  "explanation": "Argument — dalil, gipoteza — faraz, korreksiya — tuzatish, eksperiment — tajriba.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_04",
+  "type": "quiz",
+  "bolim": "Leksikologiya",
+  "question": "Qaysi javobda oʻzaro bir-biri bilan antonimlik hosil qila oladigan iboralar berilgan?",
+  "options": [
+   "koʻz ochib yumguncha – quyonning rasmini chizmoq",
+   "es-hushini yigʻmoq – ogʻziga talqon solmoq",
+   "oshigʻi olchi – qoʻlga kiritmoq",
+   "burni koʻtarilmoq – past kelmoq"
+  ],
+  "correct_option_id": 3,
+  "explanation": "“Burni koʻtarilmoq” (kibrlanmoq) va “past kelmoq” (kamtarlik qilmoq) — qarama-qarshi ma’noli iboralar.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_05",
+  "type": "quiz",
+  "bolim": "Uslubiyat",
+  "question": "Quyida berilgan gaplarning qaysi birida soʻz qoʻllash bilan bogʻliq uslubiy xatolik yuz berganini aniqlang.",
+  "options": [
+   "Komissiya a’zolari nafaqat korxona faoliyatini, balki ishchi-xodimlarning ijtimoiy sharoitlarini ham atroflicha oʻrganib chiqishdi.",
+   "Ushbu qoʻllanma nafaqat oʻquvchilar, balki pedagoglar va soha mutaxassislari uchun ham moʻljallangan.",
+   "Muallif asar qahramonlari tili orqali xalqning dard-u hasratini, orzu-umidlarini va erk uchun kurashini ifodalaydi.",
+   "Majlisda soha rivojiga toʻsiq boʻlayotgan kamchiliklar, erishilgan yutuqlar va kelgusidagi rejalar qat’iy tanqid qilindi."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Yutuqlar va rejalar “tanqid qilinmaydi”: kamchiliklar tanqid qilinadi, yutuqlar esa e’tirof etiladi — soʻz qoʻllash xatosi.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_06",
+  "type": "quiz",
+  "bolim": "Leksikologiya",
+  "question": "Quyidagi gapda raqam bilan koʻrsatilgan oʻrinlarga mazmunan mos soʻzlarni toʻgʻri ketma-ketlikda qoʻying.\n\n“Badiiy asarning ta’sir kuchi koʻp jihatdan adibning [1] mahoratiga bogʻliq, chunki u hayotiy voqealarni yorqin boʻyoqlarda tasvirlaydi; [2] esa asar qahramonlarining ichki dunyosini ochib berishda asosiy vazifani bajaradi. Ijodkorning oʻz uslubiga sodiq qolishi va an’analarni [3] yangi badiiy kashfiyotlar uchun zamin yaratadi”.",
+  "options": [
+   "1–tasvirlash; 2–tahlil; 3–takomillashtirishi",
+   "1–talqin; 2–tasavvur; 3–tasdiqlashi",
+   "1–ta’rif; 2–tavsif; 3–tahrirlashi",
+   "1–tanqid; 2–tashxis; 3–tajribasi"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Tasvirlash mahorati, qahramon ichki dunyosini ochuvchi tahlil, an’analarni takomillashtirish — mazmunga mos.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_07",
+  "type": "quiz",
+  "bolim": "Morfemika va soʻz yasalishi",
+  "question": "Berilgan gapda qatnashgan soʻzlarning morfem tarkibi haqidagi nechta hukm toʻgʻri ekanini aniqlang.\n\nAgar vaqti kelsa, togʻlar ham yemiriladi, lekin yoshlikda inson qalbiga ekilgan ezgulik urugʻlari toabad zavol topmaydi, chunki ular inson umrining unutilmas davrida erishgan bebaho ne’matlardir.\n\n1) barcha ot yasovchi qoʻshimchalar sifat asosga qoʻshilgan;\n2) barcha lugʻaviy shakl yasovchi qoʻshimchalar ot va fe’l asosga qoʻshilgan;\n3) lugʻaviy shakl yasovchi qoʻshimchalarning shakldoshligi kuzatilgan;\n4) faqat fe’llarning munosabat shakllari ishtirok etgan;\n5) faqat sodda yasama soʻzlar ishtirok etgan;",
+  "options": [
+   "uchtasi",
+   "ikkitasi",
+   "bittasi",
+   "toʻrttasi"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — B (ikkitasi).",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_08",
+  "type": "quiz",
+  "bolim": "Morfologiya",
+  "question": "Quyida berilgan parchada qatnashgan fe’llar haqida toʻgʻri hukmni aniqlang.\n\nKelganingda yolgʻiz edim man,\nKetar boʻlsang insof bilan ket,\nManzarangni butun qoldirib,\nYolgʻizligim yarmin olib ket!",
+  "options": [
+   "Tuzilishiga koʻra faqat sodda fe’llar ishtirok etgan.",
+   "Barcha fe’llar bir xil shaxs-son shaklida qoʻllangan.",
+   "Sifatdosh va ravishdosh shaklidagi fe’llar ishtirok etgan",
+   "Sodda tub va sodda yasama fe’llar bir xil sintaktik vazifani bajargan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — B.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_09",
+  "type": "quiz",
+  "bolim": "Morfologiya",
+  "question": "Har ikkala parchada qatnashgan olmoshlar haqida toʻgʻri hukmlarni toping?\n\n1. Oʻzimni moziyning bagʻriga urdim\nVa shu on shukrona aytib qaytdim men.\nKimdir koʻrmay ketgan baxtni men koʻrdim,\nKimdir aytmay ketgan soʻzni aytdim men.\n\n2. Meni kutayotir ajib kelajak,\nU mening iqbolim, mening baxtimdir.\nMen koʻrmagan baxtni kimdir koʻrajak,\nMen aytmagan soʻzni aytajak kimdir.\n\n1) Tuzilishiga koʻra faqat sodda olmosh ishtirok etgan;\n2) Kishilik va koʻrsatish olmoshi ishtirok etgan;\n3) Bosh va ikkinchi darajali boʻlak vazifasidagi olmosh;\n4) Tarkibida ikki xil ismning munosabat qoʻshimchasi.",
+  "options": [
+   "1,3",
+   "1,3,4",
+   "1,2,3",
+   "1,4"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — A (1,3).",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_10",
+  "type": "quiz",
+  "bolim": "Sintaksis",
+  "question": "Quyidagi gap haqida xato hukmni aniqlang.\n\nMana menman, u isyonning oʻlmas avlodi,\nMana menman, u gullarning hech soʻnmas yodi.\nMana menman, falaklarga lov-lov oʻt qoʻyib,\nOtalarimning boshidan poydevor uyib\nKelajagim obidasina qurgan insonman.\nOʻsha jonman, oʻsha qonman va oʻsha shonman.",
+  "options": [
+   "Kesimning ifodalanishiga koʻra bir turi ishtirok etgan",
+   "Holning ikki ma’no turi ishtirok etgan",
+   "Vositali va vositasiz toʻldiruvchilar ishtirok etgan.",
+   "Faqat ikki bosh boʻlakli gaplar ishtirok etgan."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — D (xato hukm).",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_11",
+  "type": "quiz",
+  "bolim": "Sintaksis",
+  "question": "Quyidagi ajratib koʻrsatilgan soʻz haqida toʻgʻri hukmni aniqlang.\n\nMuvaffaqiyat - bu tinimsiz mehnat, yuksak iroda, bitmas-tuganmas sabr va oʻz maqsadiga boʻlgan sadoqatning mahsulidir.",
+  "options": [
+   "Teng bogʻlanish (soʻz qoʻshilmasi)ni yuzaga chiqargan.",
+   "Tobe qismi yasama soʻz bilan ifodalangan soʻz birikmasi tarkibida qatnashgan.",
+   "Otli va fe’lli soʻz birikmalarni shakllantirgan.",
+   "Aniqlovchili va holli birikmalarni shakllantirgan."
+  ],
+  "correct_option_id": 0,
+  "explanation": "“Sadoqatning” — mehnat, iroda, sabr bilan teng bogʻlanib, uyushiq boʻlak hosil qilgan (kalit boʻyicha A).",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_12",
+  "type": "quiz",
+  "bolim": "Punktuatsiya",
+  "question": "Berilgan gapda qoʻllanishi lozim boʻlgan tinish belgilarining toʻgʻri ketma-ketligida berilgan javobni aniqlang.\n\nYomon soʻz tinglovchining koʻnglini xira qiladi\nNavoiyning Xamsa kitobida behuda soʻzlovchi kishilar haqida shunday deydi\nOgʻzina kelganni demoq nodonning ishi oldiga kelganni yemoq hayvonning ishi",
+  "options": [
+   "Vergul(,) qoʻshtirnoq(“) ikki nuqta(:) tire(–) vergul(,) tire(–) qoʻshtirnoq(”) nuqta (.)",
+   "Vergul(,) qoʻshtirnoq(,,) ikki nuqta(:) tire(–) nuqtali vergul(;) qoʻshtirnoq(”) nuqta (.)",
+   "Vergul(,) qoʻshtirnoq(,,) ikki nuqta(:) tire(–) vergul(,) tire(–) qoʻshtirnoq(”) nuqta (.)",
+   "Vergul(,) qoʻshtirnoq(,,) ikki nuqta(:) tire(–)nuqtali vergul(;) tire(–) qoʻshtirnoq(”) nuqta (.)"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — A.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_13",
+  "type": "quiz",
+  "bolim": "Adabiyot",
+  "question": "Odil Yoqubovning «Muzqaymoq» hikoyasidan olingan ushbu parcha mazmuni toʻgʻri izohlangan javobni aniqlang.\n\n... — Ha, qashqirdan tugʻilgan qashqircha! — dedi titroq bosib. — Bitta shaltoq buzoq bir podani buzadi! Boʻyningga soxta qizil galstuk taqib bu sofdil qizil pionerlarni buzmoqchimisan?\nU qoʻlimni ogʻritib siqqancha oʻziga torta boshladi.\nLekin shu payt jikkak moʻysafid:\n— Qoʻyib yubor bolapaqirni, — dedi oraga tushib. — Oʻrtoq Stalin aytdi-ku, bola otasi uchun javob bermaydi deb! Gunohi nima bu norasidaning?\nYosh kotib qovogʻidan qor yogʻganicha bir qariyaga, bir charm paltoli harbiyga qaradi-da, qoʻlimni qoʻyib yubordi va: «Yoʻqol koʻzimdan!» — deb oʻshqirdi.",
+  "options": [
+   "Insonning shaxsiy aybi jamiyat manfaatidan ustun qoʻyilgani ifodalangan.",
+   "Mafkuraviy tuzum insonni nasli va kelib chiqishi orqali jazolagani aks ettirilgan.",
+   "Pionerlik tashkilotining tarbiyaviy ahamiyati ulugʻlangani aks ettirilgan.",
+   "Bolalarning siyosiy faoliyatidagi mas’uliyatsizligi koʻrsatilgan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Parchada bolani ota-onasi kimligi, kelib chiqishi uchun ayblash — mafkuraviy tuzumning adolatsizligi aks etgan.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_14",
+  "type": "quiz",
+  "bolim": "Adabiyot",
+  "question": "Togʻay Murodning “Otamdan qolgan dalalar” romanidagi Ideologiya (Klara Xodjaevna) obraziga toʻgʻri ta’rif berilgan javobni aniqlang.",
+  "options": [
+   "Dehqonchilikni bilmay turib buyruq beradigan, haqiqatlarni yashirishga uringan sovet byurokratiyasi vakili.",
+   "Dehqonlar ahvolini yaxshi tushunadigan, ularning muammolarini hal qilishga harakat qilgan mehribon rahbar ayol.",
+   "Dehqonqulning mehnati evaziga uni mash’al paxtakor qilib koʻtargan va unga har tomonlama yordam bergan homiy.",
+   "Oʻz lavozimidan voz kechib, dehqonlar safiga qoʻshilgan va ularning dardini oʻz boshidan kechirgan fidokor ayol."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — A.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_15",
+  "type": "quiz",
+  "bolim": "Adabiyot",
+  "question": "Choʻlponning “Kecha va kunduz” romanidan olingan ushbu parcha mazmuni toʻgʻri izohlangan javobni aniqlang.\n\n«Bizning mamlakatimizga rus hukumati bir “mustamlaka” deb qaraydi, ya’ni mamlakatlarning oʻgayi singari... Shu uchun bu yerga yaxshi amaldorni yubormaydi. Bitta-yarimtasi adashib kelib qolmasa... Ulardan bizga doʻst yoʻq... Bizning doʻstimiz — oʻzimiz. Bizning doʻstimiz — millat! Ular millat dushmanlari... Biz ularga dushman! Shuni unutmangiz!»",
+  "options": [
+   "Chor hukumati Turkistonga joʻnatayotgan amaldorlarning saviyasi past ekani, agar ularning oʻrniga bilimli, madaniyatli rus ma’murlari kelsa, xalqning oʻnglanishi, ya’ni asosiy muammo tizimda emas, kadrlar tanlovida ekanligi uqtirilgan.",
+   "Parchada rus xalqi bilan musulmonlar oʻrtasidagi tub ziddiyat, asosan, din, urf-odat va turmush tarzidagi farqlardan kelib chiqishini, shu bois ikki millat oʻrtasidagi ajralish tabiiy va muqarrar ekanligini asoslab berilgan.",
+   "Rus podsho hukumati Turkistonni mustamlaka sifatida koʻrishi va yerga munosib amaldor yubormaslikda aks etgani, shuning uchun xalq oʻz madadini faqat millat birligi va ichki uygʻoqligidan kutishi lozimligi ta’kidlangan.",
+   "“Biz ularga dushman” deyish bilan rus hukumatiga qarshi ochiq qurolli qarshilik qilish, millatni bevosita jang-u jadalga chorlash, tinch-ma’rifiy yoʻldan voz kechib, toʻqnashuv orqali hal qiluvchi hisobni birinchi oʻringa qoʻyish ilgari surilgan."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Parchada Turkiston mustamlaka sifatida koʻrilishi va xalq madadni faqat oʻzidan, millat birligidan kutishi lozimligi ta’kidlangan.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_16",
+  "type": "quiz",
+  "bolim": "Adabiyot",
+  "question": "Usmon Nosirning quyidagi she’ri mazmuni haqidagi toʻgʻri hukmni aniqlang.\n\nHayot hali mening oldimda,\nAqlim oʻsar, fikrim yuksalar.\nAmmo, koʻrganlarim yodimda,\nHammasi ham butunlay qolar.\nOʻsha paytda qaysisi kulgi,\nQaysi biri berar hayajon.\nBu sherimning boisi shulki:\nFikr — bola, bola — oʻsuvchan!",
+  "options": [
+   "She’rda shoir lirik qahramonni oʻtmish xotiralaridan xalos boʻlib, faqat kelajakka intilishini aks ettirgan.",
+   "She’rda kelajak va oʻtmish xotirasi bir-birini oziqlantiruvchi yaxlitlik sifatida tasvirlanib, soʻnggi misra orqali shoir fikr va tajribaning uzluksiz rivojlanishini aks ettirgan.",
+   "She’rda shoir oʻz zehniy salohiyatiga ishonch bildirib, yosh ijodkorning katta da’volarga haqli ekanligini asoslab bergan.",
+   "She’rda bolalik — insonning eng samarali ijodiy davri sifatida ulugʻlanib, voyaga yetish bilan fikr oʻsishdan toʻxtashi ta’kidlangan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — B.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_17",
+  "type": "quiz",
+  "bolim": "Adabiyot",
+  "question": "Abdulla Oripovning “Ranjkom” dramatik dostoni haqidagi toʻgʻri hukmni aniqlang.",
+  "options": [
+   "“Ranjkom” — sof satirik komediya boʻlib, unda sovet byurokratiyasi masxara qilinadi va yakunda Rais a’zolari bilan birga qonun oldida javob beradi.",
+   "Asarda “Hasharot” jurnali xodimlari eski tuzumga qarshi kurashuvchi ozodfikr ijodkorlar sifatida gavdalanib, farrosh ayol ularning saflariga qoʻshiladi.",
+   "Asarda Rais — yoshlarga fidoyilikda oʻrnak boʻluvchi ijobiy qahramon sifatida, qolgan obrazlar esa jamiyatdagi ma’naviy birdamlikni yoʻqqa chiqaruvchilar sifatida tasvirlanadi.",
+   "Dramatik dostonda tuhmat va igʻvoni kasb qilgan kimsalar obrazi orqali nafaqat muayyan bir tuzum, balki ijtimoiy illatning oʻzi ham fosh etiladi."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — D.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_18",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Matn mazmuniga mos boʻlmagan ma’lumotni aniqlang.",
+  "options": [
+   "Asteklar sivilizatsiya jarayonida suv inshootlari tarmogʻida katta yutuqlarga erishgan.",
+   "Asteklar qadimdan demokratik tamoyillar asosida huquqiy tenglikka amal qilib kelishgan.",
+   "Asteklarda ta’lim tizimiga alohida e’tibor berilgan boʻlib, aniq fanlar rivojlangan.",
+   "Asteklar e’tiqodi koʻpxudolik mezonlariga tayanilgan boʻlib, xudolar alohida e’tirof etilgan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Matnda jamiyat qatlamlarga (zodagonlar, ruhoniylar, oddiy xalq, qullar) boʻlingani aytilgan; huquqiy tenglik haqida ma’lumot yoʻq.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash6_matn_asteklar"
+ },
+ {
+  "id": "ms_rash6_19",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Matn mazmunida aks etgan ma’lumotni aniqlang.",
+  "options": [
+   "Asteklar hozirgi davrdan farq qiladigan taqvim yaratishgan.",
+   "Asteklar XVI asrda ispanlar tomonidan bosqinga uchragan.",
+   "Asteklar madaniyati xalqlar bosqinidan soʻng butunlay vayron boʻlib, sivilizatsiyasi yakunlangan.",
+   "Asteklar dehqonchilikda faqat dukkakli ekinlarni yetishtirgan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Matnda 1519-yilda ispan bosqinchilari kelgani va 1521-yilda Tenochtitlan olingani aytilgan.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash6_matn_asteklar"
+ },
+ {
+  "id": "ms_rash6_20",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Matn mazmuni notoʻgʻri shakllantirilgan ma’lumotni aniqlang.",
+  "options": [
+   "Asteklar shimoliy xalq boʻlib, Meksika madaniyatining tub negizi sanaladi.",
+   "Asteklar xudolarni rozi qilish uchun insonlarni qurbon qilishgan.",
+   "Asteklarda qadimdan tabaqalanish boʻlib, jamiyat turli toifalarga boʻlingan.",
+   "Asteklar ijtimoiy faoliyatida faqat dehqonchilik va bogʻdorchilik bilan shugʻullangan."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Matnga koʻra asteklar dehqonchilikdan tashqari savdo-sotiq, hunarmandchilik va boshqa sohalar bilan ham shugʻullangan.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash6_matn_asteklar"
+ },
+ {
+  "id": "ms_rash6_21",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Matn mazmuniga oid toʻgʻri ma’lumot berilgan javobni aniqlang.",
+  "options": [
+   "Asteklar sivilizatsiya jarayonida quldorlikdan voz kechishgan.",
+   "Asteklar mustamlakachilik siyosatini yuritmagan.",
+   "Asteklar iqtisodiy jihatdan rivojlangan boʻlib, savdoda faol boʻlishgan.",
+   "Asteklar davlatining tanazzulga yuz tutishiga tabiiy ofatlar sabab boʻlgan."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Matnda asteklar iqtisodiy jihatdan rivojlangani, bozorlar orqali savdo-sotiq yoʻlga qoʻyilgani aytilgan.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash6_matn_asteklar"
+ },
+ {
+  "id": "ms_rash6_22",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Raqamlab koʻrsatilgan qaysi gap matnning mazmuniy tuzilishida uslubiy xatolikni yuzaga keltirgan?",
+  "options": [
+   "3",
+   "1",
+   "2",
+   "4"
+  ],
+  "correct_option_id": 3,
+  "explanation": "[4]-gap (“qisqa davr mobaynida qudratli davlatga aylanib...”) avval aytilgan fikrni (“qisqa vaqt ichida kuchli davlatga aylanib”) takrorlaydi.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash6_matn_asteklar"
+ },
+ {
+  "id": "ms_rash6_23",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Asarning umumiy xulosasi haqida toʻgʻri mulohazani toping.",
+  "options": [
+   "Jamiyatdagi amaldorlar ruhining qay darajada ekani aks etgan.",
+   "Bir insonning qanchalar beozor va rahmli ekani aks etgan.",
+   "Inson umri davomida turli qiyin vaziyatlarga tushib qolishi va undan chiqa olmay qolishi yoritilgan.",
+   "Yuqori lavozim egalarining kelajakda oddiy odamlarga zulmidan parcha hikoyada aks ettirilgan."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Hikoyada amaldorlarning qoʻrqoqligi, mansabdorga qullarcha yaltoqlanishi (amaldorlar ruhi) fosh etilgan.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash6_matn_chervyakov"
+ },
+ {
+  "id": "ms_rash6_24",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Chervyakov obraziga toʻgʻri ta’rif berilgan qatorni aniqlang.",
+  "options": [
+   "Kichik amaldor boʻlishiga qaramay juda ham ojiz qahramon.",
+   "Odamlar diliga ozor berishni hech ham istamaydigan oddiy xalq obrazi.",
+   "Koʻnglining xotirjamligiga qaramay noqulayligiga uzr soʻragan qahramon.",
+   "Generaldan xat yozish orqali ham uzr soʻrashga erishgan obraz."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — A.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash6_matn_chervyakov"
+ },
+ {
+  "id": "ms_rash6_25",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "1 raqami bilan ajratib koʻrsatilgan jumla orqali anglashilgan ma’noni aniqlang.",
+  "options": [
+   "Qahramoning qoʻrquv va gumoni.",
+   "Kuchli nafrat va shubha.",
+   "Ojizlik va jirkanish holati.",
+   "Piching va dushmanlik alomati."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — A.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash6_matn_chervyakov"
+ },
+ {
+  "id": "ms_rash6_26",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Brizjalov obraziga berilgan toʻgʻri ta’rifni aniqlang.",
+  "options": [
+   "Lavozim egasi boʻlishiga qaramay keskinlikdan uzoq qahramon.",
+   "Qoʻl ostidagi bir xizmatchining xatosiga koʻz yumgan obraz.",
+   "Hijolatda qolgan insonning uzrlarini doim muloyimlik ila qabul qilgan qahramon.",
+   "Qilmishini qayta-qayta eslatgan obraz uchun beparvolarcha harakatda boʻlgan obraz."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — A.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash6_matn_chervyakov"
+ },
+ {
+  "id": "ms_rash6_27",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "2 raqami bilan ajratib koʻrsatilgan jumla orqali anglashilgan ma’noni aniqlang.",
+  "options": [
+   "Kesatiq va gʻazab",
+   "Piching va beparvolik",
+   "Toqatsizlik va aldov",
+   "Muloyimlik va ta’kid"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — A.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash6_matn_chervyakov"
+ },
+ {
+  "id": "ms_rash6_28",
+  "type": "quiz",
+  "bolim": "Adabiyot (gʻazal tahlili)",
+  "question": "Gʻazal matla’si haqida xato ma’lumot berilgan qatorni aniqlang.",
+  "options": [
+   "Oshiq yori (Tangrisi) unga nasib qilmaguncha yigʻlashini bayon qilgan.",
+   "Baytda Nido san’atining yorqin namunasi mavjud.",
+   "Oshiq doʻstlaridan yigʻlashni bas qilish chaqirigʻini eshitishni istamayotgan ta’kidlangan.",
+   "Baytda Mubolagʻa san’atining yorqin namunasi mavjud."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Matla’da “Kim menga Tengri nasib etmish tuganmas yigʻlamoq” — yigʻlash oshiqqa Tangri tomonidan nasib etilgani aytilgan, yor emas.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash6_matn_gazal"
+ },
+ {
+  "id": "ms_rash6_29",
+  "type": "quiz",
+  "bolim": "Adabiyot (gʻazal tahlili)",
+  "question": "Gʻazal baytlari haqida xato fikrni aniqlang.",
+  "options": [
+   "Oshiq Farhod va Majnunning iltimosiga ham quloq solmagani ta’kidlangan.",
+   "Oshiq koʻz yoshi jismini xuddi bulut xasni oqizgandek oqizishi bayon qilingan.",
+   "Osmon gumbazini oshiq koʻz yoshi bilan yiqitishini ham ta’kidlaydi.",
+   "Ma’shuqa yodi oshiqqa qattiq iztirob berayotgani bayon qilingan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — B (xato fikr).",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash6_matn_gazal",
+  "tekshirish": "Kalit B, lekin 4-baytga ko’ra (jism — xas, ko’z yoshi — bahor buluti) B mazmunan to’g’ri ko’rinadi. Kalitni tekshirib oling."
+ },
+ {
+  "id": "ms_rash6_30",
+  "type": "quiz",
+  "bolim": "Adabiyot (gʻazal tahlili)",
+  "question": "Gʻazalda quyidagi badiiy san’atlarning qaysi(lari) mavjud emas?\n\n1) Istiora – ichki oʻxshatish, ichki qiyoslash.\n2) Iltifot – shoir tasvir davomida she’rning ovoz maromini birdan keskin oʻzgartirib yuborish.\n3) Tavzi’ – baytda bir xil tovushli soʻzlarni bir necha marta takrorlash.\n4) Tarse’ – misralardagi barcha soʻzlar bir-biriga ohangdosh, vazndosh va qofiyadosh boʻlib kelishi.",
+  "options": [
+   "faqat 2",
+   "1,3",
+   "faqat 4",
+   "1,2,3"
+  ],
+  "correct_option_id": 2,
+  "explanation": "Javoblar kaliti boʻyicha gʻazalda faqat tarse’ san’ati mavjud emas.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash6_matn_gazal"
+ },
+ {
+  "id": "ms_rash6_31",
+  "type": "quiz",
+  "bolim": "Adabiyot (gʻazal tahlili)",
+  "question": "Gʻazalda quyidagi qaysi oʻxshatish mavjud emas?",
+  "options": [
+   "Oshiq koʻz yoshi togʻ-u dashtga qiyoslangan.",
+   "Oshiq oʻzini kimsasiz inson sifatida ta’riflaydi.",
+   "Gʻazalda dunyo vafosiz deya ta’kidlab oʻtilgan.",
+   "Gʻazalda osmon yoyga oʻxshatilgani bayon qilingan."
+  ],
+  "correct_option_id": 0,
+  "explanation": "2-baytda koʻz yoshi togʻ-u dashtni tutgani aytilgan, ammo ularga qiyoslanmagan (kalit boʻyicha A).",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash6_matn_gazal"
+ },
+ {
+  "id": "ms_rash6_32",
+  "type": "quiz",
+  "bolim": "Adabiyot (gʻazal tahlili)",
+  "question": "Gʻazal baytlarining qaysi birida Husni ta’lil san’ati mavjud?",
+  "options": [
+   "7-bayt",
+   "2-bayt",
+   "4-bayt",
+   "6-bayt"
+  ],
+  "correct_option_id": 3,
+  "explanation": "6-baytda nargisning shabnamdan “yigʻlashi” uchun goʻyo dunyoning vafosizligini anglamagani sabab qilib koʻrsatilgan — husni ta’lil.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash6_matn_gazal"
+ },
+ {
+  "id": "ms_rash6_33",
+  "type": "quiz",
+  "bolim": "Sintaksis",
+  "question": "Quyidagi gapning sintaktik tahlilga oid izohini toping.\n\nMuhabbatim, qaydasan ardogʻim,\nJayron koʻzim, qirlarda qolgan ohum.",
+  "options": [
+   "Kiritmali gap",
+   "Shaxsi umumlashgan gap",
+   "Toʻliqsiz gap",
+   "Undalmali gap",
+   "Soʻz-gap",
+   "Ajratilgan boʻlakli gap"
+  ],
+  "correct_option_id": 3,
+  "explanation": "Gapda “Muhabbatim”, “ardogʻim”, “Jayron koʻzim” — murojaat (undalma) bor: undalmali gap.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "tekshirish": "Testdagi variantlar ro’yxatida D harfi ikki marta berilgan (undalmali va ajratilgan bo’lakli). Bu yerda oxirgisi F deb olindi."
+ },
+ {
+  "id": "ms_rash6_34",
+  "type": "quiz",
+  "bolim": "Sintaksis",
+  "question": "Quyidagi gapning sintaktik tahlilga oid izohini toping.\n\nToshni suv kemirar. Suvni qaro yer,\nYerni Kalamushlar kemirganin koʻr.",
+  "options": [
+   "Kiritmali gap",
+   "Shaxsi umumlashgan gap",
+   "Toʻliqsiz gap",
+   "Undalmali gap",
+   "Soʻz-gap",
+   "Ajratilgan boʻlakli gap"
+  ],
+  "correct_option_id": 2,
+  "explanation": "“Suvni qaro yer” — kesim tushib qolgan (kemirar), toʻliqsiz gap.",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_35",
+  "type": "quiz",
+  "bolim": "Sintaksis",
+  "question": "Quyidagi gapning sintaktik tahlilga oid izohini toping.\n\nAna, qizil gulxanday\nOftob botar ufqqa",
+  "options": [
+   "Kiritmali gap",
+   "Shaxsi umumlashgan gap",
+   "Toʻliqsiz gap",
+   "Undalmali gap",
+   "Soʻz-gap",
+   "Ajratilgan boʻlakli gap"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — A (kiritmali gap).",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+ "ms_rash6_matn_asteklar": "Asteklar\nAsteklar — Markaziy Amerikada, ayniqsa hozirgi Meksika hududida yashagan va XIV–XVI asrlarda yuksak darajada rivojlangan sivilizatsiyalardan biri boʻlgan xalqdir. Ular aslida oʻzlarini “mexika” deb atashgan va shimoliy hududlardan koʻchib kelib, 1325-yilda oʻz poytaxtlari boʻlgan Tenochtitlan shahriga asos solishgan. [1] Bu shahar hozirgi Mexiko shahri oʻrnida joylashgan boʻlib, koʻllar ustida qurilgan sun’iy orollar, koʻpriklar va kanallar tizimi bilan ajralib turgan, oʻz davri uchun nihoyatda rivojlangan markaz hisoblangan. Asteklar qisqa vaqt ichida kuchli davlatga aylanib, qoʻshni qabilalarni boʻysundirgan va katta imperiya tuzganlar, ularning eng mashhur hukmdorlaridan biri Moktezuma II boʻlgan. [2] Asteklar iqtisodiy jihatdan rivojlangan boʻlib, dehqonchilikda makkajoʻxori, loviya va kakao yetishtirishgan. Bundan tashqari ular “chinampa” deb ataladigan suzuvchi bogʻlar yaratib, suv ustida dehqonchilik qilishgan, shuningdek, yirik bozorlar orqali savdo-sotiqni yoʻlga qoʻyishgan. Asteklarlarning jamiyati qatlamlarga boʻlingan boʻlib, zodagonlar, ruhoniylar, oddiy xalq va qullardan iborat edi, shu bilan birga ta’lim tizimi ham rivojlangan boʻlib, bolalar maxsus maktablarda oʻqitilgan. [3] Asteklar madaniyati ham juda boy boʻlib, ular rasmli yozuv tizimidan foydalangan, astronomiya va taqvim ilmlarini yaxshi rivojlantirgan, hatto 365 kunlik quyosh taqvimini yaratganlar. Asteklarning diniy e’tiqodlari bir nechta xudolar asosida qurilgan boʻlib, ular orasida quyosh va urush xudosi Huitzilopochtli hamda donolik timsoli boʻlgan Quetzalcoatl muhim oʻrin egallagan, shuningdek ular xudolarni rozi qilish uchun inson qurbonliklari qilishgan. [4] Asteklar qisqa davr mobaynida qudratli davlatga aylanib, katta imperiya tarkibiga chegaradosh qabilalarni qoʻshib olishgan. Asteklar tarixi 1519-yilda Ernan Kortes boshchiligidagi ispan bosqinchilarining kelishi bilan keskin burilish yasadi va 1521-yilda Tenochtitlan qoʻlga olinib, Astek imperiyasining qulashi sodir boʻldi, natijada bu buyuk sivilizatsiya tugatilgan boʻlsa-da, uning madaniy, ilmiy va me’moriy merosi hozirgi kungacha saqlanib qolgan va bugungi Meksika madaniyatida ham oʻz aksini topib kelmoqda.",
+ "ms_rash6_matn_chervyakov": "***\nSoʻlim oqshomlarning birida xuddi shunday soʻlim ekzekutor Ivan Dmitrich Chervyakov kreslolalarning ikkinchi qatorida oʻtirib, durbin orqali «Kornevilʻskie kolokola» degan spektaklni tamosha qilardi. U sahnaga qarab, oʻzini eng rohatda oʻtirgan his qilardi. Lekin birdaniga... Hikoyalarda «lekin birdaniga» soʻzi tez-tez uchrab turadi. Avtorlar shunday deyishga haqli, chunki hayotda tasodifiy hodisalar juda koʻp! Lekin birdaniga uning yuzi burishdi, koʻzlari olaydi, nafasi toʻxtadi... U koʻzidan durbinni oldi, engashdi va... apishu!!! Koʻrib turibsizki, chuchkurdi, chuchkurishning aybi yoʻq. Mujiklar ham chuchkuradi, politsmeysterlar, ba’zan, hatto, tayniy sovetniklar ham chuchkuradi. Hamma chuchkuradi. Chervyakov hech qancha xijolat boʻlmadi, roʻmolchasi bilan ogʻzi-burnini artdi va odobli odam boʻlgani uchun chuchkurganim birovga malol kelmadimikan deb atrofiga qaradi. Mana shunda xijolat boʻlib qoldi. Qarasa, oldida oʻtirgan chol perchatkasi bilan tepakal boshini, boʻyinini artib, doʻngʻillayotipti. Chervyakov cholni tanidi: bu chol statskiy general Brizjalov boʻlib, temiryoʻl mahkamasida xizmat qilardi. Men unga tupuk sachratdim,— deb oʻyladi Chervyakov. Mening boshligʻim emas, begona, shunday boʻlsa ham yaxshi emas, afv soʻrash kerak. Chervyakov yoʻtaldi, biroz oldinga engashib generalning qulogʻiga pichirladi:\n— Kechiring, janobi oliylari, beodoblik boʻldi... Men bilmasdan...\n— Mayli, mayli...\n— Xudo haqi, kechiring. Axir men... Qandoq qilay...\n— Xudo haqi, kechiring. Axir men... oʻzimga qolsa shundoq boʻlsin depmanmi!\n— Obbo, tek oʻtirsangizchi, azbaroyi xudo! Qoʻying, eshitaylik! Chervyakov xijolat boʻldi, iljaydi va sahnaga qaradi. U sahnaga qararkan, endi rohat qilolmay qoldi. Uning yuragi gʻash boʻla boshladi. Antrakt vaqtida Brizjalovga yaqin keldi, uning oldida biroz yurdi va oʻzini dadil tutib goʻldiradi:\n— Men sizga bilmasdan tupuk sachratdim, janobi oliylari... Kechiring... Axir men... Nainki...\n—E, qoʻysangiz-chi... Men allaqachon esimdan chiqarib yubordim-ku, siz hali ham oʻsha gapni gapirib yuribsiz! — dedi general va tajang boʻlib pastki labini qimirlatdi. [1]Koʻzlari qonga toʻlib turibdi-yu, tagʻin esidan chiqqan emish, — deb oʻyladi Chervyakov, generalga shubha bilan qarab. Gapirgisi ham kelmaydi. Unga tushuntirishim kerak, oʻzimga qolsa... Bu tabiat qonuni, axir. Tushuntirmasam menga tupurdi deb oʻylaydi. Hozir oʻylamasa, keyin oʻylaydi!. Chervyakov qilgan adabsizligini uyiga kelib, xotiniga gapirib berdi. Chervyakovning fahmicha xotini bu voqeaga yengiltaklik bilan qaradi: u faqat qoʻrqib ketdi-yu, Brizjalov erining nachalnigi emasligini bilganidan keyin, koʻngli joyiga tusha qoldi.\n— Shunday boʻlsa ham borib uzr soʻra, — dedi u. Boʻlmasa xalq orasida oʻzini tutolmas ekan, deb oʻylaydi!\n— Mana shunisi bor-da! Men uzr soʻradim, lekin hayronman... Bir ogʻiz ham durust gap aytmadi. Gaplashishga fursat ham boʻlgani yoʻq. Ertasi kuni Chervyakov yangi vitsmundirini kiydi, sochini oldirdi va izoh bergani Brizjalovning oldiga ketdi... Generalning qabulxonasida arzga kelgan birmuncha odam oʻtirgan ekan. General arz soʻramoqda edi. U bir necha kishidan arz soʻrab boʻlib, Chervyakovga qaradi.\n— Kecha, janobi oliylari, agar eslarida boʻlsa, deb soʻz boshladi ekzekutor, men «Arkadiya»da chuchkurdim... Bilmasdan janobi oliylariga tupuk sachratdim... Kechira...\n— Shu ham gap boʻldi-yu... Tavba! Sizning nima arzingiz bor? — dedi general navbatdagi kishiga. Gapirgisi ham kelmayapti deb oʻyladi Chervyakov rangi oʻchib, — xafa boʻlibdi... yoʻq, koʻnglidan chiqarmasam boʻlmaydi... Tushuntiraman... General odamlardan arz soʻrab bulgandan keyin ichkari uyga kirib ketayotgan edi. Chervyakov uning ketidan ergashib gʻoʻldiradi:\n— Janobi oliylari! Agar janoblarini bezovta qilishga haddim sigʻsa, faqat pushaymonligimni izhor qilish vajidan deb bilasiz!.. oʻzlariga ma’lum, joʻrttaga qilganim yoʻq! General aftini burishtirib, qoʻl siltadi va ichkariga kirib ketar ekan:\n— [2]Siz meni kalaka qilayotibsiz, muhtaram afandi, — dedi. Kalaka nimasi! — dedi ichida Chervyakov.\n— Mening hech bunaqa niyatim yoʻq! General boʻla turib, shuni bilmaydi-ya! Bunaqa boʻlsa men bu takabburdan uzr soʻrab oʻtirmayman! Ming la’nat! Xat yoza qolaman, endi kelib yurmayman. Xudo ursin, kelmayman! Chervyakov uyga ketayotib shuni koʻnglidan kechirdi. U generalga xat yozmadi. Oʻylab-oʻylab nima deb yozishni bilmadi. Ertasiga yana generalning oldiga borishga toʻgʻri keldi.\n— Men kecha kelib sizni bezovta qilgan edim, janobi oliylari, — dedi u general boshini koʻtarib unga qaraganda.\n— Siz aytmoqchi, men kalaka qilganim yoʻq. Sizga uzr aytgani kelgan edim. Kalaka qilish xayolimga ham kelgan emas. Nahot, kalaka qilgani haddim sigʻsa? Agar biz kalaka qiladigan boʻlsak u vaqtda, demak, ulugʻlarda hurmat qoladimi.\n— Yoʻqol! — deb baqirdi birdaniga general koʻkarib, titrab-qaqshab.\n— A? — dedi angrayib qolgan Chervyakov sekin.\n— Yoʻqol!! — deb qichqirdi general yana, yer tepinib. Chervyakovning qornida nimadir uzilib ketdi. U hech nimaga qaramay, hech nimani eshitmay, eshikkacha tisarilib bordi, koʻchaga chiqib, joʻnab qoldi... Uyiga qanday borganini ham bilmay, vitsmundirini ham yechmay, divanga yotdi-yu... oʻlib qoldi.\n\nRus tilidan Abdulla Qahhor tarjimasi",
+ "ms_rash6_matn_gazal": "* * *\nDemangiz, ahbobkim, qilmasmusen bas yigʻlamoq,\nKim menga Tengri nasib etmish tuganmas yigʻlamoq.\n\nAsray olmay oʻzni ashkim tutti dasht-u togʻni,\nNechakim Farhod-u Majnun dedilar, bas yigʻlamoq.\n\nMast-u ushshoqmen dagʻi koʻnglumda ayrilgʻan kishi,\nEy musulmonlar, ne tong men zori bekas yigʻlamoq.\n\nTong emas jismim oqizgʻuncha koʻzum gar toʻkti ashk,\nNe ajab abri bahori oqqucha xas yigʻlamoq.\n\nTiyra hajring shomida gar jon talashmoq tonggʻacha,\nBoshima sham’u surohi nedurur bas yigʻlamoq.\n\nDahr bogʻidin vafosizligʻ agar fahm etmadi,\nNega shabnam ashkidin fan qildi nargis yigʻlamoq.\n\nEy Navoiy, toqini men dagʻi ashkimdin yiqay,\nChun menga qism etti bu charxi muqavvas yigʻlamoq.\n\nLugʻat\nAhbob – doʻstlar, oʻrtoqlar.\nAshkim – yoshim, koʻz yoshim.\nNechakim – nechogʻlik, qancha boʻlsa.\nMast-u ushshoq – ishq mastlari, oshiq bandalar.\nDagʻi – ham, yana.\nTong – ajab, hayrat.\nZori bekas – bechoravash zor, hech kimsiz va beparvo qoldirilgan oshiq.\nAbri bahor – bahor buluti.\nTiyra – qorongʻi, tutqin.\nHajr – ayriliq.\nSurohiy – qadah, kosa.\nFan qildi – odat qilmoq.\nToqi – osmon gumbazi.\nCharxi muqavvas – bukilgan osmon gumbazi, yoyga oʻxshash.\nQism etdi – taqdir qildi."
+},
+{
+  "id": "ms_rash6_36",
+  "type": "open",
+  "bolim": "Leksikologiya",
+  "question": "Quyida berilgan har ikkala izohga ham mos kela oladigan shakldosh soʻzni yozing.\n\n1) Qoʻlda, ixtiyorda yoki umuman voqelikda mavjud boʻlgan; mavjud\n2) Marta, daf’a, karra",
+  "answer": "Bor",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_37",
+  "type": "open",
+  "bolim": "Punktuatsiya",
+  "question": "Berilgan gapda qoʻllanishi kerak boʻlgan tinish belgilarining toʻgʻri ketma-ketligini yozing.\n\nIkki narsa bilan kishi qarimaydi biri ezgu xulq biri yaxshi soʻz",
+  "answer": "Ikki nuqta, tire, vergul, tire, nuqta (: – , – .)",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_38",
+  "type": "open",
+  "bolim": "Morfologiya",
+  "question": "Har uchala izohga ham mos kela oladigan kelishik qoʻshimchasini yozing.\n\n“atalganlik” ma’nosi, “sabab” ma’nosi, “yoʻnalish” ma’nosi",
+  "answer": "-ga",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_39",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Gapdagi ajratib koʻrsatilgan sintaktik birlik turini yozing.\n\n— Sizga ovqat berishdimi? — soʻradi Muller qaytib kelgach. Balki tamaddi qilib olarmiz?\n— Yaxshi, — koʻndi Shtirlis.\n— Yuqoridan biron nima olib kelishlarini aytdim.\n— Rahmat. Odamlarni chaqirtirdingizmi?\n— Chaqirtirdim.\n— Koʻrinishdan mazangiz yoʻq...\n— E, — dedi Muller qoʻlini siltab\n\n(ajratib koʻrsatilgani: Shtirlis)",
+  "answer": "Ega",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_40",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Gapdagi soʻzlarning mazmun va grammatik jihatdan bogʻlanishini tahlil qiling.\n\nBoʻrilarning etni jimirlashtiradigan ulishi, toʻngʻizlarning(1) koʻksov yoʻtalidek yoqimsiz tovushi, echkemarlarning sovuq boqishi,(2) ilon poʻstlarining ojiz yiltirashi, choʻl burgutlarining viqorli boqishi bu ikki yoʻlovchining yuragiga vahm sololmasdi.\n\na) gapda birinchi ajratib koʻrsatilgan soʻz (toʻngʻizlarning) tobelanib bogʻlangan soʻzni yozing.\nb) gapda ikkinchi ajratib koʻrsatilgan soʻz (boqishi) tobelanib bogʻlangan soʻzni yozing.",
+  "answer": "a) tovushi; b) sololmasdi",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_41",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Berilgan gaplarni grammatik jihatdan toʻgʻri bogʻlang.\n\n1) Grimlar bu qotillikdan hayratda edi\n2) Unisi bir narsa deya oldi\n3) Bunisi ovozini chiqarishga botindi.\n\na) ikkinchi va uchinchi gapni qanday bogʻlovchi vosita yordamida toʻgʻri bogʻlash mumkin?\nb) hosil boʻlgan qoʻshma gap qanday mazmuniy munosabatni yuzaga chiqaradi?",
+  "answer": "a) na ... na ...; b) inkor",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_42",
+  "type": "open",
+  "bolim": "Adabiyot (she’riy san’atlar)",
+  "question": "She’riy parchada aks etgan she’riy san’at(lar)ni aniqlang va yozing.\n\nShahr bir oy furqatidin bayt ul-ahzondur manga,\nBir guli ra’no gʻamidin bogʻ zindondur manga.\n\na) parchada ajratib koʻrsatilgan jumla (bir oy) orqali qanday she’riy san’at shakllantirilgan?\nb) parchada ajratib koʻrsatilgan jumla orqali yana qanday she’riy san’at shakllantirilgan?",
+  "answer": "a) istiora; b) iyhom",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_43",
+  "type": "open",
+  "bolim": "Adabiyot (qofiya)",
+  "question": "She’riy parchaning qofiyasini tahlil qiling va yozing.\n\nHusni ortar yuzda zulfin anbarafshon aylagach,\nSham’ ravshanroq boʻlur torin parishon aylagach\n\na) qofiyadosh soʻzlar tarkibidagi raviyni aniqlang.\nb) raviyning oʻrniga koʻra qofiyaning qaysi turi hosil qilingan?",
+  "answer": "a) n; b) muqayyad",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_44",
+  "type": "open",
+  "bolim": "Adabiyot (she’riy parcha tahlili)",
+  "question": "Quyidagi parchani oʻqing va savollarga javob yozing.\n\nDavron meni oʻtkardi sar-u somondin,\nOyirdi meni bir yoʻla xon-u mondin.\nGah boshima toj, gah baloyi ta’na,\nNelarki boshimgʻa kelmadi davrondin.\n\na) ushbu parchaning janrini aniqlang.\nb) parchada ajratib koʻrsatilgan soʻz (Oyirdi) ma’nosi yozing?",
+  "answer": "a) ruboiy; b) ayirdi",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+  {
+ "ms_rash5_matn_otlar": "Otlar\nOt tarix, biologiya va insoniyat taraqqiyotini chuqur oʻrgangan tadqiqotchilar uchun muhim mavzu boʻlib kelgan. Uning kelib chiqishi, tana tuzilishi, xatti-harakati va ekologik moslanishlari haqida aniq ma’lumotlar mavjud. Zamonaviy otlar Equus jinsiga kiradi. Ularning ajdodlari taxminan 55 million yil avval yashagan kichik Eohippus turiga borib taqaladi. Evolyutsiya jarayonida oyoq barmoqlari kamaygan, tana kattalashgan, yugurish tezligi oshgan. Bu oʻzgarishlar ochiq dasht sharoitiga moslashishning natijasi. Otlarning tana tuzilishi tez harakatga moʻljallangan. Ularning uzun oyoqlari yugurishni yengillashtiradi. Yurak hajmi katta boʻlgani uchun kislorod aylanishi tez ishlaydi. 1)Oʻpkalar keng boʻlib, uzoq masofaga yugurishda chidamlilik beradi. Siz bu xususiyatlarni kuzatganingizda, otlarning tabiiy ravishda yugurishga moslashganini aniq koʻrasiz. Otlar yugurishda taxminan 60–70 km/soat tezlikka erisha oladi. Ba’zi zotlarda bu koʻrsatkich biroz yuqori boʻladi. Hazm tizimi ham oʻziga xos. 2)Oʻtloq oʻsimliklarini maydalab iste’mol qiladi. Qorin tuzilishi bir kamerali. Katta ichakda oʻsimliklar tarkibidagi tolalar parchalanadi. Bu jarayon koʻp vaqt talab qiladi. Siz otlarni tez-tez yem yeya yotganini koʻrsangiz, bu aynan hazm jarayonining tabiiy xususiyatlari bilan bogʻliq. Ijtimoiy tuzilish ham ilmiy jihatdan qiziqarli. Otlar galalarga boʻlinib yashaydi. Galada odatda bitta yetakchi aygʻir boʻladi. Urgʻochilar va yosh qulunlar guruhni tashkil qiladi. Siz bunday tuzilishni kuzatganingizda, ularning ijtimoiy signallari, tovushlari va tana harakatlari orqali muloqot qilishini koʻrasiz. Koʻz, quloq va boʻyin harakati katta rol oʻynaydi. 3)Ular juda ham tez harakatlanuvchi tana tuzilishiga ega. Otlar xotirasi kuchli. Oʻrgatilgan buyruqlarni tez eslab qoladi. Bu xususiyat ularni qadimdan transport, dehqonchilik va harbiy ishlarda asosiy yordamchi vositaga aylantirgan. Koʻrish qobiliyati keng burchakka ega. 4)Koʻzlar boshning ikki tomonida joylashgani uchun atrofni deyarli 340 daraja koʻrish mumkin. Siz otning havotirga tushishini koʻrsangiz, bu koʻpincha uning periferiya koʻrishida paydo boʻlgan keskin harakatlarga bogʻliq boʻladi. Eshitish qobiliyati ham kuchli. Quloqlar 180 darajagacha buriladi. Bu harakatlar orqali siz uning qaysi tomondan tovush kelayotganini aniqlashga urinayotganini sezasiz. Otlarning zotlari koʻp. Har bir zot muayyan iqlim va vazifaga mos yaratilgan. Masalan, arab oti yengil tuzilishi bilan tezlikka moslashgan. Shagʻir zotlari ogʻir yuk tashish uchun yetishtirilgan. Siz har bir zotni kuzatsangiz, ularning tana proporsiyasi, boʻyi, mushak tuzilishi va harakat uslubining farqini tez sezasiz. Qulunlarning rivojlanish jarayoni ham oʻziga xos. Tugʻilgandan bir necha soat oʻtib tik turadi. Bu xususiyat ochiq dasht hayoti uchun zarur boʻlgan xavfsizlik mexanizmi. Siz qulunlarning onasiga yaqin yurishini koʻrasiz. Bu oʻzaro himoya va oʻrgatish jarayonidir. Otlar ekologik tizimning muhim qismi. Ular yaylovlarning barqarorligiga ta’sir qiladi. Oʻsimliklar oʻsish balansini saqlaydi. Siz ularning oʻtlash odatini tahlil qilsangiz, oʻsimlik qoplami tarkibi qanday oʻzgarishini ham kuzatishingiz mumkin.",
+ "ms_rash5_matn_dahshatli_tush": "DAHSHATLI TUSH\nIstambul radiosi eshittirishlarini tugatdi. Shu kecha ikki hikoya bilan bir felyetonni qoʻldan chiqarishim kerak, buning ustiga, allaqaysi bir jurnalning savollariga javob tuzib chiqishim zarur. Bu narsalarning hammasi ertalabgacha bitishi shart. Ammo ishning mazasi boʻlmay turibdi — faqat bittagina hikoyani yozoldim, xolos. Shu topda ichimga chiroq yoqsa yorimaydi.\nHikoyaning yana bittasini ham doʻndirib tashlayman degan niyatda bir dasta oq qogʻoz ham tayyorlab qoʻyganman, lekin nimani yozishimni bilmay xunobman. Qornim tatalab ketganday boʻldi. Qiziq, nimani yozishni bilmay turib, doim shunaqa boʻladi. Oʻzimni chalgʻitish uchun bahona qidirib qolaman. Yuqori chiqib qarasam, hamma dong qotib yotibdi. Oshxonaga kirdim. Sovib qolgan palovdan boshqa hech vaqo koʻrinmadi. Shu topda menga uni kim ham isitib berardi, deysiz. Qaytib joyimga oʻtirdim. «Yaxshisi uxlash kerak! Ertalab barvaqtroq tursam, hammasini bitirib qoʻyaman!» deb oʻzimcha oʻyladim. Vaqt choragi kam uch boʻlibdi. Odam bolasi uyquda ham yashaydi. Lekin bunaqa yashashning nima keragi bor! Yashaganingdan keyin tirik ekaningni sezib, turmush sirlarini bilib yashasang-da. Qamoqxonada yotib chiqqan bir oshnam bor. Shu oshnam oʻzini xohlagan vaqtda tush koʻrishga oʻrgatibdi. U hamisha menga: «Tush koʻrsang, umring uzayadi»,— deb yurardi.\nBugun kechasi tush koʻrib chiqishimni oʻzim bilaman. Shunisi ham borki, ishing bitmay, chala qolgandan keyin, albatta asabing buziladi, koʻrgan tushing rosa dahshatli boʻlishi turgan gap. Shularni oʻylab yotib uxlab qolibman. Aytganimdek, juda dahshatli tush koʻrdim. Yaxshiyamki... Begona mamlakatga kelib qolgan emishman. Qanday mamlakatligini bilmasmishman-u, lekin oʻzimcha uni Amerikagami, Gʻarbiy Germaniyagami oʻxshatarmishman. Haddan ziyod keng, serhasham bir zalda emishman... Sizlarni bilmadimu, lekin men tush koʻrayotganimni oʻzim bilib turaman. E, Oq uyga kirib qolibsan-u, dedim oʻzimga oʻzim. Zaldagi uzun stol tevaragida odamlar gʻuj boʻlib oʻtirishibdi. Qayerga kelib qolganimni, bu yerda oʻzi nima gap boʻlayotganini soʻray deyman-u, tilim bormaydi. Aslida oʻzim rasmiy vazifa bilan kelganman, shuning uchun xijolatpazlikdan qoʻrqaman. «Kelgan joyini ham bilmas ekan!»—deb ta’na qilishlari mumkin-da, axir. Shularni oʻyladim-da, soʻramay, oʻzim bilib olaman deb, ahd qilib qoʻydim. Rasmiy muzokaralar ketyapti. Mamlakatimizdan yakka oʻzim vakilmishman. Zalda oʻtirgan ajnabiylarning hammasi oʻziga zeb bergan, bashang, sersavlat odamlar emish.\n— Xush kelibsiz!—dedi ulardan biri meni qutladi.— Siz mamlakatingizdagi ahvolni gapirib berasiz. Avvaliga qoʻrqib ketdim, keyin oʻzimga oʻzim dalda berdim: «E, parvo qilma, nima boʻlardi, bu tush-ku». Tushlikka-ku tush-a, ammo tushligini bilib qolishsa...\n— Oʻzim bilgan narsalarni bajonu dil gapirib beraman,— dedim dadillashib. — Mamlakatingiz qoloq mamlakat-a, shundaymi? Jon-ponim chiqib ketdi(1). Xudoyo oʻzing sharmanda qilma, bunisiga nima deyman? Bordi-yu, «Ha, mamlakatimiz qoloq»,— deb yuborsam, chet elliklar oldida uni yomonotliq qilib qoʻyaman. Bizdagi jinoyat qonunida bu ogʻir gunoh hisoblanadi. «Qoloq deganingiz nimasi, biz juda ilgʻormiz»— deydigan boʻlsam, yolgʻonchi boʻlib qolaman. Nima qilsamikin? Yaxshisi, yolgʻon gapirib qoʻya qolay. Jinoyatchi boʻlgandan koʻra, aldoqchi boʻlgan ma’qul. Nega desangiz, yolgʻon gapga jazo yoʻq.\n— Nega indamaysiz?—deb soʻrab qolishdi. — Aybga buyurmaysizlar, savolni eshitolmay qoldim.\n— Mamlakatingiz qoloq-a, shunday emasmi? — Bu nima deganingiz?!— dangal soʻradim men ham.\n— Hamma shunaqa deydi. Biz ham shunday deb eshituvdik. — Boʻlmagan gap, muhtaram janoblar! Shuni bilib qoʻyingki, bizning dushmanimiz koʻp. Sha’nimizga tuhmat qilayotganlar ham shular. Hamma hayron, hamma yoqa ushlagan. — Demak, biz notoʻgʻri eshitgan ekanmiz-da,— dedi kimdir salmoqlab. — Ha, shundoq. — Sizlar nozik tabiat odamlarsiz, «qoloq» degan soʻzga gʻashingiz keladi. Mayli boʻlmasa, shu soʻzning oʻrniga «kam taraqqiy etgan» degan iborani ola qolaylik. Ma’qulmi? — Yoʻq, boʻlmaydi. Biz kam taraqqiy etgan mamlakat emasmiz aslo, biz juda-juda taraqqiy etib ketganmiz.\nYana hamma hayratda. — Sizlarda elektr koʻrmagan shaharlar bormi?\nYana «ha» deydigan boʻlsam mamlakatimizga dogʻ tushadi. Rosa arosatda qoldim-ku, men!.. — Yoʻq, boʻlmagan gap!.. Hamma shaharlarimizda, hamma qishloq va qishloqchalarimizda elektr bor. — Qoyil... Ajoyib... — Lekin mamlakatingizda elektr quvvati uchun koʻp haq olinadi deyishadi, shu gap toʻgʻrimi? — Nima, elektr kuvvatini aytyapsizmi?.. Iya, bizda elektr tekin-ku! — Ajoyib... Juda antiqa...\nChet elliklar oldida mamlakatimni sharmanda qilmayotganim uchun oʻzimda yoʻq xursandman... Ha, toʻgʻri-da, agar gazetalar shu gaplarimni koʻchirib bosishsa bormi, qanday foydali ish qilayotganimni eshitib vatandoshlarim, albatta tasanno deyishardi.\n— Sizlarda ijara haqi juda osmonda, uy-joy masalasi chatoq emish, rostmi shu? Oʻrta miyona odam oladigan maoshining yarmini ijara haqiga toʻlamasa, boshpanasiz qolarmish-a?. Ichimda birov: «Toʻgʻrisini gapiraver, toʻgʻrisini gapiraver», deb qistaydi. Unga men: «Holim voy boʻladi»,— deyman. U yana meni oʻz holimga qoʻymadi: «E, bu tush-ku. Tush koʻrayotganingni ular bilib oʻtiribdimi, nima deganingni qayoqdan bilishardi. Loaqal tushingda toʻgʻri gapirib olsang-chi». A’zoyi badanimni sovuq ter bosdi. Manglayimdagi terni sidirib tashladim-da, xoxolab kulib yubordim.\n— Xa-xa-xa! Bizning mamlakat haqida shunday fikrdamiz deng! Gapning poʻskallasini aytaman. Xudodan bitta-yu bitta tilagim bor, u ham boʻlsa shuki, bizni koʻrolmaganlarning koʻzi koʻr boʻlsin. Uy-joy masalasida zarracha tanqisligimiz yoʻq. Bildinglarmi? Barcha madaniyatli mamlakatlardagiga oʻxshab bizning odamlarimiz ham maoshining atigi oʻn foizini toʻlab, ajoyib uylarda turishadi.\n— Xizmatchilar-chi? — Xizmatchilar oila a’zolarining soniga qarab ijara uy olishadi. Noliydigan joylari yoʻq. Ijara haqi ham shunchalik ozki, kam pul toʻlaganing uchun uy egasidan xijolat chekasan kishi.\n— Undoq boʻlsa, uy egalari nega bola-chaqali oilalarni qoʻymaydi, deyishadi?\n— Ana xolos! Qip-qizil yolgʻon-ku bu! Kim aytdi buni sizga? Ijaraga oʻtiradigan odam bizda uy egasini koʻrmaydi ham. Munitsipalitet qoshida uy-joy bilan shugʻullanadigan mahkama bor. Ijaraga turmoqchi boʻlgan odam mana shu mahkamaga boradi-da taxminan shunday deydi: «Menga besh xonali uy kerak, vannaxonasining toshi koʻm-koʻk boʻlsin, qizili toʻgʻri kelmaydi, xotinimning asabi qittak nozikroq».\n— Mamlakat deb mana buni aytsa boʻladi!— zaldagilarning zavqi kelib qiyqirib yuborishdi.— Ura! Men ham toʻsh kelmay, yurtimizni koʻklarga koʻtarib maqtab ketyapman. — Eshitishimizga qaraganda, yurtingizda ishsizlar koʻp, ish sharoiti ogʻir, mehnat haqi juda oz, yoshlarning asosiy qismi tirikchilik uchun chet ellarga chiqib ketgan emish-a? — Iya, sizlar oʻzi kimga ishonasizlar: har xil gʻarazgoʻylargami yo mengami?— deya oʻshqirib berdim. — Sizga-da, albatta... — Unday boʻlsa quloq soling. Ishchilar toʻgʻrisida gapirib bera qolay... Bizning ishchilarimiz juda yaxshi turmush kechirishadi. Bildingizmi? Ularning oʻzlari hech narsadan nolishmaydi-ku, boshqalarning tinch yurmaganiga hayronman... Qani, menga ayting-chi, qaysi bir mamlakatning ishchisi biznikiga oʻxshab koʻp haq oladi? Hech kimniki! Biznikilar shunchalik koʻp pul olishadiki, toʻgʻrisini aytsam, ortiqchalik ham qiladi... Sir boʻlsa ham sizlarga shuni aytib qoʻyay, agar bizning ishchimiz ovqati, kiyim-kechagi va ijara haqidan ortib qolgan pulini yigʻib yursa, bir oyning ichida bemalol kattakon fabrika qurib olishi mumkin. Lekin u fabrikani boshiga uradimi. Busiz ham uning joni rohatda...\n— Voy-boʻ!.. Zap mamlakat ekan-ku bu! Qani endi mamlakatimizni rosa maqtayotganimni Anadolu xabar agentligi bilib qolsa-yu, boshqa yoqlarga ham olib eshittirsa... Bu shirin xayollarim zoe ketmasmidi.\n— Maorif masalasi qalay? Aholining sakson foizi savodsiz, deyishadi. — Ana xolos... Lof ham evi bilan-da. Yolgʻon gap shunaqa boʻladi deb oʻylovdim-a. Odamlarimiz shundoq savodxonki, kitob oʻqish-u, xat yozish degan narsalar jonlariga tegib ketgan. Hammaning savodi chiqqan... Garov oʻynab bitta savodsiz odam topib koʻring-chi! Professorlar, jurnalist va yozuvchilar bizda yo yozishadi, yo oʻqishadi. Hattoki, bir oʻtirishda ham yozib, ham oʻqiydigan odamlarimiz bor. Yozuvchilarning ham, kitobxonlarning ham tagi moʻl. Bizda shunchalik maktab koʻpki, oʻt-betdan yoʻl ochish kerak boʻlib qolsa, toʻppa-toʻgʻri maktablarni buzib oʻtib ketaverishadi, oʻqituvchilarning boʻlsa son-sanogʻi yoʻq.,. Bittasini chaqirsang, sakkiztasi «labbay» deb keladi.\n— Maktab ochish uchun Amerikadan keltirilgan uskunalarga nima deysiz?\n— Iya, bu hazil edi-ku. Kuch-qudratimizni begonalardan yashirish uchun shunday qilgan edik-da. Biz joʻrttaga maktablar uchun bino yetishmaydi, degandik.\n— Shoshmang, bu yerda bir gap borga oʻxshaydi,— oʻtirganlardan biri sapchib oʻrnidan turib ketdi,— oʻzingiz yozgan maqolalarni oʻqiganmiz. Gazetalardagi felyetonlaringizda hamisha mamlakatda maktab va oʻqituvchilar yetishmaydi, deb yozasiz-ku...\n— Hali shunga ishonib oʻtirib sizlarmi? Qoʻyinglar-e! Buni men oppozitsiya uchun, ya’ni muxoliflar paydo qilish uchun yozaman. Xalqimiz muxolif boʻlishni zap yaxshi koʻradi-da. Hamma narsa qoyilmaqom, deb yozadigan boʻlsak, xalqimiz bizdan ranjib qoladi. Mana shuning uchun maktablar yetishmaydi, deb yozamiz, obunachilarni koʻpaytirish uchun shunga oʻxshagan narsalarni toʻqib yuramiz. Bunaqa gaplar mahalliy axborot hisoblanadi, chetga boshqachasini yuboramiz.\n— Sizlarda yoʻllar yoʻq, borlari ham xarob deyishadi, bunga nima deysiz?\nBunday gaplar me’damga tekkani uchun irgʻib oʻrnimdan turdim.\n— Bas endi, men ketaman. — Ha, yoʻl boʻlsin, bu yerdan hech qayoqqa chiqib ketolmaysan, hozir tush koʻrib yotibsan... Demak, hammasini tushimda koʻrayotganimni ular ham bilishar ekan-da. — Qoʻyib yuboringlar, ketaman. — Qayoqqa? — Yurtimga... Eshikka qarab yurdim. Oʻtirganlarning hammasi «gur» etib ustimga yopirildi, birpasda meni burchakka tiqib qoʻyishdi. — Qoʻyib yuboringlar meni! — Sen tush koʻryapsan, hech qayoqqa ketmaysan! Na qoʻlimni va na oyogʻimni qimirlata olaman. — Yana bitta savolim bor,— dedi bittasi biqinimga turtib,— sizlarda erkinlik bormi, yoʻqmi? Qoʻrqqanimdan tilim aylanmay qoldi. — Hm... Hm... Hm... — yoʻtalib ham oldim. Gapim boʻgʻzimdan chiqmaydi. — Qani, gapir, gapir, erkinlik bormi? — deya hammasi bir ogʻizdan soʻrashdi. Nihoyat, yana tilga kirdim, gʻoʻldirab turib aytdim: — Bor... Juda koʻp, toʻlib-toshib yotibdi...\n— Mamlakatingizda hamma erkinliklardan bormi? — Sizga qaysi biri kerak oʻzi? — Aytaylik; matbuot erkinligi.\n— Bor boʻlganda qandoq... Bizda hammasi bor. Qalashib yotibdi. Matbuot erkinligi ham bor. Istagancha topiladi. Meni qoʻyib yuboringlar endi!.. — Demak, sizlarda hamma erkinliklar bor ekan-da? Ichimda oʻylayman: «Tong albatta otadi... Bu dahshatli tush bir umr choʻzilishi mumkin emas. Nima boʻlsa ham, albatta tong otadi, men uygʻonaman...»\n— Sizlarda matbuot erkinligi bormi? — Bor deb aytdim-ku, axir... Ha, bor!\n— Bor boʻlsa juda soz, ammo matbuot haqidagi eski qonun hali amalda deyishadi-ku. Bu qanday erkinlik boʻldi?\n— Ha, nima boʻpti... Sizlarga nima... Amalda boʻlsa boʻlaversin, axir endi qoʻllanilmaydi-ku... Bizning mamlakatimizda sulton Fotih Istambulni bosib olayotganida ish bergan toʻplar hozir ham bor, xoʻsh, hozir bularning keragi boʻlmasa, albatta, yoʻqotib yuborish shartmi? Biz boshimizga qanday kulfatlar tushganini unutmaslik uchun demokratiyaga zid boʻlgan mana shu qonunni saqlab kelyapmiz. Bizda matbuot erkinligi va boshqa juda koʻp erkinliklar bor. Bular shunchalik koʻpki, qayoqqa sigʻdirishni ham bilmay garangmiz.\n— Mamlakatda iqtisodiy ahvol chatoq, byudjet nuqul zarar koʻryapti, deb eshitdik. Bunga nima deysiz? Xudoyo mushkulimni oʻzing oson qil, bunisiga nima deb javob beraman? Qora terga botib ketdim-ku!\n— Nima, butun umrim uyquda oʻtadimi? Yetar menga shuning oʻzi! — deya qichqirib yubordim. — Agar toʻgʻrisini aytmasang, hech qachon uygʻonmaysan(2). Rostini aytadigan boʻlsam, mamlakatimizga qarshi tashviqot yuritgan boʻlaman... YO parvardigor, shoʻrlik boshimni qandoq kulfatlarga solding!\n— Iqtisodiyotimiz siz oʻylagandek yomon ahvolda emas. Aksincha, juda porloq. Shunday porloqki, koʻrsangiz koʻzingiz qamashadi... Byudjetga kelsak, zarar bilan foyda tenglashib qolgan. — Shu yerga kelganda gapning beliga tepib, shartta toʻxtatishdi.\n— Demak, ma’lum boʻladiki, sizlar yordamga muhtoj emas ekansiz,— dedi hozir boʻlganlardan biri,— biz haqiqiy ahvolni aytib berasiz degan maqsadda sizni chaqirtirgan, mabodo yordamga muhtoj boʻlsangiz, qarz ochib, sizlarga mablagʻ bermoqchi boʻlgan edik... Koʻrinib turibdi, ishlaringiz joyida, yordamga hojat ham yoʻq ekan. Xoʻp, xayr. Bu gapni eshitib es-hushimni yigʻib oldim. — Nima?! — deb ovozimning boricha boʻkirdim. Demak, meni chet eldan yordam olishga vakil qilib yuborishgan ekan-da.\nMayli, nega buni ilgariroq aytmadingiz, bilganimda shunga qarab toʻn bichardim, gapning toʻppa-toʻgʻrisini aytib berardim. — Xoʻp, xayr.\nAlamimga chidayolmay hoʻngrab yigʻlab yubordim. Buni qarang, chet eldan yordam olish mumkin ekan-ku, men qoʻldan boy berib qoʻyibman-a. Alam qiladigan joyi shundaki, mamlakatimni ajnabiylar oldida yomonotliq qilib koʻrsatgan, jinoyat qilgan boʻlaman deb oʻylab, yordamdan quruq qolibman. Yigʻidan uygʻonib ketdim. Hali tong yorishmagan ekan. Shamchiroqni yoqdim. Stulga oʻtirdim. Tushimda rostdan ham yigʻlagan ekanman. Koʻz yoshlarimni artib olib, hozirgina koʻrgan dahshatli tushimni qogʻozga tushira boshladim. Nahotki, hech tong otmasa-ya! Qurib ketkur tun biram choʻzilib ketdiki...",
+ "ms_rash5_matn_gazal": "Bir parivashkim koʻngul devonadur savdosidin,\nGar erur bandangki ozod oʻlmang istigʻnosidin.\n\nOshiq oʻlsa shoh-u ma’shuqi gado, bilkim chekar,\nIshq gʻavgʻosi ani xayl-u sipah gʻavgʻosidin.\n\nOshiq oʻlgʻon ajdaho boʻlsa, zabun oʻlmoq kerak,\nJavr tortib ishq koʻyi moʻrining izosidin.\n\nNe havoyedur havoi ishqkim har pashshasi,\nTu’ma aylar aql-u taqvo Qofining anqosidin.\n\nKimki ra’noliq bila oshiq boʻlub istar visol,\nTortingiz otigʻa xat ishq ahlining asnosidin.\n\nIshq atvori Navoiyga musallamdur, kim ul,\nYuz balo chekti dogʻi oʻldi aning ixfosidin.\n\nLugʻat\n1. Ixfo – sir tutish\n2. Musallam – munosib, loyiq\n3. Tavf – tavof\n4. Istigʻno – muhtojlik"
+},
+{
+  "id": "ms_rash5_01",
+  "type": "quiz",
+  "bolim": "Imlo",
+  "question": "Imloviy jihatdan toʻgʻri yozilgan soʻzlar berilgan qatorni toping?",
+  "options": [
+   "Adrinalin, konsentratsiya, kriptovalyuta",
+   "Logistika, jemper, frilanser",
+   "Afgʻon, ta’maddi, ta’minot",
+   "Baralla, parallel, kekkaymoq"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Logistika, jemper, frilanser toʻgʻri. Boshqalarda xato: adrenalin; ta’maddi (tamaddi); baravar-baralla va kekkaymoq xato.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_02",
+  "type": "quiz",
+  "bolim": "Imlo",
+  "question": "Qaysi gapda imlo qoidalariga muvofiq yozilmagan soʻz ishtirok etgan?",
+  "options": [
+   "Respublika Oliy Kengashining XII chaqiriq navbatdan tashqari oltinchi sessiyasida Oʻzbekiston Respublikasining davlat mustaqilligi e’lon qilindi.",
+   "Hulkarning och jigarrang yonoqlarida ajib bir qizillik oʻynadi.",
+   "XX asrning choragida “madiamadaniyat” tushunchasining hayotga tatbiq etilishi eng soʻnggi axborot-texnologiyalarini joriy etdi.",
+   "Oʻzbekiston Respublikasi Prezidentining «Kitobxonlik madaniyatini rivojlantirish va aholi oʻrtasida kitob oʻqishga qiziqishni oshirish chora-tadbirlari toʻgʻrisida»gi qaroriga alohida toʻxtalishni istardim."
+  ],
+  "correct_option_id": 2,
+  "explanation": "“Madiamadaniyat” notoʻgʻri: “mediamadaniyat” (media + madaniyat) yozilishi kerak.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_03",
+  "type": "quiz",
+  "bolim": "Leksikologiya",
+  "question": "Berilgan soʻzlar va ularning muqobil ma’nolari xato izohlangan javobni aniqlang?",
+  "options": [
+   "Blokada – tashqi aloqalarni uzish",
+   "Demontaj – mashina yoki inshootni qismlarga ajratish",
+   "Egoizm – xudbinlik",
+   "Fiskal – belgi, alomat"
+  ],
+  "correct_option_id": 3,
+  "explanation": "Fiskal — davlat gʻaznasi, soliqqa oid; “belgi, alomat” unga mos emas.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_04",
+  "type": "quiz",
+  "bolim": "Leksikologiya",
+  "question": "Qaysi javobda soʻzning leksik tahlili xato berilgan?",
+  "options": [
+   "Qiziq – sinonimi: allambalo; antonimi: odatiy.",
+   "Tez – sinonimi: yaqin; sinonimi: oz.",
+   "Shirin – sinonimi: yoqimli; antonimi: bemehr.",
+   "Debocha – sinonimi: muqaddima; sinonimi: ibtido."
+  ],
+  "correct_option_id": 2,
+  "explanation": "“Shirin”ning antonimi “bemehr” emas (achchiq, taxir); tahlil xato.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_05",
+  "type": "quiz",
+  "bolim": "Uslubiyat",
+  "question": "Qaysi qatorda qoʻshimcha qoʻllash bilan bogʻliq uslubiy xatolik mavjud?",
+  "options": [
+   "Hayo boshni egish yoki yuzning qizarishi emas, hayo — Alloh seni qaytargan narsalarida topmasligi, buyurgan narsalarida yoʻqotmasligidir.",
+   "Soli otaning uyida endi totuvlik, hamjihatlilik hukm surardi.",
+   "U qayerda ishlamasin, harakatchanligi va sergʻayratligi uchun hurmat qozongan.",
+   "Soʻnggi bir yilda aholini qiynayotgan muammolarni oʻrganib, ularga yechim toppish maqsadida har oyning soʻnggi yakshanba kunlari fuqarolar birinchi rahbarlar tomonidan shaxsan qabul qilinadi."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — B.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_06",
+  "type": "quiz",
+  "bolim": "Uslubiyat",
+  "question": "Quyida berilgan qaysi gapda soʻz qoʻllash bilan bogʻliq uslubiy xatolik kuzatilgan?",
+  "options": [
+   "Soʻz san’atkorlari tilga alohida e’tibor berib keladilar, uslub va ifodaning sodda boʻlishini, nutqda fikriy mujmallikka yoʻl qoʻymaslikni targʻib etdilar.",
+   "Saltining yuzlari charaqlagan yulduzday, sernash’a, quvnoq va har qanday andishadan yiroq boʻlib, koʻnglining chuqur burchaklaridan chiqib kelgan sevinch toʻlqinlarini aks ettirardi.",
+   "Bola bilan samimiy suhbat kattalarning ham tabiatini tozalashga yordam beradi, kichkina oʻgʻlim besh yoshida rasm chizishga qiziqib qoldi.",
+   "Samolyotning kutilmaganda ishdan chiqqani sababli uchuvchi uni boshqarib qolishga astoydil uringan boʻlsa-da, oxir-oqibat samolyot qalin oʻrmonga qulab tushdi."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — D.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_07",
+  "type": "quiz",
+  "bolim": "Morfemika va soʻz yasalishi",
+  "question": "Quyidagi gap haqidagi xato hukmni aniqlang?\n\nZamonaviy tibbiyot shifokorlar oldiga yangi texnologiyalardan unumli foydalana olish shartini ... qoʻyyapti. Yangi texnologiyalar sababli tashxis va muolaja jarayoni yengillashdi.",
+  "options": [
+   "Fe’l asosga ot yasovchi qoʻshimcha qoʻshilgan.",
+   "Ismlar va fe’llarning lugʻaviy shakl yasovchi qoʻshimchalari qatnashgan.",
+   "Sifat asosga faqat fe’l yasovchi qoʻshimchalar qoʻshilgan.",
+   "Ot asosga sifat va fe’l yasovchi qoʻshimchalar qoʻshilgan."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — D (xato hukm).",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_08",
+  "type": "quiz",
+  "bolim": "Morfologiya",
+  "question": "Har ikkala parchada qatnashgan fe’llar haqida toʻgʻri hukmni aniqlang?\n\nYana atadim she’r, azizim ustoz,\nSizni desam, tanda joʻshar hayajon.\nQuyoshga yetguncha yozsam-da, oz-oz,\nSizga muhabbatim dilda bir jahon!\n* * *\nYaxshiga yaxshi nom fe’lidan yetar,\nSha’niga barcha el rahmatlar aytar,\nYomon bagʻrini tosh aylasa, yaxshi —\nYurak qoʻri bilan toshni eritar.",
+  "options": [
+   "Har ikkala parchada ham fe’lning tuzilishiga koʻra ikki turi ishtirok etgan.",
+   "Yasama fe’llar bir xil shaxs-son shakli ostida birlasha oladi.",
+   "Har ikkala parchada ham fe’lning ikki xil mayl shakli ishtirok etgan.",
+   "Har ikkala parchadagi fe’llar bir xil nisbatda."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — C.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_09",
+  "type": "quiz",
+  "bolim": "Morfologiya",
+  "question": "Quyida berilgan gapdagi // belgisi oʻrniga qaysi yordamchi soʻzni qoʻyish mazmunan toʻgʻri hisoblanadi?\n\nBiroq adabiyot sahifalarini varaqlar ekanmiz, bir narsaga amin boʻlamiz: oshiq uchun muhabbat mangu bor, ba’zan yor bevafo // berahm boʻlishi mumkin,",
+  "options": [
+   "va",
+   "yoki",
+   "ya’ni",
+   "hamda"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Bevafo yoki berahm — ayiruv munosabati: “yoki” mazmunan toʻgʻri (kalit boʻyicha B).",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_10",
+  "type": "quiz",
+  "bolim": "Sintaksis",
+  "question": "Quyidagi gapda soʻzlarning mazmun va grammatik jihatdan bogʻlanishi haqida notoʻgʻri hukmni aniqlang?\n\nQuyosh, suv bergansan dala, tuzga ham,\nDashtu sahroga ham, qumloq, boʻzga ham.\nEy Xudo, dunyoda yashashi uchun\nBir parcha umid ber, umidsizga ham.",
+  "options": [
+   "Tobe qismi ham, hokim qismi ham bir xil turkum bilan ifodalangan soʻz birikmasi ishtirok etgan.",
+   "Tobe qismi ham, hokim qismi ham yasama soʻz bilan ifodalangan soʻz birikmasi ishtirok etgan.",
+   "Soʻzlarning teng bogʻlanishi (soʻz qoʻshilmasi) ishtirok etgan.",
+   "Qismlari kelishik va koʻmakchilarsiz bogʻlangan soʻz birikmasi ishtirok etgan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — B (notoʻgʻri hukm).",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_11",
+  "type": "quiz",
+  "bolim": "Sintaksis",
+  "question": "Quyidagi gapning sintaktik tahliliga oid hukmlardan nechtasi toʻgʻri?\n\nAyniqsa, har bir odam oʻzining oqil, obroʻ-e’tiborli, iste’dodli, sadoqatli doʻstlari — safdoshlari bilan faxrlanadi, ammo doʻstlik mezoni faqat shular bilan oʻlchanmaydi.\n\n1. Bosh va ikkinchi darajali uyushiq boʻlak(lar) ishtirok etgan\n2. Murakkab kirish soʻz ishtirok etgan\n3. Ajratilgan boʻlak ishtirok etgan\n4. Bir bosh boʻlakli gap ishtirok etgan\n5. Shaxsi (egasi) ma’lum gap ishtirok etgan\n6. Shaxsi (egasi) umumlashgan gap ishtirok etgan.",
+  "options": [
+   "bittasi",
+   "ikkitasi",
+   "uchtasi",
+   "toʻrttasi"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — A (bittasi).",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_12",
+  "type": "quiz",
+  "bolim": "Punktuatsiya",
+  "question": "Berilgan gapda qoʻllangan tinish belgilari haqida notoʻgʻri hukmni toping?\n\nIlm sirlarini egallash, bilmagan narsani ustozdan bilib olish haqida gap borar ekan, haqiqatan ham, Navoiyning bir bayti tahsinga loyiq koʻrinadi: “Bilmaganni soʻrab oʻrgangan – olim, orlanib soʻramagan esa oʻziga – zolim”.",
+  "options": [
+   "Vergul uch xil maqsadda qoʻllangan.",
+   "Tinish belgisining nooʻrin qoʻllanishi bilan bogʻliq xatolik mavjud",
+   "Muallif gapi oldin koʻchirma gap keyin kelgani uchun ikki nuqta qoʻyilgan.",
+   "Bogʻlamasiz qoʻllangan ot kesim va ega orasida tire tinish belgisi qoʻyilgan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — B (notoʻgʻri hukm).",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_13",
+  "type": "quiz",
+  "bolim": "Adabiyot",
+  "question": "Chingiz Aytmatovning “Asrga tatigulik kun” romanidan olingan parchada alohida ajratib koʻrsatilgan jumla orqali qanday mazmun ifodalangan?\n\nInson dunyoga shunchaki kelib ketavermaydi-ku axir! Men sening borligingga ishongim keladi, sen mening qalbimdasan, oʻy-xayolimdasan. Qur’on oʻqiyotib senga murojaat etar ekanman, aslini olganda, oʻzimga sen orqali murojaat qilganday boʻlaman. Yoshlar boʻlsa bu haqda oʻylashmaydi, Qur’on deganni nazarpisand qilishmaydi. Ajabo, oʻlim daqiqalarida ular oʻzlariga va yana boshqalarga nima deya olisharkan?",
+  "options": [
+   "Edigeyning yoshlarni dinsizlikda ayblashi va ularga Qur’on oʻqishni majburiy oʻrgatish istagini ifodalangan.",
+   "Keksa avlod bilan yosh avlod orasidagi diniy e’tiqod tafovutini koʻrsatilib, yoshlarning dinga befarqligi haqidagi oddiy tavshish ifodalangan.",
+   "Hayotning yakuniy daqiqalarida insonga tayanch boʻladigan ma’naviy asosning yoʻqligi ifodalangan.",
+   "Edigeyning yoshlarga nisbatan gʻazabi va ularni jamiyat uchun foydasiz deb hisoblashi ifodalangan."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — C.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_14",
+  "type": "quiz",
+  "bolim": "Adabiyot",
+  "question": "«Shamolni tutib boʻlmaydi» hikoyasi qahramoni Bayna momoga toʻgʻri ta’rif berilgan javobni aniqlang.",
+  "options": [
+   "Hayot zarbalaridan sinib, jamiyatdan butunlay uzilgan kampir.",
+   "Qasos va nafrat hissi uning ong-u shuurini egallab, asta-sekin telbalikka yetaklagan shaxs.",
+   "Zulmga ochiq qarshi chiqolmagan, ammo sukuti bilan jamiyatni ayblagan ma’naviy qarshilik koʻrsatuvchi inson.",
+   "Oʻtmish xotiralari bilan yashagan, zamonaviy oʻzgarishlarga jiddiy qarshilik koʻrsatgan obraz."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — C.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_15",
+  "type": "quiz",
+  "bolim": "Adabiyot",
+  "question": "Choʻlponning «Kecha va kunduz» romanidagi Noyib toʻra obraziga toʻgʻri ta’rif berilgan javobni aniqlang.",
+  "options": [
+   "Mingboshining adolatsizliklariga chek qoʻyish uchun hokim tomonidan maxsus tayinlangan, qonunni himoya qiluvchi va prinsipial amaldor.",
+   "Yerli xalqning muammolariga samimiy qiziqib, mingboshi bilan boylar oʻrtasidagi nizoni adolatli hal qilmoqchi boʻlgan mehribon toʻra.",
+   "Mustamlaka tizimining manfaatlarini koʻzlab, mingboshini rasman himoya qilib koʻrgan, aslida esa uni faqat qulay vosita sifatida ishlatgan ayyor amaldor.",
+   "Mingboshining raqibi boʻlgan boylardan pora olib, ularning arizasini qoʻllab-quvvatlagan va mingboshini ataylab obroʻsizlantirgan sotqin shaxs."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — C.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_16",
+  "type": "quiz",
+  "bolim": "Adabiyot",
+  "question": "Abdulla Oripovning «Ranjkom» dramatik dostoni bosh gʻoyasi aks etgan javobni aniqlang.",
+  "options": [
+   "Qayta qurishning foydali va zararli tomonlarini taqqoslab, har qanday islohotning xalqqa ogʻir tushishini koʻrsatish",
+   "Manfaatparastlik, igʻvogarlik va dilozorlikni kasb qilgan kimsalarning mohiyatini fosh etib, jamiyatni ulardan ogoh qilish",
+   "Oddiy xalq — farrosh ayol timsoli orqali mehnatkash ayollarning jamiyatdagi huquqsiz ahvolini aks ettirish",
+   "Ziyolilarning qatagʻon davrida chekkan azob-uqubatlarini xotirlash va ular xotirasiga hurmat bildirish"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — B.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_17",
+  "type": "quiz",
+  "bolim": "Adabiyot",
+  "question": "Usmon Nosirning quyidagi she’rida “Chu, qora toychoqim! Chu, qora yoʻrgʻam!” misrasidagi “qora yoʻrgʻam” birikmasining mazmuniy vazifasi haqidagi XATO talqinni aniqlang.\n\nYoʻlchiman, manzilim dengizdan nari,\nLojuvard ufqning tubiga yaqin.\nKoʻnglimda dardlarim daryodek oqin,\nChayqalar; koʻzlarim tikilgan sari.\nO, yoʻllar!..\n\nChu, qora toychogʻim! Chu, qora yoʻrgʻam!\nMurodga qasd qilib yugurgan yetur.\nBoʻronni sevmasa, dil nechun tepur?\nTiriklik ne kerak bemehnat, begʻam?!\nChu, qora yoʻrgʻam!",
+  "options": [
+   "“Qora yoʻrgʻam” — lirik qahramonning maqsad sari toʻxtovsiz intilayotgan irodasi va hayotiy gʻayratining ramziy ifodasi boʻlib, “Chu!” undovi bu harakatning shiddatini kuchaytiradi",
+   "“Qora” soʻzi yoʻlchining qorongʻi, noma’lum kelajak sari dadil otlanganini anglatsa, “yoʻrgʻa” — bu yoʻlning mayin emas, balki shiddatkor ekanligini ifodalaydi",
+   "“Qora yoʻrgʻam” — lirik qahramonning hayot yoʻlida hamroh boʻlgan taqdiri, qismati timsolidir; u otini qanchalik choptirsa ham, manzilga yetish noma’lum qoladi.",
+   "“Qora yoʻrgʻam” orqali lirik qahramon oʻz hayotiy kuch-quvvatiga, yosh shijoatiga murojaat qiladi; bu obraz she’rning ikkinchi bandidagi kurashchan ruhni harakatga keltiruvchi markaziy ramzdir."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — C (xato talqin).",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_18",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Matn mazmuniga xos ma’lumotni aniqlang.",
+  "options": [
+   "Har bir otning turlari muayyan iqlim va vazifaga mos yaratilgan.",
+   "Otlarning kalta oyoqlari yugurishni yengillashtiradi.",
+   "Shagʻir oti yengil tuzilishi bilan tezlikka moslashgan.",
+   "Otlarning eshitish qobiliyati juda ham past boʻlib, 180 darajagacha burila oladi."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Matnda har bir zot muayyan iqlim va vazifaga mos yaratilgani aytilgan.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash5_matn_otlar"
+ },
+ {
+  "id": "ms_rash5_19",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Matn mazmuniga mos shakllantirilmagan ma’lumotni aniqlang.",
+  "options": [
+   "Otning yurak hajmi kichik boʻlmagani uchun kisloroq sekin aylanadi.",
+   "Otlarning xotirasi kuchli boʻlgani uchun oʻrgatilgan buyruqlarni tez eslab qoladi.",
+   "Otlar gala-gala boʻlib yashaydi va bitta bosh aygir boʻladi.",
+   "Otlarning hazm tizimi oʻziga xos xususiyatga ega boʻlib, oʻtloq oʻsimliklarini maydalab iste’mol qiladi."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Matnga koʻra yurak hajmi katta boʻlgani uchun kislorod tez aylanadi; A mazmunga zid.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash5_matn_otlar"
+ },
+ {
+  "id": "ms_rash5_20",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Moslashtiring.\n\n1) Otning quloqlari 180 darajagacha burila oladi, shu sababli ularning eshitish qobiliyati kuchli emas.\n2) Otlarning tana tuzilishi tez harakatlanishga moʻljallangan.\n3) Zamonaviy otlar Eohippus jinsiga kiradi.\n4) Ayrim otlar muayyan iqlimga mos yaratilgan.\n\na) toʻgʻri   b) notoʻgʻri",
+  "options": [
+   "a: 2; b: 1,3,4",
+   "a: 1; b: 2,3,4",
+   "a: 3; b: 1,2,4",
+   "a: 4; b: 1,2,3"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Toʻgʻri hukm faqat 2 (tana tuzilishi tez harakatga moʻljallangan); 1, 3, 4 matnga mos emas.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash5_matn_otlar"
+ },
+ {
+  "id": "ms_rash5_21",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Raqamlab ajratib koʻrsatilgan qaysi gap matnning mazmuniy qurilishida uslubiy gʻalizlikni keltirib chiqarmoqda?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct_option_id": 2,
+  "explanation": "3-gap (“tana tuzilishiga ega”) avvalgi fikrni (tana tuzilishi tez harakatga moʻljallangan) takrorlab, gʻalizlik hosil qilgan.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash5_matn_otlar"
+ },
+ {
+  "id": "ms_rash5_22",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Quyidagilardan qaysi biri otlarning muloqot vositasiga kirmaydi?",
+  "options": [
+   "quloqlari",
+   "ijtimoiy signallar",
+   "tovushlari",
+   "tana harakatlari"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Matnda muloqot vositasi sifatida ijtimoiy signallar, tovushlar va tana harakatlari sanalgan.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash5_matn_otlar"
+ },
+ {
+  "id": "ms_rash5_23",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Matn mazmuniga xos shakllantirilgan javobni belgilang.",
+  "options": [
+   "Matnda vaziyatni yaxshi anglamay, surishtirmay olib borilgan fikrlar inson uchun manfaat keltirmasligi ilgari surilgan.",
+   "Mamlakatdagi mavjud vaziyatni bir insoning tushidagi voqealarga joylash orqali ifodalash maqsad qilib olingan.",
+   "Vazifalarni oʻz vaqtida va ixlos bilan bajarmaslik holati yoritib berilgan.",
+   "Mas’uliyat yuklangan inson anashu vazifalarni oʻz oʻrnida, qalban amalga oshirishdan qochish jamiyat va xalq uchun jabr va sitam olib kelishi mumkinligi yoritilgan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Hikoyada mamlakatdagi haqiqiy ahvol qahramonning dahshatli tushi orqali ifodalangan.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash5_matn_dahshatli_tush"
+ },
+ {
+  "id": "ms_rash5_24",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Hikoyaga mos javobni aniqlang.",
+  "options": [
+   "Asar qahramonining tushi ekanligini hamma bilar edi, bu esa bosh qahramonni qoʻrqmay ogʻziga kelgan gaplarni gapirishiga zamin yaratib berdi.",
+   "Qahramonni yigʻlatgan voqealar koʻp boʻlishiga qaramay unga oʻzining adashganligi qattiq azob berdi. Hatto uygʻonganida ham bu koʻz yoshlar izi mavjud edi.",
+   "Qahramon tushi davomida oʻzining yozganlariga ham qarshi chiqishga majbur boʻldi va bundan u onda afsus chekmadi.",
+   "Ishsizlar haqidagi savol qahramonni biroz gʻazablantirsa-da, u hech qanday keskin harakatlar qilmaydi."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — C.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash5_matn_dahshatli_tush"
+ },
+ {
+  "id": "ms_rash5_25",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "Moslashtiring.\n\n1) Qahramon oʻz mamlakatini begonalar oldida yomonlashni jinoyat deb bilgan.\n2) Asarda qahramonni berilgan oxirgi ikki savol uni esankiratib qoʻyadigan savollar edi.\n3) Yoʻllar haqidagi savol bosh qahramon uchun mantiqsiz tuyildi va u bu savolga javob bermay ketish payiga tushdi.\n4) Qahramon tushida berilgan barcha savolga yolgʻon javob bergan edi.\n\na) Toʻgʻri   b) Notoʻgʻri",
+  "options": [
+   "a: 1,2;  b: 3,4",
+   "a: 1,4;  b: 2,3",
+   "a: 2;  b: 1,3,4",
+   "a: 1,2,3;  b: 4"
+  ],
+  "correct_option_id": 3,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — D (a: 1,2,3; b: 4).",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash5_matn_dahshatli_tush"
+ },
+ {
+  "id": "ms_rash5_26",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "1 raqami bilan ajratib koʻrsatilgan jumla orqali qanday ma’no anglashilmoqda?",
+  "options": [
+   "Soʻralgan savolga haqiqiy javobni berish qahramon uchun har tomonlama yomon oqibatlarga sabab boʻlishi mumkin.",
+   "Oʻzini kimligini hali bilmagan shaxsga tasodifan berilgan savol uni gangitib qoʻyishi.",
+   "Har qanday savolning ham oʻz oʻrni borligi.",
+   "Qahramoning oʻz yurti haqida aytilgan yomon xabarlar unga qanday ta’sir qilishi."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — A.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash5_matn_dahshatli_tush"
+ },
+ {
+  "id": "ms_rash5_27",
+  "type": "quiz",
+  "bolim": "Matn bilan ishlash",
+  "question": "2 raqami bilan ajratib koʻrsatilgan jumlada qanday tag ma’no yashirilgan?",
+  "options": [
+   "Haqiqatni ayta olmagan inson hech qachon uygʻoqlikka da’vo qila olmaslik ma’nosi.",
+   "Jamiyatda har kim oʻz vazifasini ado etishi haqida ma’no.",
+   "Qahramonga qoʻyilgan shart ma’nosida.",
+   "U toʻgʻri gapirmaganini bilgan holatda toʻgʻri javobni qayta soʻrash ma’nosida."
+  ],
+  "correct_option_id": 0,
+  "explanation": "“Agar toʻgʻrisini aytmasang, hech qachon uygʻonmaysan” — haqiqatni ayta olmagan odam uygʻoqlikka da’vo qila olmaydi.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash5_matn_dahshatli_tush"
+ },
+ {
+  "id": "ms_rash5_28",
+  "type": "quiz",
+  "bolim": "Adabiyot (gʻazal tahlili)",
+  "question": "Gʻazal baytlarida ishtirok etgan she’riy san’atlar haqida toʻgʻri hukmni aniqlang.",
+  "options": [
+   "1-baytda laff va nashr she’riy san’ati qoʻllangan.",
+   "4-baytda irsoli masal she’riy san’atidan foydalanilgan.",
+   "3-baytda ishtiqoq she’riy san’ati qoʻllangan.",
+   "6-baytda tajnis she’riy san’atidan foydalanilgan."
+  ],
+  "correct_option_id": 2,
+  "explanation": "3-baytda “oshiq” — “oʻlgʻon” — “ishq” kabi oʻzakdosh soʻzlardan foydalanilgan: ishtiqoq.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash5_matn_gazal"
+ },
+ {
+  "id": "ms_rash5_29",
+  "type": "quiz",
+  "bolim": "Adabiyot (gʻazal tahlili)",
+  "question": "Gʻazal baytlarida ishtirok etgan she’riy san’atlarni aniqlang.\n\n1) Tamsil – fikrni dalillash uchun hayotiy misol-dalil keltirish.\n2) Iyhom – bir soʻz orqali har xil mazmunlarning yuzaga kelishi.\n3) Ishtiqoq – oʻzakdosh soʻzlardan foydalanish.",
+  "options": [
+   "1,2",
+   "2,3",
+   "faqat 3",
+   "1,3"
+  ],
+  "correct_option_id": 2,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — C (faqat ishtiqoq).",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash5_matn_gazal"
+ },
+ {
+  "id": "ms_rash5_30",
+  "type": "quiz",
+  "bolim": "Adabiyot (gʻazal tahlili)",
+  "question": "Gʻazal baytlarida aks etmagan mazmunni aniqlang.",
+  "options": [
+   "Agar banda boʻlsangiz, ozodlikka muhtoj boʻlmaysiz.",
+   "Oshiq ishq savdosidan devona boʻlgan.",
+   "Kimki goʻzallik istasa, uni ishq ahlidan oʻchiring.",
+   "Oshiq uchun ishq odati xosdir."
+  ],
+  "correct_option_id": 2,
+  "explanation": "5-baytda goʻzallik istagan kishi ishq ahlidan oʻchirilishi emas, ishq ahliga qoʻshilishi aytilgan.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash5_matn_gazal"
+ },
+ {
+  "id": "ms_rash5_31",
+  "type": "quiz",
+  "bolim": "Adabiyot (gʻazal tahlili)",
+  "question": "Gʻazal baytlarida qaysi fikr mavjud emas?",
+  "options": [
+   "Oshiq oʻzini ojiz, jumolidek qilib ta’svirlaydi.",
+   "Shoh oshiq boʻlsa, xalq va qoʻshin gʻavgʻosidan adashadi.",
+   "Pashshaning ishqdan havolanishi ta’svirlangan.",
+   "Goʻzallik istaganlarni oshiqlar qatoriga yozing."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — D (mavjud emas).",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash5_matn_gazal",
+  "tekshirish": "D variant 5-baytga yaqin ko’rinadi (go’zallik istaganlar ishq ahli safiga qo’shiladi). Kalitni tekshirib oling."
+ },
+ {
+  "id": "ms_rash5_32",
+  "type": "quiz",
+  "bolim": "Adabiyot (gʻazal tahlili)",
+  "question": "5-baytda aks etgan fikrni aniqlang.",
+  "options": [
+   "Kim goʻzallik bilan visol istasa, oshiqlar qatoriga yozing",
+   "Goʻzallik istagan oshiqni ishq ahlidan torting.",
+   "Kimdir visol istasa, nomini ishq ahli sabab oʻchiring.",
+   "Agar muloyimlik bilan visol istasa, ishq ahliga qoʻshing."
+  ],
+  "correct_option_id": 0,
+  "explanation": "5-bayt: ra’noliq bilan visol istagan kishi ishq ahli qatoriga kirsin (kalit boʻyicha A).",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan",
+  "matn_id": "ms_rash5_matn_gazal"
+ },
+ {
+  "id": "ms_rash5_33",
+  "type": "quiz",
+  "bolim": "Sintaksis",
+  "question": "Quyidagi gapning sintaktik tahlilga oid izohini toping.\n\nQani, turinglar, qorinni toʻygʻazib olaylik, keyin bir boʻlar.",
+  "options": [
+   "Kirish soʻz ishtirok etgan",
+   "Shaxsi (egasi) noma’lum gap ishtirok etgan",
+   "Ajratilgan boʻlak ishtirok etgan",
+   "Uyushiq boʻlak qatnashgan gap",
+   "Ritorik soʻroq gap ishtirok etgan",
+   "Toʻliqsiz gap ishtirok etgan"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Javoblar kaliti boʻyicha toʻgʻri javob — A (kirish soʻz).",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_34",
+  "type": "quiz",
+  "bolim": "Sintaksis",
+  "question": "Quyidagi gapning sintaktik tahlilga oid izohini toping.\n\n– Senga kim ozor berdi, diling ogʻritdi?\n– Meni tushunmagan nodon kimsalar...",
+  "options": [
+   "Kirish soʻz ishtirok etgan",
+   "Shaxsi (egasi) noma’lum gap ishtirok etgan",
+   "Ajratilgan boʻlak ishtirok etgan",
+   "Uyushiq boʻlak qatnashgan gap",
+   "Ritorik soʻroq gap ishtirok etgan",
+   "Toʻliqsiz gap ishtirok etgan"
+  ],
+  "correct_option_id": 5,
+  "explanation": "Javob gapida kesim tushgan (“ozor berdi”), shuning uchun toʻliqsiz gap.",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_35",
+  "type": "quiz",
+  "bolim": "Sintaksis",
+  "question": "Quyidagi gapning sintaktik tahlilga oid izohini toping.\n\nOdamlar har xil tilda gaplashadilar, biroq faqat bitta tilda (yurak) deb atalmish zabonda sevgi izhor qiladilar...",
+  "options": [
+   "Kirish soʻz ishtirok etgan",
+   "Shaxsi (egasi) noma’lum gap ishtirok etgan",
+   "Ajratilgan boʻlak ishtirok etgan",
+   "Uyushiq boʻlak qatnashgan gap",
+   "Ritorik soʻroq gap ishtirok etgan",
+   "Toʻliqsiz gap ishtirok etgan"
+  ],
+  "correct_option_id": 2,
+  "explanation": "“Yurak deb atalmish zabonda” — ajratilgan boʻlak (kalit boʻyicha C).",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ } 
  ]
 }
