@@ -9837,6 +9837,87 @@
   "answer": "a) tobut; b) kasal",
   "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
   "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_36",
+  "type": "open",
+  "bolim": "Leksikologiya",
+  "question": "Quyida berilgan har ikkala izohga ham mos kela oladigan shakldosh soʻzni yozing.\n\n1) Qoʻlda, ixtiyorda yoki umuman voqelikda mavjud boʻlgan; mavjud\n2) Marta, daf’a, karra",
+  "answer": "Bor",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_37",
+  "type": "open",
+  "bolim": "Punktuatsiya",
+  "question": "Berilgan gapda qoʻllanishi kerak boʻlgan tinish belgilarining toʻgʻri ketma-ketligini yozing.\n\nIkki narsa bilan kishi qarimaydi biri ezgu xulq biri yaxshi soʻz",
+  "answer": "Ikki nuqta, tire, vergul, tire, nuqta (: – , – .)",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_38",
+  "type": "open",
+  "bolim": "Morfologiya",
+  "question": "Har uchala izohga ham mos kela oladigan kelishik qoʻshimchasini yozing.\n\n“atalganlik” ma’nosi, “sabab” ma’nosi, “yoʻnalish” ma’nosi",
+  "answer": "-ga",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_39",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Gapdagi ajratib koʻrsatilgan sintaktik birlik turini yozing.\n\n— Sizga ovqat berishdimi? — soʻradi Muller qaytib kelgach. Balki tamaddi qilib olarmiz?\n— Yaxshi, — koʻndi Shtirlis.\n— Yuqoridan biron nima olib kelishlarini aytdim.\n— Rahmat. Odamlarni chaqirtirdingizmi?\n— Chaqirtirdim.\n— Koʻrinishdan mazangiz yoʻq...\n— E, — dedi Muller qoʻlini siltab\n\n(ajratib koʻrsatilgani: Shtirlis)",
+  "answer": "Ega",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_40",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Gapdagi soʻzlarning mazmun va grammatik jihatdan bogʻlanishini tahlil qiling.\n\nBoʻrilarning etni jimirlashtiradigan ulishi, toʻngʻizlarning(1) koʻksov yoʻtalidek yoqimsiz tovushi, echkemarlarning sovuq boqishi,(2) ilon poʻstlarining ojiz yiltirashi, choʻl burgutlarining viqorli boqishi bu ikki yoʻlovchining yuragiga vahm sololmasdi.\n\na) gapda birinchi ajratib koʻrsatilgan soʻz (toʻngʻizlarning) tobelanib bogʻlangan soʻzni yozing.\nb) gapda ikkinchi ajratib koʻrsatilgan soʻz (boqishi) tobelanib bogʻlangan soʻzni yozing.",
+  "answer": "a) tovushi; b) sololmasdi",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_41",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Berilgan gaplarni grammatik jihatdan toʻgʻri bogʻlang.\n\n1) Grimlar bu qotillikdan hayratda edi\n2) Unisi bir narsa deya oldi\n3) Bunisi ovozini chiqarishga botindi.\n\na) ikkinchi va uchinchi gapni qanday bogʻlovchi vosita yordamida toʻgʻri bogʻlash mumkin?\nb) hosil boʻlgan qoʻshma gap qanday mazmuniy munosabatni yuzaga chiqaradi?",
+  "answer": "a) na ... na ...; b) inkor",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_42",
+  "type": "open",
+  "bolim": "Adabiyot (she’riy san’atlar)",
+  "question": "She’riy parchada aks etgan she’riy san’at(lar)ni aniqlang va yozing.\n\nShahr bir oy furqatidin bayt ul-ahzondur manga,\nBir guli ra’no gʻamidin bogʻ zindondur manga.\n\na) parchada ajratib koʻrsatilgan jumla (bir oy) orqali qanday she’riy san’at shakllantirilgan?\nb) parchada ajratib koʻrsatilgan jumla orqali yana qanday she’riy san’at shakllantirilgan?",
+  "answer": "a) istiora; b) iyhom",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_43",
+  "type": "open",
+  "bolim": "Adabiyot (qofiya)",
+  "question": "She’riy parchaning qofiyasini tahlil qiling va yozing.\n\nHusni ortar yuzda zulfin anbarafshon aylagach,\nSham’ ravshanroq boʻlur torin parishon aylagach\n\na) qofiyadosh soʻzlar tarkibidagi raviyni aniqlang.\nb) raviyning oʻrniga koʻra qofiyaning qaysi turi hosil qilingan?",
+  "answer": "a) n; b) muqayyad",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash6_44",
+  "type": "open",
+  "bolim": "Adabiyot (she’riy parcha tahlili)",
+  "question": "Quyidagi parchani oʻqing va savollarga javob yozing.\n\nDavron meni oʻtkardi sar-u somondin,\nOyirdi meni bir yoʻla xon-u mondin.\nGah boshima toj, gah baloyi ta’na,\nNelarki boshimgʻa kelmadi davrondin.\n\na) ushbu parchaning janrini aniqlang.\nb) parchada ajratib koʻrsatilgan soʻz (Oyirdi) ma’nosi yozing?",
+  "answer": "a) ruboiy; b) ayirdi",
+  "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
  }
  ]
 }
