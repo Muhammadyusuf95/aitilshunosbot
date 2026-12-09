@@ -11255,6 +11255,174 @@
   "explanation": "“Yurak deb atalmish zabonda” — ajratilgan boʻlak (kalit boʻyicha C).",
   "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
   "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_36",
+  "type": "open",
+  "bolim": "Leksikologiya",
+  "question": "Quyida berilgan har ikkala izohga ham mos kela oladigan shakldosh soʻzni yozing.\n\n1) Uyquda vujudga keladigan sub’ektiv psixik hodisa, jarayon\n2) Quyi tomon yoʻnalmoq, quyi sathdan joy olmoq.",
+  "answer": "Tush",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_37",
+  "type": "open",
+  "bolim": "Punktuatsiya",
+  "question": "Berilgan gapda qaysi tinish belgisi xato qoʻllangan?\n\nBesavodlik - kishining fojiasi, chala savodlik - millatning, shu bois savodsizlikdan emas - chalasavodlikdan koʻproq qoʻrqing.",
+  "answer": "Tire (qisqa chiziqcha oʻrniga uzun tire qoʻyilishi kerak)",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_38",
+  "type": "open",
+  "bolim": "Morfologiya",
+  "question": "Har uchala kelishik shakli bilan ma’nodoshlik hosil qila oladigan kelishik qoʻshimchasini yozing.\n\n1) Qarindoshlarning ketgani ketdi.\n2) Telefonda gaplashdim.\n3) U buni gapirishga hayiqdi.",
+  "answer": "-dan",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_39",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Gapdagi ajratib koʻrsatilgan sintaktik birlik turini toping.\n\n–Choy oʻlib qolibdi, – dedi (kelin) zogʻora ushatarkan.\n– Ol oʻzing ham, oʻgʻlim, –dedi (qaynana) tomirlari boʻrtib chiqqan qoʻllari bilan sochilgan uvoqlarni ogʻziga solarkan.\n\n(ajratib koʻrsatilgani: oʻgʻlim)",
+  "answer": "Undalma",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_40",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Gapdagi soʻzlarning mazmun va grammatik jihatdan bogʻlanishini tahlil qiling.\n\nJondin seni(1) koʻp sevarmen, ey umri aziz,\nSondin seni koʻp sevarmen, ey umri aziz.\nHar neniki sevmak(2) ondin ortuq boʻlmas,\nOndin seni koʻp sevarmen, ey umri aziz.\n\na) birinchi ajratib koʻrsatilgan soʻz (seni) tobelanib bogʻlangan soʻzni yozing.\nb) ikkinchi ajratib koʻrsatilgan soʻz (sevmak) tobelanib bogʻlangan soʻzni yozing.",
+  "answer": "a) sevarman; b) ortiq boʻlmas",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_41",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Berilgan gaplarni grammatik jihatdan toʻgʻri bogʻlang.\n\n1. Nachora, odamlar ishdan qolmasin\n2. marosimni yakshanbaga belgiladik.\n\na) birinchi va ikkinchi gapni qanday bogʻlovchi vosita yordamida toʻgʻri bogʻlash mumkin?\nb) hosil boʻlgan qoʻshma gap qanday mazmuniy munosabatni yuzaga chiqaradi?",
+  "answer": "a) deb; b) sabab",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_42",
+  "type": "open",
+  "bolim": "Adabiyot (she’riy san’atlar)",
+  "question": "She’riy parchada aks etgan she’riy san’at(lar)ni aniqlang va yozing.\n\nXol-u ruxsori gʻamida oʻyla oʻzidin bormisham,\nKim tafofut faxm eta olmon qaro-u oq aro.\n\na) birinchi va ikkinchi misralar orqali qaysi san’at yuzaga chiqqan?\nb) parchada ajratib koʻrsatilgan jumla (qaro-u oq) orqali paydo boʻlgan san’atning yuzaga keltiruvchi leksik birligini yozing.",
+  "answer": "a) laff va nashr; b) antonim",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_43",
+  "type": "open",
+  "bolim": "Adabiyot (qofiya)",
+  "question": "She’riy parchaning qofiyasini tahlil qiling va yozing.\n\nEmas bogʻ aro sariq lola zanbaq bilki, har sori,\nYangi dogʻ oʻrtab ul gul ishqidin sargʻardi ruxsori.\n\na) qofiyadosh soʻzlar tarkibidagi raviyni aniqlang.\nb) raviyning oʻrniga koʻra qofiyaning qaysi turi hosil qilingan?",
+  "answer": "a) r; b) mutlaq qofiya",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_44",
+  "type": "open",
+  "bolim": "Adabiyot (she’riy parcha tahlili)",
+  "question": "Quyidagi parchani oʻqing va savollarga javob yozing.\n\nShahning a’foli etar xayl-u sipohigʻa asar,\nChu nabi dediki: “annosu a’lo dini muluk”.\nHukamo ham dedikar shahni tengiz, xali ariq,\nUl achigʻdir, bu achigʻ, ul chuchuk oʻlsa, bu ham chuchuk.\n\na) qit’ada qanday fazilat ulugʻlangan?\nb) qit’ada nima qoralangan?",
+  "answer": "a) adolat; b) adolatsizlik",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+  {
+ "ms_rash_matn_dengiz": "Dengiz\n\nI\nDengiz — dunyo okeanining bir qismi; okeandan, asosan, quruqlik yoki orollar, yarim orollar va suv osti relyefining koʻtarilgan joylari bilan ajralib turadi. Oʻzining gidrologik, meteorologik va iqlimiy rejimi bilan okeanning ochiq qismidan farq qiladi. Dengiz quruqlik bilan qanchalik koʻp oʻralgan boʻlsa, okeandan tafovuti shunchalik katta boʻladi. Okeanlarning ayrim ochiq qismlari shartli ravishda dengiz deb ataladi, masalan, Sargasso dengizi va Filippin dengizi. Aslida koʻl, lekin maydoni ancha katta boʻlganligi sababli dengiz deb atalgan, dengizlarga esa qoʻltiq deyiladi. Dengizlar geografik oʻrni va gidrologik rejimi xususiyatlariga koʻra uch guruhga boʻlinadi: materiklar orasidagi dengizlar, materik ichkarisidagi dengizlar va chekka dengizlar.\n\nII\nMateriklar orasidagi dengizlar juda chuqur boʻladi. Bularga Oʻrta dengiz, Avstraliya va Osiyo orasidagi dengizlar, Karib dengizi va Qizil dengiz kiradi. Materik ichkarisidagi dengizlar biror materikning ichkarisida joylashgan boʻladi. Bularga Oq dengiz, Boltiq dengizi, Qora dengiz, Azov dengizi va boshqalar kiradi. Chekka dengizlar okean va materiklarning chekkalarida joylashadi. Bularga Barents dengizi, Kara dengizi, Sharqiy Sibir dengizi, Chukotka dengizi, Bering dengizi, Yapon dengizi, Shimoliy dengiz va boshqalar kiradi. Dengiz atrofidagi quruqlik dengizning iqlimi, suv rejimi va suv osti yotqiziqlariga ulkan ta’sir koʻrsatadi. Bunday ta’sir ayniqsa materik ichkarisidagi va materiklar orasidagi dengizlarda katta boʻladi. Dengizga quyiladigan daryolar chuchuk suv bilan birga loyqa jinslarni ham olib keladi. Dengiz tubining relyefi okeanlarning ochiq qismi tubiga qaraganda oddiyroq tuzilgan. Dengiz tubida uzoq masofaga choʻzilgan baland tizmalardan koʻra, uncha chuqur boʻlmagan soylar, tepaliklar va sayozliklar koʻp uchraydi.\n\nIII\nDengiz iqlimiga quruqlikning ta’siri katta. Tropik mintaqalardagi dengizlarda haroratning oʻrtacha yillik amplitudasi taxminan 15 daraja (Fors qoʻltigʻi), oʻrta kengliklarda esa 30 daraja va undan ortiq (Yapon dengizi) boʻladi. Dengiz yuzasidagi suv haroratining amplitudasi oʻrta va subtropik kengliklardagi dengizlarda eng katta (masalan, Oʻrta dengizda 17 darajagacha), ekvator atrofidagi dengizlarda esa eng kichik (masalan, Sulavesi dengizida 2 darajadan kam) boʻladi.Geografik oʻrniga qarab, ba’zi dengizlar kichik (masalan, Sulavesi dengizida 2 darajadan kam) boʻladi. Geografik oʻrniga qarab, ba’zi dengizlar esa pastroq boʻladi (masalan, Oxota dengizi).\n\nIV\nDengiz suvining shoʻrligi Dunyo okeanidan ancha farq qiladi. Agar bugʻlanish dengizga quyiladigan chuchuk suvdan kam boʻlsa, shoʻrlik darajasi past boʻladi (masalan, Boltiq dengizida 6–8 promille). Bunda ortiqcha suv dengiz yuzasidan okeanga oqib chiqadi. Agar bugʻlanish chuchuk suvdan ortiq boʻlsa, shoʻrlik darajasi yuqori boʻladi (masalan, Qizil dengizda 41,5 promille). Bunda dengiz sathi pasayadi va natijada okeandan suv oqib keladi. Dengizlarda shoʻrlik va harorat turlicha taqsimlanganligi sababli suvning zichligi ham farq qiladi. Masalan, Boltiq dengizida 1,0100, Qizil dengizda 1,0287 (ochiq okeanda 1,0210–1,02725). Dengiz yuzasida zichlik mavsumlarga qarab sezilarli darajada oʻzgaradi. Zichlikning mavsumiy oʻzgarishi natijasida dengizlarda vertikal aylanish kuchli boʻladi. Ba’zi dengizlarda bu aylanish dengiz tubigacha yetib boradi. Dengizlarda oqimlar kamroq uchraydi. Quruqlikdan quyiladigan suvlar, atmosfera hodisalari va Yerning aylanishi ta’sirida oqimlar aylanma harakat qiladi. Ularning yoʻnalishi Shimoliy yarim sharda soat miliga qarshi, Janubiy yarim sharda esa soat mili yoʻnalishida boʻladi.",
+ "ms_rash_matn_hikoya": "Avliyo Onego bilan avliyo Sekretar tonggi ibodatni oʻqib boʻlishgach, “Miller” firmasining qora charm qoplangan oromkursilariga yastanib olishdi. Ular Zaminga koʻz tikkancha, dunyoning ishiga shoʻngʻib ketishgan gʻofil bandalarni kuzatishni azm qildilar.\n– Menga aytsinlar-chi, – soʻradi avliyo Onego, uzoq jimlikdan soʻng, – hazrat foniy dunyoda baxtli yashaganmilar?\n– Gapingizni qarang! – jilmaygancha dedi birodari. – U dunyoda hech kim baxtli yashamasligini oʻzlari yaxshi biladilar-ku!\nShunday deya u choʻntagidan bir quti “Malboro” chiqardi.\n– Chekadilarmi?\n– Rahmat, bajonidil, – dedi avliyo Onego, – garchi saharmardondan humor bosdi qilmasak-da, dam olish kuni bitta tortsak nima qipti...\n– Balki oʻzlari xushbaxt yashagandirlar?\n– Qayoqda. Ammo... aminmanki...\n– Ularga bundoq sarasop solsangiz-chi! – yerga ishora qildi avliyo Sekretar. – Bir necha milliarddan oshib ketgan. Bugun yakshanba, kunning ajoyibligini-chi... Olamtob borliqni charogʻon qilib yuborgan, tong nasimi tanangga xush yoqadi, gul-chechakka chulgʻangan dov-daraxtlarni koʻrib koʻzing yayraydi. Boz ustiga hozir ularda “Iqtisodiy moʻjiza” roʻy bergan. Yana nimaniyam orzu qilish mumkin! Ana shu milliard-milliard odamlar orasidan loaqal bitta saodatmandini topib bering-chi menga, bittaginasini. Topsangiz, kechqurun oldingizga toʻkin dasturxon yozaman.\nAvliyo Onego:\n– Kelishdik, – degancha Yer yuziga moʻr-malaxday sochilib ketgan odamlarga zingil qarash qildi. Bir boqishdayoq baxtli insonni izlab topish gʻirt kulgili hol: buning uchun bir necha kun ularni sinchiklab kuzatishga toʻgʻri kelardi. Shunga qaramasdan, avliyo gardkam qilishni lozim topdi. Uni kuzatib turgan avliyo Sekretar zimdan kulib qoʻydi, biroq bu samimiy, begʻubor kulgi edi, yoʻqsa, u avliyo boʻlarmidi?!\n– Jin ursin, nazarimda topgandayman! – avliyo Onego qichqirgancha oromkursidan sapchib turib ketdi.\n– Qani, qani?\n– Hov ana, xiyobonda. – U barmogʻini bigiz qilib adir yonbagʻridagi befayz shaharchani koʻrsatdi. Ibodatxonadan chiqib kelishayotgan odamlar orasidagi malakni koʻryaptilarmi?\n– E, e, maymoq qizchani aytayaptilarmi?\n– Ha, oʻshani. Ishqilib, nazaringizdan qochirmasangiz boʻlgani.\n\n* * *\n\nGoʻdakligidan ogʻir dardga chalingan toʻrt yashar ramaqijon Noretta rostakamiga maymoq edi. Oyisi uni qoʻlidan ushlab olgandi. Garchand qizcha onasiga anchaga tushgan toʻr yoqali oq koʻylak kiyib olgan boʻlsa-da, ularning gʻarib-u gʻuraboligi yaqqol bilinib turardi.\nIbodatgoh hovlisiga tumonat odam yigʻilgan: allaqanday marosim nishonlayotgandi; kimdir gul, kimdir avliyolarning surati solingan ikona va nishonlar sotadi, yana kimdir tarang shishirilgan rangli pufaklar shodasi bilan bola-baqrani oʻziga jalb etadi.\n[1] Xullas, qizcha pufaklarni koʻrib turgan joyida mixlanib qoldi, – boyaqishning gung iltijoga limmo-lim koʻzlari onasiga umidvor termilgan. Bu nigohlarda bir dona pufakka ega boʻlishdek bagʻoyat kuchli istak, bagʻoyat teran ruhiy iztirob hamda beqiyos mehr-muhabbat zohir ediki, bu qarashlarga hattoki jahannam peshvolari ham dosh bera olmasdi. Zotan, bu qadar yovqur qarash kattalarning gʻamxoʻrligidan umidvorlik kichkintoylarda, miskinlar hamda ma’sumalarda (oʻlasi qilib kaltaklangan itlardagina) boʻlishi mumkin.\nRuhshunoslikdan xabari bor avliyo Onego norasidaga tikilib qaradi: ayni shu damda qizchada pufakli boʻlish istagi shunchalik kuchli ediki, mabodo, xudo yorlaqab hozir oyisi uning xohishini bajarsa, shubhasiz, Noretta oʻzini baxtiyor his etgan boʻlarmidi...\nAvliyo Onego shaharcha xiyobonidagi voqeani koʻrib, unga shohid boʻlayotganiga qaramasdan, oyisi bilan qizcha oʻrtasidagi gap-soʻzni mutlaqo eshita olmasdi. Nega shundayligini hech kim tushuntirib bera olmaydi. Ularning xuddi qudratli teleskoplari bordek, jannat egalari Yer yuzida yuz berayotgan jamiki voqea-yu hodisalarni ravshan koʻrib tursalar ham, ahyon-ahyonda quloqqa chalinib qoladigan ovozlarni aytmasa, “tiq” etgan tovushniyam eshitmas edilar. Aftidan, avliyo-yu anbiyolarning asablarini va poytaxtlarning koʻchalarini tutib ketgan shovqin-suronlardan saqlash uchun shunday qilingan boʻlsa kerak.\nOyisi “yursang-chi!” deganday qizining qoʻlidan siltab tortdi. Bechora ogʻzini ochib qolavermasa goʻrga edi degan xavotirda avliyo Onego choʻchib tushdi. Noretta-ku matonatli edi-ya, lekin haqiqat osmonda, kaliti chervonda deganlaridek, qiz bechora bilan boshqalarning necha pullik ishi bor!\nQizcha hamon mijja qoqmay oyisiga tikilib turar va endi bu qarash, aytish joiz boʻlsa, avvalgisidan ham qat’iyatli, undan ham shiddatli tus olgandi. Ayol pufak sotuvchiga uch-toʻrt tanga uzatganini, qizaloq boʻlsa, “Ana unisini!” degandek jajji qoʻlchasini sariq pufakka choʻzganini avliyo koʻrdi. Sotuvchi pufaklardan eng chiroylisini Norettaga olib berdi.\nNoretta quvonganidan koʻzlariga ishonmas va ularni katta-katta ochgancha oʻzining odimlashiga monand havoda oʻynoqlayotgan rangli pufakning ipidan mahkam tutgancha ketib borardi... Shunda avliyo Onego mugʻambirona jilmayib birodarining tirsagidan turtib qoʻydi, avliyo Sekretar ham uni ma’qullagan boʻlib kulimsiradi. Avliyo-anbiyolar xokisor bandalarning dilidan gʻam-gʻussani arita olishsa, oʻzlarini yengil his qilardilar.\n[2] Noretta aslida kim? Yakshanba tongida qadrdon shaharchasi xiyobonidan qoʻlidagi rangli pufakning ipidan ushlagancha oʻtib borayotgan shunchaki oddiy qizaloqmikan? Yoʻq, yoʻq, u sevinchi ichiga sigʻmay cherkovdan gul-gul yonib chiqib kelayotgan rosuboh kelinchak, u – qoʻshinlari jangdan zafar quchib qaytayotgan mamlakat qirolichasi. U – qoʻshiqlaridan his-tuygʻulari junbushga kelgan olomon boshi uzra koʻtarib olgan sehrli ovoz sohibasi, u – goʻzallikda yagona badavlat xonim, u – suratiga-yu siyratiga muattar gul-chechaklar, ilohiy ohangga yoʻgʻrilgan kuy-qoʻshiqlar, oʻrmonlar-u ummonlar tarovati, shamsning hayotbaxsh tafti-yu hilolning betakror zeboligi, mehr-muhabbat, nazokat-u nafosat singib ketgan bir xilqatdirki, u oddiy pufakda toleyi mas’udlikka sazovor boʻldi. Endi uning oyoqchalari xastalik va nogironlik illatlaridan qutulgan, u endi ohunikiday chaqqon, yoʻlbarsnikidek baquvvat oyoqlari bilan Olimpiya oʻyinlarida gʻalaba qozonadi va koʻksini chempionlik oltin nishoni bezab turadi.\nAvliyolar oromkurslarining yondoriga gavdalarini tashlab, ona-bolani kuzatishda davom etishdi. Ayol bolasining qoʻlidan tutgancha butun boshli shaharchani kesib oʻtib, kambagʻallar yashaydigan mavzega yetib keldi. U ishi koʻpligidan uy yumushlariga shoʻngʻib ketdi. Noretta boʻlsa ovunchogʻini qoʻlidan qoʻymay uyum toshlar ustiga oʻtirib olib, goʻyo hamma menga havas bilan qarayapti degan xayolda dunyolarga alishmaydigan pufagini oʻtgan-ketganga koʻz-koʻz qila boshladi. Garchand befayz osmonoʻpar uylar siqib qoʻygan bu koʻchaga oftob nurlari hamisha tushavermasa-da, qizchaning beoʻxshov yuz-koʻzlari chor-atrofni charogʻon qilib yuborgandi.\n[3] Uchiga chiqqan bezoriligi shundoq koʻrinib turgan uchta oʻspirin Norettaning yonidan oʻtib ketarkan, qizchaning xushholligidan hayron boʻlishdi. Ulardan bittasi ogʻzidagi sigaretasini olib, uni dabdurustdan pufakning qorniga bosdi. Pufak paqillab yorildi, shu damgacha epkinda koʻkka magʻrur talpinayotgan narsa lattaday gʻijimlanib, bujmaygancha boyaqishning tizzasiga kelib tushdi.\nNoretta hech narsaga tushunmay, bu yerdan chopgancha uzoqlashayotgan valakisalanglarning ortidan merayib bir muddat qarab qoldi. Shoʻrlikning kaftdekkina chehrasi allanechuk tarzda burishib, murgʻak qalbi qattiq yaralandi.\nBamisoli chorasiz baloga yoʻliqqandek qizchaning figʻoni falakni tutdi. Yuqorida ta’kidlanganidek, mudom osoyishta va soʻlim ravzan jannatga na motorlarning gurullashi, na sirenalarning chiyillashi, na odamlarning dod-faryodi, na atom bombasining portlashi yetib borardi. Ammo-lekin yuraklarni larzaga soluvchi qizchaning achchiq faryodi jannatning har bir kunjidan jaranglab, hamma yoqni ostin-ustun qilib tashladi. Behishtni mangu rohat-farogʻat hamda shod-u xurramlik ma’vosi deganlari ham bekor ekan. Shariat-u tariqat peshvolari odam bolasi chekayotgan jabr-u sitamlarga qanday befarq boʻla olishsin....\nPufak voqeasi avliyolarning boshiga xuddi toʻqmoq bilan tushirgandek ta’sir qildi. Dor-u dunyoning narigi yogʻini ham zulmat qoplab, u yoqdagilarning-da dillari vayron boʻldi. Shoʻrlik qizaloqning koʻksidagi gʻam-gʻussani arita olmay ularning boshlari qotdi.\nAvliyo Sekretar avliyo Onegoga gʻamgin nazar tashladi.\n– Bu ne razolat! – asablari qaqshab ketgan avliyo Onego haligina choʻgʻ oldirgan sigaretasini pastga otdi.\nYerga uchib tushayotgan sigareta oʻzidan pagʻa-pagʻa tugun hosil qilib borardi. Sigaretaga nogahon koʻzi tushgan odamlar boʻlsa yana uchar likopchalar haqida har xil hangomalarni bichib-toʻqiy boshladilar.",
+ "ms_rash_matn_gazal": "* * *\nQatiq dardim zululi ashk etar fosh,\nSuzuk su ichra qolmas yashurun tosh.\n\nHalokim vasl aro mingdin bir etting\nKi, bergay Tengri bir yoshinggʻa ming yosh.\n\nDemakka fitna ta’limin boʻlub xam,\nQulogʻing sari bosh eltiptur ul qosh.\n\nMagar sochingni tiyding fitnadinkim,\nParishonhol ayogʻinggʻa qoʻyar bosh.\n\nYasar chogʻda labing rangini goʻyo\nEziptur obi hayvon birla naqqosh.\n\nQadah, ey mugʻki, jon aylay nisoring,\nNecha boʻlsam xarobot ichra qallosh.\n\nNavoiy joni sensiz dardisardur,\nBorurda ani ham olgʻay eding kosh.\n\nLugʻat\n1. Suzuk – tiniq, sof;\n2. Qadah – may; ishq siri;\n3. Mugʻ – may quyuvchi, pok inson;\n4. Qallosh – e’tiborsiz, daydi;\n5. Xarobot – a) ibodatxona; b) mayxona; d) pir uyi."
+},
+{
+  "id": "ms_rash_36",
+  "type": "open",
+  "bolim": "Leksikologiya",
+  "question": "Quyida berilgan har ikkala izohga ham mos kela oladigan shakldosh soʻzni yozing.\n\n1) Matematikada tenglamani tashkil etuvchi sonlarga oid birlik\n2) Me’yor, chegara",
+  "answer": "Had",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan",
+  "explanation": "Had — tenglama hadi (matematika) va me’yor, chegara ma’nolarini bildiradi."
+ },
+ {
+  "id": "ms_rash_37",
+  "type": "open",
+  "bolim": "Punktuatsiya",
+  "question": "Berilgan gapda qoʻllanishi lozim boʻlgan tinish belgilarini toʻgʻri ketma-ketlikda yozing.\n\nArastu Tajriba yolgʻizning ilmi san’at koʻpchilikning shuning uchun tajribali inson koʻpchilikka bosh boʻlgani ma’qul deydi",
+  "answer": "Arastu: “Tajriba – yolgʻizning ilmi, san’at – koʻpchilikning, shuning uchun tajribali inson koʻpchilikka bosh boʻlgani ma’qul”, – deydi.",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash_38",
+  "type": "open",
+  "bolim": "Morfologiya",
+  "question": "Har uchala koʻmakchi (uchun, tomon, tufayli) bilan ma’nodoshlik hosil qila oladigan kelishik qoʻshimchasini yozing.",
+  "answer": "-ga",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash_39",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Gapdagi ajratib koʻrsatilgan sintaktik birlik turini toping.\n\nHukmdor (siz uni sifatlari haqida bilasiz) topshirigʻi bilan dushmanga qarshi yordamchi kuch sifatida yoʻlga tushgan sarkarda obrazi Idris Tarxon edi.",
+  "answer": "Kiritma gap",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash_40",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Berilgan qoʻshma gapning mazmun va grammatik jihatdan bogʻlanishini tahlil qiling.\n\nOʻlim jazosi ham, umrbod qamoq jazosi ham bir xilda badaxloq choralardandir, biroq birini tanla deyishsa, men, albatta, oʻlim jazosini tanlagan boʻlar edim.\n\na) gapda ajratib koʻrsatilgan (oʻlim jazosi) soʻz tobelanib bogʻlangan soʻzni yozing.\nb) gapda ajratib koʻrsatilgan soʻz bilan teng munosabatda boʻlgan soʻzni yozing.",
+  "answer": "a) choralardandir; b) qamoq jazosi",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash_41",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Berilgan gaplarni grammatik jihatdan toʻgʻri bogʻlang.\n\n1. Halol doʻst xotirjam koʻngil demakdir.\n2. Oʻziga xiyonat qiladi.\n3. Senga ziyon yetkazishni oʻylaydi.\n\na) ikkinchi va uchinchi gapni qanday bogʻlovchi vosita yordamida toʻgʻri bogʻlash mumkin?\nb) hosil boʻlgan qoʻshma gap qanday mazmuniy munosabatni yuzaga chiqaradi?",
+  "answer": "a) na..., na...; b) inkor",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash_42",
+  "type": "open",
+  "bolim": "Adabiyot (she’riy san’atlar)",
+  "question": "Parchadagi she’riy san’atlarni aniqlang va yozing.\n\nOgʻzing bila pista oʻchashur puchuqlugʻidin,\nBilmonki, oʻshul ogʻzi ochuq qayda boʻlubtur?\n\na) pistaga berilgan nisbat orqali qanday she’riy san’at shakllantirilgan?\nb) yor ogʻzini pistaga qiyoslash orqali tashbeh san’ati bilan yonma-yon yana qanday she’riy san’at shakllantirilgan?",
+  "answer": "a) tashxis; b) litota",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash_43",
+  "type": "open",
+  "bolim": "Adabiyot (qofiya)",
+  "question": "She’riy parchaning qofiyasini tahlil qiling va yozing.\n\nTaammul bila kom paydo boʻlur,\nTahammul bila gʻuradin halvo boʻlur.\n\na) qofiyadosh soʻzlar tarkibidagi raviyni aniqlang.\nb) raviyning oʻrniga koʻra qofiyaning qaysi turi hosil qilingan?",
+  "answer": "a) o; b) muqayyad",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash_44",
+  "type": "open",
+  "bolim": "Adabiyot (she’riy parcha tahlili)",
+  "question": "She’riy parcha mazmunini tahlil qiling va savollarga javob yozing.\n\nKoʻzlaring bodomi hajridin boʻlub jismim saqim,\nChiqti jonim ey qorakoʻz, baski hajring berdi biym.\nBu vasiyat qilmishamkim, mushfiq-u, yor-u nadim,\nNa’shima ul koʻy tufrogʻini qilgʻaylar karim.\nChun qaro bodom tobut uzra rasmedur qadim,\nKoʻz janozam sori solkim, sensizin boʻldum qatl..\n\na) berilgan she’riy parchada bodom nimaga qiyoslangan?\nb) parchadagi ajratib koʻrsatilgan (saqim) soʻz qanday ma’noda qoʻllangan?",
+  "answer": "a) tobut; b) kasal",
+  "manba": "Rash test (namunaviy test), O. To‘lanboyev / J. Norqulov",
+  "javob_turi": "yechilgan"
  } 
  ]
 }
