@@ -9918,6 +9918,87 @@
   "answer": "a) ruboiy; b) ayirdi",
   "manba": "Rash testi-6 (Milliy sertifikat namunaviy testi), @onatilitestlar",
   "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_36",
+  "type": "open",
+  "bolim": "Leksikologiya",
+  "question": "Quyida berilgan har ikkala izohga ham mos kela oladigan shakldosh soʻzni yozing.\n\n1) Uyquda vujudga keladigan sub’ektiv psixik hodisa, jarayon\n2) Quyi tomon yoʻnalmoq, quyi sathdan joy olmoq.",
+  "answer": "Tush",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_37",
+  "type": "open",
+  "bolim": "Punktuatsiya",
+  "question": "Berilgan gapda qaysi tinish belgisi xato qoʻllangan?\n\nBesavodlik - kishining fojiasi, chala savodlik - millatning, shu bois savodsizlikdan emas - chalasavodlikdan koʻproq qoʻrqing.",
+  "answer": "Tire (qisqa chiziqcha oʻrniga uzun tire qoʻyilishi kerak)",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_38",
+  "type": "open",
+  "bolim": "Morfologiya",
+  "question": "Har uchala kelishik shakli bilan ma’nodoshlik hosil qila oladigan kelishik qoʻshimchasini yozing.\n\n1) Qarindoshlarning ketgani ketdi.\n2) Telefonda gaplashdim.\n3) U buni gapirishga hayiqdi.",
+  "answer": "-dan",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_39",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Gapdagi ajratib koʻrsatilgan sintaktik birlik turini toping.\n\n–Choy oʻlib qolibdi, – dedi (kelin) zogʻora ushatarkan.\n– Ol oʻzing ham, oʻgʻlim, –dedi (qaynana) tomirlari boʻrtib chiqqan qoʻllari bilan sochilgan uvoqlarni ogʻziga solarkan.\n\n(ajratib koʻrsatilgani: oʻgʻlim)",
+  "answer": "Undalma",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_40",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Gapdagi soʻzlarning mazmun va grammatik jihatdan bogʻlanishini tahlil qiling.\n\nJondin seni(1) koʻp sevarmen, ey umri aziz,\nSondin seni koʻp sevarmen, ey umri aziz.\nHar neniki sevmak(2) ondin ortuq boʻlmas,\nOndin seni koʻp sevarmen, ey umri aziz.\n\na) birinchi ajratib koʻrsatilgan soʻz (seni) tobelanib bogʻlangan soʻzni yozing.\nb) ikkinchi ajratib koʻrsatilgan soʻz (sevmak) tobelanib bogʻlangan soʻzni yozing.",
+  "answer": "a) sevarman; b) ortiq boʻlmas",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_41",
+  "type": "open",
+  "bolim": "Sintaksis",
+  "question": "Berilgan gaplarni grammatik jihatdan toʻgʻri bogʻlang.\n\n1. Nachora, odamlar ishdan qolmasin\n2. marosimni yakshanbaga belgiladik.\n\na) birinchi va ikkinchi gapni qanday bogʻlovchi vosita yordamida toʻgʻri bogʻlash mumkin?\nb) hosil boʻlgan qoʻshma gap qanday mazmuniy munosabatni yuzaga chiqaradi?",
+  "answer": "a) deb; b) sabab",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_42",
+  "type": "open",
+  "bolim": "Adabiyot (she’riy san’atlar)",
+  "question": "She’riy parchada aks etgan she’riy san’at(lar)ni aniqlang va yozing.\n\nXol-u ruxsori gʻamida oʻyla oʻzidin bormisham,\nKim tafofut faxm eta olmon qaro-u oq aro.\n\na) birinchi va ikkinchi misralar orqali qaysi san’at yuzaga chiqqan?\nb) parchada ajratib koʻrsatilgan jumla (qaro-u oq) orqali paydo boʻlgan san’atning yuzaga keltiruvchi leksik birligini yozing.",
+  "answer": "a) laff va nashr; b) antonim",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_43",
+  "type": "open",
+  "bolim": "Adabiyot (qofiya)",
+  "question": "She’riy parchaning qofiyasini tahlil qiling va yozing.\n\nEmas bogʻ aro sariq lola zanbaq bilki, har sori,\nYangi dogʻ oʻrtab ul gul ishqidin sargʻardi ruxsori.\n\na) qofiyadosh soʻzlar tarkibidagi raviyni aniqlang.\nb) raviyning oʻrniga koʻra qofiyaning qaysi turi hosil qilingan?",
+  "answer": "a) r; b) mutlaq qofiya",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash5_44",
+  "type": "open",
+  "bolim": "Adabiyot (she’riy parcha tahlili)",
+  "question": "Quyidagi parchani oʻqing va savollarga javob yozing.\n\nShahning a’foli etar xayl-u sipohigʻa asar,\nChu nabi dediki: “annosu a’lo dini muluk”.\nHukamo ham dedikar shahni tengiz, xali ariq,\nUl achigʻdir, bu achigʻ, ul chuchuk oʻlsa, bu ham chuchuk.\n\na) qit’ada qanday fazilat ulugʻlangan?\nb) qit’ada nima qoralangan?",
+  "answer": "a) adolat; b) adolatsizlik",
+  "manba": "Rash testi-5 (Milliy sertifikat namunaviy testi), @onatilitestlar",
+  "javob_turi": "yechilgan"
  }
  ]
 }
