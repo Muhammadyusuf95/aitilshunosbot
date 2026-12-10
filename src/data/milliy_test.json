@@ -24065,6 +24065,316 @@
  "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
  "javob_turi": "yechilgan",
  "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "att24_gazal_sarvi_01",
+ "type": "test",
+ "bolim": "G‘azal tahlili",
+ "matn": "SARVI OZODIMNI BOG‘ ICHRA... (Alisher Navoiy, «Navodir ush-shabob», 427-g‘azal)\n1. Sarvi ozodimni bog‘ ichra xiromon istaram, / Sabzasin sarsabzu gulbargini xandon istaram.\n2. Dard jononimda, balkim yuz alam jonimdadur, / Yo‘qki, jononimg‘a, bal jonimg‘a darmon istaram.\n3. Tiyradur vayronim onsiz, vah, yana bir qatla ham / Ul quyoshni baytul-ehzonimda mehmon istaram.\n4. Naf’ etar bo‘lsa xino yanglig‘ kafi poyingg‘a qon, / Chok etib ko‘ksum ani bag‘rimda pinhon istaram.\n5. Ey Xizr, hayvon suyi tut dam-badamkim yor uchun, / Sadqa qilmoqliq uchun har lahza bir jon istaram.\n6. Mujdaye bergil mizoji sihhatidin, ey tabib, / Kim, bu payg‘oming uchun jonimni qurbon istaram.\n7. O‘q kibi qaddin ko‘rub aftoda chun ko‘r o‘lmading, / Ey Navoiy, ko‘zlaringda no‘gi paykon istaram.\nLug‘at: sarvi ozod – xushqomat, chiroyli yor; xiromon – noz bilan yuruvchi; sabza – 1) yashillik, maysa; 2) yorning qoshi yoki zulfi; sarsabz – yashnagan, ko‘kargan; xursand, shod; gulbarg – 1) gul yaprog‘i; 2) go‘zal yuz; 3) ma’shuqa; tiyra – qora, qorong‘i; baytul-ehzon – g‘amlar uyi; hayvon suyi – obihayot, tiriklik suvi; mujda – xushxabar; payg‘om – xabar, darak; aftoda – darmonsiz, majolsiz, notavon, zaif; no‘gi paykon – tikanning o‘tkir uchi; kiprik.",
+ "question": "«Sarvi ozodimni bog‘ ichra...» g‘azali matlasi haqida NOTO‘G‘RI tahlilni toping.",
+ "options": {
+  "A": "1-misra: Xushqomat yorimning bog‘ ichida noz bilan yurishini istayman.",
+  "B": "2-misra: Uning zulfini yashnagan, yuzini esa xandon ko‘rishni istayman.",
+  "C": "Tanosub she’riy san’ati mavjud.",
+  "D": "Tavzi’ she’riy san’ati mavjud emas."
+ },
+ "answer": "D) Tavzi’ she’riy san’ati mavjud emas.",
+ "manba": "ATT-24 G‘azal (4) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "att24_gazal_sarvi_02",
+ "type": "test",
+ "bolim": "G‘azal tahlili",
+ "matn": "SARVI OZODIMNI BOG‘ ICHRA... (Alisher Navoiy, «Navodir ush-shabob», 427-g‘azal)\n1. Sarvi ozodimni bog‘ ichra xiromon istaram, / Sabzasin sarsabzu gulbargini xandon istaram.\n2. Dard jononimda, balkim yuz alam jonimdadur, / Yo‘qki, jononimg‘a, bal jonimg‘a darmon istaram.\n3. Tiyradur vayronim onsiz, vah, yana bir qatla ham / Ul quyoshni baytul-ehzonimda mehmon istaram.\n4. Naf’ etar bo‘lsa xino yanglig‘ kafi poyingg‘a qon, / Chok etib ko‘ksum ani bag‘rimda pinhon istaram.\n5. Ey Xizr, hayvon suyi tut dam-badamkim yor uchun, / Sadqa qilmoqliq uchun har lahza bir jon istaram.\n6. Mujdaye bergil mizoji sihhatidin, ey tabib, / Kim, bu payg‘oming uchun jonimni qurbon istaram.\n7. O‘q kibi qaddin ko‘rub aftoda chun ko‘r o‘lmading, / Ey Navoiy, ko‘zlaringda no‘gi paykon istaram.\nLug‘at: sarvi ozod – xushqomat, chiroyli yor; xiromon – noz bilan yuruvchi; sabza – 1) yashillik, maysa; 2) yorning qoshi yoki zulfi; sarsabz – yashnagan, ko‘kargan; xursand, shod; gulbarg – 1) gul yaprog‘i; 2) go‘zal yuz; 3) ma’shuqa; tiyra – qora, qorong‘i; baytul-ehzon – g‘amlar uyi; hayvon suyi – obihayot, tiriklik suvi; mujda – xushxabar; payg‘om – xabar, darak; aftoda – darmonsiz, majolsiz, notavon, zaif; no‘gi paykon – tikanning o‘tkir uchi; kiprik.",
+ "question": "«Sarvi ozodimni bog‘ ichra...» g‘azalining 2-bayti haqida TO‘G‘RI hukmni toping.",
+ "options": {
+  "A": "Ishtiqoq she’riy san’ati mavjud.",
+  "B": "Tardi aks she’riy san’atining eng yorqin namunasi mavjud.",
+  "C": "Oshiq yuz alam jononda ekanidan arz qilmoqda.",
+  "D": "«Ul quyoshni» jumlasi orqali istiora san’ati shakllantirilgan."
+ },
+ "answer": "A) Ishtiqoq she’riy san’ati mavjud.",
+ "manba": "ATT-24 G‘azal (4) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "att24_gazal_sarvi_03",
+ "type": "test",
+ "bolim": "G‘azal tahlili",
+ "matn": "SARVI OZODIMNI BOG‘ ICHRA... (Alisher Navoiy, «Navodir ush-shabob», 427-g‘azal)\n1. Sarvi ozodimni bog‘ ichra xiromon istaram, / Sabzasin sarsabzu gulbargini xandon istaram.\n2. Dard jononimda, balkim yuz alam jonimdadur, / Yo‘qki, jononimg‘a, bal jonimg‘a darmon istaram.\n3. Tiyradur vayronim onsiz, vah, yana bir qatla ham / Ul quyoshni baytul-ehzonimda mehmon istaram.\n4. Naf’ etar bo‘lsa xino yanglig‘ kafi poyingg‘a qon, / Chok etib ko‘ksum ani bag‘rimda pinhon istaram.\n5. Ey Xizr, hayvon suyi tut dam-badamkim yor uchun, / Sadqa qilmoqliq uchun har lahza bir jon istaram.\n6. Mujdaye bergil mizoji sihhatidin, ey tabib, / Kim, bu payg‘oming uchun jonimni qurbon istaram.\n7. O‘q kibi qaddin ko‘rub aftoda chun ko‘r o‘lmading, / Ey Navoiy, ko‘zlaringda no‘gi paykon istaram.\nLug‘at: sarvi ozod – xushqomat, chiroyli yor; xiromon – noz bilan yuruvchi; sabza – 1) yashillik, maysa; 2) yorning qoshi yoki zulfi; sarsabz – yashnagan, ko‘kargan; xursand, shod; gulbarg – 1) gul yaprog‘i; 2) go‘zal yuz; 3) ma’shuqa; tiyra – qora, qorong‘i; baytul-ehzon – g‘amlar uyi; hayvon suyi – obihayot, tiriklik suvi; mujda – xushxabar; payg‘om – xabar, darak; aftoda – darmonsiz, majolsiz, notavon, zaif; no‘gi paykon – tikanning o‘tkir uchi; kiprik.",
+ "question": "«Sarvi ozodimni bog‘ ichra...» g‘azalining 5-baytida ishtirok etmagan she’riy san’atni toping.",
+ "options": {
+  "A": "Nido",
+  "B": "Istiora",
+  "C": "Talmeh",
+  "D": "Mukarrar"
+ },
+ "answer": "B) Istiora",
+ "manba": "ATT-24 G‘azal (4) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "att24_gazal_sarvi_04",
+ "type": "test",
+ "bolim": "G‘azal tahlili",
+ "matn": "SARVI OZODIMNI BOG‘ ICHRA... (Alisher Navoiy, «Navodir ush-shabob», 427-g‘azal)\n1. Sarvi ozodimni bog‘ ichra xiromon istaram, / Sabzasin sarsabzu gulbargini xandon istaram.\n2. Dard jononimda, balkim yuz alam jonimdadur, / Yo‘qki, jononimg‘a, bal jonimg‘a darmon istaram.\n3. Tiyradur vayronim onsiz, vah, yana bir qatla ham / Ul quyoshni baytul-ehzonimda mehmon istaram.\n4. Naf’ etar bo‘lsa xino yanglig‘ kafi poyingg‘a qon, / Chok etib ko‘ksum ani bag‘rimda pinhon istaram.\n5. Ey Xizr, hayvon suyi tut dam-badamkim yor uchun, / Sadqa qilmoqliq uchun har lahza bir jon istaram.\n6. Mujdaye bergil mizoji sihhatidin, ey tabib, / Kim, bu payg‘oming uchun jonimni qurbon istaram.\n7. O‘q kibi qaddin ko‘rub aftoda chun ko‘r o‘lmading, / Ey Navoiy, ko‘zlaringda no‘gi paykon istaram.\nLug‘at: sarvi ozod – xushqomat, chiroyli yor; xiromon – noz bilan yuruvchi; sabza – 1) yashillik, maysa; 2) yorning qoshi yoki zulfi; sarsabz – yashnagan, ko‘kargan; xursand, shod; gulbarg – 1) gul yaprog‘i; 2) go‘zal yuz; 3) ma’shuqa; tiyra – qora, qorong‘i; baytul-ehzon – g‘amlar uyi; hayvon suyi – obihayot, tiriklik suvi; mujda – xushxabar; payg‘om – xabar, darak; aftoda – darmonsiz, majolsiz, notavon, zaif; no‘gi paykon – tikanning o‘tkir uchi; kiprik.",
+ "question": "«Sarvi ozodimni bog‘ ichra...» g‘azalining 6-bayti TO‘G‘RI tahlil qilingan qatorni toping.",
+ "options": {
+  "A": "Ey tabib, uning jismi sihat topayotganligidan bir xushxabar yetkazki, men bu xabaring uchun jonimni qurbon qilishni istayman.",
+  "B": "Ey tabib, jismim sihat topayotganidan xabar berki, ushbu xabar uchun yuz ming jonimni fido qilishni istayman.",
+  "C": "Bu jismni salomat tutishga urin, ey tabib, chunki men bunday salomatlik topolmay, tezroq jonim qurbon bo‘lishini (yo‘q bo‘lib ketishini) istayman.",
+  "D": "Agar jismim salomat bo‘layotganidan xabar bersang, ey tabib, yor uchun qurbon bo‘lgan jonlarimni unutar edim."
+ },
+ "answer": "A) Ey tabib, uning jismi sihat topayotganligidan bir xushxabar yetkazki, men bu xabaring uchun jonimni qurbon qilishni istayman.",
+ "manba": "ATT-24 G‘azal (4) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "att24_gazal_sarvi_05",
+ "type": "test",
+ "bolim": "G‘azal tahlili",
+ "matn": "SARVI OZODIMNI BOG‘ ICHRA... (Alisher Navoiy, «Navodir ush-shabob», 427-g‘azal)\n1. Sarvi ozodimni bog‘ ichra xiromon istaram, / Sabzasin sarsabzu gulbargini xandon istaram.\n2. Dard jononimda, balkim yuz alam jonimdadur, / Yo‘qki, jononimg‘a, bal jonimg‘a darmon istaram.\n3. Tiyradur vayronim onsiz, vah, yana bir qatla ham / Ul quyoshni baytul-ehzonimda mehmon istaram.\n4. Naf’ etar bo‘lsa xino yanglig‘ kafi poyingg‘a qon, / Chok etib ko‘ksum ani bag‘rimda pinhon istaram.\n5. Ey Xizr, hayvon suyi tut dam-badamkim yor uchun, / Sadqa qilmoqliq uchun har lahza bir jon istaram.\n6. Mujdaye bergil mizoji sihhatidin, ey tabib, / Kim, bu payg‘oming uchun jonimni qurbon istaram.\n7. O‘q kibi qaddin ko‘rub aftoda chun ko‘r o‘lmading, / Ey Navoiy, ko‘zlaringda no‘gi paykon istaram.\nLug‘at: sarvi ozod – xushqomat, chiroyli yor; xiromon – noz bilan yuruvchi; sabza – 1) yashillik, maysa; 2) yorning qoshi yoki zulfi; sarsabz – yashnagan, ko‘kargan; xursand, shod; gulbarg – 1) gul yaprog‘i; 2) go‘zal yuz; 3) ma’shuqa; tiyra – qora, qorong‘i; baytul-ehzon – g‘amlar uyi; hayvon suyi – obihayot, tiriklik suvi; mujda – xushxabar; payg‘om – xabar, darak; aftoda – darmonsiz, majolsiz, notavon, zaif; no‘gi paykon – tikanning o‘tkir uchi; kiprik.",
+ "question": "«Sarvi ozodimni bog‘ ichra...» g‘azalining 7-bayti (maqta) haqida NOTO‘G‘RI hukmni toping.",
+ "options": {
+  "A": "Baytda tashbeh she’riy san’ati qo‘llangan.",
+  "B": "Oshiq yorning darmonsiz, zaif qaddini ko‘rib, ko‘zi ko‘r bo‘lmaganlik voqeasi mavjud.",
+  "C": "Oshiq o‘zining ko‘zlarini yorga ozor beruvchi tikanga qiyoslaydi.",
+  "D": "Nido she’riy san’ati mavjud."
+ },
+ "answer": "B) Oshiq yorning darmonsiz, zaif qaddini ko‘rib, ko‘zi ko‘r bo‘lmaganlik voqeasi mavjud.",
+ "manba": "ATT-24 G‘azal (4) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "att24_gazal_yorbordi_01",
+ "type": "test",
+ "bolim": "G‘azal tahlili",
+ "matn": "YOR BORDIYU... (Alisher Navoiy)\n1. Yor bordiyu ko‘nglumda aning nozi qoliptur, / Andoqki qulog‘im to‘la ovozi qoliptur.\n2. Ko‘z xonasini qildi barandoxta bu ashk, / Ko‘z bordi vale xonabarandozi qoliptur.\n3. Ko‘nglum qushi to sunbulunguz domig‘a tushti, / Bulbul kibi har gul sari parvozi qoliptur.\n4. Ul qush safar aylab ne tarab gulbunin ochqay / Kim, bog‘ aro bir sarvi sarafrozi qoliptur.\n5. Men ishq rumuzin demay o‘ldum, safar etkim, / Farhod ila Majnunning o‘kush rozi qoliptur.\n6. Taqlid qilib ko‘ngluma ishq ahli chekar oh, / Ul bordiyu el ichra sarovozi qoliptur.\n7. Hijronu visolin ko‘pu oz dema Navoiy, / Yuz shukr dekim, ko‘pi borib, ozi qoliptur.\nLug‘at: barandoxta – ostin-ustun; xonabarandoz – xonavayron qiluvchi; sunbul – burama, halqa-halqa bo‘lib o‘sadigan xushbo‘y qora tusdagi o‘simlik, maj.: soch; tarab – shodlik; gulbun – gul butasi; sarafroz – boshi baland, mag‘rur, sarbaland; rumuz – ramzlar, sirlar; o‘kush – ko‘p; sarovoz – ommaviy qo‘shiq aytishda asosiy ijrochining ovozi.",
+ "question": "«Yor bordiyu...» g‘azalida QO‘LLANMAGAN she’riy san’atlarni toping.",
+ "options": {
+  "A": "Talmeh, Irsoli masal",
+  "B": "Tanosub, Tavzi’",
+  "C": "Irsoli masal, Tazod",
+  "D": "Tasdir, Tasbe’"
+ },
+ "answer": "D) Tasdir, Tasbe’",
+ "manba": "ATT-24 G‘azal (4) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "att24_gazal_yorbordi_02",
+ "type": "test",
+ "bolim": "G‘azal tahlili",
+ "matn": "YOR BORDIYU... (Alisher Navoiy)\n1. Yor bordiyu ko‘nglumda aning nozi qoliptur, / Andoqki qulog‘im to‘la ovozi qoliptur.\n2. Ko‘z xonasini qildi barandoxta bu ashk, / Ko‘z bordi vale xonabarandozi qoliptur.\n3. Ko‘nglum qushi to sunbulunguz domig‘a tushti, / Bulbul kibi har gul sari parvozi qoliptur.\n4. Ul qush safar aylab ne tarab gulbunin ochqay / Kim, bog‘ aro bir sarvi sarafrozi qoliptur.\n5. Men ishq rumuzin demay o‘ldum, safar etkim, / Farhod ila Majnunning o‘kush rozi qoliptur.\n6. Taqlid qilib ko‘ngluma ishq ahli chekar oh, / Ul bordiyu el ichra sarovozi qoliptur.\n7. Hijronu visolin ko‘pu oz dema Navoiy, / Yuz shukr dekim, ko‘pi borib, ozi qoliptur.\nLug‘at: barandoxta – ostin-ustun; xonabarandoz – xonavayron qiluvchi; sunbul – burama, halqa-halqa bo‘lib o‘sadigan xushbo‘y qora tusdagi o‘simlik, maj.: soch; tarab – shodlik; gulbun – gul butasi; sarafroz – boshi baland, mag‘rur, sarbaland; rumuz – ramzlar, sirlar; o‘kush – ko‘p; sarovoz – ommaviy qo‘shiq aytishda asosiy ijrochining ovozi.",
+ "question": "«Yor bordiyu...» g‘azalining 3-bayti haqida NOTO‘G‘RI hukmni toping.",
+ "options": {
+  "A": "Baytda ko‘ngil qushining tuzoqqa tushish hodisasi keltirilgan.",
+  "B": "Baytda «kinoya tashbeh» san’ati qo‘llangan, ammo tashbehning o‘zi uchramaydi.",
+  "C": "Tanosub san’ati mavjud.",
+  "D": "Bulbulning gulga oshiqishi keltirilgan."
+ },
+ "answer": "B) Baytda «kinoya tashbeh» san’ati qo‘llangan, ammo tashbehning o‘zi uchramaydi.",
+ "manba": "ATT-24 G‘azal (4) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "att24_gazal_yorbordi_03",
+ "type": "test",
+ "bolim": "G‘azal tahlili",
+ "matn": "YOR BORDIYU... (Alisher Navoiy)\n1. Yor bordiyu ko‘nglumda aning nozi qoliptur, / Andoqki qulog‘im to‘la ovozi qoliptur.\n2. Ko‘z xonasini qildi barandoxta bu ashk, / Ko‘z bordi vale xonabarandozi qoliptur.\n3. Ko‘nglum qushi to sunbulunguz domig‘a tushti, / Bulbul kibi har gul sari parvozi qoliptur.\n4. Ul qush safar aylab ne tarab gulbunin ochqay / Kim, bog‘ aro bir sarvi sarafrozi qoliptur.\n5. Men ishq rumuzin demay o‘ldum, safar etkim, / Farhod ila Majnunning o‘kush rozi qoliptur.\n6. Taqlid qilib ko‘ngluma ishq ahli chekar oh, / Ul bordiyu el ichra sarovozi qoliptur.\n7. Hijronu visolin ko‘pu oz dema Navoiy, / Yuz shukr dekim, ko‘pi borib, ozi qoliptur.\nLug‘at: barandoxta – ostin-ustun; xonabarandoz – xonavayron qiluvchi; sunbul – burama, halqa-halqa bo‘lib o‘sadigan xushbo‘y qora tusdagi o‘simlik, maj.: soch; tarab – shodlik; gulbun – gul butasi; sarafroz – boshi baland, mag‘rur, sarbaland; rumuz – ramzlar, sirlar; o‘kush – ko‘p; sarovoz – ommaviy qo‘shiq aytishda asosiy ijrochining ovozi.",
+ "question": "«Yor bordiyu...» g‘azali matlasi haqida TO‘G‘RI hukmni toping.",
+ "options": {
+  "A": "Yor mening uyimga bordi va u ko‘nglimga nozini, qulog‘imga esa ovozini soldi.",
+  "B": "Yor ketdi. Ko‘nglimda uning nozi, qulog‘imda uning ovozi qoldi.",
+  "C": "Ko‘nglimda yorning nozi qoldi, qulog‘imda uning ovozi qoldi deb xursand edim, buni qarangki, yorning o‘zi ham mening uyimga bordi.",
+  "D": "Yor ketishi menga qayg‘u keltirmadi, chunki yorning ovozi ko‘nglimda, nozi esa qulog‘imda qoldi."
+ },
+ "answer": "B) Yor ketdi. Ko‘nglimda uning nozi, qulog‘imda uning ovozi qoldi.",
+ "manba": "ATT-24 G‘azal (4) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "att24_gazal_yorbordi_04",
+ "type": "test",
+ "bolim": "G‘azal tahlili",
+ "matn": "YOR BORDIYU... (Alisher Navoiy)\n1. Yor bordiyu ko‘nglumda aning nozi qoliptur, / Andoqki qulog‘im to‘la ovozi qoliptur.\n2. Ko‘z xonasini qildi barandoxta bu ashk, / Ko‘z bordi vale xonabarandozi qoliptur.\n3. Ko‘nglum qushi to sunbulunguz domig‘a tushti, / Bulbul kibi har gul sari parvozi qoliptur.\n4. Ul qush safar aylab ne tarab gulbunin ochqay / Kim, bog‘ aro bir sarvi sarafrozi qoliptur.\n5. Men ishq rumuzin demay o‘ldum, safar etkim, / Farhod ila Majnunning o‘kush rozi qoliptur.\n6. Taqlid qilib ko‘ngluma ishq ahli chekar oh, / Ul bordiyu el ichra sarovozi qoliptur.\n7. Hijronu visolin ko‘pu oz dema Navoiy, / Yuz shukr dekim, ko‘pi borib, ozi qoliptur.\nLug‘at: barandoxta – ostin-ustun; xonabarandoz – xonavayron qiluvchi; sunbul – burama, halqa-halqa bo‘lib o‘sadigan xushbo‘y qora tusdagi o‘simlik, maj.: soch; tarab – shodlik; gulbun – gul butasi; sarafroz – boshi baland, mag‘rur, sarbaland; rumuz – ramzlar, sirlar; o‘kush – ko‘p; sarovoz – ommaviy qo‘shiq aytishda asosiy ijrochining ovozi.",
+ "question": "«Yor bordiyu...» g‘azalining 5-bayti haqida NOTO‘G‘RI hukmni toping.",
+ "options": {
+  "A": "G‘azalning birinchi misrasida oshiq ishq dardlarini ayta olmay sayr qilib yurgani tasvirlanadi.",
+  "B": "Oshiq ishq dardidan o‘layotganini, ko‘ngliga esa sayr qilishni taklif qiladi.",
+  "C": "Baytda talmeh she’riy san’atining yorqin namunasi mavjud.",
+  "D": "G‘azalda Majnun va Farhodning ishq dardlari ham qolib ketganiga ishora mavjud."
+ },
+ "answer": "A) G‘azalning birinchi misrasida oshiq ishq dardlarini ayta olmay sayr qilib yurgani tasvirlanadi.",
+ "manba": "ATT-24 G‘azal (4) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "att24_gazal_yorbordi_05",
+ "type": "test",
+ "bolim": "G‘azal tahlili",
+ "matn": "YOR BORDIYU... (Alisher Navoiy)\n1. Yor bordiyu ko‘nglumda aning nozi qoliptur, / Andoqki qulog‘im to‘la ovozi qoliptur.\n2. Ko‘z xonasini qildi barandoxta bu ashk, / Ko‘z bordi vale xonabarandozi qoliptur.\n3. Ko‘nglum qushi to sunbulunguz domig‘a tushti, / Bulbul kibi har gul sari parvozi qoliptur.\n4. Ul qush safar aylab ne tarab gulbunin ochqay / Kim, bog‘ aro bir sarvi sarafrozi qoliptur.\n5. Men ishq rumuzin demay o‘ldum, safar etkim, / Farhod ila Majnunning o‘kush rozi qoliptur.\n6. Taqlid qilib ko‘ngluma ishq ahli chekar oh, / Ul bordiyu el ichra sarovozi qoliptur.\n7. Hijronu visolin ko‘pu oz dema Navoiy, / Yuz shukr dekim, ko‘pi borib, ozi qoliptur.\nLug‘at: barandoxta – ostin-ustun; xonabarandoz – xonavayron qiluvchi; sunbul – burama, halqa-halqa bo‘lib o‘sadigan xushbo‘y qora tusdagi o‘simlik, maj.: soch; tarab – shodlik; gulbun – gul butasi; sarafroz – boshi baland, mag‘rur, sarbaland; rumuz – ramzlar, sirlar; o‘kush – ko‘p; sarovoz – ommaviy qo‘shiq aytishda asosiy ijrochining ovozi.",
+ "question": "«Yor bordiyu...» g‘azalining maqtasi NOTO‘G‘RI tahlil qilingan qatorni toping.",
+ "options": {
+  "A": "Maqtada irsoli masal she’riy san’ati mavjud.",
+  "B": "Baytda Navoiy o‘ziga murojaat qilib, «hijronni ko‘p, visolni oz dema» demoqda.",
+  "C": "Baytda tazod she’riy san’ati qo‘llangan.",
+  "D": "Baytda oshiq ko‘p joylarga borib, ko‘p narsalarni ko‘rgani, oz joylar qolganiga ishora qilmoqda."
+ },
+ "answer": "D) Baytda oshiq ko‘p joylarga borib, ko‘p narsalarni ko‘rgani, oz joylar qolganiga ishora qilmoqda.",
+ "manba": "ATT-24 G‘azal (4) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "ms_tahlil_tunoqshom_01",
+ "type": "open",
+ "bolim": "G‘azal tahlili",
+ "question": "Navoiyning «Tun oqshom bo‘ldiyu...» g‘azali («G‘aroyib us-sig‘ar», 403-g‘azal), 1-bayt: «Tun oqshom bo‘ldiyu kelmas mening sham’i shabistonim, / Bu anduh o‘tidin har dam kuyar parvonadek jonim.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+ "answer": "Istiora, Tashbeh, Tanosub",
+ "manba": "ATT-24 G‘azal tahlili (2) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Badiiy san’atlar muallif tahlilisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_tahlil_tunoqshom_02",
+ "type": "open",
+ "bolim": "G‘azal tahlili",
+ "question": "Navoiyning «Tun oqshom bo‘ldiyu...» g‘azali («G‘aroyib us-sig‘ar», 403-g‘azal), 2-bayt: «Ne g‘am ko‘rguzsa ko‘ksum porasin choki giribonim, / Ko‘runmas bo‘lsa ko‘ksum yorasidin dog‘i pinhonim.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+ "answer": "Tarse’ (muvozana), Takrir, Tanosub",
+ "manba": "ATT-24 G‘azal tahlili (2) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Badiiy san’atlar muallif tahlilisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_tahlil_tunoqshom_03",
+ "type": "open",
+ "bolim": "G‘azal tahlili",
+ "question": "Navoiyning «Tun oqshom bo‘ldiyu...» g‘azali («G‘aroyib us-sig‘ar», 403-g‘azal), 3-bayt: «G‘amidin durri maknundek, sirishkim oqti Jayxundek, / Muzayyan qildi gardundek jahonni ashki g‘altonim.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+ "answer": "Tashbeh, Mubolag‘a, Ichki qofiya (tasje’)",
+ "manba": "ATT-24 G‘azal tahlili (2) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Badiiy san’atlar muallif tahlilisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_tahlil_tunoqshom_04",
+ "type": "open",
+ "bolim": "G‘azal tahlili",
+ "question": "Navoiyning «Tun oqshom bo‘ldiyu...» g‘azali («G‘aroyib us-sig‘ar», 403-g‘azal), 4-bayt: «Falak ham to‘ldi kavkabdin, quyosh ham tushti ashhabdin, / Kelib tushmas bu markabdin mening xurshidi raxshonim.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+ "answer": "Tashxis, Istiora, Tanosub, Ichki qofiya",
+ "manba": "ATT-24 G‘azal tahlili (2) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Badiiy san’atlar muallif tahlilisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_tahlil_tunoqshom_05",
+ "type": "open",
+ "bolim": "G‘azal tahlili",
+ "question": "Navoiyning «Tun oqshom bo‘ldiyu...» g‘azali («G‘aroyib us-sig‘ar», 403-g‘azal), 5-bayt: «Jahonni zulmat etti chah, bu zulmat ichra o‘lgum, vah, / Manga bo‘lsang ne Xizri rah, yetib, ey obi hayvonim.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+ "answer": "Talmeh, Nido, Istiora, Takrir, Ichki qofiya",
+ "manba": "ATT-24 G‘azal tahlili (2) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Badiiy san’atlar muallif tahlilisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_tahlil_tunoqshom_06",
+ "type": "open",
+ "bolim": "G‘azal tahlili",
+ "question": "Navoiyning «Tun oqshom bo‘ldiyu...» g‘azali («G‘aroyib us-sig‘ar», 403-g‘azal), 6-bayt: «Dema ko‘ktin quyosh ketmish, falakka tiyralik yetmish, / Ul oy hajrida tor etmish falakni dudi afg‘onim.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+ "answer": "Husni ta’lil, Mubolag‘a, Istiora, Takrir, Tanosub",
+ "manba": "ATT-24 G‘azal tahlili (2) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Badiiy san’atlar muallif tahlilisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_tahlil_tunoqshom_07",
+ "type": "open",
+ "bolim": "G‘azal tahlili",
+ "question": "Navoiyning «Tun oqshom bo‘ldiyu...» g‘azali («G‘aroyib us-sig‘ar», 403-g‘azal), 7-bayt: «Navoiy kibi hijrondin, bu oqshom o‘ldum afg‘ondin, / G‘amim yo‘q bo‘yla yuz jondin, yetib gar kelsa jononim.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+ "answer": "Mubolag‘a, Ishtiqoq (jon – jonon), Ichki qofiya",
+ "manba": "ATT-24 G‘azal tahlili (2) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Badiiy san’atlar muallif tahlilisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_tahlil_bahorsensiz_01",
+ "type": "open",
+ "bolim": "G‘azal tahlili",
+ "question": "Navoiyning «Bahor sensiz o‘luptur...» g‘azali («G‘aroyib us-sig‘ar», 108-g‘azal), 1-bayt: «Bahor sensiz o‘luptur manga ajab do‘zax, / Qizil gul anda o‘tu oq shukufalardur yax.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+ "answer": "Tashbeh, Tazod, Tanosub",
+ "manba": "ATT-24 G‘azal tahlili (2) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Badiiy san’atlar muallif tahlilisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_tahlil_bahorsensiz_02",
+ "type": "open",
+ "bolim": "G‘azal tahlili",
+ "question": "Navoiyning «Bahor sensiz o‘luptur...» g‘azali («G‘aroyib us-sig‘ar», 108-g‘azal), 2-bayt: «Bahor sensiz agar do‘zax o‘lsa tong ermas, / Bihisht ichinda liqo bo‘lmasa erur do‘zax.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+ "answer": "Tazod, Takrir, Husni ta’lil",
+ "manba": "ATT-24 G‘azal tahlili (2) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Badiiy san’atlar muallif tahlilisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_tahlil_bahorsensiz_03",
+ "type": "open",
+ "bolim": "G‘azal tahlili",
+ "question": "Navoiyning «Bahor sensiz o‘luptur...» g‘azali («G‘aroyib us-sig‘ar», 108-g‘azal), 3-bayt: «Xayoli xayli ko‘zumga kelurgadur go‘yo, / Yuzumki yo‘l-yo‘l o‘luptur sirishkdin rax-rax.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+ "answer": "Husni ta’lil, Mukarrar, Tajnis (xayol – xayl)",
+ "manba": "ATT-24 G‘azal tahlili (2) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Badiiy san’atlar muallif tahlilisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_tahlil_bahorsensiz_04",
+ "type": "open",
+ "bolim": "G‘azal tahlili",
+ "question": "Navoiyning «Bahor sensiz o‘luptur...» g‘azali («G‘aroyib us-sig‘ar», 108-g‘azal), 4-bayt: «G‘arib kelmadi shirin labingg‘a achchig‘ so‘z, / Emas g‘arib chuchuk meva bo‘lsa xasta talx.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+ "answer": "Tazod, Irsoli masal (tamsil), Takrir",
+ "manba": "ATT-24 G‘azal tahlili (2) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Badiiy san’atlar muallif tahlilisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_tahlil_bahorsensiz_05",
+ "type": "open",
+ "bolim": "G‘azal tahlili",
+ "question": "Navoiyning «Bahor sensiz o‘luptur...» g‘azali («G‘aroyib us-sig‘ar», 108-g‘azal), 5-bayt: «Ko‘ngul fano kunjidin zo‘r bozu istarkim, / Vujud panjasini anglamish bag‘oyat shax.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+ "answer": "Tazod, Tanosub, Tashxis, Istiora",
+ "manba": "ATT-24 G‘azal tahlili (2) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Badiiy san’atlar muallif tahlilisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_tahlil_bahorsensiz_06",
+ "type": "open",
+ "bolim": "G‘azal tahlili",
+ "question": "Navoiyning «Bahor sensiz o‘luptur...» g‘azali («G‘aroyib us-sig‘ar», 108-g‘azal), 6-bayt: «Navoiy egni yalangdur demangki, bordur anga / Fano hasiri, balo xorasi nasij ila nax.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+ "answer": "Tanosub, Tashbeh (izofiy), Husni ta’lil",
+ "manba": "ATT-24 G‘azal tahlili (2) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Badiiy san’atlar muallif tahlilisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_tahlil_bahorsensiz_07",
+ "type": "open",
+ "bolim": "G‘azal tahlili",
+ "question": "Navoiyning «Bahor sensiz o‘luptur...» g‘azali («G‘aroyib us-sig‘ar», 108-g‘azal), 7-bayt: «Magar shah ashhabi ollinda payk bo‘ldi sipehr / Ki, qilmish o‘n kechalik oyni egnida nochax.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+ "answer": "Husni ta’lil, Tashxis, Tashbeh, Tanosub",
+ "manba": "ATT-24 G‘azal tahlili (2) — X. Xoldorov / O. To‘lanboyev",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Badiiy san’atlar muallif tahlilisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
 }
 ]
 }
