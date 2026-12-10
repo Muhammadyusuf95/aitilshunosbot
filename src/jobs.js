@@ -7,6 +7,15 @@ import { CONTESTS } from "./contest.js";
 
 export const BATCH = 30;
 
+/**
+ * Xato «foydalanuvchi botni bloklagan / akkaunt o'chgan» ma'nosini beradimi?
+ * Faqat 403 va «chat not found» hisoblanadi: boshqa 400 xatolar (masalan, matn formati) foydalanuvchini bloklangan qilib qo'ymasin.
+ */
+export function isUserGone(e) {
+  const msg = String(e?.message || "").toLowerCase();
+  return e?.code === 403 || (e?.code === 400 && /chat not found|user_is_deactivated|peer_id_invalid/.test(msg));
+}
+
 export async function enqueueBroadcast(ctx, html, notifyChat = null, markup = null) {
   return ctx.db.createJob("broadcast", { text: html, markup }, notifyChat);
 }
@@ -27,12 +36,12 @@ function messageFor(kind, payload, user) {
     const text = st >= 2
       ? `🔥 Salom, <b>${name}</b>! <b>${st} kunlik</b> seriyangiz uzilib qolmasligi uchun bugun kamida 1 ta savolga javob bering!`
       : `👋 Salom, <b>${name}</b>! Bugungi <b>Kun savoli</b> sizni kutmoqda (+20 XP).`;
-    return { text, markup: { inline_keyboard: [[btn("📅 Kun savoli", "daily_start")]] } };
+    return { text, markup: { inline_keyboard: [[btn("📅 Kun savoli", "daily_start")], [btn("🔕 Eslatmalarni o'chirish", "prof:mute_rem")]] } };
   }
   if (kind === "quiz_alert" && !payload.kind) {
     return {
       text: `⏰ <b>Kechki mashq vaqti (${esc(payload.hhmm || "")})!</b>\nBilimingizni mustahkamlash uchun 10 savollik tezkor testni boshlang:`,
-      markup: { inline_keyboard: [[btn("🎲 Tezkor test (10 savol)", "q_quick")]] },
+      markup: { inline_keyboard: [[btn("🎲 Tezkor test (10 savol)", "q_quick")], [btn("🔕 Viktorina xabarlarini o'chirish", "prof:mute_qa")]] },
     };
   }
   if (kind === "quiz_alert") {
@@ -40,7 +49,7 @@ function messageFor(kind, payload, user) {
     if (!def) return null;
     return {
       text: `⏰ <b>${def.emoji} ${esc(def.label)} boshlandi!</b>\n${def.count} savol · har biriga ${def.per} soniya. Natijangiz reytingga yoziladi:`,
-      markup: { inline_keyboard: [[btn(`▶️ ${def.label}ni boshlash`, `ct:go:${def.kind}`)]] },
+      markup: { inline_keyboard: [[btn(`▶️ ${def.label}ni boshlash`, `ct:go:${def.kind}`)], [btn("🔕 Viktorina xabarlarini o'chirish", "prof:mute_qa")]] },
     };
   }
   return null;
@@ -80,9 +89,9 @@ export async function processJobs(ctx) {
       await ctx.tg.sendHtml(u.user_id, m.text, m.markup);
       sent++;
     } catch (e) {
-      if (e.code === 403 || e.code === 400) blocked.push(u.user_id);
+      if (isUserGone(e)) blocked.push(u.user_id);
     }
   }
-  if (blocked.length) await ctx.db.blockMany(blocked);
+  if (blocked.length) await ctx.db.blockMany(blocked, "user");
   await ctx.db.updateJob(job.id, last, job.sent + sent, job.failed + (users.length - sent), "pending");
 }

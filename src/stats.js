@@ -33,7 +33,7 @@ export async function publicStats(ctx, force = false) {
       }
     } catch {}
   }
-  const counts = await ctx.db.publicCounts();
+  const counts = await ctx.db.publicCounts(ctx.cfg.PUBLIC_USERS_MODE);
   let channel = 0;
   if (ctx.cfg.CHANNEL_USERNAME) {
     try { channel = Number(await ctx.tg.getChatMemberCount(ctx.cfg.CHANNEL_USERNAME)) || 0; } catch {}
@@ -58,9 +58,38 @@ export function socialProofLine(st) {
   return `👥 <b>${fmtNum(st.users)}</b> kishi allaqachon o'rganmoqda`;
 }
 
-/** Telegram profilidagi qisqa tavsif (120 belgigacha). */
+/** Telegram profilidagi qisqa tavsif (120 belgigacha): kanal kabi jonli son. */
 export function shortDescription(st) {
   const base = "O'zbek tili va adabiyoti: testlar, esse, BMB, milliy sertifikat";
-  const line = st && st.users ? `👥 ${fmtShort(st.users)} a'zo · ` : "";
+  const line = st && st.users ? `👥 ${fmtNum(st.users)} a'zo · ` : "";
   return (line + base).slice(0, 120);
+}
+
+/** Bot ochilganda (Start bosishdan oldin) ko'rinadigan uzun tavsif — tepasida jonli son (512 belgigacha). */
+export function longDescription(st, base) {
+  const line = st && st.users ? `👥 ${fmtNum(st.users)} a'zo` + (st.channel ? ` · 📢 ${fmtNum(st.channel)} kanal obunachisi` : "") + "\n\n" : "";
+  return (line + base).slice(0, 512);
+}
+
+/**
+ * Bot profilidagi sonni yangilaydi (cron har daqiqa chaqiradi, lekin Telegram'ga eng ko'pi bilan 30 daqiqada bir
+ * marta, va faqat matn o'zgargan bo'lsagina murojaat qilinadi).
+ */
+export async function refreshProfileCounter(ctx, base, everySec = 1800) {
+  const now = Math.floor(Date.now() / 1000);
+  const last = Number(await ctx.db.kvGet("profile:counter_at", 0)) || 0;
+  if (now - last < everySec) return false;
+  await ctx.db.kvSet("profile:counter_at", now);
+  const st = await publicStats(ctx, true);
+  const short = shortDescription(st);
+  const long = longDescription(st, base);
+  if (short !== await ctx.db.kvGet("profile:short", "")) {
+    await ctx.tg.setMyShortDescription(short);
+    await ctx.db.kvSet("profile:short", short);
+  }
+  if (long !== await ctx.db.kvGet("profile:long", "")) {
+    await ctx.tg.setMyDescription(long);
+    await ctx.db.kvSet("profile:long", long);
+  }
+  return true;
 }

@@ -18,7 +18,9 @@ export async function openAdminMenu(ctx, chatId, editMid = null) {
   const txt = card(
     "🛡 Admin boshqaruv paneli",
     `Cloudflare Workers · ${ctx.cfg.BOT_VERSION}`,
-    `👥 Jami foydalanuvchilar: <b>${c.total}</b> (faol: ${c.active}, blok: ${c.blocked})\n` +
+    `👥 Jami foydalanuvchilar: <b>${c.total}</b> (faol: ${c.active})\n` +
+    `🚪 Botni to'xtatganlar: <b>${c.left}</b> (7 kunda: +${c.leftWeek}) · 🔙 Qaytganlar: <b>${c.returned}</b> (7 kunda: +${c.returnedWeek})\n` +
+    (c.adminBlocked ? `🚫 Admin bloklagan: <b>${c.adminBlocked}</b>\n` : "") +
     `📅 Bugun faol: <b>${c.today}</b> · Haftada: <b>${c.week}</b>\n` +
     `📝 Yechilgan testlar: <b>${s.tests}</b> (${s.participants} qatnashchi)\n` +
     `📚 Savollar bazasi: <b>${totalCount()} ta</b> · 🎓 Milliy sertifikat bazasi: <b>${milliyCount()} ta</b>`
@@ -47,7 +49,7 @@ export async function handleAdminCallback(ctx, cq, data) {
     const rows = await ctx.db.usersPage(page, per);
     const lines = rows.map((u, idx) => {
       const num = page * per + idx + 1;
-      const st = u.status === "blocked" ? "🚫" : "✅";
+      const st = u.status === "blocked" ? (u.block_by === "admin" ? "🚫" : "🚪") : "✅";
       const un = u.username ? `@${u.username}` : "";
       return `${num}. ${st} <code>${u.user_id}</code> <b>${esc(u.first_name || "-")}</b> ${esc(un)} · <b>${u.points} XP</b>`;
     });
@@ -74,7 +76,9 @@ export async function handleAdminCallback(ctx, cq, data) {
     const u = await ctx.db.getUser(target);
     if (!u) return true;
     const nextStatus = u.status === "blocked" ? "active" : "blocked";
-    await ctx.db.setStatus(target, nextStatus);
+    await ctx.db.setAdminBlock(target, nextStatus === "blocked");
+    // Haqiqiy cheklov: bloklangan foydalanuvchi botdan foydalana olmaydi (isBlocked shu kalitni tekshiradi)
+    await ctx.db.kvSet(`block:${target}`, nextStatus === "blocked" ? Math.floor(Date.now() / 1000) + 10 * 365 * 86400 : 0);
     await ctx.tg.sendHtml(
       chatId,
       nextStatus === "blocked"
@@ -220,7 +224,9 @@ export async function showAdminUserCard(ctx, chatId, targetId) {
     card(
       `👤 ${esc(u.first_name || "Foydalanuvchi")}`,
       `ID: ${u.user_id} · ${u.username ? `@${esc(u.username)}` : "username yo'q"}`,
-      `• Holati: <b>${u.status === "blocked" ? "Bloklangan 🚫" : "Faol ✅"}</b>\n` +
+      `• Holati: <b>${u.status === "blocked" ? (u.block_by === "admin" ? "Admin bloklagan 🚫" : "Botni to'xtatgan 🚪") : "Faol ✅"}</b>\n` +
+      (u.blocked_at && u.status === "blocked" ? `• To'xtatgan vaqti (UTC): <code>${esc(u.blocked_at)}</code>\n` : "") +
+      (u.returned_at ? `• Oxirgi qaytishi (UTC): <code>${esc(u.returned_at)}</code>\n` : "") +
       `• Umumiy XP: <b>${u.points}</b>\n` +
       `• Seriya (Streak): <b>${u.streak} kun</b> (rekord: ${u.best_streak})\n` +
       `• Yechilgan testlar: <b>${st.tests} ta</b> (${st.correct}/${st.total} — ${acc}%)\n` +

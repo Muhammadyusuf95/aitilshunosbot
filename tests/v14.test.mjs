@@ -96,16 +96,17 @@ test("/ochirish ma'lumotlarni o'chiradi, blok saqlanadi", async () => {
   assert.equal(await ctx.db.kvGet("block:104"), "9999999999");
 });
 
-test("my_chat_member: bloklash a'zolar sonini kamaytiradi", async () => {
+test("my_chat_member: bloklash faol foydalanuvchilar sonini kamaytiradi (ommaviy son esa jami bo'lib qoladi)", async () => {
   resetFlood();
   const { ctx } = makeCtx();
   await handleUpdate(ctx, priv(105, "/start"));
   await handleUpdate(ctx, priv(106, "/start"));
-  assert.equal((await ctx.db.publicCounts()).users, 2);
+  assert.equal((await ctx.db.publicCounts("active")).users, 2);
   await handleUpdate(ctx, { update_id: 1, my_chat_member: { chat: { type: "private" }, from: { id: 105 }, new_chat_member: { status: "kicked" } } });
-  assert.equal((await ctx.db.publicCounts()).users, 1);
+  assert.equal((await ctx.db.publicCounts("active")).users, 1);
+  assert.equal((await ctx.db.publicCounts()).users, 2); // standart rejim: jami foydalanuvchilar
   await handleUpdate(ctx, { update_id: 2, my_chat_member: { chat: { type: "private" }, from: { id: 105 }, new_chat_member: { status: "member" } } });
-  assert.equal((await ctx.db.publicCounts()).users, 2);
+  assert.equal((await ctx.db.publicCounts("active")).users, 2);
 });
 
 test("ommaviy xabar bo'laklab yuboriladi", async () => {

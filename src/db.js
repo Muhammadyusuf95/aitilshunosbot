@@ -10,6 +10,15 @@ const V15_DDL = [
   `CREATE TABLE IF NOT EXISTS lesson_views ( user_id INTEGER NOT NULL, lesson_id TEXT NOT NULL, viewed_at TEXT, PRIMARY KEY (user_id, lesson_id) )`,
 ];
 
+// blocked_at — bloklagan vaqti (UTC); block_by — 'user' (botni to'xtatgan) yoki 'admin';
+// returned_at — qaytgan vaqti (UTC); block_count — necha marta botni to'xtatgan.
+const USER_COLS_V16 = [
+  ["blocked_at", "TEXT"],
+  ["block_by", "TEXT DEFAULT ''"],
+  ["returned_at", "TEXT"],
+  ["block_count", "INTEGER DEFAULT 0"],
+];
+
 export class Database {
   constructor(d1) {
     this.db = d1;
@@ -37,9 +46,26 @@ export class Database {
    * Faqat CREATE TABLE/INDEX IF NOT EXISTS — mavjud ma'lumotga tegmaydi. Har bir Worker nusxasida bir marta bajariladi.
    */
   async ensureSchema(force = false) {
-    if (globalThis.__aitSchemaV15 && !force) return;
-    await this.db.batch(V15_DDL.map(sql => this.db.prepare(sql)));
-    globalThis.__aitSchemaV15 = true;
+    if (!globalThis.__aitSchemaV15 || force) {
+      await this.db.batch(V15_DDL.map(sql => this.db.prepare(sql)));
+      globalThis.__aitSchemaV15 = true;
+    }
+    await this.ensureUserColumns().catch(e => console.error("ensureUserColumns:", e.message));
+  }
+
+  /**
+   * v16: users jadvaliga «botni to'xtatgan / qaytgan» ustunlari qo'shiladi (mavjud ma'lumotga tegmaydi).
+   * D1 da ADD COLUMN IF NOT EXISTS yo'q, shuning uchun avval PRAGMA bilan tekshiriladi.
+   */
+  async ensureUserColumns() {
+    if (globalThis.__aitUserColsV16) return;
+    const have = new Set((await this.all("PRAGMA table_info(users)")).map(r => r.name));
+    for (const [name, def] of USER_COLS_V16) {
+      if (have.has(name)) continue;
+      try { await this.run(`ALTER TABLE users ADD COLUMN ${name} ${def}`); }
+      catch (e) { if (!/duplicate column/i.test(String(e.message))) throw e; }
+    }
+    globalThis.__aitUserColsV16 = true;
   }
 
   async getUser(uid) {
@@ -78,6 +104,7 @@ export class Database {
           "UPDATE users SET username = ?, first_name = ?, status = 'active' WHERE user_id = ?",
           [uname, fname, Number(user.id)]
         );
+        await this.noteReturn(row, user.id);
       }
       return { streak, gained: 0, broken: false, new_day: false, is_new_user: false, prev_streak: streak, points };
     }
@@ -97,6 +124,7 @@ export class Database {
       "last_active = ?, status = 'active' WHERE user_id = ?",
       [uname, fname, points, streak, best, today, Number(user.id)]
     );
+    await this.noteReturn(row, user.id);
     await this.addMonthly(user.id, gained);
     return { streak, gained, broken, new_day: true, is_new_user: false, prev_streak: prev, points };
   }
@@ -160,6 +188,42 @@ export class Database {
 
   async setStatus(uid, status) {
     await this.run("UPDATE users SET status = ? WHERE user_id = ?", [status, Number(uid)]);
+  }
+
+  /** Foydalanuvchi botni bloklab turgan bo'lsa-yu, o'zi yozsa — «qaytdi» deb belgilanadi (admin bloki saqlanadi). */
+  async noteReturn(row, uid) {
+    if (!row || row.status !== "blocked") return;
+    try {
+      await this.run(
+        "UPDATE users SET returned_at = ?, block_by = '' WHERE user_id = ? AND COALESCE(block_by, '') != 'admin'",
+        [utcNowStr(), Number(uid)]
+      );
+    } catch {}
+  }
+
+  /**
+   * Botni to'xtatgan/qaytgan foydalanuvchini faollashtiradi. Admin bloklagan bo'lsa tegmaydi.
+   * true qaytaradi — agar foydalanuvchi haqiqatan ham «qaytgan» bo'lsa.
+   */
+  async markReturned(uid) {
+    const u = await this.getUser(uid);
+    if (!u || u.status !== "blocked" || u.block_by === "admin") return false;
+    try {
+      await this.run("UPDATE users SET status = 'active', block_by = '', returned_at = ? WHERE user_id = ?", [utcNowStr(), Number(uid)]);
+    } catch {
+      await this.setStatus(uid, "active");
+    }
+    return true;
+  }
+
+  /** Admin tomonidan bloklash / blokdan chiqarish. */
+  async setAdminBlock(uid, on) {
+    try {
+      if (on) await this.run("UPDATE users SET status = 'blocked', block_by = 'admin', blocked_at = ? WHERE user_id = ?", [utcNowStr(), Number(uid)]);
+      else await this.run("UPDATE users SET status = 'active', block_by = '' WHERE user_id = ?", [Number(uid)]);
+    } catch {
+      await this.setStatus(uid, on ? "blocked" : "active");
+    }
   }
 
   async registerReferral(newUid, inviterUid, bonus = 30) {
@@ -522,7 +586,17 @@ export class Database {
     const today = Number((await this.one("SELECT COUNT(*) AS n FROM users WHERE last_active = ?", [tashkentDate()]))?.n || 0);
     const weekCut = tashkentDate(-6);
     const week = Number((await this.one("SELECT COUNT(*) AS n FROM users WHERE last_active >= ?", [weekCut]))?.n || 0);
-    return { total, blocked, active: total - blocked, today, week };
+    // v16: batafsil hisob (faqat admin panelida ko'rinadi)
+    let left = blocked, adminBlocked = 0, returned = 0, returnedWeek = 0, leftWeek = 0;
+    try {
+      const cut = new Date(Date.now() - 7 * 86400 * 1000).toISOString().replace("T", " ").slice(0, 19);
+      adminBlocked = Number((await this.one("SELECT COUNT(*) AS n FROM users WHERE status = 'blocked' AND block_by = 'admin'"))?.n || 0);
+      left = blocked - adminBlocked;
+      returned = Number((await this.one("SELECT COUNT(*) AS n FROM users WHERE COALESCE(returned_at, '') != ''"))?.n || 0);
+      returnedWeek = Number((await this.one("SELECT COUNT(*) AS n FROM users WHERE COALESCE(returned_at, '') >= ? AND COALESCE(returned_at, '') != ''", [cut]))?.n || 0);
+      leftWeek = Number((await this.one("SELECT COUNT(*) AS n FROM users WHERE status = 'blocked' AND COALESCE(blocked_at, '') >= ? AND COALESCE(blocked_at, '') != ''", [cut]))?.n || 0);
+    } catch {}
+    return { total, blocked, active: total - blocked, today, week, left, adminBlocked, returned, returnedWeek, leftWeek };
   }
 
   async usersPage(page, perPage = 8) {
@@ -588,8 +662,13 @@ export class Database {
   }
 
   // ===== v14: ommaviy statistika =====
-  async publicCounts() {
-    const total = Number((await this.one("SELECT COUNT(*) AS n FROM users WHERE status != 'blocked'"))?.n || 0);
+  /**
+   * Ommaviy statistika. mode = "total" (standart): bot bilan tanishgan JAMI foydalanuvchilar — kanal a'zolari soni kabi
+   * barqaror son; bloklaganlar soni hech qachon ochilmaydi. mode = "active": faqat hozir faollar.
+   */
+  async publicCounts(mode = "total") {
+    const where = mode === "active" ? " WHERE status != 'blocked'" : "";
+    const total = Number((await this.one("SELECT COUNT(*) AS n FROM users" + where))?.n || 0);
     const week = Number((await this.one("SELECT COUNT(*) AS n FROM users WHERE last_active >= ? AND status != 'blocked'", [tashkentDate(-6)]))?.n || 0);
     const t = await this.one("SELECT COUNT(*) AS n, COALESCE(SUM(total), 0) AS q FROM quiz_results");
     return { users: total, weekly: week, tests: Number(t?.n || 0), answers: Number(t?.q || 0) };
@@ -657,10 +736,20 @@ export class Database {
     return n > 0;
   }
 
-  async blockMany(ids) {
+  /** Botni to'xtatgan (yoki yetkazib bo'lmaydigan) foydalanuvchilarni belgilaydi; sanasi va soni yoziladi. */
+  async blockMany(ids, by = "user") {
     if (!ids.length) return;
-    const marks = ids.map(() => "?").join(",");
-    await this.run(`UPDATE users SET status = 'blocked' WHERE user_id IN (${marks})`, ids.map(Number));
+    const nums = ids.map(Number);
+    const marks = nums.map(() => "?").join(",");
+    try {
+      await this.run(
+        "UPDATE users SET status = 'blocked', block_by = ?, blocked_at = ?, block_count = COALESCE(block_count, 0) + 1 " +
+        `WHERE user_id IN (${marks}) AND COALESCE(status, 'active') != 'blocked'`,
+        [by, utcNowStr(), ...nums]
+      );
+    } catch {
+      await this.run(`UPDATE users SET status = 'blocked' WHERE user_id IN (${marks})`, nums);
+    }
   }
 
   // ===== v15: kunlik musobaqalar =====

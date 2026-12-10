@@ -1,7 +1,8 @@
 import { tashkentDate, tashkentNow, nowHHMM } from "./config.js";
 import { card, esc } from "./textfmt.js";
 import { processJobs, enqueueReminder, enqueueQuizAlert } from "./jobs.js";
-import { publicStats, shortDescription, fmtNum } from "./stats.js";
+import { publicStats, shortDescription, fmtNum, refreshProfileCounter } from "./stats.js";
+import { DESCRIPTION } from "./profile.js";
 import {
   once, logErr, postDailyPoll, pollTick, postSlotAnnouncement, postDailyResults, maybeAnnounceMonth,
 } from "./channel.js";
@@ -43,6 +44,9 @@ export async function runScheduled(ctx, _cronExpr) {
 
   // 3) 06:00 — ommaviy statistika, bot tavsifi va yutuq (milestone) e'loni
   if (inWindow(hhmm, "06:00", 30)) await dailyStats(ctx, today).catch(e => logErr(ctx, "stats", e));
+
+  // 3b) Har 30 daqiqada — bot profilidagi jonli foydalanuvchilar soni (kanal a'zolari soni kabi)
+  await refreshProfileCounter(ctx, DESCRIPTION).catch(e => logErr(ctx, "profile counter", e));
 
   // 4) 07:30 — kanalga Kun savoli (quiz-poll)
   if (inWindow(hhmm, "07:30", 30) && await once(ctx, "cron:daily_ch", today)) {

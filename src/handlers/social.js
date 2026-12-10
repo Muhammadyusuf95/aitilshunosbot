@@ -170,6 +170,13 @@ export async function handleProfileCallback(ctx, cq, data) {
     await showProfile(ctx, chatId, cq.from, mid);
     return true;
   }
+  if (data === "prof:mute_rem" || data === "prof:mute_qa") {
+    // Xabar ostidagi «o'chirish» tugmasi: foydalanuvchi botni bloklamasdan obunani o'chiradi
+    if (data === "prof:mute_rem") await ctx.db.setReminders(uid, false);
+    else await ctx.db.setQuizAlerts(uid, false);
+    try { await ctx.tg.answerCallback(cq.id, "🔕 O'chirildi. Qayta yoqish: /sozlamalar", false); } catch {}
+    return true;
+  }
   if (data === "prof:qalert_toggle") {
     const u = await ctx.db.getUser(uid);
     const next = !(u?.quiz_alerts ?? 0);

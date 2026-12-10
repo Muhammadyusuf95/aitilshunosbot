@@ -17,6 +17,10 @@ export function getConfig(env) {
     BOT_TZ: env.BOT_TZ || "Asia/Tashkent",
     BOT_VERSION: env.BOT_VERSION || "v15.3-cf",
     WEEKLY_PRIZE: env.WEEKLY_PRIZE || "",
+    // Ommaviy son: "total" (standart) — jami foydalanuvchilar; "active" — faqat hozir faollar
+    PUBLIC_USERS_MODE: env.PUBLIC_USERS_MODE === "active" ? "active" : "total",
+    // Botni qayta yoqqan foydalanuvchiga «qaytganingiz bilan» xabari (o'chirish: WELCOME_BACK = «0»)
+    WELCOME_BACK: env.WELCOME_BACK !== "0",
   };
 }
 

@@ -9,6 +9,8 @@ export const COMMANDS = [
   { command: "taklif", description: "🤝 Do'st taklif qilish" },
   { command: "musobaqa", description: "🏆 Kunlik musobaqalar" },
   { command: "dars", description: "📚 Online dars" },
+  { command: "sozlamalar", description: "⚙️ Sozlamalar (eslatmalar)" },
+  { command: "stop", description: "🔕 Xabarlarni o'chirish" },
   { command: "qoidalar", description: "📜 Qoidalar" },
   { command: "maxfiylik", description: "🔒 Maxfiylik va ma'lumotlarim" },
   { command: "yordam", description: "❓ Yordam" },

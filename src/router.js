@@ -188,7 +188,7 @@ async function onPrivateMessage(ctx, msg) {
     } else {
       await ctx.db.kvSet(`block:${target}`, 0);
       await ctx.db.kvSet(`strikes:${target}`, "[]");
-      await ctx.db.setStatus(Number(target), "active");
+      await ctx.db.setAdminBlock(Number(target), false);
       await ctx.tg.sendHtml(chatId, `✅ <code>${target}</code> cheklovi bekor qilindi.`);
     }
     return;
@@ -201,6 +201,22 @@ async function onPrivateMessage(ctx, msg) {
 
   if (/^\/(stats|statistika)(@\w+)?$/i.test(text)) {
     await sendPublicStats(ctx, chatId);
+    return;
+  }
+
+  // Xabarlarni boshqarish — kanalga a'zolikni talab qilmaydi (foydalanuvchi botni bloklab ketmasligi uchun)
+  if (/^\/(sozlamalar|settings)(@\w+)?$/i.test(text)) {
+    await showProfile(ctx, chatId, user);
+    return;
+  }
+  if (/^\/(stop|toxtatish)(@\w+)?$/i.test(text)) {
+    await ctx.db.setReminders(uid, false);
+    await ctx.db.setQuizAlerts(uid, false);
+    await ctx.tg.sendHtml(
+      chatId,
+      "🔕 <b>Eslatma va viktorina xabarlari o'chirildi.</b>\nBotdan odatdagidek foydalanishda davom etishingiz mumkin.\n" +
+      "Qayta yoqish: /sozlamalar"
+    );
     return;
   }
 
@@ -488,12 +504,38 @@ async function sendInvite(ctx, chatId, uid) {
   );
 }
 
-/** Foydalanuvchi botni to'xtatdi yoki qayta yoqdi — a'zolar soni aniq bo'lishi uchun. */
+/**
+ * Foydalanuvchi botni to'xtatdi (bloklagan) yoki qayta yoqdi (blokdan chiqardi).
+ * - bloklasa: bazada «blok» deb belgilanadi (sana va soni bilan), unga ommaviy xabar yuborilmaydi;
+ * - blokdan chiqarsa: faol holatga qaytadi va (yoqilgan bo'lsa) «qaytganingiz bilan» xabari yuboriladi.
+ * Admin o'zi bloklagan foydalanuvchi bu yo'l bilan blokdan chiqmaydi.
+ */
 async function onMyChatMember(ctx, ev) {
   if (ev.chat?.type !== "private") return;
+  const uid = ev.from?.id;
+  if (!uid) return;
   const status = ev.new_chat_member?.status;
-  if (status === "kicked" || status === "left") await ctx.db.setStatus(ev.from.id, "blocked");
-  else if (status === "member") await ctx.db.setStatus(ev.from.id, "active");
+  if (status === "kicked" || status === "left") {
+    await ctx.db.blockMany([uid], "user");
+    return;
+  }
+  if (status !== "member") return;
+  const wasGone = await ctx.db.markReturned(uid);
+  if (!wasGone || !ctx.cfg.WELCOME_BACK) return;
+  try {
+    const u = await ctx.db.getUser(uid);
+    const name = esc(ev.from.first_name || u?.first_name || "Do'st");
+    await ctx.tg.sendHtml(
+      uid,
+      card(
+        "👋 Qaytganingiz bilan!",
+        `Xush kelibsiz, ${name}`,
+        `Ballaringiz va yutuqlaringiz saqlanib turibdi: <b>${Number(u?.points || 0)} XP</b>.\n` +
+        "Davom etish uchun pastdagi tugmalardan birini bosing yoki /start yuboring."
+      ),
+      { inline_keyboard: [[btn("🎲 Tezkor test", "q_quick"), btn("📅 Kun savoli", "daily_start")]] }
+    );
+  } catch {}
 }
 
 async function openDailyQuestion(ctx, chatId, uid) {
