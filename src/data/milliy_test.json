@@ -23555,6 +23555,326 @@
    "manba": "Milliy test: Tilshunoslik nazariyasi — Xasanboy Xoldorov",
    "javob_turi": "kalit",
    "variant_izoh": "8–10-savollar moslashtirish; A–E dan ikkitasi ortiqcha. Javob kalit asosida"
+  },
+  {
+   "id": "fel_qorjovov_01",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’lning vazifa shakllari",
+   "question": "Quyidagi qaysi javobda fe’lning barcha vazifa shakllari qatnashgan gap berilgan?",
+   "options": {
+    "A": "G‘uvullab uchayotgan bo‘ron ichida yigitlar naridan beri xashak-u bedalarni arava tagiga olib kirib, g‘ildiraklarga namat yopishdi.",
+    "B": "Bo‘ron g‘uvullab esar, namat-u chodirlarni pirpirak qilib uchirib ketmoqchi bo‘lar, aravalarni silkitar, g‘ildiraklarga bog‘log‘lik otlar oyoqlarini kerib, qimir etmay turishardi.",
+    "C": "Bo‘ron tinimsiz g‘uvullab turganida yonginadagi arava tagidan chiqib, otlarning tagidan o‘tib, Zulfiqor bilan Zavrak emaklab kirib kelishdi.",
+    "D": "Anavi girvatlar minoralarga o‘xshaydi, uchib borayotgan sariq qum devor-u ravoqlarning o‘zginasi. Keksalik, yana yodimdan ko‘tarilib ketmasin, deb daftarga chiziqlar tortib, belgilab qo‘yishni lozim topdim."
+   },
+   "answer": "D) Anavi girvatlar minoralarga o‘xshaydi, uchib borayotgan sariq qum devor-u ravoqlarning o‘zginasi. Keksalik, yana yodimdan ko‘tarilib ketmasin, deb daftarga chiziqlar tortib, belgilab qo‘yishni lozim topdim.",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_02",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l shakllari",
+   "question": "Berilgan har ikkala gapda ham ishtirok etgan fe’l shakllarini belgilang. 1) Uni ishlashga majbur etish uchun qilingan harakatlari hech qanday natija bermagach, otasi uni qishloqqa keltirib, xo‘jalikka qarashib turishni topshirdi. 2) Bir o‘g‘lingdek men ham shu zamon / Kechmishingni qildim tomosha. / Iqbolingni ko‘roldim ayon / Yillar osha, kengliklar osha.",
+   "options": {
+    "A": "Har ikki gapda ham fe’lning tuzilishiga ko‘ra bitta turi qatnashgan.",
+    "B": "Har ikki gapda ham ko‘makchi fe’l ishtirok etgan.",
+    "C": "Har ikki gapda ham sodda yasama fe’l qatnashgan.",
+    "D": "Har ikki gapda ham harakat nomi shaklida fe’l ishtirok etgan."
+   },
+   "answer": "B) Har ikki gapda ham ko‘makchi fe’l ishtirok etgan.",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_03",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l shakllari",
+   "question": "Har uchala parchada ham ishtirok etgan fe’l shakllarini aniqlang. 1) Navqiron yoshimda bo‘ldim-ku ado, / Otash yuragimni o‘ydi axir o‘q. / Na onam, na yorim beradi sado, / Do‘st tugul, hattoki yig‘ichi ham yo‘q. 2) Afsonaga o‘xshaydi qissaning o‘zi, / Ammo unda mavjuddir haqiqat izi. / Haqiqatdan tug‘ilar ba’zan afsona! / Ulush qo‘shsa, ne ajab, ertakchi ona. 3) Uzoqda sharqirab soylar oqmoqda, / Borliqda bir ajib dilbarlik hokim. / Men esam o‘ylayman yotib tuproqda, / Mana shu tuproqqa qo‘shilar xokim. 1) sof fe’l; 2) III shaxs, birlikdagi fe’l; 3) o‘timsiz fe’l; 4) sifatdosh; 5) kelasi zamon fe’li; 6) ravishdosh",
+   "options": {
+    "A": "1, 4, 5",
+    "B": "2, 4, 6",
+    "C": "1, 3, 5",
+    "D": "2, 5, 6"
+   },
+   "answer": "C) 1, 3, 5",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_04",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l tahlili",
+   "question": "Quyidagi gapda qatnashgan fe’llar haqida noto‘g‘ri fikrni belgilang. «Kech kuz edi, men seni ko‘rdim, / Derazamdan boqardi birov. / U sen eding, o, dehqon yurtim, / Turar eding yalangto‘sh, yayov.»",
+   "options": {
+    "A": "Barcha sof fe’llar ikki xil zamon shaklida kelgan.",
+    "B": "Munosabat shaklining ikki turi sof fe’l tarkibida yonma-yon kelishi kuzatiladi.",
+    "C": "Xabar maylidagi fe’llarning barchasi munosabat shaklini qabul qilgan.",
+    "D": "Fe’llar birinchi va ikkinchi darajali gap bo‘laklarini shakllantirgan."
+   },
+   "answer": "D) Fe’llar birinchi va ikkinchi darajali gap bo‘laklarini shakllantirgan.",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_05",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l shakllari",
+   "question": "Har ikkala parchada ham ishtirok etgan fe’l shakllarini aniqlang. 1) Men-ku bu dunyodan ko‘z yumdim mangu, / Ular kulib-kulib so‘zlashar borin. / Qandaydir Hasanning turfa ishi-yu, / Qandaydir Alining sho‘x kirdikorin. 2) Avar so‘zin tinglab kirdi menga jon, / Ohista tirildim va shunda bildim: / Meni tuzatolmas hech dori-darmon, / Jonimga Masihdir shu ona tilim. 1) ravishdosh; 2) ko‘makchi fe’l; 3) xabar maylidagi fe’l; 4) yasama fe’l; 5) o‘timsiz fe’l",
+   "options": {
+    "A": "1 va 4",
+    "B": "3 va 5",
+    "C": "2 va 4",
+    "D": "2, 3, 5"
+   },
+   "answer": "B) 3 va 5",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_06",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l shakllari",
+   "question": "Har ikkala parchada ham ishtirok etgan fe’l shakllarini aniqlang. 1) Bolalikda, bir kun endi yotsam, / Xayollarim ketib Somon yo‘liga, / Yulduz uchdi! Xuddi mushakday / Yonib yerga tushdi. Jizzax cho‘liga 2) Juda yaqin tushdi. Har ehtimolga / Lippaga qistirib gugurtim, / Tomdan tashlab, o‘qariqdan sakrab, / O‘sha yoqqa qarab yugurdim. 1) o‘timsiz fe’l; 2) harakat nomi; 3) kelasi zamon fe’li; 4) sof fe’l; 5) aniq nisbatdagi fe’l; 6) o‘timli fe’l",
+   "options": {
+    "A": "2, 4",
+    "B": "1, 5",
+    "C": "3, 4",
+    "D": "1, 6"
+   },
+   "answer": "B) 1, 5",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_07",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l tahlili",
+   "question": "Quyidagi gapda qatnashgan fe’llar haqida berilgan to‘g‘ri fikrni aniqlang. «Qishlog‘imiz ko‘hna, bir etagida / Osmonga tutashgan dasht edi. / Polizkapa qurib, kechalar tomda / Yulduz sanab yotish – ajib gasht edi.»",
+   "options": {
+    "A": "Fe’lning tuzilishiga ko‘ra ikki turi qatnashgan.",
+    "B": "Harakat nomi ikki o‘rinda qatnashgan.",
+    "C": "Yasama fe’l tarkibida qo‘llangan ravishdosh bir o‘rinda qatnashgan.",
+    "D": "Fe’lning vazifa shakllaridan barcha turi qatnashgan."
+   },
+   "answer": "C) Yasama fe’l tarkibida qo‘llangan ravishdosh bir o‘rinda qatnashgan.",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_08",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l tahlili",
+   "question": "Quyidagi gapda qatnashgan fe’llar haqida berilgan to‘g‘ri fikrni aniqlang. «Topmadim o‘shanda bola baxtimni, / Sirli mo‘jizaga to‘ymadi ko‘zim. / Hali ham izlayman. Bilaman: Yerda, / Shu cho‘llarda mening yulduzim!»",
+   "options": {
+    "A": "sodda tub va yasama fe’llar qatnashgan",
+    "B": "fe’l tarkibida lug‘aviy shakl yasovchining ketma-ket kelishi kuzatiladi",
+    "C": "fe’lning tuzilishiga ko‘ra faqat ikki turigina qatnashgan",
+    "D": "xabar maylidagi fe’llar faqat o‘tgan zamon shaklida kelgan"
+   },
+   "answer": "A) sodda tub va yasama fe’llar qatnashgan",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_09",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Sifatdosh",
+   "question": "Qaysi javobda sifatdosh qatnashmagan gap berilgan?",
+   "options": {
+    "A": "Tinib-tinchimas bu chol umr bo‘yi o‘z loyihalarini, chizmalarini Ma’suma bekaga gapirib keldi.",
+    "B": "Me’mor olis-olislarda gir aylanib, qum-u yantoqlarni osmonga olib chiqayotgan girdibodlardan nigohini uzmas edi.",
+    "C": "Uch arava yonidagi otlar bilan Jayhunning chap yonida qumliklar ichida borardi.",
+    "D": "Ular g‘uvullab uchayotgan bo‘ron ichida bir-birlarini arang ko‘rishardi."
+   },
+   "answer": "C) Uch arava yonidagi otlar bilan Jayhunning chap yonida qumliklar ichida borardi.",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_10",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l tahlili",
+   "question": "Quyidagi gapda qatnashgan fe’llar haqida berilgan to‘g‘ri fikrni aniqlang. «Ajabo! Tush degan narsa qiziq-da, / O‘lib qolganmishman tushda nogahon. / Ko‘ksimda qo‘rg‘oshin, quyosh tig‘ida, / Tog‘lar orasida yotibman bejon.»",
+   "options": {
+    "A": "Fe’lning fe’lga tobelanishi kuzatiladi.",
+    "B": "Tuzilishiga ko‘ra ikki turigina mavjud.",
+    "C": "Vazifa shaklidan harakat nomi va sof fe’l qatnashgan.",
+    "D": "Munosabat shaklining ikki turi sof fe’l tarkibida yonma-yon qo‘llangan."
+   },
+   "answer": "B) Tuzilishiga ko‘ra ikki turigina mavjud.",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_11",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l tahlili",
+   "question": "Quyidagi gapda qatnashgan fe’llar haqida berilgan to‘g‘ri fikrni aniqlang. «Nega yig‘layapsan, ayt, qo‘zichog‘im, / Nima bo‘ldi? Yomon tush ko‘rdingmi yo? / Otang bor, onang bor – suyangan tog‘ing, / Boshingda girgitton tevarak dunyo.»",
+   "options": {
+    "A": "Sodda tub va yasama fe’llar qatnashgan.",
+    "B": "Sof fe’llar faqat kelasi va o‘tgan zamon shaklida qo‘llangan.",
+    "C": "Faqat aniq nisbatdagi o‘timli fe’llar qatnashgan.",
+    "D": "Fe’llar faqat birinchi darajali bo‘lakni shakllantirgan."
+   },
+   "answer": "A) Sodda tub va yasama fe’llar qatnashgan.",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_12",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l tahlili",
+   "question": "Quyidagi gapda qatnashgan fe’llar haqida berilgan to‘g‘ri fikrni aniqlang. «Ota-yu onamdan ayrilib, ne tong, / Ko‘p ko‘rdim qismatning ozorin qattiq. / Yig‘lasam yarashar men yetim – bobong, / Nega sen bunchalar yig‘laysan achchiq?»",
+   "options": {
+    "A": "Fe’llar uch xil nisbat shaklida qo‘llangan.",
+    "B": "Lug‘aviy shakldagi fe’l bir o‘rinda qatnashgan.",
+    "C": "Munosabat shaklining ikki turi yonma-yon kelishi bir o‘rinda qatnashgan.",
+    "D": "Parchada faqat xabar maylidagi fe’llar qatnashgan."
+   },
+   "answer": "B) Lug‘aviy shakldagi fe’l bir o‘rinda qatnashgan.",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_13",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l tahlili",
+   "question": "Quyidagi gapda qatnashgan fe’llar haqida berilgan to‘g‘ri fikrni aniqlang. «Bilmaysan sen hali xusumat nima, / Aldov, xiyonatdan emas holing tang. / Toza bu ko‘nglingda g‘am qolmas sira / Allasin aytganda mehribon onang.»",
+   "options": {
+    "A": "O‘tgan va kelasi zamon shaklidagi fe’llar qatnashgan.",
+    "B": "Inkor shaklidagi sifatdoshning otga tobelanishi kuzatiladi.",
+    "C": "Fe’lning ikki xil vazifa shakli ishtirok etgan.",
+    "D": "Bir xil zamonni ifodalagan ikki xil mayldagi fe’llar qatnashgan."
+   },
+   "answer": "C) Fe’lning ikki xil vazifa shakli ishtirok etgan.",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_14",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l tahlili",
+   "question": "Quyidagi gapda qatnashgan fe’llar haqida berilgan to‘g‘ri fikrni aniqlang. «Do‘stlarni ko‘rdim men iymonsiz taqir, / Dushmanlar yo‘limni to‘sdi g‘ov bo‘lib. / Sen nega yig‘laysan? Yig‘lay men, axir, / Ko‘nglim yig‘ilarga ketdi-ku to‘lib.»",
+   "options": {
+    "A": "Bir xil zamonni ifodalagan ikki xil mayldagi fe’llar qatnashmagan.",
+    "B": "Ravishdosh shaklidagi fe’lning o‘tgan zamon shaklidagi sof fe’lga tobelanishi uchraydi.",
+    "C": "Ikki xil turkumga oid so‘zlardan fe’l yasalgan.",
+    "D": "Barcha yasama fe’llar faqat morfologik usulda hosil qilingan."
+   },
+   "answer": "B) Ravishdosh shaklidagi fe’lning o‘tgan zamon shaklidagi sof fe’lga tobelanishi uchraydi.",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_15",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l yasalishi",
+   "question": "Qaysi qatorda kompozitsiya usulida yasalgan yasama fe’l qatnashgan?",
+   "options": {
+    "A": "Tashqarida izillar yomg‘ir, / Kir, bobojon, yayragil biroz",
+    "B": "Til fikrni yaratuvchi organdir. Aqliy faoliyat va til yaxlit butunlikni tashkil etadi.",
+    "C": "So‘zlash qobiliyati – hodisalar ichiga kirishning yagona va bebaho vositasi.",
+    "D": "Inson faoliyatida til borliqni bilish va fikr almashish vositasi vazifasini bajaradi."
+   },
+   "answer": "B) Til fikrni yaratuvchi organdir. Aqliy faoliyat va til yaxlit butunlikni tashkil etadi.",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_16",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l tahlili",
+   "question": "Quyidagi gapda qatnashgan fe’llar haqida berilgan to‘g‘ri fikrni aniqlang. «Sen urush neligin bilmaysan mutlaq, / Yondi olovida barcha tirik jon. / Sening boshing uzra nur sochar har choq / Tinch va osoyishta lojuvard osmon.»",
+   "options": {
+    "A": "Ikki xil usulda yasalgan fe’llar qatnashgan.",
+    "B": "O‘tgan va kelasi zamon shaklidagi sof fe’llar qatnashgan.",
+    "C": "Bir xil zamonni ifodalagan ikki xil mayldagi fe’llar ishtirok etgan.",
+    "D": "Fe’llar birinchi va ikkinchi darajali bo‘laklarni shakllantirgan."
+   },
+   "answer": "B) O‘tgan va kelasi zamon shaklidagi sof fe’llar qatnashgan.",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_17",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l tahlili",
+   "question": "Quyidagi gapda qatnashgan fe’llar haqida berilgan to‘g‘ri fikrni aniqlang. «Urushdan qaytmadi ikkita akam, / Eslasam, ko‘zimdan sizadi namlar. / Haqqim bordir mening tinmay yig‘lasam, / Sochim oqartirdi adoqsiz g‘amlar.»",
+   "options": {
+    "A": "Uch xil turkumga oid so‘zlardan yasalgan fe’llar ishtirok etgan.",
+    "B": "Parchada fe’lning fe’lga tobelanishi ishtirok etmagan.",
+    "C": "Parchada ikki maylning faqat bir turigina qatnashgan.",
+    "D": "O‘tgan va kelasi zamonni ifodalagan sof fe’llar qatnashgan."
+   },
+   "answer": "D) O‘tgan va kelasi zamonni ifodalagan sof fe’llar qatnashgan.",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_18",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l yasalishi",
+   "question": "Qaysi qatorda morfologik va kompozitsiya usulida yasalgan yasama fe’llar qatnashgan?",
+   "options": {
+    "A": "Daraxtlardagi sariq barglar to‘kilib tugalgan, yer yuzi o‘zining qishki sariq kiyimini kiygan edi.",
+    "B": "Xotin bu muqaddimani hazil gumon qilganligi uchun qiyqirib chapak chaldi.",
+    "C": "Hech qachon inson o‘ziga manfaat keltirmaydigan maqsadsiz biror harakat qilmaydi.",
+    "D": "Ular doimo bir-birini taqozo qiladi, bir-birining yashashi va rivojlanishiga yordam beradi."
+   },
+   "answer": "D) Ular doimo bir-birini taqozo qiladi, bir-birining yashashi va rivojlanishiga yordam beradi.",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_19",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l tahlili",
+   "question": "Berilgan gapda ishtirok etgan fe’llar haqidagi to‘g‘ri fikrni aniqlang. «Hasanali bekning yechinib yotishini kutib turardi, chunki uni yotqizib, yoqilgan shamni o‘zi bilan narigi hujraga olib chiqmoqchi edi.»",
+   "options": {
+    "A": "To‘rt xil nisbatdagi fe’llar qatnashgan.",
+    "B": "Sof fe’llar ikki xil mayl shaklida kelgan.",
+    "C": "Harakat nomi shaklidagi fe’llar ikki xil kelishik bilan qo‘llangan.",
+    "D": "Fe’lning uch xil vazifa shakllari qatnashgan."
+   },
+   "answer": "A) To‘rt xil nisbatdagi fe’llar qatnashgan.",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "fel_qorjovov_20",
+   "type": "test",
+   "bolim": "Fe’l so‘z turkumi: Fe’l shakllari",
+   "question": "Har uchala parchada ham ishtirok etgan fe’l shakllarini aniqlang. 1) Yurgil, dalalarga ketaylik, do‘stim, / Diqqinafas uyda yotmoq paytimas. / Oltin O‘zbekiston tuprog‘i bu kun / Bir pari faslning og‘ushida mast. 2) Shabnam shovullaydi bog‘lar qo‘ynida, / Salqin tuman ichra bo‘zarar tonglar. / Quyoshning erinchak yog‘dularida / Nafis yaltiraydi bargi xazonlar. 3) Yigitlar maktubin bitganda qondan, / Kelinlar firoqdan chekkanda yohu, / Uning ham panohi qaytmadi jangdan, / O‘n to‘qqiz yoshida beva qoldi u. 1) buyruq maylidagi fe’l; 2) harakat nomi; 3) sodda fe’l; 4) III shaxsdagi fe’l; 5) sof fe’l; 6) kelasi zamon fe’li",
+   "options": {
+    "A": "2, 4",
+    "B": "1, 6",
+    "C": "3, 5",
+    "D": "4, 6"
+   },
+   "answer": "C) 3, 5",
+   "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
   }
  ]
 }
