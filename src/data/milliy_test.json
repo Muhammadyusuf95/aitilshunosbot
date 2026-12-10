@@ -20602,6 +20602,2215 @@
   "manba": "Namunaviy test topshirig‘i (2) — “IQRO” jamoasi (“Milliy sertifikat: TESTLAYN”, S. Islomov, O. To‘lanboyev, J. Norqulov)",
   "javob_turi": "yechilgan",
   "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ 
+ {
+  "id": "ms_rash1_01",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Imloviy jihatdan to‘g‘ri yozilgan so‘zlar qatorini aniqlang.",
+  "options": [
+   "tabiy, eksport, shariat",
+   "inshoat, bunyot, ilhom",
+   "tana, novvoy, ixtisos",
+   "hirmon, kulgu, zehn"
+  ],
+  "correct_option_id": 2,
+  "explanation": "To‘g‘risi: tabiiy, inshoot, bunyod, xirmon. C qatoridagi so‘zlar to‘g‘ri.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_02",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapda imloviy xatoliklarning qaysi turlari kuzatilgan? «Har qanday matn badiiy adabiyotga mansub emas, chunki bunda so‘zlar faqat axborot yetkazish emas, balki badiiy estetik maqsadga hizmat qilishi kerak. Badiiy adabiyot insoniy kechinmalar va voqealarni bayon qilishdan ko‘ra, ularni jonli tasvirlar orqali ifoda etishga intiladi.» 1) unli va undosh harflar; 2) qo‘shib yoki ajratib yozish; 3) tutuq belgi; 4) chiziqcha bilan yozish.",
+  "options": [
+   "1, 2",
+   "2, 3",
+   "3, 4",
+   "1, 4"
+  ],
+  "correct_option_id": 3,
+  "explanation": "«hizmat» → xizmat (undosh), «badiiy estetik» → badiiy-estetik (chiziqcha).",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_03",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Ozor» so‘zining izohlaridan nechtasi to‘g‘ri? 1) sinonimi – sitam; 2) omonimi – ozor (ot); 3) antonimi – qulaylik; 4) ko‘chma ma’nosi – vahima.",
+  "options": [
+   "2 ta",
+   "1 ta",
+   "3 ta",
+   "4 ta"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Kalit bo‘yicha javob: 2 ta.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_04",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "O‘zaro ma’nodoshlik hosil qila oladigan so‘zlarni aniqlang.",
+  "options": [
+   "azob, jafo, zahmat",
+   "yaqin, qadrdon, qadrli",
+   "azobli, achchiq, alam",
+   "aybdor, yoziq, ayb"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Azob, jafo, zahmat – bir turkumdagi sinonimlar; boshqa qatorlarda turkum yoki ma’no mos emas.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_05",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Qaysi gapda qo‘shimcha qo‘llash bilan bog‘liq xatolik kuzatilgan?",
+  "options": [
+   "Juda go‘zal gullar bog‘da ochildi, ularning ranglari kuzning barcha ranglarini o‘zida mujassam etgan.",
+   "Yuqori darajadagi bilimlarni olish juda muhim, chunki bu nafaqat individual rivojlanish, balki jamiyatning taraqqiyoti uchun ham zarurdir.",
+   "Qorong‘u tun tugagach, yarim qizil quyosh chiqdi, uni nurlari ostida paydo bo‘layotgan mo‘jizaviy manzaralar barchani o‘ziga rom etdi.",
+   "Davrada bayramona muhit hukmron edi: kimdir she’r o‘qir, kimdir qo‘shiq kuylardi."
+  ],
+  "correct_option_id": 2,
+  "explanation": "«uni nurlari» emas, «uning nurlari» (qaratqich kelishigi) bo‘lishi kerak.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_06",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Qaysi qatorda «olov» so‘zi «jo‘shqin» degan ma’noni bildirgan?",
+  "options": [
+   "Ular har tunda yondirilgan olov atrofida o‘z hikoyalarini aytishardi.",
+   "Qishda olov yoqish uyda iliqlik va qulaylik yaratadi.",
+   "Olov uchqunlari osmondan yaltirab turardi, bu manzara ko‘zgu kabi go‘zal edi.",
+   "Qishloqning eng olov bolasining ham unga kuchi yetmadi."
+  ],
+  "correct_option_id": 3,
+  "explanation": "«olov bola» – g‘ayratli, jo‘shqin bola (ko‘chma ma’no).",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_07",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Yozning issiq kunlarida, uzumlar pishganda, qishloqdagi barcha aholi yig‘ilib, bahoriy bayramni nishonlash uchun o‘zaro do‘stlikni rivojlantirib, bir-biriga yordam berish jarayonida, ko‘plab quvnoq xotiralar yaratishga harakat qildi.» Qo‘shimchalar haqida noto‘g‘ri mulohazani aniqlang.",
+  "options": [
+   "fe’ldan sifat yasagan qo‘shimchalar mavjud",
+   "so‘z yasovchi qo‘shimcha orqali fonetik o‘zgarish sodir bo‘lmagan",
+   "otning lug‘aviy shakl yasovchi qo‘shimchalari qatnashgan",
+   "gapda fe’lning vazifa shakl(lar)i qo‘shimchalari mavjud"
+  ],
+  "correct_option_id": 1,
+  "explanation": "«quvnoq» (quvon + -oq) yasalishida tovush tushgan – fonetik o‘zgarish bor.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_08",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapda ham ishtirok etgan fe’l shakllarini aniqlang: «Hayotning murakkabligi va go‘zalligi, zerikarli damlar o‘rtasida o‘zimizni topish kuchini beradi, shuning uchun har bir onni qadrlash va uni o‘zimiz uchun ma’noli qilishni unutmasligimiz lozim.» 1) buyruq mayli; 2) o‘timli fe’l; 3) birgalik nisbat; 4) yasama fe’l; 5) ko‘makchi fe’l.",
+  "options": [
+   "1, 2, 4",
+   "2, 5, 3",
+   "1, 5",
+   "2, 4"
+  ],
+  "correct_option_id": 3,
+  "explanation": "O‘timli: beradi, qadrlash; yasama: qadrlash (qadr + -la).",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_09",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«O‘qituvchi mavzu haqida gapirayotganda, o‘quvchilar uni e’tibor bilan tinglashdi.» Ko‘makchilar qanday mazmuniy munosabatni ifodalagan?",
+  "options": [
+   "mavzu va maqsad",
+   "birgalik va payt",
+   "tarz va payt",
+   "mavzu va tarz"
+  ],
+  "correct_option_id": 3,
+  "explanation": "«mavzu haqida» – mavzu, «e’tibor bilan» – tarz.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_10",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Birinchi marta maktabga kelganida, u saboq olmoq uchun juda hursand edi, chunki yangi narsalarni o‘rganish va do‘stlari bilan birga vaqt o‘tkazish imkoniyatini kutayotgan edi.» Gap haqida noto‘g‘ri hukmni toping.",
+  "options": [
+   "vositali to‘ldiruvchi fe’l kesimga tobelanishi kuzatilgan",
+   "gapda so‘z qo‘shilmasi ishtirok etgan",
+   "ko‘makchi orqali bog‘langan so‘z birikmasi mavjud emas",
+   "sifatlovchi aniqlovchining to‘ldiruvchiga tobelanishi kuzatilgan"
+  ],
+  "correct_option_id": 2,
+  "explanation": "«saboq olmoq uchun», «do‘stlari bilan» – ko‘makchili birikmalar bor.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_11",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "So‘zlarning mazmun va grammatik bog‘lanishi to‘g‘ri ko‘rsatilgan javobni aniqlang: «Hayotda har birimiz turli tajribalar va muammolarga duch kelamiz, lekin muhim bo‘lgan narsa, bu tajribalardan qanday saboq olishimizdir; har bir qiyinchilikni o‘zimiz uchun o‘sish imkoniyati sifatida qabul qilsak, o‘zimizni yanada kuchliroq va sabrliroq shaxsga aylantiramiz.»",
+  "options": [
+   "kuchliroq va sabrliroq, tajribalarga duch kelamiz, qiyinchilikni qabul qilsak",
+   "har birimiz, muhim narsa, saboq olishimizdir",
+   "o‘zimizni yanada, hayotda muammolarga, kuchliroq va sabrliroq",
+   "o‘zimiz uchun, tajribalardan saboq olishimizdir, duch kelamiz"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Teng bog‘lanish (kuchliroq va sabrliroq) va ikki tobe bog‘lanish to‘g‘ri berilgan.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_12",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Qaysi gaplarda tire bir xil punktuatsion qoida asosida qo‘yilgan? 1) Biz – yoshlar – millatning tayanchi, Vatanning ishongan yo‘llarimiz. 2) Toshkent – Andijon avtomobil yo‘li ta’mirdan chiqarilmoqda. 3) \"Gunohsiz bo‘lish mumkin emas, lekin yanada kamroq gunohkor bo‘lish mumkin\", – degan edi Tolstoy. 4) Tez yetib borishimiz kerak – shu. 5) Ulug‘bek rasadxonasida – bir paytlar bu yerdan turib ulug‘ bobomiz osmon ilmini o‘rgangan edi – katta ko‘lamda ta’mirlash ishlari boshlab yuborildi. 6) Veksel – qimmatbaho qog‘oz, pul qarz olganlik haqidagi tilxat, qarz hujjatidir.",
+  "options": [
+   "1, 3",
+   "1, 2",
+   "2, 3",
+   "1, 5"
+  ],
+  "correct_option_id": 3,
+  "explanation": "1- va 5-gaplarda qo‘sh tire gap ichidagi izoh (ajratilgan bo‘lak / kiritma)ni ajratgan.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_13",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Jimjitlik» asari haqida to‘g‘ri hukmni toping.",
+  "options": [
+   "30 ming pora olib 12 yil qamalgan qahramon mavjud",
+   "Asarda yoshligida Urgutning Qora qishlog‘idan qiz olib qochgan obraz mavjud",
+   "Asarda bedarak yo‘qolgan cho‘ponning xotini doim eriga sodiq qoladi",
+   "Asarda uchta yetimlarni boqqan kampir obrazi mavjud emas"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Kalit bo‘yicha javob: B.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_14",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«O‘tkan kunlar» haqida to‘g‘ri bo‘lmagan javobni aniqlang.",
+  "options": [
+   "Kumushga taloq xatini Otabek yozmagan",
+   "Otabek va qutidorni dorning tagidan Kumush olib kelgan xat qutqaradi",
+   "Otabek va qutidorning qamalishiga sabab Otabek va Yusufbek hojining Azizbek haqidagi yolg‘on xatlari edi",
+   "Kumush Toshkentga kelgandan so‘ng qaynonasi yaxshi ko‘rib qoladi"
+  ],
+  "correct_option_id": 2,
+  "explanation": "Qamalishga Homid uyushtirgan soxta xat (tuhmat) sabab bo‘lgan, Otabek va Yusufbek hojining xatlari emas.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_15",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Oltin zanglamas» romani haqida to‘g‘ri hukmni toping.",
+  "options": [
+   "Jannat Adolat xolaga yoqmagani uchun eri bilan ajrashadi",
+   "Mirsalim insonsiz bo‘lishiga qaramay darsni juda yaxshi o‘tardi",
+   "Asarda Musharraf yaxshi ona timsolida namoyon bo‘lgan",
+   "Ayol bo‘lishiga qaramasdan frontda shifokor bo‘lib ishlagan obraz mavjud"
+  ],
+  "correct_option_id": 3,
+  "explanation": "Kalit bo‘yicha javob: D.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_16",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Kecha va kunduz» asaridagi mingboshining Zebiga uylanish sababi to‘g‘ri ko‘rsatilgan javobni aniqlang.",
+  "options": [
+   "merosxo‘r, ya’ni o‘g‘il ko‘rish",
+   "boy bo‘lish",
+   "Zebining ovozi chiroyli bo‘lgani bois",
+   "Xotinlarining qistovi bilan uylanadi"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Akbarali mingboshining xotinlaridan o‘g‘il farzandi yo‘q edi – u merosxo‘r ko‘rish uchun uylanadi.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_17",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Asrga tatigulik kun» asari qahramoni Sobitjon haqidagi xato hukmni toping.",
+  "options": [
+   "Mehrsiz farzand",
+   "Urf-odatlarni mensimaydigan yigit",
+   "Zamonaviy manqurt",
+   "Vafot etgan otasining nasihatiga amal qiladigan farzand"
+  ],
+  "correct_option_id": 3,
+  "explanation": "Sobitjon otasi Kazangapning vasiyatini mensimaydi, uni Ona-Bayitga dafn etishga qarshi chiqadi.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_18",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Tipratikanlar» matni: matn mazmuniga xos bo‘lmagan ma’lumotni aniqlang.",
+  "options": [
+   "Tipratikanlar dunyodagi qit’alarning naq yarmida istiqomat qiladi.",
+   "Ba’zida tipratikanlarni kichik sutemizuvchilar ham iste’mol qiladi.",
+   "Tipratikanlar o‘z tikanlarini mushaklari orqali boshqara oladigan hayvonlardandir.",
+   "Ular tunda harakatchanlikni oshiradigan va uzoq masofalarni bosib o‘tishga tayyor hayvonlardir."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Matnda aksincha: tipratikanlar ba’zan kichik sutemizuvchilarni iste’mol qilishi aytilgan.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_19",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Tipratikanlar» matni: matn mazmunida aks etgan ma’lumotni aniqlang.",
+  "options": [
+   "Tipratikanlar yopiq va torroq joyda yashashsa ham, ularning vazni 1,5 kg dan oshmaydi.",
+   "Tabiatga foydasi ko‘pligi tipratikanlarni ehtiyot qilinib kelinayotganiga dalil sifatida ko‘riladi.",
+   "Uy sharoitidagi ma’lum sabablar, tabiatga foydasi bu hayvonlarni yovvoyi sharoitda yashashini talab qiladi.",
+   "Tipratikanlar bo‘yicha tadqiqotlarning yakunlanishi ularni saqlab qolishni talab qiladi."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Uyda maxsus sharoit talab etilishi va tabiatda ko‘proq foyda keltirishi IV qismda aytilgan.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_20",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Tipratikanlar» matni: tipratikanlarning o‘ziga xos xususiyatlaridan qaysi biri xato berilgan?",
+  "options": [
+   "Yovvoyi hayotda yashash orqali ekologik tizimga ko‘proq foyda berishi mumkin.",
+   "Ushbu hayvonlar kamayib borishiga tabiiy sharoitlar katta sabab bo‘lib kelmoqda.",
+   "Tipratikanlar yer unumli bo‘lishini ham ta’minlashi mumkin.",
+   "Ular o‘zini o‘zi tabiiy himoya qilish mexanizmiga ega hayvonlardir."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Kamayishiga asosan inson omili (yo‘l-transport, kimyoviy moddalar, yashash joylarining qisqarishi) sabab.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_21",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Tipratikanlar» matni: matnda aks etmagan ma’lumotni aniqlang.",
+  "options": [
+   "Tipratikanning tikanlari kuchli bo‘lish bilan bir qatorda egiluvchan hamdir.",
+   "Tipratikanlar oziqlanish manbasi ko‘pligi bilan ham ajralib turadi.",
+   "Tipratikanlar erkin harakatlarni boshlash uchun ularga bir necha hafta kerak bo‘ladi.",
+   "Kuchli hid bilish va eshitish qobiliyati ularga dushmandan ogohlantirish bilan bir qatorda yangi oziqlarni izlash imkonini beradi."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Matnda hid va eshitish faqat oziqni sezish uchun deyilgan, dushmandan ogohlantirish aytilmagan.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_22",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Tipratikanlar» matni: ajratilgan qismlarning qaysi biri(lari)da tipratikanlarning tikanlari va ularning xususiyatlari haqida ma’lumot berilgan?",
+  "options": [
+   "I, II",
+   "IV, V",
+   "I, II, IV",
+   "III, IV"
+  ],
+  "correct_option_id": 2,
+  "explanation": "I (zich tikanlar himoya qiladi), II (tikanlar xususiyati), IV (yosh tipratikanlar yumshoq tikan bilan tug‘iladi).",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_23",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Abdulla Qahhorning «O‘g‘ri» hikoyasi: asarning umumiy mazmuniga xos bo‘lgan ma’lumotni toping.",
+  "options": [
+   "Birgina ho‘kizning o‘g‘irlanishi orqali jamiyatdagi oddiy odamlar hayoti qanday holatda ekani, yuqoridagilarning qay darajada razil va beparvo ekani ochib berilgan.",
+   "O‘g‘irlik insonga ziyon yetkazishi hamda beparvo bo‘lmagan yuqoridagilarning izlanishi bayon qilingan.",
+   "Insonning o‘z mulkiga bee’tibor bo‘lishi nimalarga olib kelishi yoritilgan.",
+   "Boy va saxiy insonlar jamiyatda ko‘p, ammo ular o‘zlarini oshkor qilmasligi yoritilgan."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Amaldorlar Qobil boboni shilib, yordam bermaydi – tuzum illatlari fosh etiladi.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_24",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Abdulla Qahhorning «O‘g‘ri» hikoyasi: «Bu odam ellikboshi bo‘lish uchun ozmuncha pul sochganmi?» jumlasidan anglashilgan ma’noni toping.",
+  "options": [
+   "Mingboshining o‘z lavozimiga kelgucha to‘kkan terlarini ochib berish ma’nosida qo‘llangan.",
+   "Lavozimlarga zahmat va izlanish orqali erishishga ishora qilingan.",
+   "Korrupsiya va tanishchilik yuqori cho‘qqida ekaniga va bu holat doim yuz bergani uchun oddiy holdek ta’riflangan.",
+   "Xursandlik alomati sifatida berilgan mablag‘ malol kelmasligiga ishora qilingan."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Lavozim pul bilan sotib olinishi va buning odatiy holga aylangani ko‘rsatilgan.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_25",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Abdulla Qahhorning «O‘g‘ri» hikoyasi: ellikboshi haqida noto‘g‘ri hukmni toping.",
+  "options": [
+   "Yo‘qolgan narsani oq podsho hududidan chiqib ketmagan bo‘lsa, topilishiga qat’iy ishongan va jamiyatda adolatni saqlashga uringan shaxs.",
+   "Jinoyatga beparvo bo‘lgan va cholga sidqidildan yordamlashmagan obraz.",
+   "O‘zining qaynotasi orqali cholga «shirin» yordam ko‘rsatgan qahramon.",
+   "Asardagi dastlabki «oldi-berdi»larni boshlab bergan shaxs."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Ellikboshi adolatni emas, o‘z manfaatini o‘ylaydi – pul olib, ishni amin va pristavga oshiradi.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_26",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Abdulla Qahhorning «O‘g‘ri» hikoyasi: «kichkinagina» so‘zi bilan ajratilgan jumlada qanday ma’no mavjud? («...ikkita ho‘kiz berdi, lekin «kichkinagina» sharti bor. Bu shart kuzda ma’lum bo‘ladi...»)",
+  "options": [
+   "Kinoya",
+   "Achinish",
+   "Soddalik",
+   "Taajjub"
+  ],
+  "correct_option_id": 0,
+  "explanation": "«Kichkinagina» shart aslida og‘ir sharoitli qarz – kinoya.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_27",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Abdulla Qahhorning «O‘g‘ri» hikoyasi: Qobil bobo obraziga berilgan qaysi hukm to‘g‘ri?",
+  "options": [
+   "Ho‘kizi o‘g‘irlanganligini yurtning zodagonlaridan ko‘rgan obraz.",
+   "Ho‘kizining o‘rnini bosuvchi narsalar borligiga qaramasdan, uni izlashga bor kuchi bilan kirishgan qahramon.",
+   "Jinoyatni hamma bilishi uchun ovozini ko‘targan va ellikboshiga yig‘lab ham bergan shaxs.",
+   "Uchta tovuqni sovg‘a tariqasida berishga rozi bo‘lgan qahramon."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Qobil bobo pristavga uchta tovuq olib boradi.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_28",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Ogahiyning «Dema ul chehrayi gulrang uzra chashmi jodudur...» g‘azali matla’si to‘g‘ri izohlangan qatorni belgilang. (Dema ul chehrayi gulrang uzra chashmi jodudur, / Xo‘tan gulzori ichra jilvagar sarmast ohududur.)",
+  "options": [
+   "Yorning yuzlarini gulrang, ko‘zlarini jodu dema, u aslida ohudek bo‘lib turgan Xo‘tan saroyidir.",
+   "Uning gulrang yuzidagini sehr qiluvchi ko‘zlardir demagin, aslida, ular Xo‘tan gulzorida jilva qiluvchi sarmast ohudirlar.",
+   "Yor yuzini gulrang dema, aslida, sehrlovchi ko‘zdir. Xo‘tan gulzori bir tomon, jilva qiladigan ohular bir tomon.",
+   "Gulrang chehradagi sehrlovchi ko‘zlar, sizlar hech narsa demang, chunki mening yozim Xo‘tan gulzoridagi eng jilvagar ohudir."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Yor ko‘zlari Xo‘tan gulzoridagi sarmast ohuga o‘xshatilgan.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_29",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Ogahiyning «Dema ul chehrayi gulrang uzra chashmi jodudur...» g‘azalida quyidagi qaysi o‘xshatish mavjud?",
+  "options": [
+   "Yorning yuzi ohuga o‘xshatilgan",
+   "Nazarni jon baxshida qiladigan deya ta’riflangan",
+   "Kipriklarini jon oluvchi o‘qqa qiyoslanishi",
+   "Yorning jamoli ko‘zguga qiyoslangan"
+  ],
+  "correct_option_id": 2,
+  "explanation": "7-bayt: mujgon (kiprik) – jonsiton o‘qlar.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_30",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Ogahiyning «Dema ul chehrayi gulrang uzra chashmi jodudur...» g‘azalida qaysi badiiy san’at(lar) mavjud emas? 1) Talmih – afsona, hikoya qahramonlari, payg‘ambar, farishta, joy nomlariga ishora. 2) Ishtiqoq – bir o‘zakdan hosil bo‘ladigan bir nechta so‘zni qo‘llash. 3) Ruju’ – oldingi fikrdan voz kechib, keyin uni kuchliroq ifodalash. 4) Sifatlash (epitet) – narsaning o‘ziga xos xususiyatini obrazli tavsiflash.",
+  "options": [
+   "2, 3",
+   "faqat 3",
+   "1, 4",
+   "3, 4"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Kalit bo‘yicha javob: faqat 3. G‘azalda talmih (Xo‘tan, Eram), sifatlash bor.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_31",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Ogahiyning «Dema ul chehrayi gulrang uzra chashmi jodudur...» g‘azali baytlari to‘g‘ri tahlil qilingan qatorni belgilang.",
+  "options": [
+   "5-bayt: Har damda labidan dilkash so‘z vujudga keladi, go‘yo quttichadan juda ham ko‘p marvaridlar sochilganidek.",
+   "3-bayt: Tiniq yuziga osmondan yog‘ayotgan tomchi terlar ziynat berayapti va tiniq suvlar tarovat beradigan Eram gulzoridek har yonga nozlanib oqmoqda.",
+   "2-bayt: Qoshi va ko‘zi bir birini ov qilayotgan qushlarga o‘xshaydi, go‘yo ohu ustida uni ovlashga shaylangan ovchi qushlardir.",
+   "8-bayt: Go‘zal yuz fikri toza qalbimdan chiqmasa, tong otmaydi, negaki, go‘zallar jamoli aks ettirguvchi sof ko‘zgudir."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Yor labidan chiqqan nozik so‘zlar huqqadagi (qutichadagi) injular (marvaridlar)ga o‘xshatilgan.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_32",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Ogahiyning «Dema ul chehrayi gulrang uzra chashmi jodudur...» g‘azali: baytlarda aks etgan holatlar to‘g‘ri ko‘rsatilgan qatorni belgilang.",
+  "options": [
+   "1-bayt ijtimoiy-didaktik ruhda yozilgan",
+   "7-bayt falsafiy-didaktik ruhda bitilgan",
+   "4-baytda peyzaj namunasi mavjud",
+   "9-bayt didaktik ruhda bitilgan"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Kalit bo‘yicha javob: B.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_33",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapga mos sintaktik izohni toping: «Keling, u kunlarni qayta eslamaslikka harakat qilamiz?»",
+  "options": [
+   "atov gap",
+   "shaxsi noma’lum gap",
+   "kiritmali gap",
+   "ajratilgan bo‘lak",
+   "to‘liqsiz gap",
+   "undalmali gap"
+  ],
+  "correct_option_id": 2,
+  "explanation": "«Keling» – kirish so‘z vazifasida (kiritmali gap).",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_34",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapga mos sintaktik izohni toping: «Hayot. U insonni turli tomonlardan sinov qilish huquqiga ega bo‘lgan ajoyib jarayondir.»",
+  "options": [
+   "atov gap",
+   "shaxsi noma’lum gap",
+   "kiritmali gap",
+   "ajratilgan bo‘lak",
+   "to‘liqsiz gap",
+   "undalmali gap"
+  ],
+  "correct_option_id": 0,
+  "explanation": "«Hayot.» – atov gap.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_35",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapga mos sintaktik izohni toping: «Lingvistika – tilshunoslik hamma uchun birdek qiziqarli fandir.»",
+  "options": [
+   "atov gap",
+   "shaxsi noma’lum gap",
+   "kiritmali gap",
+   "ajratilgan bo‘lak",
+   "to‘liqsiz gap",
+   "undalmali gap"
+  ],
+  "correct_option_id": 3,
+  "explanation": "«tilshunoslik» – «Lingvistika»ni izohlovchi ajratilgan bo‘lak.",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_rash1_36",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Har ikkala izohga mos shakldosh so‘zni yozing: 1) uyquda vujudga keladigan sub’ektiv psixik hodisa, jarayon; 2) quyi tomon yo‘nalmoq, quyi sathdan joy olmoq.",
+  "answer": "tush",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_rash1_37",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapda qo‘llanishi lozim bo‘lgan tinish belgilarini ketma-ketlikda yozing: «Yaxshini yomon dema olising bo‘lsa ham yomonni yaxshi dema yaqining bo‘lsa ham»",
+  "answer": ", ; , .",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_rash1_38",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapda qaysi qo‘shimchaning qo‘llanishi bilan bog‘liq xatolik bor? «Vatanparvarlikning turlari ko‘p bo‘lsa ham, o‘z vatanini haqiqiy sevgan kishi shu vatanni ravnaqi uchun kurashadi.»",
+  "answer": "-ni (vatanni → vatanning)",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_rash1_39",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapdagi ajratilgan birlik turini aniqlang: «Shu kuni kechqurun, daladan qaytishda, qori Siddiqjonga hamroh bo‘lib qoldi.» (ajratilgan qism: «daladan qaytishda»)",
+  "answer": "ajratilgan bo‘lak",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_rash1_40",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Birinchi marta maktabga kelganida, u saboq olmoq uchun juda hursand edi, chunki yangi narsalarni o‘rganish va do‘stlari bilan birga vaqt o‘tkazish imkoniyatini kutayotgan edi.» a) Ajratilgan «o‘rganish» so‘zi qaysi so‘zga tobelanib bog‘langan? b) U bilan teng munosabatda bo‘lgan so‘z.",
+  "answer": {
+   "a": "imkoniyatini",
+   "b": "o‘tkazish"
+  },
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_rash1_41",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gaplarni grammatik jihatdan to‘g‘ri bog‘lang: 1) To‘g‘ri so‘z har narsadan yaxshi... 2) Yolg‘onchidan eshitilgan to‘g‘ri so‘z ham yoqimsizdir. a) Mos bog‘lovchi vosita; b) Mazmuniy munosabat.",
+  "answer": {
+   "a": "ammo",
+   "b": "zidlash"
+  },
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_rash1_42",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Ul parivash erur andoq nozik / Kim quyosh partavidur jismig‘a yuk.» a) Birinchi misradagi badiiy san’at; b) Shu san’at nomining ma’nosi.",
+  "answer": {
+   "a": "istiora",
+   "b": "qarz olish"
+  },
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_rash1_43",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Shikof emas buki ko‘ksumg‘a soldi tig‘ halok / Ki, joni xasta g‘amingdin yaqisin ayladi chok» a) Qofiyadosh so‘zlar raviysi; b) Raviyning joylashuviga ko‘ra qofiya turi.",
+  "answer": {
+   "a": "k",
+   "b": "muqayyad"
+  },
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_rash1_44",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Har kishikim topsa davron ichra joh-u e’tibor, / Kim aning zotida bedod-u sitam bo‘lg‘ay qilig‘. / Yaxshilig‘ gar qilmasa, bori yomonlig‘ qilmasa, / Kim yamonlig‘ qilmasa, qilg‘ancha bordur yaxshilig‘.» a) Qit’ada nima ulug‘langan? b) Nima qoralangan?",
+  "answer": {
+   "a": "yaxshilik qilish",
+   "b": "yomonlik qilish"
+  },
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_rash1_45",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Esse: ijtimoiy tarmoqlarning turi va imkoniyatlari kengayib bormoqda – ayrimlar buni ko‘plab salbiy oqibatlarga sabab deydi, ayrimlar esa turli imkoniyatlar eshigining ochilishi deb biladi. Munosabatingizni publitsistik uslubda bayon qiling.",
+  "answer": "Ijodiy yozma ish (publitsistik uslubda, 3 qismdan iborat esse)",
+  "manba": "Milliy sertifikat (10.09.2026) — “IQRO” onlayn ta’lim jamoasi (Rash testi – 1, aprel)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_asl1_01",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "To‘g‘ri yozilgan so‘zlar qatorini aniqlang.",
+  "options": [
+   "injener, taassuf, masshtab",
+   "iftixor, iqtidor, daxildor",
+   "bayon, faravon, rango-rang",
+   "kampozitor, tavsif, korxona"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Boshqalarida: daxldor, farovon, rang-barang, kompozitor bo‘lishi kerak.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_02",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "To‘g‘ri yozilgan so‘zlar qatorini aniqlang.",
+  "options": [
+   "mo‘l-ko‘lchilik, kundan kunga, rang-tus",
+   "avto-bekat, karvon saroy, o‘tqopi",
+   "ma’orif, e’tiqod, muqova",
+   "bo‘z-tuproq, shirinmiya, kilovatt-soat"
+  ],
+  "correct_option_id": 0,
+  "explanation": "To‘g‘risi: avtobekat, karvonsaroy, maorif, muqova, bo‘z tuproq.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_03",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "So‘zning muqobili xato berilgan javobni aniqlang.",
+  "options": [
+   "Negativ – haqorat",
+   "Rekommendatsiya – tavsiya",
+   "Abzas – xatboshi",
+   "Sotsial – ijtimoiy"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Negativ – salbiy; haqorat uning muqobili emas.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_04",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Nutqda o‘zaro ma’nodosh bo‘la oladigan so‘zlar qatorini aniqlang.",
+  "options": [
+   "mavj, to‘lqin, to‘fon",
+   "keskir, o‘tkir, sezgir",
+   "quruq, rasmiy, sovuq",
+   "shakl, hajm, sig‘im"
+  ],
+  "correct_option_id": 2,
+  "explanation": "«quruq (muomala)», «rasmiy», «sovuq (munosabat)» – nutqda ma’nodosh bo‘la oladi.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_05",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapdagi qo‘shimcha qo‘llash bilan bog‘liq xatolikni aniqlang: «Chin do‘st — qo‘lingizni ushlab turib, yuragingizni his qiladigan odamdir. U sizni har qanday holatingizda ham tushunib, og‘ir damlarda yoningizda turadi va hech qachon yolg‘iz qoldirmaydi.»",
+  "options": [
+   "Tushum kelishigi o‘rnida qaratqich kelishigini qo‘llash lozim.",
+   "Orttirma nisbat qo‘shimchasi xato qo‘llangan.",
+   "O‘zlik nisbati qo‘shimchasi bilan bog‘liq imloviy xatolik mavjud.",
+   "Kesimlik qo‘shimchasi xato qo‘llangan."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Ega va ot kesim orasida tire bor ekan, «odamdir»dagi -dir ortiqcha (kesimlik qo‘shimchasi xato).",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_06",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Qaysi gapda uslubiy xato qo‘llangan so‘z mavjud?",
+  "options": [
+   "Qonunchilikka ko‘ra pul mablag‘larini naqdlashtirish yoki bir kartadan boshqa kartaga o‘tkazish uchun vositachilik haqi undiriladi.",
+   "Elektron to‘lovlar bank kartalari, to‘lov talabnomalari, mobil hamyonlar yordamida to‘lov qilinadi.",
+   "Ma’lumki, har qanday elektron to‘lov to‘lov tizimining subyektlari o‘rtasida tuzilgan shartnomalar asosida amalga oshiriladi.",
+   "Naqd pul shaklidagi to‘lovlarni amalga oshirish oson, ammo hozirda to‘lovlarni elektron amalga oshirish ham ancha qulay."
+  ],
+  "correct_option_id": 1,
+  "explanation": "«to‘lovlar ... to‘lov qilinadi» – so‘z takrori va g‘aliz qurilish; «amalga oshiriladi» bo‘lishi kerak.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_07",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Hamma uchun vijdon erkinligi kafolatlanadi. Har kim xohlagan dinga e’tiqod qilish yoki hech qaysi dinga e’tiqod qilmaslik huquqiga ega. Diniy qarashlarni majburan singdirishga yo‘l qo‘yilmaydi.» Morfem tarkibi haqidagi hukmlardan nechtasi to‘g‘ri? 1) Asosga yangi ma’no beruvchi qo‘shimchalarning ketma-ket qo‘shilishi kuzatilgan. 2) Ikki xil usulda so‘z yasalishi kuzatilgan. 3) Yordamchi fe’lni so‘z yasovchi qo‘shimcha bilan almashtirish mumkin. 4) Ko‘makchini kelishik qo‘shimchasi bilan almashtirish mumkin. 5) To‘rt xil turkumga oid so‘z yasovchi qo‘shimcha ishtirok etgan.",
+  "options": [
+   "ikkitasi",
+   "uchtasi",
+   "to‘rttasi",
+   "beshtasi"
+  ],
+  "correct_option_id": 2,
+  "explanation": "Kalit bo‘yicha javob: to‘rttasi.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_08",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Davlat fuqarolarning ekologik huquqlarini ta’minlash va atrof-muhitga zararli ta’sir ko‘rsatilishiga yo‘l qo‘ymaslik maqsadida shaharsozlik faoliyati sohasida jamoatchilik nazoratini amalga oshirish uchun shart-sharoitlar yaratadi.» Fe’l shakllari haqida nechta hukm to‘g‘ri? 1) Sodda yasama fe’l; 2) Qo‘shma fe’l; 3) Ko‘makchi fe’l; 4) Bo‘lishsiz fe’l; 5) Uch xil nisbatdagi fe’l.",
+  "options": [
+   "ikkitasi",
+   "uchtasi",
+   "to‘rttasi",
+   "beshtasi"
+  ],
+  "correct_option_id": 2,
+  "explanation": "Kalit bo‘yicha javob: to‘rttasi.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_09",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Raqamlangan so‘zlarni qaysi bog‘lovchilar bilan bog‘lash mumkin? «Chindan ham buyuklik [1] purviqor tog‘larda, [2] azim daryolarda, balki o‘zligini anglagan, ammo kamtarlikni libos qilgan inson qalbida yashaydi.»",
+  "options": [
+   "yo…, yo…",
+   "goh…, goh…",
+   "hamda",
+   "na…, na…"
+  ],
+  "correct_option_id": 3,
+  "explanation": "«na purviqor tog‘larda, na azim daryolarda, balki...» – inkor.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_10",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapning sintaktik tahliliga oid to‘g‘ri hukm: «Bilmaganidan bilishga intilmaslik – ayb, ammo bilgan xatolarini bila turib tuzatmaslik gunohdir.»",
+  "options": [
+   "Ravish holi ot kesimga to‘g‘ridan to‘g‘ri tobelangan.",
+   "Sabab holini tobelantirgan ega mavjud",
+   "Gapda kesimning ifodalanishiga ko‘ra ikki turi qo‘llangan.",
+   "Vositasiz to‘ldiruvchi holga tobelangan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "«Bilmaganidan» (sabab holi) ega vazifasidagi «intilmaslik»ka tobelangan.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_11",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Bu qadimiy obida temuriylar hukmronligi davrida qayta tiklangan edi.» Qaysi javobda xato ma’lumot berilgan?",
+  "options": [
+   "Fe’lning fe’lga tobelanishi kuzatilgan.",
+   "Qaralmish bevosita kesimga tobelangan.",
+   "Yasama so‘zning yasama so‘zga tobelanishi bilan bog‘liq otli birikma qatnashgan.",
+   "Ham tobe, ham hokim bo‘lak vazifasini bajargan ot qatnashgan."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Kalit bo‘yicha javob: A.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_12",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Misralardagi tinish belgisi bilan bog‘liq xatolikni aniqlang: «Dunyoning tilagi – samari ham biz – / Aql ko‘zin qorasi – javhari ham biz. / To‘garak jahonni uzuk deb bilsak, / Shaksiz, uning ko‘zi – gavhari ham biz.»",
+  "options": [
+   "Bog‘lovchisiz qo‘shma gaplar orasidagi tinish belgisi xato qo‘llangan.",
+   "Ajratilgan bo‘lakdan oldin kelgan tinish belgisida xatolik mavjud.",
+   "Kiritmani ajratishda tinish belgisidan noo‘rin foydalanilgan.",
+   "Ega va ot kesim o‘rtasidagi tinish belgisi tushib qolgan."
+  ],
+  "correct_option_id": 0,
+  "explanation": "1-misra oxiridagi tire o‘rniga vergul yoki nuqtali vergul bo‘lishi kerak.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_13",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Oq kema» asaridan parcha (Mo‘min chol haqida: «...Ammo tillani tekin tarqatishganda hech kim uchun qadri qolmaganidek, uning jonbozligi qadriga ham hech kim yetmasdi...»). To‘g‘ri mulohazani aniqlang.",
+  "options": [
+   "Tillani tekin tarqatish o‘sha vaqtlarda urf bo‘lgani uchun uning qadri tushib ketgan edi.",
+   "Mo‘min chol zamondan ortda qolgani uchun uni hech kim mensimasdi.",
+   "Yoshlar orasida keksalarga hurmatning susayishi ta’kidlanadi.",
+   "Odamlarning samimiylik, soddalik va jonbozlik kabi ulug‘ insoniy tuyg‘ularni mensimay qo‘ygani tanqid ostiga olingan."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Mo‘minning beg‘araz yaxshiligi qadrsizlanadi – odamlarning loqaydligi tanqid qilinadi.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_14",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Kecha va kunduz» asaridan parcha: «Hali ham ko‘p qimmatbaho narsalarni berding, Miryoqub... O‘tgan yil bir tarix kitobi bergan eding, u to‘g‘rida Petrograddagi kattakon majmualarga maqolalar yozdim...» To‘g‘ri mulohazani aniqlang.",
+  "options": [
+   "Mahalliy xalq yutuqlaridan boshqa millatlar ham bahramand bo‘layotgani ochib berilgan.",
+   "Miryoqubning ilmga rag‘bati qalamga olingan.",
+   "Qo‘lyozmalarni qadrlaydigan g‘arblik ilmparvarlar holati ko‘rsatilgan.",
+   "Bosqinchilarning mahalliy qo‘lyozmalarni talon-toroj qilib, mamlakatdan olib chiqib ketgani bayon etilgan."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Mahalliy qo‘lyozmalar Miryoqub orqali bosqinchi amaldorga o‘tib, chet elga ketmoqda.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_15",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Temir xotin» asaridan parcha (Alomat Qo‘chqorga: «...Esingizni tanibsizki, tinmay mehnat qilasiz, lekin hech biringiz ikki bo‘lmaydi... Ertalabdan kechgacha chumoliday g‘imir-g‘imir qilasiz-u, rohatini ko‘rmaysiz...»). To‘g‘ri mulohazani aniqlang.",
+  "options": [
+   "Qo‘chqor timsolida dangasa, loqayd insonlar ko‘rsatilgan.",
+   "To‘xtovsiz mehnat qiladigan, ammo bu mehnatning rohatini ko‘ra olmayotgan millatning fojeaviy taqdiri ochib berilgan.",
+   "O‘sha vaqtlarda neylon ko‘ylak urf bo‘lgani keltirilgan.",
+   "Mehnatkash odamning xizmatlari munosib taqdirlanishi qalamga olingan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Alomat Qo‘chqorning tinimsiz, ammo samarasiz mehnatini ko‘rsatadi.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_16",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Evrilish» asaridan parcha (Gregor divan ostiga o‘rmalab, tunni ochlik, g‘am-fig‘on va alg‘ov-dalg‘ov umidlarda o‘tkazadi). Qahramon holati haqida to‘g‘ri mulohazani aniqlang.",
+  "options": [
+   "Qahramonning hayoti asta-sekin zulmat tomon og‘ayotganini his qilgan holda, yolg‘izlik, qo‘rquv va o‘zini past tutish hissi bilan iztirob chekayotgan ruhiy holati tasvirlangan.",
+   "Vaziyatni sovuqqonlik bilan baholab, kelajakka aniq reja tuzayotgan holat aks ettirilgan.",
+   "Vaziyatni yengish uchun faol choralar izlayotgan inson holati ko‘rsatilgan.",
+   "Atrofga befarq, hissiy jihatdan loqayd kechinmalar ochib berilgan."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Gregor qo‘rquv, yolg‘izlik va itoatkorlik hissi bilan azoblanadi.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_17",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Abdulla Oripovning «Har nechuk» she’ri («...Kimo‘zar o‘ynasang toshbaqa bilan, / Bo‘yningga olursan unga tenglikni. / Dunyoning ishlari shunaqa ekan, / Har nechuk odat qil fe’li kenglikni.») mazmuniga oid to‘g‘ri hukmni aniqlang.",
+  "options": [
+   "Har qanday vaziyatda haqiqatni yuzga shartta aytish.",
+   "Saviyasi past kimsalar bilan bahslashib, ustunlikni isbotlash.",
+   "Atrofdagilarning imkoniyati va tabiatini to‘g‘ri baholab, mayda gap-so‘zlarga e’tibor bermaslik.",
+   "Faqat yuqori martabali insonlar bilan muloqotda bo‘lish."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Shoir har kimdan imkoniyatiga yarasha kutishni va fe’li keng bo‘lishni maslahat beradi.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_18",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Teleskop» matni: matn mazmuniga oid to‘g‘ri ma’lumotni aniqlang.",
+  "options": [
+   "Quyosh sistemasidagi sayyoralar teleskop ixtiro etilgandan so‘nggina kashf qilina boshlagan.",
+   "Olimlar «Xabbl» teleskopini ta’mirlash vaqtida uning tarkibiy tuzilishini o‘zgartirishga majbur bo‘lishgan.",
+   "Uilyam Gershel teleskopdan foydalangan ilk olim hisoblangan.",
+   "Galileo Galiley teleskop orqali Yupiter sayyorasini kashf etgan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Korreksiya tizimi uchun yuqori tezlikli fotometrdan voz kechilgan.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_19",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Teleskop» matni: matn mazmuniga oid to‘g‘ri ma’lumotni aniqlang.",
+  "options": [
+   "Gershelgacha odamlar Uran haqida hech qanday tasavvurga ega bo‘lmagan.",
+   "Teleskop yangi osmon jismlarini kashf etish bilan birga, ilgari noto‘g‘ri talqin qilingan obyektlarni qayta tushunish imkonini ham bergan.",
+   "Gershelning Uranni kashf etishi astronomiyada tub burilish yasagan.",
+   "«Xabbl» osmon jismlarini Yer sathidan kuzatuvchi mukammal teleskop."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Uran avval xira yulduz deb o‘ylangan, Somon yo‘li alohida yulduzlarga ajralgan.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_20",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Teleskop» matni: matn mazmuniga oid noto‘g‘ri ma’lumotni aniqlang.",
+  "options": [
+   "Qadimgi olimlar sayyoralarning harakatlanish yo‘nalishini bilmaganliklari bois ularni yulduz sifatida talqin etishgan.",
+   "Qadimgi munajjimlar qo‘zg‘almas yulduzlarni turkumlarga birlashtirib, nom bergan va tasniflaganlar.",
+   "Teleskopning kashf etilishi Oy va Quyoshni chuqurroq tadqiq etishga zamin yaratdi.",
+   "Ilk teleskoplar inson ko‘ra oladigan diapazondagi axborotnigina o‘rganish imkonini bergan."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Matnda bunday sabab aytilmagan; harakatlanuvchi yulduzlar «sayr qiluvchi» deb atalgan.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_21",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Teleskop» matni: matn mazmuniga oid noto‘g‘ri ma’lumotni aniqlang.",
+  "options": [
+   "Qadimgi odamlar yulduz turkumlari yordamida yil fasllari va tabiat hodisalarining davriy takrorlanishini aniqlaganlar.",
+   "Galiley teleskop yordamida Yupiterning to‘rtta tabiiy yo‘ldoshini kuzatgan.",
+   "Uran bilan bir qatorda Yupiter ham aynan teleskop orqali kashf etilgan.",
+   "«Xabbl» optik tizimidagi nuqsonni tuzatish uchun maxsus korreksiya tizimi o‘rnatilgan."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Teleskopda kashf etilgan ilk sayyora Uran; Yupiter qadimdan ma’lum.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_22",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Teleskop» matni: matnning qaysi qismida uslubiy xatolikni yuzaga keltirgan gap mavjud?",
+  "options": [
+   "1",
+   "5",
+   "4",
+   "3"
+  ],
+  "correct_option_id": 2,
+  "explanation": "Kalit bo‘yicha javob: 4-qism.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_23",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "J. Sviftning «Gulliverning sayohatlari» (Lagado) parchasi: [1] qismda tasvirlangan holatga ko‘ra shahar va qishloq xo‘jaligi haqida qanday xulosa qilish mumkin?",
+  "options": [
+   "Yuqori darajada rivojlangan, odamlar farovon yashamoqda.",
+   "Jamiyatda tashqi harakat ko‘p bo‘lsa-da, amalda unumdorlik va natija yo‘q, hamma narsa tartibsiz va samarasiz.",
+   "Dehqonlar eski usullar bilan ishlashiga qaramay, hosildorlik barqaror.",
+   "Shahar aholisi asosan ilm-fan bilan shug‘ullanib, dalalarda ish kamaygan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Hamma shoshib ishlaydi, ammo natija yo‘q – dalalar bo‘sh, uylar nari-beri.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_24",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "J. Sviftning «Gulliverning sayohatlari» (Lagado) parchasi: [2] qismda muallif kuzatuvida qaysi holat kontrast sifatida berilgan?",
+  "options": [
+   "Myunodi an’anaviy usullar bilan boshqargan unumdor, tartibli yerlar bilan xayolparastlar tajribalari sabab natijasiz qolgan dalalar o‘rtasidagi keskin farq.",
+   "Shahar va qishloq yerlari unumdorligi o‘rtasidagi tafovut.",
+   "Myunodi va dehqonlar o‘rtasidagi ochiq mojaro.",
+   "Yerlarning tabiiy sharoiti va iqlim o‘zgarishlari bog‘liqligi."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Myunodi yerlari boshlanishi bilan manzara tubdan o‘zgaradi.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_25",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "J. Sviftning «Gulliverning sayohatlari» (Lagado) parchasi: [3] qismda Myunodi holati qanday g‘oyani ifodalaydi?",
+  "options": [
+   "O‘z qadriyatlariga sodiq qolib, jamiyat fikridan mustaqil yashaydi.",
+   "Jamiyat bosimidan qochib, saroy hayotidan voz kechadi.",
+   "Jamiyat talablariga moslashish uchun o‘z qadriyatlaridan asta-sekin voz kechishga majbur bo‘layotganini ko‘rsatadi.",
+   "Yangi g‘oyalarni faol targ‘ib qila boshlaydi."
+  ],
+  "correct_option_id": 2,
+  "explanation": "U malomatdan qo‘rqib, uyini qayta qurish va yangi usullarni qo‘llashni o‘ylaydi.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_26",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "J. Sviftning «Gulliverning sayohatlari» (Lagado) parchasi: [4] qismda «xayolparastlar akademiyasi» faoliyati orqali qanday asosiy g‘oya ifodalanadi?",
+  "options": [
+   "Ilm-fan rivoji faqat hayotdan uzilgan g‘oyalar orqali yuzaga keladi",
+   "Fan va texnika rivoji real hayot ehtiyojlariga tayanmaganda, katta va’dalarga qaramay jamiyatda tanazzul va tartibsizlik kuchayadi",
+   "Akademiyalar faqat matematika bilan shug‘ullanishi kerak",
+   "Ilmiy loyihalar har doim tez natija beradi"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Loyihalarning birortasi yakunlanmagan, mamlakat tashlandiq holga kelgan.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_27",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "J. Sviftning «Gulliverning sayohatlari» (Lagado) parchasi: [5] qismda tegirmon loyihasi orqali qanday asosiy g‘oya ifodalanadi?",
+  "options": [
+   "Amaliy tajriba va real sharoit hisobga olinmagan loyihalar odatda muvaffaqiyatsizlikka uchraydi va jamiyatda ishonchsizlikni kuchaytiradi.",
+   "Texnologik yangiliklar har doim an’anaviy usullardan ustun.",
+   "Myunodi loyihani muvaffaqiyatli yakunlaydi.",
+   "Tegirmon qurilishi faqat davlat aralashuvi bilan amalga oshiriladi."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Ish ikki yildan so‘ng to‘xtaydi, ayb Myunodiga to‘nkaladi.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_28",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Husayniyning «Nuqtayi xoling ajab yo‘q la’li xandon ustina...» g‘azali matla’si haqida to‘g‘ri hukmni aniqlang. (Nuqtayi xoling ajab yo‘q la’li xandon ustina, / Kim bo‘lur bir qatra doim obi hayvon ustina.)",
+  "options": [
+   "Baytda xolning nuqtaday kichikligi litota san’atini hosil qilgan.",
+   "Yorning so‘zlari obi hayvon ustidagi tomchiga qiyoslangan.",
+   "Yor labi ustidagi nuqtadek xol husni ta’lil san’atini vujudga keltirgan.",
+   "La’l so‘zi orqali yor so‘zlari nazarda tutilgan."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Kalit bo‘yicha javob: A.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_29",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Husayniyning «Nuqtayi xoling ajab yo‘q la’li xandon ustina...» g‘azali 2-bayti haqida xato hukmni aniqlang. (Hajrin o‘qi to tikilmish ko‘ngluma, ey qoshi yo, / La’lgun ashkimga o‘xshar xori mujgon ustina.)",
+  "options": [
+   "Yorning qoshlari kamonga qiyoslangan.",
+   "Ko‘ngilga qadalgan hajr o‘qi kiprik ustidagi qonli yoshga qiyoslangan.",
+   "Baytda nido san’ati orqali yorga murojaat qilingan.",
+   "Yorning kipriklari oshiq qonini to‘kishi tashxis san’atini vujudga keltirgan."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Baytda kiprik qon to‘kishi haqida gap yo‘q; qonli yosh kiprik ustidagi tikanga o‘xshatilgan.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_30",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Husayniyning «Nuqtayi xoling ajab yo‘q la’li xandon ustina...» g‘azali 4-bayti haqida xato hukmni aniqlang. (Ey sabo, qonlik ko‘zumga ko‘yidin yetkur g‘ubor, / Rasm erur tufroq to‘kmak doimo qon ustina.)",
+  "options": [
+   "Baytda oshiqning saboga murojaati aks ettirilgan.",
+   "Baytda tamsil san’atining chiroyli namunasi aks etgan.",
+   "Oshiq shamoldan o‘z ustiga tuproq sochishni so‘raydi.",
+   "Baytda qon to‘kilgan yerga tuproq sochish an’anasi keltirilgan."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Oshiq qonli ko‘ziga yor ko‘yining g‘uborini (tuprog‘ini) yetkazishni so‘raydi.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_31",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Husayniyning «Nuqtayi xoling ajab yo‘q la’li xandon ustina...» g‘azali mazmuniga oid qaysi ma’lumot to‘g‘ri?",
+  "options": [
+   "Yorning sochlari alliteratsiya san’ati orqali tasvirlangan.",
+   "Yor lablarining g‘amlari sababli oshiq jismi qurigan xasga qiyoslangan.",
+   "Ko‘ngil choklarining davosi uchun ishq tig‘ini hozirlamoq lozimligi keltirilgan.",
+   "Yorning kipriklari oshiq holiga hasrat qilishi mavjud."
+  ],
+  "correct_option_id": 1,
+  "explanation": "6-bayt: notavon jism obi hayvon ustiga tushgan xoshok (xas)ka o‘xshatilgan.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_32",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Husayniyning «Nuqtayi xoling ajab yo‘q la’li xandon ustina...» g‘azali maqta’si haqida noto‘g‘ri hukmni toping. (Ey Husayniy, yor kelsa naqdi jon aylay nisor, / El sochiq sochkan kibi dilxoh mehmon ustina.)",
+  "options": [
+   "Oshiq yor uchun jonini berishga ham tayyor.",
+   "Baytda xalqimizning mehmon ustidan sochiq sochish an’anasi haqida so‘z boradi.",
+   "Yor ko‘ngilga yaqin mehmonga qiyoslangan.",
+   "Oshiq tashrifidan xursand yorning sochiq sochishi keltirilgan."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Sochiq sochuvchi – oshiq (jonini nisor qiladi), yor emas.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_33",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapga mos sintaktik izohni toping: «Boshginamga ag‘anagan katta tog‘lar, alvido! / Men ketarman hasratlanib ruhi sog‘lar, alvido!»",
+  "options": [
+   "atov gap",
+   "umumlashtiruvchi bo‘lak",
+   "so‘z-gap",
+   "ajratilgan bo‘lakli gap",
+   "ritorik so‘roq gap",
+   "shaxsi noma’lum gap"
+  ],
+  "correct_option_id": 2,
+  "explanation": "«alvido!» – so‘z-gap.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_34",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapga mos sintaktik izohni toping: «Yigitning paltosi... Yo‘q, yodimda yo‘q... / Aniq, ko‘m-ko‘k edi qizning paltosi...»",
+  "options": [
+   "atov gap",
+   "umumlashtiruvchi bo‘lak",
+   "so‘z-gap",
+   "ajratilgan bo‘lakli gap",
+   "ritorik so‘roq gap",
+   "shaxsi noma’lum gap"
+  ],
+  "correct_option_id": 0,
+  "explanation": "«Yigitning paltosi...» – atov gap.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_35",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapga mos sintaktik izohni toping: «Fazilatim, kam ila ko‘stim / Sizga ma’lum, olmoq kerak tan. / O‘zim mergan bo‘lmagach, do‘stim, / Kimlarningdir otgan o‘qiman.»",
+  "options": [
+   "atov gap",
+   "umumlashtiruvchi bo‘lak",
+   "so‘z-gap",
+   "ajratilgan bo‘lakli gap",
+   "ritorik so‘roq gap",
+   "shaxsi noma’lum gap"
+  ],
+  "correct_option_id": 5,
+  "explanation": "Kalit bo‘yicha javob: F.",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan"
+ },
+ {
+  "id": "ms_asl1_36",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Berilgan ma’nolarga mos shakldosh iborani toping: 1) me’yoriga keldi, avvalgi holatiga qaytdi; 2) payini poyladi, ta’qib qildi.",
+  "answer": "iziga tushmoq",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_asl1_37",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapdagi tinish belgisi xatosini toping va to‘g‘rilang ([Xato] → [To‘g‘ri]): «...Shunda ikkinchisi do‘stining yelkasiga qo‘lini qo‘yib, Albert Eynshteynning mashhur gapini eslatdi; “Xatoga yo‘l qo‘ymagan inson hech qachon yangi narsani sinab ko‘rmagan bo‘ladi”.»",
+  "answer": "; → :",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_asl1_38",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Qo‘shimchasi xato qo‘llangan so‘zni to‘g‘rilab yozing: «Yangi loyiha doirasida tuzilgan reja, tanlangan mutaxassislar va samarali foydalangan resurslar tufayli kutilgan natijaga erishildi.»",
+  "answer": "foydalanilgan",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_asl1_39",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Qavs bilan ajratilishi kerak bo‘lgan kiritmani yozing: «Hayotimning shu davriga kelib o‘sha paytda men 9-sinf edim haqiqiy do‘st qanday bo‘lishini ilk bor anglab yetgan edim.»",
+  "answer": "o‘sha paytda men 9-sinf edim",
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_asl1_40",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Timsohning badani kuchli mushaklardan iborat bo‘lib, qalin terisi uni tashqi xavflardan himoya qiladi.» a) Uslubiy xato qo‘llangan so‘z; b) Shu so‘zni hokim so‘zga bog‘lab, birikma shaklida yozing.",
+  "answer": {
+   "a": "badan",
+   "b": "badani iborat"
+  },
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_asl1_41",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gaplarni grammatik jihatdan to‘g‘ri bog‘lang: 1) Shoirlik faqat inson kechinmalarini aks ettiruvchi san’at emas. 2) Qalbning eng nozik tuyg‘ularini so‘z orqali jonlantira oladigan kuchdir. a) Bog‘lovchi vosita; b) Mazmuniy munosabat.",
+  "answer": {
+   "a": "balki",
+   "b": "zidlik"
+  },
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_asl1_42",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Qadding \"alif\", qoshing \"nun\", og‘zing erur \"mim\", / Bu uch harf bilan \"nam\" bo‘ldi bu ko‘nglim.» a) Birinchi misrada a’zolarni arab harflariga o‘xshatish qaysi san’atni hosil qilgan? b) Ikkinchi misrada «nam» so‘zining hosil bo‘lishi qaysi san’at?",
+  "answer": {
+   "a": "kitobat",
+   "b": "istixroj"
+  },
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_asl1_43",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Ne nav’ etay faryodkim, sargashtayi dahr o‘ldim, / Orazing quyoshidin ayru bexud-u shahr o‘ldim.» a) «dahr», «shahr» so‘zlaridagi raviy; b) Raviyning o‘rniga ko‘ra qofiya turi.",
+  "answer": {
+   "a": "r",
+   "b": "muqayyad"
+  },
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_asl1_44",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Meni behol aylagan yor – oydurur, / Kim, aning vasli menga yoroydurur. / Gar visoli bo‘lmasa, ketar yerim / Yo Xuroson, yo Xito, yo Roydurur.» a) She’riy parcha janri; b) Janrni yuzaga keltirgan so‘z.",
+  "answer": {
+   "a": "tuyuq",
+   "b": "oydurur / yoroydurur (Roydurur)"
+  },
+  "manba": "Aprel imtihonida tushgan savollar — Asliddin Sabriddinov (ASL Ta’lim)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Barcha 1-44 savollar to‘liq yechildi"
+ },
+ {
+  "id": "ms_ust1_01",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Imloviy jihatdan to‘g‘ri yozilgan so‘zlar qatorini aniqlang.",
+  "options": [
+   "drammaturgiya, konservatoriya, tragediya",
+   "undan-bundan, yetar-yetmasdan, yer-yerida",
+   "yemasdan-ichmasdan, yep-yengil, yiqilaqo‘pa",
+   "ochiqdan-ochiq, kun-kunda, hozirjavob"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Xatolar: dramaturgiya, yiqila-qo‘pa, kundan-kunga.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_02",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Imlo qoidasiga ko‘ra to‘g‘ri yozilgan so‘zlar qatorini toping.",
+  "options": [
+   "Oliy Majlisining Raisi; Bosh Vazirning o‘rinbosari",
+   "\"Oltin yulduz\" medal; \"Matbaa a’lochisi\" nishoni",
+   "Fan va texnika davlat qo‘mitasi; Fanlar Akademiyasi",
+   "Oliy Sudining Raisi; O‘zbekiston Milliy tiklanish demokratik partiyasi"
+  ],
+  "correct_option_id": 1,
+  "explanation": "To‘g‘risi: Oliy Majlis raisi, Bosh vazir, Fanlar akademiyasi, Oliy sud raisi.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_03",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Qaysi javobdagi so‘z va uning izohi xato berilgan?",
+  "options": [
+   "Anketa – so‘rovnoma",
+   "Rekord – ko‘rsatgich",
+   "Partiya – firqa",
+   "Interval – oraliq"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Rekord – eng yuqori natija; «ko‘rsatgich» unga mos emas (to‘g‘ri yozilishi ham «ko‘rsatkich»).",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_04",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Qaysi javobda ma’nodosh bo‘la oladigan so‘zlar to‘g‘ri ko‘rsatilgan?",
+  "options": [
+   "dast, azat, tez",
+   "go‘l, sodda, oddiy",
+   "maroq, zavq, dam",
+   "rost, adl, tik"
+  ],
+  "correct_option_id": 3,
+  "explanation": "Rost (turmoq), adl (qaddi adl), tik – «to‘g‘ri, tik» ma’nosida o‘zaro ma’nodosh.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_05",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Mana hozir ona suratiga tikilarkan, uni ko‘rsatilarkan, ko‘p voqealarning shohidi bo‘lgan ajinlar, hech qachon kulmagan qisiq lablar, hasrat to‘la ko‘zlar Nizomjonga: “Bolaginam... Yomonga yondashma!” deyayotgandek.» Qo‘shimchalar xatoligi qanday bartaraf etiladi?",
+  "options": [
+   "Tushum kelishigi belgisiz qo‘llanilishi kerak.",
+   "Majhul nisbat qo‘shimchasini tiklash kerak.",
+   "O‘rin-payt kelishigi o‘rniga jo‘nalish kelishigi qo‘yilishi kerak.",
+   "So‘z yasovchi qo‘shimcha xatoligi tuzatilishi kerak."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Majhul nisbatdagi «ko‘rsatilarkan» bilan «uni» emas, belgisiz «u» qo‘llanadi. (Ishonch past – tekshiring.)",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_06",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Qaysi javobda uslubiy xatolik kuzatilgan?",
+  "options": [
+   "Uning taxminicha, bugun yomg‘ir aniq sharros quyadi.",
+   "Temuriylar davlati juda ko‘p yerlarni bazo‘r boshqargan.",
+   "Kompyuter savodxonligini oshirishda sizga ma’lumotlar kerak.",
+   "Ichkarida nimadir bir necha marta shirqillab buraldi va eshik ochildi."
+  ],
+  "correct_option_id": 0,
+  "explanation": "«taxminicha» va «aniq» ma’noviy jihatdan zid. (Ishonch o‘rtacha – tekshiring.)",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_07",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Bu yerga keluvchi hamma uning buyrug‘iga bo‘yinsunadi. Sho‘rlik kasallar “Do‘xtirxonaning eng kattasi shu bo‘lsa kerak”, deb o‘ylaydi. O‘zini tutishidan qoqsuyak egniga oq xalat tashlaganiga ham kamida o‘ttiz-qirq yillar bo‘lib qolgan-ov...» Hukmlardan nechtasi to‘g‘ri? 1) Ot yasovchi bilan shakldosh qo‘shimcha qatnashgan. 2) Bir o‘rinda affiksoid ishtirok etgan. 3) Yasama fe’l tarkibida lug‘aviy shakl yasovchi ishtirok etgan. 4) O‘zlashgan so‘z tarkibida ismlarning munosabat shakli qo‘shilgan. 5) Shart ma’nosidagi shart mayli qo‘shimchasi qatnashgan.",
+  "options": [
+   "bitta",
+   "uchta",
+   "to‘rtta",
+   "beshta"
+  ],
+  "correct_option_id": 2,
+  "explanation": "1 (keluvchi), 2 (-xona), 3 (tashlagan), 4 (do‘xtirxonaning) to‘g‘ri; «bo‘lsa kerak»dagi -sa shart ma’nosida emas.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_08",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Uchala parchada ham qatnashgan fe’l shakllarini aniqlang. 1-parcha: «E-e, yo‘q, oshna, yurak hozircha o‘zimizga ham kerak, deysizu qochasiz. Pastda yana darddoshingiz kampirga yo‘liqasiz.» 2-parcha: «Unisi ham xuddi shunday deganday tuyuladi sizga... bu so‘zlar birvarakayiga ikkala qulog‘ingizdan jaranglab kirganday bo‘ladi.» 3-parcha: «...gurziday mushtlarini asta-sekin yuqoriga havolatib turib, ...yana bir marta ikkala yelkangizga tushiradi.» Hukmlar: 1) ikkinchi shaxs fe’li; 2) xabar maylidagi fe’l; 3) yasama fe’l; 4) harakat nomi; 5) orttirma nisbatdagi fe’l; 6) o‘timli fe’l.",
+  "options": [
+   "1 va 6",
+   "2 va 3",
+   "4 va 5",
+   "5 va 6"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Har uchalasida xabar maylidagi fe’l (qochasiz, bo‘ladi, tushiradi) va yasama fe’l (yo‘liqasiz, jaranglab, havolatib) bor.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_09",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Ishiga qat’iyat bilan amal qiladiganlar esa sokin va vulqonli bo‘ladi, chunki ular shon-sharaf binosini va muvaffaqiyat timsollarini qurish bilan, shuningdek, mashg‘uldirlar.» «binosini» so‘zi qaysi so‘zga tobelangan?",
+  "options": [
+   "Shuningdek",
+   "mashg‘uldirlar",
+   "qurish bilan",
+   "timsollarini"
+  ],
+  "correct_option_id": 2,
+  "explanation": "«binosini qurish» – vositasiz to‘ldiruvchi harakat nomiga tobelangan.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_10",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Olis (tog‘li, cho‘lli) hududlarga yetar ekanman, xayolimga faqat bolalik keladi.» Qavs o‘rniga qaysi vositani qo‘yish mumkin?",
+  "options": [
+   "hamdan",
+   "ya’ni",
+   "yoki",
+   "shuningdek"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Qavs ichidagi so‘zlar «olis»ni izohlaydi – izohlovchi «ya’ni».",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_11",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Bu safar qizning o‘zi aytdi, sekin va beixtiyor aytdi, istar-istamas, ajablanib aytdi. Yo‘lak, ko‘chaga chiqaverishdagi kenggina chorburchak daxliz gavjum, hamma o‘zi bilan o‘zi ovora edi. To‘satdan izdihom oralab yaqinlashayotgan ko‘laga ko‘rindi, kimlar o‘zlarini chetga olishga ulgurishdi, Komron bilan Nozikning o‘rtasidan qushdek yelib o‘tdi-ketdi.» To‘g‘ri hukmni aniqlang.",
+  "options": [
+   "Ushbu parchada yasama qo‘shma ravish qatnashmagan.",
+   "Ushbu parchada turdosh otning to‘rt ma’no turi qatnashgan.",
+   "Ushbu parchada olmoshning uch ma’no turi qatnashgan.",
+   "Ushbu parchada otlashgan sifatdosh ravish holi vazifasida kelgan."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Parchada juft (istar-istamas) va yasama (beixtiyor) ravishlar bor, qo‘shma ravish yo‘q; olmoshlar to‘rt turda (bu, o‘zi, hamma, kimlar). (Ishonch o‘rtacha – tekshiring.)",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_12",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Quyosh botdi kecha tushdi, / Sokin shamol esdi, daraxtlar shivir-shivir qildi. / “Bugun nima o‘rgandik?” so‘radi o‘zimdan, / Va xayollarim yulduzlar orasida uchdi.» Tinish belgilari haqida to‘g‘ri hukmni aniqlang.",
+  "options": [
+   "Ergash va bosh gapni bog‘lashga xizmat qiladigan vergul tushib qolgan.",
+   "Bog‘lovchisiz qo‘shma gapni hosil qilgan tire tushib qolgan.",
+   "Ot kesim va ega orasida qo‘llangan tire tushib qolgan.",
+   "Muallif va ko‘chirma gap orasida qo‘llaniladigan ikki nuqta tushib qolgan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "«Quyosh botdi – kecha tushdi» (payt-natija munosabati) bog‘lovchisiz qo‘shma gapda tire kerak.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_13",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Oq kema» asaridan parcha (Mo‘min chaqqon haqida: «...Ammo tillani tekin tarqatishganda hech kim uchun qadri qolmaganidek, uning jonbozligi qadriga ham hech kim yetmasdi»). Mazmun qaysi javobda to‘g‘ri izohlangan?",
+  "options": [
+   "Insonlar orasida mehr-oqibat tuyg‘ularining yo‘qolib borishi tasvirlangan.",
+   "Insoniy fazilatlar jamiyat tomonidan yetarlicha baholanmasligi, qadrsizlanishi tasvirlangan.",
+   "Urf-odatlarga amal qilinmasligidan ranjiydigan cholning ayanchli holati ochib berilgan.",
+   "Jamiyat a’zolari orasidagi ijtimoiy tengsizlik aks ettirilgan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Mo‘minning beg‘araz yaxshiliklari qadrsizlanadi.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_14",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Onore de Balzakning «Sag‘ri teri tilsimi» asari qahramonlariga to‘g‘ri ta’rif berilgan qatorni aniqlang. 1) Rafael – olim, ziyoli, hech qachon eskirmaydigan aqlga tayanib nafs uchun iblisga qalbini sotgan obraz; 2) Rastinyak – hayotning falsafiy qonunlarini tushuntiradigan, jamiyatda muvaffaqiyat qozonishga intiluvchi vakil; 3) Tayfer – boylik yo‘lida vijdon, adolat, insoniylikni qurbon qilgan, hatto qotillikka qo‘l urgan manfaatparast shaxs.",
+  "options": [
+   "1, 2",
+   "faqat 3",
+   "2, 3",
+   "faqat 2"
+  ],
+  "correct_option_id": 2,
+  "explanation": "Rafael qalbini iblisga emas, sehrli teri tilsimiga bog‘laydi; Rastinyak va Tayfer ta’riflari mos.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_15",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Kecha va kunduz»dan parcha: «To‘ra yerli xalqning til va adabiyotini juda yaxshi biladigan ma’murlardan edi... Turkiston tarixiga oid qo‘lyozma asarlarni har yo‘l bilan qo‘lga tushirishga tirishardi. Uning bu havasini bilgandan keyin Miryoqub har qayerdan qo‘lyozma asarlar topib keltiradigan bo‘ldi.» To‘g‘ri fikrni toping.",
+  "options": [
+   "Ziyolilarning madaniy merosni asrashdagi befarqligi tanqid qilingan.",
+   "Ma’naviy boyliklarning shaxsiy manfaat evaziga begonalarga berib yuborilishi tasvirlangan.",
+   "O‘z tarixini bilmagan xalqning fojiaviy holati ochib berilgan.",
+   "Mustabid tuzum tazyiqi ostida xalqning adabiyotdan yiroq tutilishi tasvirlangan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Miryoqub manfaat yo‘lida qo‘lyozmalarni mustamlakachi amaldorga keltiradi.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_16",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Temir xotin» dramasidan parcha (Alomat: «G‘urur, qadrqimmatingiz-chi?.. To‘y-ma’rakalarda poygakda o‘tirasiz... Shlyapa kiyib, galstuk taqqan ketmondasta sizni haqoratlashi, tahqirlashi mumkin! Alam qilmaydimi?» Qo‘chqor: «...Hurmat taxta»sida suratimiz turipti.»). To‘g‘ri fikrni toping.",
+  "options": [
+   "O‘z haq-huquqlari uchun kurasha olmaydigan odamlar jamiyati tanqid qilingan.",
+   "Madaniyat va san’atdan yiroq tutilgan yerli xalqning holati tasvirlangan.",
+   "Ijtimoiy muammolarni niqoblash totalitar tuzum nayranglaridan biri ekanligi ochib berilgan.",
+   "Moddiy holati yomon aholining qashshoqlikka tushish sabablari ko‘rsatilgan."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Qo‘chqor tahqirga ko‘nikib, haqini talab qilmaydi. (Ishonch o‘rtacha – C ham bahsli, tekshiring.)",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_17",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Oyog‘imga botmon toshlarni / bolalikdan bog‘lab qo‘ydi kim? / Endi xalos bo‘lmoqqa yetmas / yovuzlardan asragan umrim. / Xudo bergan soniyalarni / xarob qildi qaysi g‘alamis. / Agarda shu tog‘lar bo‘lmasa, / Uchar edik samolarda biz.» Mazmuniga xos to‘g‘ri javobni belgilang.",
+  "options": [
+   "She’rda kurashchan insonning shijoati tasvirlangan.",
+   "Orzularidan judo bo‘lgan kishi hasrati ifoda etilgan.",
+   "Bolalik sog‘inchi, beg‘ubor damlar tasviri aks etgan.",
+   "Bolalikdagi xatosi sabab orzulari armon bo‘lgan shaxs holati tasvirlangan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Lirik qahramon parvozga to‘sqinlik qilgan «toshlar»dan nolib, ro‘yobga chiqmagan orzularini armon qiladi.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_18",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Asteklar» matni: matn mazmuniga mos bo‘lmagan ma’lumotni aniqlang.",
+  "options": [
+   "Asteklar sivilizatsiya jarayonida suv inshootlari tarmog‘ida katta yutuqlarga erishgan.",
+   "Asteklar qadimdan demokratik tamoyillar asosida huquqiy tenglikka amal qilib kelishgan.",
+   "Asteklarda ta’lim tizimiga alohida e’tibor berilgan bo‘lib, aniq fanlar rivojlangan.",
+   "Asteklar e’tiqodi ko‘pxudolik mezonlariga tayanilgan bo‘lib, xudolar alohida e’tirof etilgan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Matnda jamiyat qatlamlarga (zodagonlar, ruhoniylar, oddiy xalq, qullar) bo‘lingani aytilgan.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_19",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Asteklar» matni: matn mazmunida aks etgan ma’lumotni aniqlang.",
+  "options": [
+   "Asteklar hozirgi davrdan farq qiladigan taqvim yaratishgan.",
+   "Asteklar XVI asrda ispanlar tomonidan bosqinga uchragan.",
+   "Asteklar madaniyati bosqindan so‘ng butunlay yakunlangan.",
+   "Asteklar dehqonchilikda faqat dukkakli ekinlarni yetishtirgan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "1519-yilda Ernan Kortes boshchiligidagi ispanlar keladi, 1521-yilda Tenochtitlan qo‘lga olinadi.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_20",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Asteklar» matni: matn mazmuni noto‘g‘ri shakllantirilgan ma’lumotni aniqlang.",
+  "options": [
+   "Asteklar shimoliy xalq bo‘lib, Meksika madaniyatining tub negizi sanaladi.",
+   "Asteklar xudolarni rozi qilish uchun insonlarni qurbon qilishgan.",
+   "Asteklarda qadimdan tabaqalanish bo‘lib, jamiyat turli toifalarga bo‘lingan.",
+   "Asteklar ijtimoiy faoliyatida faqat dehqonchilik va bog‘dorchilik bilan shug‘ullangan."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Matnda savdo-sotiq, ta’lim, astronomiya ham tilga olingan.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_21",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Asteklar» matni: matn mazmuniga oid to‘g‘ri ma’lumot berilgan javobni aniqlang.",
+  "options": [
+   "Asteklar sivilizatsiya jarayonida quldorlikdan voz kechishgan.",
+   "Asteklar mustamlakachilik siyosatini yuritmagan.",
+   "Asteklar iqtisodiy jihatdan rivojlangan bo‘lib, savdoda faol bo‘lishgan.",
+   "Asteklar davlatining tanazzulga yuz tutishiga tabiiy ofatlar sabab bo‘lgan."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Yirik bozorlar orqali savdo-sotiq yo‘lga qo‘yilgani aytilgan.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_22",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Asteklar» matni: raqamlangan qaysi gap matnning mazmuniy tuzilishida uslubiy xatolikni yuzaga keltirgan? [4] Asteklar qisqa davr mobaynida qudratli davlatga aylanib, katta imperiya tarkibiga chegaradosh qabilalarni qo‘shib olishdi.",
+  "options": [
+   "3",
+   "1",
+   "2",
+   "4"
+  ],
+  "correct_option_id": 3,
+  "explanation": "[4]-gap ikkinchi xatboshidagi «qisqa vaqt ichida kuchli davlatga aylanib...» fikrini takrorlaydi.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_23",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Suv» hikoyasi (Jo‘mard va otasi): asarda qanday badiiy maqsad ifoda etilgan?",
+  "options": [
+   "Tabiatga mehrli bo‘lish, insonlarning bir-biriga naqadar qadrli ekanligini uqtirish.",
+   "Shahar hayotining noqulay ekanligi va keksalarning bu hayotga ko‘nika olmasligi.",
+   "Bolalarga mehnat va intizomni targ‘ib qilish.",
+   "Oila baxti va osoyishtalikni ideal hol sifatida tasvirlash."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Suvni qadrlash va yaqinlarni vaqtida anglash g‘oyasi ilgari suriladi.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_24",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Suv» hikoyasi (Jo‘mard va otasi): Jo‘mard obraziga mos javobni aniqlang.",
+  "options": [
+   "Otasining so‘zlarini eshitib ulg‘aygan, urf-odatlarni yaxshi bilgan, shahar hayotiga berilib ularni unutmagan.",
+   "Shaharda yashash ta’sirida qishloq qadriyatlari va marosimlaridan asta-sekin begonalashgan, otasining dardi va ramzli gaplarini kech anglagan.",
+   "Otasining so‘nggi so‘zlarini tinglab, vasiyatlarini bajarishga ulgurgan.",
+   "Nabirasini tog‘ bag‘rida ulg‘aytirib, suvni qadrlashga o‘rgatgan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "U marosim tartibini bilmaydi, otasining «suv» haqidagi gaplarini o‘limidan keyin tushunadi.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_25",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Suv» hikoyasi (Jo‘mard va otasi): «– U holda marhumning yaqinlaridan kim kiradi? – deya mulla cholni so‘roqqa tutdi.» qismida qahramon holati qaysi javobda to‘g‘ri izohlangan?",
+  "options": [
+   "nafrat va hayrat",
+   "taajjub va so‘roq",
+   "jahl va quvonch",
+   "qaysarlik va so‘roq"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Mulla o‘g‘il kirmasligidan ajablanib, savol beradi.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_26",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Suv» hikoyasi (Jo‘mard va otasi): Jo‘mardning otasiga mos ta’rif berilgan javobni aniqlang.",
+  "options": [
+   "Umrining ko‘p qismini shaharda o‘tkazib, ilm-fan bilan shug‘ullangan.",
+   "Oila a’zolari bilan muomaladan qochgan sovuqqon inson, nabirasi bilan yaqinlik qilmagan.",
+   "Qishloq urf-odatlariga mahkam bog‘langan, tog‘ va suvni muqaddas bilgan, shaharda o‘zini begona his qilgan, so‘nggi damida ham «suv» so‘zini takrorlagan.",
+   "Doimo xotini va farzandlariga tayanib yashagan, oqsoqollik maqomini oqlamagan."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Ota tog‘ni «jonim» deydi, «suvning uvoli bor» deb o‘gitlaydi, «Suv» deb jon beradi.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_27",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Suv» hikoyasi (Jo‘mard va otasi): «– Omon bo‘lsalaring bo‘ldi.» gapida qanday uslubiy ma’no ifoda etilgan?",
+  "options": [
+   "O‘g‘liga quvonch bilan hislarini yetkazmoqchi bo‘lgan.",
+   "Chol qalbidagi alamli holatni shu gapi bilan yashirmoqchi edi.",
+   "Ota o‘g‘liga qaysarlik bilan fikrlarini uqtirmoqchi edi.",
+   "Farzandidan ko‘ngli qolgan ota obrazi yoritilgan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Chol og‘ir xo‘rsinib, darhol gapni boshqa tomonga buradi – dardini yashiradi.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_28",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Husayniyning «Nuqtayi xoling ajab yo‘q la’li xandon ustina...» g‘azali matla’si haqidagi noto‘g‘ri hukmni aniqlang. (Nuqtayi xoling ajab yo‘q la’li xandon ustina, / Kim bo‘lur bir qatra doim obi hayvon ustina.)",
+  "options": [
+   "Baytda oshiq yorning xolini tiriklik suvidan deya e’tirof etadi.",
+   "Xolning lab ustidaligi taajjublanadigan narsa emasligi aytib o‘tilgan.",
+   "Baytda oshiq yor labini qimmatbaho toshga qiyoslagan.",
+   "Kimning obi hayvon ustida tomchi ko‘rgani so‘roq ostiga olingan."
+  ],
+  "correct_option_id": 3,
+  "explanation": "Bu yerdagi «kim» – «ki» bog‘lovchisi (chunki), so‘roq emas.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_29",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Husayniyning «Nuqtayi xoling ajab yo‘q la’li xandon ustina...» g‘azalida quyidagi qaysi o‘xshatish mavjud emas?",
+  "options": [
+   "Oshiqning yoshlari la’ldek qizil deya tashbeh qilingan.",
+   "Oshiqning jismi zaif va nimjon deya ta’riflangan.",
+   "Oshiqning joni xashakka tashbeh qilingan.",
+   "Yorning qoshi yoyga nisbatan qiyos qilinadi."
+  ],
+  "correct_option_id": 2,
+  "explanation": "6-baytda xashakka (xoshok) jon emas, jism o‘xshatilgan.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_30",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Husayniyning «Nuqtayi xoling ajab yo‘q la’li xandon ustina...» g‘azali baytlarining qaysi birida tamsil san’ati qo‘llangan?",
+  "options": [
+   "2-baytda",
+   "3-baytda",
+   "4-baytda",
+   "5-baytda"
+  ],
+  "correct_option_id": 2,
+  "explanation": "«Rasm erur tufroq to‘kmak doimo qon ustina» – hayotiy dalil bilan fikrni isbotlash (tamsil).",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_31",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Husayniyning «Nuqtayi xoling ajab yo‘q la’li xandon ustina...» g‘azali 5-bayti mazmuni to‘g‘ri izohlangan javobni belgilang. (Ishq tig‘idin buzug‘ ko‘nglumda erdi choklar, / Vahki, bo‘ldi bir sari bu dog‘i hijron ustina.)",
+  "options": [
+   "Ishq xanjari oshiq ko‘nglini yanada vayron qilgani ta’kidlangan.",
+   "Oshiq qonining dog‘lari hijron ustunlarida ham mavjudligi aytilgan.",
+   "Oshiq buzug‘ ko‘nglini ishq tig‘i davo bo‘lishini ta’kidlaydi.",
+   "Ko‘ngil choklariga va hijronga faqat ishq kerakligi bayon qilingan."
+  ],
+  "correct_option_id": 0,
+  "explanation": "Ishq tig‘idan choklar bor edi, ustiga hijron dog‘i ham qo‘shildi – ko‘ngil battar vayron.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_32",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Husayniyning «Nuqtayi xoling ajab yo‘q la’li xandon ustina...» g‘azali maqta’i haqidagi noto‘g‘ri fikrni aniqlang. (Ey Husayniy, yor kelsa naqdi jon aylay nisor, / El sochiq sochkan kibi dilxoh mehmon ustina.)",
+  "options": [
+   "Oshiq o‘ziga murojaat qilib, yor uchun jon berishga ham tayyor bo‘lishini ta’kidlaydi.",
+   "Baytda elning yor uchun sochiq sochib ehson qilgani bayon qilingan.",
+   "Yorga jon berish bu qadrli mehmonga ehsonlar qilishdek deya bayon qilingan.",
+   "Baytda yor oshiq uchun eng qadrli va aziz kishi ekanligiga ishora qilingan."
+  ],
+  "correct_option_id": 1,
+  "explanation": "El sochiqni umuman aziz mehmonga sochadi – bu o‘xshatish; el yor uchun sochiq sochmaydi.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_33",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapga mos sintaktik izohni toping: «– Podshoh: Demak, hukmdor, avvalo, adolatga e’tibor berishi kerakmi? – Vazir: Adolatga e’tibor bermagan hukmdor chinakam hukmdor bo‘la oladimi?»",
+  "options": [
+   "atov gap qatnashgan",
+   "ritorik so‘roq gap qatnashgan",
+   "uyushiq bo‘lak qatnashgan",
+   "ajratilgan bo‘lakli gap qatnashgan",
+   "to‘liqsiz gap qatnashgan",
+   "bir bosh bo‘lakli gap qatnashgan"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Vazirning javobi – ritorik so‘roq gap.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_34",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapga mos sintaktik izohni toping: «– Podshoh: Xalq ishonchini qanday qayta tiklash mumkin? – Vazir: To‘g‘ri qarorlar chiqarib, har bir ishda halollikni ustun qo‘yish orqali erishasiz!»",
+  "options": [
+   "atov gap qatnashgan",
+   "ritorik so‘roq gap qatnashgan",
+   "uyushiq bo‘lak qatnashgan",
+   "ajratilgan bo‘lakli gap qatnashgan",
+   "to‘liqsiz gap qatnashgan",
+   "bir bosh bo‘lakli gap qatnashgan"
+  ],
+  "correct_option_id": 5,
+  "explanation": "«...erishasiz!» – egasi tushgan, shaxsi ma’lum (bir bosh bo‘lakli) gap.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_35",
+  "type": "quiz",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gapga mos sintaktik izohni toping: «– Podshoh: Vazir, sen eng katta boylik nima deb o‘ylaysan? – Vazir: eng katta boylik hukmdor – saxiy bo‘lishi kerak, xalq – sabrli.»",
+  "options": [
+   "atov gap qatnashgan",
+   "ritorik so‘roq gap qatnashgan",
+   "uyushiq bo‘lak qatnashgan",
+   "ajratilgan bo‘lakli gap qatnashgan",
+   "to‘liqsiz gap qatnashgan",
+   "bir bosh bo‘lakli gap qatnashgan"
+  ],
+  "correct_option_id": 4,
+  "explanation": "«xalq – sabrli» qismida «bo‘lishi kerak» tushirilgan – to‘liqsiz gap.",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_36",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Har ikki ma’noni ifodalaydigan shakldosh iborani yozing: 1) kurashga chog‘landi; 2) unib chiqdi.",
+  "answer": "bosh ko‘tardi",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_37",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Noto‘g‘ri qo‘llangan tinish belgisini toping va to‘g‘rilang (namuna: vergul → tire): «Sen kulding!.. — bilmadim: mengami. yo‘q? / Bir qarash — ming ma’no!.. tushunmadim!.. / Endi esa faqat savollar qoldi: / “Nega?.. qachon?.. kim uchun?..” — javobsiz...»",
+  "answer": "nuqta → so‘roq belgisi (mengami?)",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_38",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Noto‘g‘ri qo‘llangan qo‘shimchani tuzating: «U kishi juda ilmdor va tajribali inson edi. Har bir so‘zida ma’noli fikrlar mujassam bo‘lib, tinglovchilarga katta ta’sir ko‘rsatardi. Uning sabrli fe’l-atvori esa hammani hayratda qoldirardi.»",
+  "answer": "ilmli (ilmdor → ilmli)",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_39",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Qavs qo‘yilishi kerak bo‘lgan kiritma gapni yozing: «Bu shahar ilgari juda kichik bo‘lgan hozir ancha rivojlangan, odamlari ham ancha o‘zgaribdi, oldinlari odamlar bir-birga yordam berardi, hozir hech kim bir-birini tanimaydi.»",
+  "answer": "ilgari juda kichik bo‘lgan",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_40",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Insonning [1] dunyoqarashi uning tafakkur darajasiga bog‘liq, o‘qilgan [2] bilimlarni hayotga tadbiq etish orqali u o‘zini rivojlantiradi.» a) [1] so‘z qaysi so‘zga tobelangan? b) [2] so‘z qaysi so‘zga tobelangan?",
+  "answer": {
+   "a": "bog‘liq",
+   "b": "tadbiq etish"
+  },
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_41",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Gaplar: 1) Koinotda qora tuynuklar atrofidagi hamma narsani o‘ziga tortadi. 2) Olimlar koinot qonunlarini yaxshiroq tushunishga harakat qilishadi. 3) Qora tuynuklar haqida hali ham ko‘plab savollar javobsiz qolmoqda. 4) Ularning tortish kuchi nihoyatda kuchlidir. a) Zidlik munosabati bilan bog‘lanadigan juftlik; b) Izohlash munosabati bilan bog‘lanadigan juftlik (namuna: 1 VA 3).",
+  "answer": {
+   "a": "2 VA 3",
+   "b": "1 VA 4"
+  },
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_42",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«“Bo‘saye qilmas muruvvat asru qattiqdur labing” / Desam, og‘zi ichra aytur: “La’l ham bor nav’i tosh”.» a) Iyhomni shakllantirgan so‘z; b) U qanday ma’nolarni ifodalagan?",
+  "answer": {
+   "a": "la’l",
+   "b": "qimmatbaho tosh (ma’dan) va yorning labi"
+  },
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_43",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Ishq biyobonida yurmoq ham mushkul, / Undan oyoq yig‘ib turmoq ham mushkul, / Hammadan mushkulroq shuki, har joyda / Yoring ma’lum, lekin ko‘rmoq ham mushkul» a) Qofiyadosh so‘zlardagi raviy; b) Qofiya turi.",
+  "answer": {
+   "a": "r",
+   "b": "muqayyad"
+  },
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_44",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "«Shahni donokim quyosh debtur, anga budur dalil / Kim, quyosh yanglig‘ erur fayzi jahon ahlig‘a om. / Oydin ansab yo‘q nima xurshiddin fayz olg‘ali, / Ko‘rki, ul dog‘i erur gohi hilol-u gah tamom...» a) Parchada shohlar nimaga o‘xshatilgan? b) Oy nimaning ramzi bo‘lib kelgan?",
+  "answer": {
+   "a": "quyoshga",
+   "b": "shohdan fayz oluvchi kishilar (amaldorlar, el) ramzi"
+  },
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_ust1_45",
+  "type": "open",
+  "bolim": "Milliy sertifikat variantlari",
+  "question": "Esse: mamlakatimizda naqd puldan voz kechish masalasi – ba’zilar to‘liq raqamli to‘lovga o‘tish iqtisodiy shaffoflikni oshiradi desa, ayrimlar naqd pul muomalasini saqlash aholi uchun qulayroq deb biladi. Munosabatingizni publitsistik uslubda bayon qiling.",
+  "answer": "Ijodiy yozma ish (publitsistik uslubda, 3 qismdan iborat esse)",
+  "manba": "Milliy sertifikat uchun tushgan test tipida — Ustozlar testi (U. Shukurov, F. Mo‘minov, U. Qodirov, U. Shomurodov, J. Norqulov, O. To‘lanboyev)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Javoblar kaliti berilmagan — savollar Claude tomonidan yechildi, tekshirish tavsiya etiladi"
+ },
+ {
+  "id": "ms_tahlil_nomasi_01",
+  "type": "open",
+  "bolim": "G‘azal tahlili",
+  "question": "Navoiyning «Nomasi qo‘ynumda baskim...» g‘azali (G‘aroyib us-sig‘ar, 472-g‘azal), 1-bayt: «Nomasi qo‘ynumda baskim, iztirob aylar ko‘ngul, / O‘pgali chiqmoqqa go‘yokim shitob aylar ko‘ngul.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+  "answer": "Tanosib, Husni ta’lil, Tashxis, Tashbih",
+  "manba": "Adabiyotshunoslik: tahlil — Ortiqali To‘lanboyev (@onatilitestlar)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Baytlardagi badiiy san’atlar muallif tahlili asosida"
+ },
+ {
+  "id": "ms_tahlil_nomasi_02",
+  "type": "open",
+  "bolim": "G‘azal tahlili",
+  "question": "Navoiyning «Nomasi qo‘ynumda baskim...» g‘azali (G‘aroyib us-sig‘ar, 472-g‘azal), 2-bayt: «Toza butmish erdi ko‘ksum choki, vahkim, tolpinib / Chiqqali ul raxnani har dam xarob aylar ko‘ngul.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+  "answer": "Tashxis, Iltifot, Tanosib, Mubolag‘a",
+  "manba": "Adabiyotshunoslik: tahlil — Ortiqali To‘lanboyev (@onatilitestlar)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Baytlardagi badiiy san’atlar muallif tahlili asosida"
+ },
+ {
+  "id": "ms_tahlil_nomasi_03",
+  "type": "open",
+  "bolim": "G‘azal tahlili",
+  "question": "Navoiyning «Nomasi qo‘ynumda baskim...» g‘azali (G‘aroyib us-sig‘ar, 472-g‘azal), 3-bayt: «O‘qi zaxmi yo‘lidin solsam ichimga nomasin, / Bir fatila marham o‘rnig‘a hisob aylar ko‘ngul.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+  "answer": "Tanosib, Mubolag‘a, Istiora, Tashxis",
+  "manba": "Adabiyotshunoslik: tahlil — Ortiqali To‘lanboyev (@onatilitestlar)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Baytlardagi badiiy san’atlar muallif tahlili asosida"
+ },
+ {
+  "id": "ms_tahlil_nomasi_04",
+  "type": "open",
+  "bolim": "G‘azal tahlili",
+  "question": "Navoiyning «Nomasi qo‘ynumda baskim...» g‘azali (G‘aroyib us-sig‘ar, 472-g‘azal), 4-bayt: «Chirmabon jon pardasin manshur uza volo kibi / Ko‘rmasun deb g‘ayr ani, go‘yo niqob aylar ko‘ngul.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+  "answer": "Tashbih, Tanosib, Tashxis, Mubolag‘a, Istiora, Tavzi’",
+  "manba": "Adabiyotshunoslik: tahlil — Ortiqali To‘lanboyev (@onatilitestlar)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Baytlardagi badiiy san’atlar muallif tahlili asosida"
+ },
+ {
+  "id": "ms_tahlil_nomasi_05",
+  "type": "open",
+  "bolim": "G‘azal tahlili",
+  "question": "Navoiyning «Nomasi qo‘ynumda baskim...» g‘azali (G‘aroyib us-sig‘ar, 472-g‘azal), 5-bayt: «G‘unchadek qat-qat bo‘lub qon ul musofir shavqidin / Nomasi yanglig‘ damo-dam pechu tob aylar ko‘ngul.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+  "answer": "Tashbih, Mukarrar, Tanosib, Tavzi’, Iyhom",
+  "manba": "Adabiyotshunoslik: tahlil — Ortiqali To‘lanboyev (@onatilitestlar)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Baytlardagi badiiy san’atlar muallif tahlili asosida"
+ },
+ {
+  "id": "ms_tahlil_nomasi_06",
+  "type": "open",
+  "bolim": "G‘azal tahlili",
+  "question": "Navoiyning «Nomasi qo‘ynumda baskim...» g‘azali (G‘aroyib us-sig‘ar, 472-g‘azal), 6-bayt: «Mubham ermish ruq’asi davronning asru, bodakim, / Jong‘a bu andeshadin har dam azob aylar ko‘ngul.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+  "answer": "Apostrofa, Tanosib, Tavzi’, Kalomi jome’, Tashxis, Mubolag‘a, Istiora",
+  "manba": "Adabiyotshunoslik: tahlil — Ortiqali To‘lanboyev (@onatilitestlar)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Baytlardagi badiiy san’atlar muallif tahlili asosida"
+ },
+ {
+  "id": "ms_tahlil_nomasi_07",
+  "type": "open",
+  "bolim": "G‘azal tahlili",
+  "question": "Navoiyning «Nomasi qo‘ynumda baskim...» g‘azali (G‘aroyib us-sig‘ar, 472-g‘azal), 7-bayt: «Ey Navoiy, ochti ko‘ksumning tikilgan chokini, / Nomasi qo‘ynumda baskim, iztirob aylar ko‘ngul.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+  "answer": "Nido, Tashxis, Tanosib, Radd ul-matla’, Kalomi jome’, Mubolag‘a",
+  "manba": "Adabiyotshunoslik: tahlil — Ortiqali To‘lanboyev (@onatilitestlar)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Baytlardagi badiiy san’atlar muallif tahlili asosida"
+ },
+ {
+  "id": "ms_tahlil_mutribo_01",
+  "type": "open",
+  "bolim": "G‘azal tahlili",
+  "question": "Navoiyning «Mutribo, g‘am bazmida...» g‘azali, 1-bayt: «Mutribo, g‘am bazmida to navha ohang aylading, / Za’flig‘ jismimni toru qomatim chang aylading.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+  "answer": "Nido, Tanosib, Kalomi jome’, Mubolag‘a, Istiora, Sifatlash, Ta’did",
+  "manba": "Adabiyotshunoslik: tahlil — Ortiqali To‘lanboyev (@onatilitestlar)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Baytlardagi badiiy san’atlar muallif tahlili asosida"
+ },
+ {
+  "id": "ms_tahlil_mutribo_02",
+  "type": "open",
+  "bolim": "G‘azal tahlili",
+  "question": "Navoiyning «Mutribo, g‘am bazmida...» g‘azali, 2-bayt: «Bo‘ldi bo‘stoni uzoring bodadin afruxta, / Mayni go‘yo bo‘stonafro‘z ila rang aylading.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+  "answer": "Tashbih, Tanosib, Mubolag‘a, Ishtiqoq, Tavzi’",
+  "manba": "Adabiyotshunoslik: tahlil — Ortiqali To‘lanboyev (@onatilitestlar)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Baytlardagi badiiy san’atlar muallif tahlili asosida"
+ },
+ {
+  "id": "ms_tahlil_mutribo_03",
+  "type": "open",
+  "bolim": "G‘azal tahlili",
+  "question": "Navoiyning «Mutribo, g‘am bazmida...» g‘azali, 3-bayt: «Chok etib el ko‘nglin etting g‘unchadek ko‘nglum girih / Ochting el ko‘nglin agarchi bizni diltang aylading.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+  "answer": "Kalomi jome’, Tavzi’, Takrir, Tanosib, Tazod",
+  "manba": "Adabiyotshunoslik: tahlil — Ortiqali To‘lanboyev (@onatilitestlar)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Baytlardagi badiiy san’atlar muallif tahlili asosida"
+ },
+ {
+  "id": "ms_tahlil_mutribo_04",
+  "type": "open",
+  "bolim": "G‘azal tahlili",
+  "question": "Navoiyning «Mutribo, g‘am bazmida...» g‘azali, 4-bayt: «Buki tashbih etting, ey ko‘z, xoki poyin surmag‘a, / Bilki javharni qaro tufroqqa hamsang aylading.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+  "answer": "Apostrofa, Mubolag‘a, Tazod, Sifatlash, Tavzi’, Tanosib",
+  "manba": "Adabiyotshunoslik: tahlil — Ortiqali To‘lanboyev (@onatilitestlar)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Baytlardagi badiiy san’atlar muallif tahlili asosida"
+ },
+ {
+  "id": "ms_tahlil_mutribo_05",
+  "type": "open",
+  "bolim": "G‘azal tahlili",
+  "question": "Navoiyning «Mutribo, g‘am bazmida...» g‘azali, 5-bayt: «Ishq sirri mahmilin ko‘k pili chekmas, ey qazo, / Gar hilolidin kajak, xurshididin zang aylading.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+  "answer": "Apostrofa, Istiora, Mubolag‘a, Tanosib, Ta’did",
+  "manba": "Adabiyotshunoslik: tahlil — Ortiqali To‘lanboyev (@onatilitestlar)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Baytlardagi badiiy san’atlar muallif tahlili asosida"
+ },
+ {
+  "id": "ms_tahlil_mutribo_06",
+  "type": "open",
+  "bolim": "G‘azal tahlili",
+  "question": "Navoiyning «Mutribo, g‘am bazmida...» g‘azali, 6-bayt: «Ne qatiq vodiy ekin, yo Rab, sanga ey ishqkim, / Aql sarkash tavsanin qo‘yg‘ach qadam lang aylading.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+  "answer": "Nido, Sifatlash, Tanosib, Kalomi jome’, Mubolag‘a, Istiora, Tavzi’",
+  "manba": "Adabiyotshunoslik: tahlil — Ortiqali To‘lanboyev (@onatilitestlar)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Baytlardagi badiiy san’atlar muallif tahlili asosida"
+ },
+ {
+  "id": "ms_tahlil_mutribo_07",
+  "type": "open",
+  "bolim": "G‘azal tahlili",
+  "question": "Navoiyning «Mutribo, g‘am bazmida...» g‘azali, 7-bayt: «Qil Navoiyni vujudi nangidin, yo Rab, xalos, / Chun vujudin barcha olam ahlig‘a nang aylading.» Baytda qo‘llangan badiiy san’atlarni aniqlang.",
+  "answer": "Nido, Takrir, Kalomi jome’, Mubolag‘a, Tavzi’",
+  "manba": "Adabiyotshunoslik: tahlil — Ortiqali To‘lanboyev (@onatilitestlar)",
+  "javob_turi": "yechilgan",
+  "variant_izoh": "Baytlardagi badiiy san’atlar muallif tahlili asosida"
  }
 ]
 }
