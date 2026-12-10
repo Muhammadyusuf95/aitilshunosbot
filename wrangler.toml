@@ -40,6 +40,10 @@ QUIZ_PAUSE_MAX_MIN = "60"
 LAST_LOBBY_MIN = "60"
 BOT_TZ = "Asia/Tashkent"
 WEEKLY_PRIZE = ""
+# Ommaviy son: "total" — jami foydalanuvchilar (bloklaganlar ham hisobda, kanal a'zolari kabi barqaror); "active" — faqat faollar
+PUBLIC_USERS_MODE = "total"
+# Botni blokdan chiqargan foydalanuvchiga "Qaytganingiz bilan" xabari: "1" yoqilgan, "0" o'chirilgan
+WELCOME_BACK = "1"
 
 [observability]
 enabled = true

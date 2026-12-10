@@ -14,7 +14,11 @@ CREATE TABLE IF NOT EXISTS users (
     exam_date TEXT,
     exam_name TEXT,
     quiz_alerts INTEGER DEFAULT 0,
-    joined_at TEXT DEFAULT CURRENT_TIMESTAMP
+    joined_at TEXT DEFAULT CURRENT_TIMESTAMP,
+    blocked_at TEXT,
+    block_by TEXT DEFAULT '',
+    returned_at TEXT,
+    block_count INTEGER DEFAULT 0
 );
 
 CREATE TABLE IF NOT EXISTS quiz_results (

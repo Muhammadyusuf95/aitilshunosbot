@@ -101,3 +101,13 @@ npm test                 # 130 ta avtomatik test
 cp dev.vars.example .dev.vars
 npm run db:init:local && npm run dev
 ```
+
+## v16: bloklagan / qaytgan foydalanuvchilar hisobi
+
+- `my_chat_member`: foydalanuvchi botni bloklasa — bazada `status='blocked'`, `block_by='user'`, `blocked_at`, `block_count` yoziladi va unga ommaviy xabar yuborilmaydi. Blokdan chiqarsa — `active` holatga qaytadi, `returned_at` yoziladi va «Qaytganingiz bilan!» xabari yuboriladi (`WELCOME_BACK = "0"` bilan o'chiriladi).
+- Yangi ustunlar (`blocked_at`, `block_by`, `returned_at`, `block_count`) bot ishga tushganda o'zi qo'shiladi — mavjud ma'lumotga tegmaydi. `schema.sql` ni qayta ishga tushirish shart emas.
+- Ommaviy son (`/stats`, Start xabari, bosh sahifa, `/api/stats`, bot profili) — **jami foydalanuvchilar**. Bloklaganlar soni faqat admin panelida ko'rinadi. `PUBLIC_USERS_MODE = "active"` qilinsa, ommaviy son faqat faollarni sanaydi.
+- Bot profilidagi «👥 N a'zo» (qisqa va uzun tavsif) har 30 daqiqada yangilanadi (matn o'zgargandagina).
+- `/sozlamalar` va `/stop` buyruqlari, eslatma/viktorina xabarlari ostida «🔕 o'chirish» tugmasi — foydalanuvchi botni bloklamasdan xabarlarni o'chira oladi.
+- Admin «Bloklash» tugmasi endi haqiqatan cheklaydi (`block:<id>` kaliti) va `block_by='admin'` bilan belgilanadi; admin bloklaganlar `my_chat_member` orqali o'z-o'zidan chiqib ketmaydi.
+- Ommaviy yuborishda faqat 403 va «chat not found» xatolari foydalanuvchini bloklangan deb belgilaydi (boshqa 400 xatolar endi belgilamaydi).
