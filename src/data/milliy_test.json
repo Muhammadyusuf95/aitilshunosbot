@@ -23875,6 +23875,196 @@
    "manba": "Ona tili: Fe’l so‘z turkumi — takrorlash testi, Elmurod Qorjovov (@ona_tili_qorjovov)",
    "javob_turi": "kalit",
    "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
-  }
- ]
+  },
+  {
+ "id": "ms_ibora_sinonim_01",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «behad sevinmoq» va «behad to‘lishmoq».",
+ "answer": "terisiga sig‘maslik",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "ms_ibora_sinonim_02",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «tepasiga borib qolmoq» va «va’dasini bajarmoq».",
+ "answer": "ustidan chiqmoq",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "ms_ibora_sinonim_03",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «shubhasiz, aniq» va «albatta».",
+ "answer": "turgan gap",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_ibora_sinonim_04",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «qattiq qo‘rqmoq» va «dardini aytmoq».",
+ "answer": "yuragi yorilmoq (yuragini yormoq)",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_ibora_sinonim_05",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «biror ish bajarishga tayyor bo‘lmoq» va «astoydil, jiddiy holatda».",
+ "answer": "bel bog‘lamoq",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "ms_ibora_sinonim_06",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «alamli ta’sir qilmoq» va «vafot etmoq».",
+ "answer": "jonidan o‘tmoq",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_ibora_sinonim_07",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «qulay bo‘lmoq» va «rostga aylanmoq».",
+ "answer": "o‘ngidan kelmoq",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "ms_ibora_sinonim_08",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «barhayot» va «yaxshi-yomonni farqlay oladi».",
+ "answer": "ko‘zi ochiq",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "ms_ibora_sinonim_09",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «gapirmaslik» va «umuman iste’mol qilmaslik».",
+ "answer": "og‘ziga olmaslik",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "ms_ibora_sinonim_10",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «urmoq» va «ovoz bermoq».",
+ "answer": "qo‘l ko‘tarmoq",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "ms_ibora_sinonim_11",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «ixtiyordan chiqib ketmoq» va «tugatish».",
+ "answer": "qo‘ldan chiqmoq (qo‘ldan chiqarmoq)",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_ibora_sinonim_12",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «yo‘q qilmoq» va «juda ko‘p meva bermoq».",
+ "answer": "yer bilan bitta qilmoq (bo‘lmoq)",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_ibora_sinonim_14",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «ta’qib qilmoq» va «me’yoriga kelmoq».",
+ "answer": "izga tushmoq (izidan tushmoq)",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "ms_ibora_sinonim_15",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «o‘lmoq» va «astoydil kirishmoq».",
+ "answer": "jon bermoq",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_ibora_sinonim_16",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «karaxt bo‘lib qolmoq» va «qattiq uxlamoq».",
+ "answer": "dong qotmoq",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "ms_ibora_sinonim_17",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «tanbeh eshitmoq» va «gapirishga imkon berilmoq».",
+ "answer": "so‘z tegmoq (gap tegmoq)",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_ibora_sinonim_18",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «salomlashish uchun qo‘lini uzatdi» va «murid bo‘ldi».",
+ "answer": "qo‘l bermoq",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+},
+{
+ "id": "ms_ibora_sinonim_19",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «gapirishga rasmiy ruxsat olmoq» va «ahd-u paymon qilmoq».",
+ "answer": "so‘z olmoq",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan — tekshirib ko‘rish tavsiya etiladi"
+},
+{
+ "id": "ms_ibora_sinonim_20",
+ "type": "open",
+ "bolim": "Iboralar sinonimligi (36-savol)",
+ "question": "Berilgan har ikkala ma’noni ifodalay oladigan iborani yozing: «mayda, bilinar-bilinmas» va «cheksiz».",
+ "answer": "ko‘z ilg‘amas",
+ "manba": "Namunaviy test topshirig‘i: 36-savol — Ortiqali To‘lanboyev (@onatilitestlar)",
+ "javob_turi": "yechilgan",
+ "variant_izoh": "Javob muallif kalitisiz aniqlangan"
+}
+]
 }
