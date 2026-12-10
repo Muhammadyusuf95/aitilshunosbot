@@ -33,12 +33,12 @@ const ESSAY_XP = 15;
 const ESSAY_XP_DAILY_CAP = 3; // bir kunda XP beriladigan tekshiruvlar soni (XP "fermasi"ning oldini oladi)
 
 // ===== Milliy sertifikat bosh menyusi matni (tugmalar keyboards.certMenu da) =====
-export function certMenuText(totalQuestions, milliyQuestions = 0) {
+export function certMenuText(totalQuestions, milliyQuestions = 0, attestQuestions = 0) {
   return card(
     "🎓 Milliy sertifikat, BMB va Attestatsiya",
-    `Savollar bazasi: ${totalQuestions} ta` + (milliyQuestions ? ` · Milliy sertifikat bazasi: ${milliyQuestions} ta` : "") + " · hammasi offline",
+    `Savollar bazasi: ${totalQuestions} ta` + (milliyQuestions ? ` · Milliy sertifikat bazasi: ${milliyQuestions} ta` : "") + (attestQuestions ? ` · Attestatsiya bazasi: ${attestQuestions} ta` : "") + " · hammasi offline",
     "• <b>BMB 30 talik blok</b> — 1.1 / 2.1 / 3.1 ballik mezon (63.0 ball)\n" +
-    "• <b>Attestatsiya testi</b> — 40 savol, toifa darajasi tahlili\n" +
+    "• <b>Attestatsiya testi</b> — " + (attestQuestions ? "alohida baza, 40 savol (yoki son/bo'lim tanlang), toifa darajasi tahlili" : "40 savol, toifa darajasi tahlili") + "\n" +
     "• <b>Milliy sertifikat testi</b> — alohida baza, savollar sonini o'zingiz tanlaysiz\n" +
     "• <b>Til me'yorlari</b> va <b>Adabiyot</b> — mavzuli mashq\n" +
     "• <b>✍️ Esse tekshirish</b> — hajm, tuzilish, imlo, takrorlar\n" +

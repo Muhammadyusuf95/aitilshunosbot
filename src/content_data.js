@@ -65,7 +65,7 @@ export function parseMaterials(input) {
     const havola = /^https?:\/\//i.test(str(m?.havola)) ? str(m.havola) : "";
     const fayl = str(m?.fayl);
     if (!nom || (!matn && !havola && !fayl)) return;
-    items.push({ id: uniqueId(slug(m.id || nom, `m${i + 1}`), used), nom, bolim: str(m.bolim) || "Umumiy", matn, havola, fayl, test_bolim: str(m.test_bolim) });
+    items.push({ id: uniqueId(slug(m.id || nom, `m${i + 1}`), used), nom, bolim: str(m.bolim) || "Umumiy", matn, havola, fayl, test_bolim: str(m.test_bolim), test_baza: str(m.test_baza).toLowerCase() });
   });
   const groups = [];
   for (const it of items) {

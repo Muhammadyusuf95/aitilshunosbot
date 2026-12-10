@@ -1,0 +1,3397 @@
+{
+ "_izoh": "Attestatsiya testlari bazasi (asosiy baza.json va Milliy sertifikat bazasidan alohida). Boshlang‘ich to‘plam baza.json dagi attestatsiya savollaridan NUSXA qilib olingan (baza.json o‘zgartirilmagan). Savol maydonlari milliy_test.json bilan bir xil: question, options (2–6 ta), correct_option_id (0 dan), explanation, bolim (bo‘lim nomi — «Bo‘lim bo‘yicha» tugmasida ko‘rinadi), ixtiyoriy: parcha (uzun matn), manba, id. type: «quiz» — bot ishlatadi. Bazani to‘ldirish: «tests» ro‘yxatiga yangi savollarni qo‘shing.",
+ "meta": {
+  "title": "O‘zbek tili va adabiyoti: Attestatsiya testlari bazasi",
+  "format": "Attestatsiya (toifa darajasi): to‘liq test — 40 savol / 50 daqiqa"
+ },
+ "tests": [
+  {
+   "id": "attestatsiya_8",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "\"Ravshan\" dostonida kallarning o'ziga xos jihatlari qaysi javobda to'g'ri ko'rsatilgan?",
+   "options": [
+    "Aynoq - polvon, Jaynoq - masxaraboz, Tersak - sinchi, Ersak - mergan",
+    "Aynoq - mergan, Jaynoq - polvon, Tersak - masxaraboz, Ersak - sinchi",
+    "Aynoq - sinchi, Jaynoq - mergan, Tersak - polvon, Ersak - masxaraboz",
+    "Aynoq - masxaraboz, Jaynoq - sinchi, Tersak - mergan, Ersak - polvon"
+   ],
+   "correct_option_id": 0,
+   "explanation": "Dostonda Aynoq - polvon, Jaynoq - masxaraboz, Tersak - sinchi, Ersak - mergan sifatida tasvirlangan."
+  },
+  {
+   "id": "attestatsiya_180",
+   "type": "quiz",
+   "bolim": "Adabiyot",
+   "question": "\"Sab'ai sayyor\"da maqtovni kutgan Bahrom Diloromdan zid munosabatni ko'rgach, uni qanday jazoga buyuradi?",
+   "options": [
+    "uzun sochlariga oyoq-qo'lini bog'lab, biyobonga tashlab ketishni",
+    "zindonga tashlashni",
+    "dordan osishni",
+    "o'zga yurtga quvg'in qilishni"
+   ],
+   "correct_option_id": 0,
+   "explanation": "Bahrom Diloromning sochlariga oyoq-qo'lini bog'latib, kimsasiz biyobonga tashlatadi."
+  },
+  {
+   "id": "tezkor_att1_1",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #1",
+   "question": "Tortinchoq, qora koʻzlari hamisha mungli boqadigan qizini Amir Temur juda ham e’zozlar, har kuni holidan xabar olardi. Ushbu gapda qatnashgan yasama soʻzlar haqidagi toʻgʻri fikrni aniqlang.",
+   "options": [
+    "Yasama sifat ega vazifasida kelgan.",
+    "Sodda yasama fe’I kesim vazifasida kelgan.",
+    "Yasama sifatlar kesim vazifasida kelgan.",
+    "Sodda yasama fe’l aniqlovchi vazifasida kelgan."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att1_6",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #1",
+   "question": "Berilgan qaysi qoʻshma soʻzlar bir xil soʻz turkumiga mansub soʻzlardan tarkib topgan xususiyat bildiruvchi sifatlar sanaladi? 1) ommabop; 2) bagʻritosh; 3) havorang; 4) osmonoʻpar; 5) sheryurak.",
+   "options": [
+    "2,4, 5",
+    "2,3, 5",
+    "2, 5",
+    "1,2,4"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att1_14",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #1",
+   "question": "Qaysi gapda hol vazifasida kelgan boʻlishsizlik olmoshi qatnashgan?",
+   "options": [
+    "Shunda birdan allaqayerdan oyim paydo boʻlib qoldi.",
+    "Hunarli odam hech qachon kam boʻlmaydi.",
+    "U haqda hech qanaqa xat-xabar yoʻq.",
+    "Ovozi har qachongidan ham ta’sirliroq edi."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att1_15",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #1",
+   "question": "Qaysi gapdagi undalma imlosida bir unlining tushib qolishi kuzatilmaydi?",
+   "options": [
+    "Koʻng koʻzday gap, oʻgʻlim, xat yozib tur.",
+    "Jajji singlim, erta bilan maktabga olib boraman.",
+    "Aziz oʻquvchilar, bilimlarni qunt bilan egallangiz!",
+    "Dardlaringga men malham boʻlay, ona shahrim!"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att1_18",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #1",
+   "question": "Qaysi javobda nomi keltirilgan asar Alisher Navoiy qalamiga mansub?",
+   "options": [
+    "\"Mubayyin\"",
+    "\" Zub dat ul- tavorix”",
+    "\"Muhokamat ul-Iugʻatayn”",
+    "\"Ilmi ash’orning qoidayi avzoni”"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att1_19",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #1",
+   "question": "Qaysi javobda egalik qoʻshimchasi qoʻshilganda tovush oʻzgarishi bilan yoziladigan tub soʻzlar qatori berilgan?",
+   "options": [
+    "boʻtaloq, qovoq, koʻrik",
+    "oʻrik, ayiq, bilak",
+    "quloq, taroq, qayiq",
+    "qoshiq, nozik, ishtirok"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att1_21",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #1",
+   "question": "Qaysi gapda izohlovchi vazifasida kelgan shaxs oti qatnashgan?",
+   "options": [
+    "Bu yigit choʻpon ekan, u bizga yoʻl koʻrsatib yuboradi, baraka topsin.",
+    "Biz ertaga oilamiz bilan togʻamni koʻrgani boramiz, u kishi anchadan beri kasal yotibdilar.",
+    "U oʻz soʻzida qattiq turib oldi, hatto kapitanning ham soʻziga quloq solmadi.",
+    "Bugun uyimizga kelgan usta Gʻiyos otam bilan hovlining kamchiliklari haqida uzoq gaplashdi."
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att1_22",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #1",
+   "question": "Qaysi gapda soʻzlarning oʻzaro teng bogʻlanishi (soʻz qoʻshilmasi) kuzatiladi?",
+   "options": [
+    "Taassufki, ba’zi ota-onalar farzandlarining qiziqishi hamda intilishiga e’tibor beQizirmaydilar.",
+    "Asarda zikr etilgan ilmiy ma’lumotlarni eng zamonaviy asboblar ham tasdiflaydi.",
+    "Kuz keldi, terim boshlandi.",
+    "Ba’zan kelib tursa ham, biz uni tanimaymiz."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att1_23",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #1",
+   "question": "Qaysi gapda qoʻllangan yangi soʻzi yaqinda soʻzi bilan ma’nodoshlik hosil qila oladi?",
+   "options": [
+    "U bizga yangi kelgan xodim, shuning uchun yoʻl-yoʻriqlarni oʻrgatishimiz lozim.",
+    "Bu yerda u yangi, yordamingizni ayamang.",
+    "U bilan hozir yangi mavsumda qilinadigan ishlarning rejasini ishlab chiqamiz.",
+    "Biz bugun yangi ilmiy gʻoyalarimizni ular bilan oʻrtoqlashdik."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att1_24",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #1",
+   "question": "Chiqish kelishigidagi ismlarga qoʻshiladigan koʻmakchilar qatorini aniqlang.",
+   "options": [
+    "boshqa, tomon, boshlab",
+    "oʻzga, yarasha, buyon",
+    "oldin, asosan, tashqari",
+    "keyin, boʻlak, ilgari"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att1_25",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #1",
+   "question": "Bogʻda oliy navli, asil olmalar, xilmaxil olchalar, yumshoq, xushboʻy noklar, achchiq va chuchuk anorlar va boshqa mevali daraxtlar koʻp.Mazkur gapda narsa otlari necha oʻrinda qatnashgan?",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "7"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att1_26",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #1",
+   "question": "Darhaqiqat, agar voqealarning kechishini diqqat bilan kuzatsak, hatto Abu Yusuf bilan Zuhrabegi ogʻa ham uning niyatidan xabardorligini tushunib yetamiz. Ushbu gapdagi mustaqil soʻz turkumlariga mansub boʻlmagan soʻzlarning turkumini aniqlang. 1) koʻmakchi; 2) bogʻlovchi; 3) yuklama; 4j undov soʻz; 5) taqlid soʻz; 6) modal soʻz’",
+   "options": [
+    "2,3,5",
+    "3,4,6",
+    "7,4,5,6",
+    "1,2,3,6"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att1_40",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #1",
+   "question": "Majhul nisbatdagi fe’l bilan ifodalang an kesim qatnashgan gap berilgan qatorni t oping",
+   "options": [
+    "Bayram arafasida mahallamizda yangi toʻyxona ochildi.",
+    "U qilgan ishlarini oʻylab, vijdon azobid a qiynaldi.",
+    "Oʻzligini yoʻqotgan xalq boshqa xalqqa qoʻshilib ketadi.",
+    "Yuk orqalagan, ogʻir qoplar orasida ikki bukilgan aravakashlar koʻrinar edi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att2_14",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #2",
+   "question": "Kelishik qoʻshimchalari xato qoʻllangan gapni toping.",
+   "options": [
+    "Biz xazinadan odamlarga ulashaylik, ular shahar, qishloqlardan koʻchatlar keltirishsin.",
+    "Shahrimizni bir chetidan yer ajrataylik, oʻsha yerga mevali koʻchatlar oʻtqazaylik.",
+    "Maxsus bogʻbonlar qoʻyaylik.",
+    "Bogʻ mevaga kirganda faqir-miskinlarni chaqirib, ana shu mevalardan berib turaylik."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att2_17",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #2",
+   "question": "Chaqimchining tilidan ilon zahar oladi. Ushbu gapda qanday munosabatli soʻz birikmalari qoʻllangan?",
+   "options": [
+    "1 ta moslashuv, 1 ta boshqaruv, 1 ta bitishuv",
+    "1 ta moslashuv, 2 ta boshqaruv, 1 ta bitishuv",
+    "1 ta moslashuv, 2 ta boshqaruv",
+    "1 ta moslashuv, 1 ta boshqaruv"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att2_20",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #2",
+   "question": "Quyida berilgan gapdagi fe’llar qaysi maylda? Qogʻozlarga keraksiz narsalarni yozma, isrof qilsang, zor boʻlasan.",
+   "options": [
+    "shart maylida",
+    "xabar maylida",
+    "buyruq-istak maylida",
+    "buyruq-istak, shart, xabar mayllarida"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att2_28",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #2",
+   "question": "Qaysi gapda ega va kesim orasiga tire qoʻyilishi kerak?",
+   "options": [
+    "Barmoq oʻyini polvonlar san’ati.",
+    "Kurashda bir tabiat qonuni bor: polvon davrada magʻlub boʻlsa taqdirga tan berib ketmaydi.",
+    "U gaplarning bir chekkasini eshitish ham dahshat hisoblanadi.",
+    "Dunyoda suyangan birdan-bir odami menman."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att2_31",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #2",
+   "question": "Qaysi gapdagi soʻzda egalik qoʻshimchasi xoslik, umumdan ajratilganlik ma’nosini ifodalagan?",
+   "options": [
+    "Kunduz kunlari aniq koʻrinadi.",
+    "Kecha dam olishimiz maroqli oʻtdi.",
+    "Ilon zahridan til zahri oʻtkirroq.",
+    "Toshkent shahri osmonoʻpar zamonaviy binolar bilan sayqal topgan."
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att2_32",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #2",
+   "question": "Qaysi gapda izohlovchi ishtirok etgan?",
+   "options": [
+    "Professor Salimxon Obidiy paxta haqida gapirdi.",
+    "Ukangizga, singlingizga, shularga tushuntiring.",
+    "Notiqlar Haydar toʻgʻrisida, yosh olim toʻgʻrisida, koʻngildagi gaplarni aytishdi.",
+    "U Jamol Boʻriboyevning butun hayotini bilib oldi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att2_33",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #2",
+   "question": "Bir turga mansub soʻz birikmalari berilmagan qatorni aniqlang.",
+   "options": [
+    "qiziqarli mashgʻulot, maktab bogʻi, hikoya oʻqimoq",
+    "kitob muqovasi, xonalarning kattarogʻi, sizning ukangiz",
+    "oʻquvchiga e’tibor, doʻstlarga gʻamxoʻrlik, sharoitiga koʻra yondashmoq",
+    "choynakdan kattaroq, qalam bilan chizmoq, gʻoliblik uchun kurash"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att2_37",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #2",
+   "question": "Quyidagi soʻzlarning qaysi biri imlo qoidasiga koʻra xatoyozilgan?",
+   "options": [
+    "inshoot",
+    "mas’uliyat",
+    "talluqli",
+    "tavoze"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att3_1",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #3",
+   "question": "Qaysi gapda kuchaytiruv-ta’kid yuklamasi qatnashgan?",
+   "options": [
+    "Bolalar, hammamiz hoziroq ustoznikiga joʻnaymiz.",
+    "Shunda kimdir xonaga kirdi va darrov chiqib ketdi.",
+    "Topshiriqlarni bajaramiz hamda sayohat qilib qaytamiz.",
+    "Uka, bu gaplar kitobdagina bor, xolos."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att3_2",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #3",
+   "question": "Qaysi gapda otli soʻz birikmasi mavjud emas?",
+   "options": [
+    "Nooʻrin aytilgan soʻz boshga kulfat keltiradi.",
+    "Ezgulik uchun kurashmoq umrga sayqal beradi.",
+    "Mevasiz daraxt faqat oʻtinlikka yaraydi.",
+    "Darhaqiqat, shoirning qalbi bu hislardan oziqlanadi."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att3_3",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #3",
+   "question": "Qaysi gapda egalik qoʻshimchasi qarashlilik ma’nosini ifodalagan?",
+   "options": [
+    "Tuni bilan mijja qoqmadi.",
+    "Kechasi ishlaydi, kunduzi uxlaydi.",
+    "Kimyogar ba’zi ilmlar haqida suhbatlashgandan keyin uning zehniga, ma’lumotining kengligiga taajjublanganini yashirmadi.",
+    "Mamlakatda har yil Mustaqillik bayrami shod-hurramlik bilan nishonlanadi."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att3_8",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #3",
+   "question": "Qaysi gapda shaxs oti bilan ifodalangan ega qatnashgan?",
+   "options": [
+    "Rahmat, muxbir uka, umid qilamanki, hujjatlarimizni koʻrib chiqib, oʻsha fisq-u fasodchilarning yozganiga yana qaytib ishonmaysiz",
+    "Anvar javob berolmay tilini tishladi.",
+    "Biz shunaqa odammiz, “hayot”ni bilmaymiz, tushundingmi, ziqna?",
+    "–Koyima, qizim, -dedi ona, oʻrtogʻingni quruq joʻnatmaymiz."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att3_9",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #3",
+   "question": "Qaysi gapdagi soʻzlar faqat ot soʻz turkumiga mansub?",
+   "options": [
+    "Sodiq doʻstlari bor inson baxlidir.",
+    "Rostgoʻylik adabning ustuni, insoniylikning asosidir.",
+    "Bulbul chamanni sevar, Odam – Vatanni.",
+    "Musiqa – goʻdakligimizdan qulogʻimizga ona allasi bilan kirgan yoqimli ohang."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att3_10",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #3",
+   "question": "Qaysi gapda hol vazifasida kelgan sifat qoʻllangan?",
+   "options": [
+    "Yaxshi topib gapirar, yomon qopib gapirar.",
+    "Iste’dodsizlar hammani bezor qilgani chatoq.",
+    "Oftob balandroq koʻtarildi-yu, bulutlar tarqab, togʻlarda ham havo ochilib ketdi.",
+    "Oʻqigan oʻqdan oʻzar."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att3_13",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #3",
+   "question": "Qaysi gapda hol vazifasida kelgan boʻlishsizlik olmoashi qatnashgan?",
+   "options": [
+    "Hech qanday kishini, xoh u tirik boʻlsin, xoh u vafot etgan boʻlsin, yomon soʻzlar bilan kamsitib gapirmaslik.",
+    "Quruq gapning oʻzi hech qachon loʻnda dalil boʻla olmaydi.",
+    "Hammasi joyida, doʻstlar, men hech kimdan, hech narsadan xafa emasman.",
+    "Dunyoda hech bir narsaning qimmati ilmchalik yuqori emas."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att3_14",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #3",
+   "question": "Qaysi gapda tartib son qoʻllangan?",
+   "options": [
+    "Birinchi ustozim ogʻzindan kelgan, baland boʻy, gʻoyat mehribon inson edi.",
+    "Ularning oraligʻini roppa-rosa 910 yillik masofa ajratib turardi.",
+    "Bir piyoladan choy ichib, tashqariga chiqdik.",
+    "Ikki kunchadan beri safardoshlarim ogʻzidan sayohat taassuroti tushmaydi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att3_15",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #3",
+   "question": "Uyat eng shafqatsiz qonundan ham kuchliroq. Gapdagi grammatik bogʻlanishlar sonini aniqlang.",
+   "options": [
+    "3 ta",
+    "4 ta",
+    "5 ta",
+    "6 ta"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att3_23",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #3",
+   "question": "Ta’sirchan mazmunga, oʻziga xos ritmga ega boʻlgan “Xalq”, “Buzilgan oʻlkaga”, “Binafsha”, “Goʻzal” kabi she’rlar muallifini aniqlang.",
+   "options": [
+    "Abdulla Qodiriy",
+    "Choʻlpon",
+    "Abdurauf Fitrat",
+    "Behbudiy"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att4_4",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #4",
+   "question": "Sen bu ishing bilan gunoh botqogʻiga botibsan. Gapda qanday ma’no koʻchishi kuzatiladi?.",
+   "options": [
+    "metonimiya",
+    "sinekdoxa",
+    "metafora",
+    "vazifadoshlik"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att4_13",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #4",
+   "question": "Insonparvarlik soʻzining yetakchi morfemasidagi barcha undoshlar qaysi xususiyatiga koʻra birlashtiruvchi belgiga ega boʻla oladi?",
+   "options": [
+    "jarangli yoki jarangsizligiga koʻra",
+    "shovqinli yoki sonorlarga mansubligiga koʻra",
+    "hosil boʻlish oʻrniga koʻra",
+    "hosil boʻlish usuliga koʻra"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att4_28",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #4",
+   "question": "Qaysiqatorda asos+soʻz yasovchi+soʻz yasovchi qolipida yasalgan soʻzlar berilgan ?",
+   "options": [
+    "e’tiborlilik, ekinni, qaynatma",
+    "boʻyoqchi, tilakdosh, epchillik",
+    "gandiraklamoq, dodlamoq, davolovchi",
+    "bosqinchilik, bogʻdorchilik, bostirma"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att4_30",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #4",
+   "question": "Hamma jim qoldi. Har kim oʻz oldida bir narsa topib, shunga koʻzini tikkan va u narsada Zebi oʻz otasini, Qurvonbibi oʻz erini, Salti qovogʻidan qor yogʻib turgan sovuq bir soʻﬁni koʻrardi. Ushbu gapda olmoshning qaysi turlari isht irok etgan?",
+   "options": [
+    "koʻrsatish, oʻzlik, belgilash",
+    "oʻzlik, koʻrsatish, belgilash, gumon",
+    "oʻzlik, koʻrsatish, gumon",
+    "oʻzlik, belgilash, kishilik, koʻrsatish"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att4_32",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #4",
+   "question": "Qaysi gapdagi yasama soʻzning asosi taqlid soʻzdan iborat?",
+   "options": [
+    "Dildorning yuragi dukullab urardi.",
+    "Mard bir oʻlar, nomard yuz oʻlar. (Maqol)",
+    "Shoikrom onasining barmoqlari tarstars yorilib ketganini endi payqadi.",
+    "Uﬂama, qizim, yomon boʻladi, - dedilar buvim."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att4_34",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #4",
+   "question": "Oʻz tilini unutgan xalqning Mozorida ajdodlar qabri Uzra qoʻyar bolalar tikan. Ushbu gapda qaysi kelishik qoʻshimchasi belgisiz qoʻllangan? 1) qaratqich; 2) tushum; 3) joʻnalish; 4) oʻrin-payt; 5) chiqish",
+   "options": [
+    "1",
+    "1, 2",
+    "1, 3",
+    "4, 5"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att4_35",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #4",
+   "question": "Qaysi gapda vositasiz toʻldiruvchi vositali toʻldiruvchiga ergashib kelgan?",
+   "options": [
+    "Dilshod maktubni xolasiga berib, koʻchaga chiqib ketdi.",
+    "Vatanni sevishim boisini soʻradi.",
+    "Qiy-chuv bilan ularni yengib boʻlmaydi.",
+    "Sizni xafa qilishdan choʻchidim."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att4_36",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #4",
+   "question": "Qaysi gapda orttirma darajadagi yasama sifat qoʻllangan?",
+   "options": [
+    "Hamma yoq top-toza.",
+    "Insonning hayot yoʻli gʻoyat murakkab.",
+    "Hozir ular uchun eng bexatar yoʻl Toshkent edi.",
+    "Koʻm-koʻk osmonda suzib yurgan paxtadek yumshoq bulutlar yonayotgandek lovullardi."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att4_37",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #4",
+   "question": "Qaysi uslubda qaror qilindi, inobatga olinsin, ijro uchun qabul qilinsin, tasdiqlandi kabi qoliplashgan soʻz va soʻz birikmalari keng qoʻllaniladi?",
+   "options": [
+    "ommabop uslubda",
+    "rasmiy uslubda",
+    "ilmiy uslubda",
+    "badiiy uslubda"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att4_39",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #4",
+   "question": "Nuqtalar oʻrniga chuqur til orqa undoshi yoziladigan soʻzlar toʻliq koʻrsatilgan javo bni belgilang. 1) a..loq; 2) hol-a..vol; 3) ..atti-harakat; 4) ..okkey; 5) ..ushyorlik; 6) ..iylakor",
+   "options": [
+    "1, 2, 3, 4, 5, 6",
+    "1, 3, 4",
+    "1, 2, 4, 5, 6",
+    "1, 3"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_3",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Sifatning ma’nosiga koʻra ikki turi ishtirok etgan gapni belgilang.",
+   "options": [
+    "Qizil olmalar-u shirin-shakar shaftolilarni aytmaysizmi?",
+    "Qani, hozir mudekkina suv boʻlsa edi.",
+    "Shirin oshing boʻlguncha, shirin tiling boʻlsin.",
+    "Adovatli doʻstdan diyonatli dushman yaxshi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_4",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Ravishdoshning boʻlishsizlik shakli qoʻllangan gap qaysi qatorda keltirilgan?",
+   "options": [
+    "Bu ovoz hali magʻzi ilimagan dalalarga, osmondagi oqimtir yulduzlarga tegib akssado berayotgandek tuyulardi.",
+    "Keng fe’l, ketmas davlat bersin.",
+    "Bola boshini qoʻllarining orasiga qoʻyib, Boysun togʻI uzra charx urayotgan bulutlarga qarab jim qoldi.",
+    "Gapni bilib-bilmay gapirmaslik kerak."
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_5",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Qaysi gapda ishonch ma’nosini ifoda qiluvchi kiritma mavjud?",
+   "options": [
+    "Albatta, masal aqlning teranligi jismning koʻrkamligidan Afzal ekanligini bildiradi.",
+    "Toʻgʻri, qulogʻini burasang bas, gazlamasi ham ichida.",
+    "Ha, shunday odamlar borki, ular oʻz foydalarini koʻzlab har qanday qabihlikdan qaytmaydilar.",
+    "Ta’kidlanishicha, kuch-qudratdan koʻra e’tiqod salmoqli samara berarkan."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_6",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Qaysi gap tarkibida sifatlovchi aniqlovchi son turkumiga oid soʻz bilan ifodalangan?",
+   "options": [
+    "Harbit oʻquv yurtlarida temir intizomga rioya qilinadi.",
+    "Oldiga kosada suv va yarimta non keltirib qoʻydi.",
+    "NAvoiyning dagn marosimiga butun Hirot yigʻildi.",
+    "Bola qizil olmalardan beshta yedi."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_7",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Undalmalar gap oʻrtasida qoʻllansa, ….",
+   "options": [
+    "undalmadan avval tire, keyin vergul qoʻyiladi.",
+    "undalma har ikkala tomonidan vergul bilan ajratiladi.",
+    "undalmadan oldin ikki nuqta, keyin tire qoʻyiladi.",
+    "undalmadan oldin vergul qoʻyiladi."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_8",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Toʻgʻri yozilgan soʻzni toping.",
+   "options": [
+    "orzuyim",
+    "mavzung",
+    "parvoyim",
+    "barchasi toʻgʻri yozilgan"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_10",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "“Yashil rangli qimmatbaho tosh” ma’nosini beruvchi soʻzni aniqlang.",
+   "options": [
+    "zabarjad",
+    "gavhar",
+    "mehr",
+    "xurshid"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_11",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Berilganlar orasidan inkor yuklamalarini ajrating. 1) hech; 2) atigi; 3) sira; 4) na..na; 5) axir; 6) ham",
+   "options": [
+    "1,2,3,4,5,6",
+    "1,3,4",
+    "1,2,3,4",
+    "faqat 4"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_14",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Ushbu birikmadagi “tortmoq” soʻzi qanday soʻz? Tarozida tortmoq – ipni tortmoq.",
+   "options": [
+    "omonim soʻz",
+    "antonym soʻz",
+    "sinonim soʻz",
+    "koʻp ma’noli soʻz"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_20",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Qaysi birikmalarning yozilishida imloviy xato mavjud?",
+   "options": [
+    "Oʻzbekiston Milliy Universiteti, Toshkent Traktor zavodi",
+    "“Bahor” konsert zali, Xalqaro Olimpiya Qoʻmitasi",
+    "Oliy xoʻjalik sudi, Buxoro viloyat hokimligi",
+    "“Damas” avtomashinasi, “Oʻqituvchi” nashriyoti"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_26",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Quyidagi qaysi maqolda yasama soʻz ishtirok etmagan?",
+   "options": [
+    "Birlashgan daryo boʻlur, tarqalgan irmoq boʻlur.",
+    "Bolali uy - bozor, bolasiz uy - mozor.",
+    "Bor maqtansa topilur, yoʻq maqtansa chopilur.",
+    "Kam gapirsang, koʻp eshitasan."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_27",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Abdulla Qahhor qalami bilan mingminglab oʻquvchilari, ixlosmandlari, shogirdlari yuragiga chiroq yoqib ketdi. Berilgan gapda ostiga chizilgan soʻzda qaysi usulda ma’no koʻchgan?",
+   "options": [
+    "metonimiya",
+    "metafora",
+    "sinekdoxa",
+    "vazifadoshlik"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_29",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Qaysi gapda sifat hol vazifasida kelgan?",
+   "options": [
+    "Chakalakzor qorongʻilikda vahimali va sirli koʻrinardi.",
+    "Mevasi yetilib pishganda sershira boʻladi.",
+    "Hujra kichkina, lekin iliqqina edi.",
+    "Koʻkimtir osmonda behisob yulduzlar chaqnab turibdi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_30",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Davomiy boʻlishsizlik ifodalangan gapni aniqlang.",
+   "options": [
+    "Sobir anchadan beri darsga kelmay qoʻydi.",
+    "Har yili bu voqea boʻlib turar edi.",
+    "Men bu vazifani bajarmay qoʻymayman.",
+    "Oʻquvchi bu asarni oʻqib qoʻymadi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_31",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Toʻrt narsani berdi menga oqillarcha oʻylamoq:Tansihatlik, yaxshi odat, yaxshi nom, yaxshi fikr. She’riy parchadagi ega(lar)ni aniqlang.",
+   "options": [
+    "tansihatlik, odat, nom, fikr",
+    "oʻylamoq",
+    "toʻrt narsani",
+    "oqillarcha"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_32",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Erkin ertagi ekishni ertaga ertalab eplaydi. Ushbu tez aytishda necha turkumga oid soʻz ishtirok etgan?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_33",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Qaysi javobda keltirilgan gapda narsa otlari yasovchi qoʻshimcha mavjud?",
+   "options": [
+    "Mashinada kichkina sovitkich ham bor edi.",
+    "Zargarlik tarozisi ota meros aslida.",
+    "Opasi savatda olma, behi, anor olib kirdi.",
+    "Baqqollar, nosvoychilar jazirama oftob tigʻida oʻtirishardi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att5_35",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #5",
+   "question": "Jahonda nimaiki oq boʻlsa, unga ona suti timsol; nimaiki joʻshqin boʻlsa, unga ham ona mehri timsol; nimaiki chidamli, sabr-toqatli boʻlsa, ona irodasi timsol; kimki pok muhabbat, mehridaryolik da’voqilsa, onaning pok qalbi timsol. Berilgan gapda olmoshlarning sintaktik vazifasini koʻrsating.",
+   "options": [
+    "aniqlovchi, toʻldiruvchi",
+    "ega, hol",
+    "ega, toʻldiruvchi",
+    "hol, aniqlovchi"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att6_7",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #6",
+   "question": "Qaysi gapda yasama sifatning otlashishi kuzatiladi?",
+   "options": [
+    "Aqllilar oʻz ishlarini bilib-bilib qilishadi.",
+    "Keksalar katta hayotiy tajribaga ega boʻladilar.",
+    "Aybsiz doʻst izlagan doʻstsiz qolar.",
+    "Yaxshidan bogʻ qoladi, yomondan dogʻ"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att6_8",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #6",
+   "question": "Qaysi gapda aniqlovchi vazifasida kelgan koʻrsatish olmoshi qatnashgan?",
+   "options": [
+    "U eng yagin doʻstini frontga ana shunday kuzatib golgan edi.",
+    "Bu ham ijodkor samimiyatidan emas, balki takabburligidan nishonadir.",
+    "Mana buni aytsa boʻlar, Eng oliy, zoʻr muammo!",
+    "\"Niyatimga yetaman, mana bu toʻpolonlar oʻtib olsin-chi…” - derdi u Onabibiga."
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att6_9",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #6",
+   "question": "Qaysi gapda modal soʻz ham boʻlib kelishi mumkin boʻlgan otlar berilgan?",
+   "options": [
+    "chamasi, qisqasi",
+    "taxminan, afsus",
+    "aftidan, ehtimol",
+    "darhaqiqat, masalan"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att6_13",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #6",
+   "question": "Qaysi gapda hol vazifasida kelgan holat ravishi qatnashgan?",
+   "options": [
+    "Bolakay qoʻrqmadi, jimgina orgasiga qaytib keta boshladi.",
+    "Rasmda bahor manzaralari juda chiroyli tasvirlangan.",
+    "Hamdam arozlab, yigʻlagancha narigi uyga kirib ketdi..",
+    "Koʻp oʻtmay hamma ichkariga taklif etildi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att6_14",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #6",
+   "question": "Qaysi soʻzning ma’noli gismlari asos + shakl yasovchi + soʻz yasovchi + soʻz yasovchi tartibida joylashgan?",
+   "options": [
+    "koʻrsatma.",
+    "maqtanchoglik",
+    "buyurtma",
+    "qisgartma"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att6_23",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #6",
+   "question": "Daroz soʻzining ma’nosi?",
+   "options": [
+    "novcha, baland boʻyli",
+    "dorda oʻynovchi",
+    "ozgʻin",
+    "mitti odam"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att6_26",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #6",
+   "question": "Fe’llarning munosabat shaklini hosil qiluvchi qoʻshimchasi qaysi qatorda notoʻgʻri berilgan?",
+   "options": [
+    "egalik goʻshimchalari",
+    "shaxs-son qoʻshimchalari",
+    "zamon qoʻ shimchalari",
+    "mayl qoshimchalari"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att6_27",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #6",
+   "question": "Qaysi gapda tire ishlatilmasligi kerak?",
+   "options": [
+    "Opam muallima.",
+    "Bir oy oʻttiz kun.",
+    "Hayotning har lahzasi goʻzal.",
+    "Eng yaxshi bilim bu takrorlash"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att6_29",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #6",
+   "question": "Qaysi qatordagi soʻzlarda faqat jarangli undoshlar bor?",
+   "options": [
+    "pastak, koʻksulton, koʻlmak",
+    "barbod, koʻklam, badnafs",
+    "markaziy, sukut, odam",
+    "noma’lum, jadval, mudir"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att7_3",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #7",
+   "question": "Qaysi gapdagi ega vazifasida kelgan soʻz tarkibida burun undoshi qatnashgan?",
+   "options": [
+    "Maydonchada bola arqonlarga osilib oʻynamoqda.",
+    "Menga oʻxshagan oʻyinqaroq bolalar uchun bu yerda ermak topiladi.",
+    "Ijodkor turmushni har tomonlama oʻrganadi.",
+    "Вu ovoz menda уana umid uchqunlarini paydo qildi."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att7_7",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #7",
+   "question": "Qaysi gapdagi sodda yasama so;zlar oʻzaro bir xil soʻz turkumiga mansub soʻzlardan yasalgan?",
+   "options": [
+    "Bu guruhda aqlli, odobli bolalar koʻp edi.",
+    "Ilmga tashnalik, til bilish, bilimga islitiyoq meni xursand qiladi.",
+    "Gapirganda ovozi xuddi xumning ichidan chiqqanday guldurab eshitiladi.",
+    "Mustaqillik yillarida yurtimizda chiroyli binolar qurildi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att7_16",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #7",
+   "question": "Quyidagi qaysi gapda yuklama ega vazifasidagi soʻzga qoʻshimcha ma᾽no yuklagan?",
+   "options": [
+    "Men na bol tayyorlamoq mashaqqati va na uya solmoq kulfatini oʻylayman.",
+    "Goʻyo togʻlarga mayin oq kigiz yopilganday.",
+    "Sen ham men kabi rohatda yashasang boʻlmaydimi?",
+    "Qizginam atlas koʻylagini atlas koʻylagini hilpiratib kirib keldi."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att7_18",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #7",
+   "question": "Berilgan qaysi gapda gap boʻlaklari bilan grammatik aloqaga kirishmaydigan boʻlak ishtirok etgan?",
+   "options": [
+    "Bu kampir Toshkentda ishlaydigan oʻgʻlinikida bir oy turib, yana qishloqqa, boshqa bolalari, nevaralari huzuriga ketayotgan edi.",
+    "Siyrak daraxtli ikkinchi bir tepalikda bir necha kishilarning , ayol va erkaklarning, qorasi koʻrindi.",
+    "Zorqishloq koʻchalarida, adir va qirlarida, serdaraxt bogʻlarida koʻklam namoyishi kezadi.",
+    "Mana, hamma narsani tayyorlab ham qoʻydik, ammo oʻzlaridan hanuz darak yoʻq."
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att7_23",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #7",
+   "question": "Poyingda shu jannat tuproq istiqlol, Boshingda bulutsiz samo hurlikdir. Beshigingda chaqnab yotar istiqbol, Mustaqillik tili, dili birlikdir. She᾽riy parchada ismlar guruhiga kiruvchi soʻzlar necha xil soʻz turkumiga oid?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att7_24",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #7",
+   "question": "Balki(1) uning nafsi qonib, Shu bilan (2) daf boʻlgaydir. Bir parcha yer ketsa, mulking Kamayib qolmagaydir. She᾽riy parchadagi ajratib koʻrsatilgan soʻzlar haqidagi toʻgʻri hukmni toping.",
+   "options": [
+    "1-vazifadosh modal soʻz, 2- sof koʻmakchi",
+    "1-sof modal soʻz, 2- vazifadosh koʻmakchi",
+    "1-sof modal soʻz, 2- sof koʻmakchi",
+    "1vazifadosh modal soʻz, 2- vazifadosh koʻmakchi"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att7_39",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #7",
+   "question": "Jahonda nimaiki oq boʻlsa, unga ona suti timsol; nimaiki joʻshqin boʻlsa, unga ham ona mehri timsol; nimaiki chidamli, sabr-toqatli boʻlsa, ona irodasi timsol; kimki pok muhabbat da’vo qilsa, onaning pok qalbi timsol. Berilgan gapda nechta qaratqich-qaralmishli soʻz birikmasi mavjud?",
+   "options": [
+    "3",
+    "1",
+    "4",
+    "2"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att8_1",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #8",
+   "question": "Ega harakat nomi bilan ifodalangan gapni aniqlang.",
+   "options": [
+    "Chin soʻzni yolgʻon demak xoʻb emas, dogʻi chin degulik emas.",
+    "Yoʻqoling, siz bilan adi-badi aytishishga vaqtim yoʻq!",
+    "Yaxshi roʻzgʻor — jannat, yomon roʻzgʻor — doʻzax.",
+    "Oʻzim har joydaman, koʻnglim sandadur."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att8_2",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #8",
+   "question": "Otlashgan sifatdosh bilan ifodalangan qaratqich aniqlovchida qoʻshimchaning qaysi turlari mavjud boʻladi?",
+   "options": [
+    "lugʻaviy va sintaktik shakl yasovchi.",
+    "faqat lugʻaviy shakl yasovchi.",
+    "faqat sintaktik shakl yasovchi.",
+    "soʻz yasovchi va sintaktik shakl yasovchi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att8_3",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #8",
+   "question": "Soʻz birikmalarida bosh soʻz boshqa soʻzlar bilan qanday yoʻl orqali bogʻlanadi?",
+   "options": [
+    "Faqat teng bogʻlanishi mumkin.",
+    "Teng va tobe bogʻlanishi mumkin.",
+    "Faqat tobe bogʻlanishi mumkin.",
+    "Kelishiklar va koʻmakchilar orqali bogʻlanishi mumkin."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att8_4",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #8",
+   "question": "Biz, vatan yoshlari, elimiz va yurtimiz uchun xizmat qilamiz. Berilgan gapda qaysi boʻlaklar uyushib kelgan?",
+   "options": [
+    "ega va toʻldiruvchi",
+    "faqat ega",
+    "toʻldiruvchi va aniqlovchi",
+    "faqat toʻldiruvchi"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att8_7",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #8",
+   "question": "Soʻz birikmasida tobe boʻlakni hokim boʻlakka bogʻlovchi vositalarning qoʻshilish oʻrni qaysi qatorda toʻgʻri koʻrsatilgan?",
+   "options": [
+    "kelishik tobe qismga, egalik qoʻshimchasi hokim qismga qoʻshiladi, koʻmakchi va ohang hech qaysi qismga qoʻshilmaydi.",
+    "kelishik hokim qismga, egalik qoʻshimchasi tobe qismga qoʻshiladi, koʻmakchi va ohang hech qaysi qismga qoʻshilmaydi.",
+    "kelishik, koʻmakchi va ohang tobe qismga, egalik qoʻshimchasi esa hokim qismga qoʻshiladi.",
+    "kelishik, koʻmakchi va ohang hokim qismga, egalik qoʻshimchasi esa tobe qismga qoʻshiladi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att8_8",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #8",
+   "question": "Qoʻqqisdan kirib kelmoq.Ushbu birikmadagi soʻzlarning bogʻlanish usuli koʻrsatilgan javobni belgilang.",
+   "options": [
+    "Boshqaruv",
+    "Bitishuv",
+    "Kelishikli boshqaruv",
+    "Moslashuv"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att8_10",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #8",
+   "question": "Chama son qaysi qatorda qoʻllanmagan?",
+   "options": [
+    "Axir, oʻn ikki yashar ukasini koʻrmaysizmi, shu yoshdan uloq chopmoqchi.",
+    "Ogʻizini yumganicha, ovozini ichiga yutib, bir-ikki kulib oldi u.",
+    "Bayroq dastasida, stanokda, gʻishtda ming-minglab qoʻllar taftini sezaman.",
+    "Saida uyiga kech soat oʻn birlarda qaytdi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att8_12",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #8",
+   "question": "Quyidagi gaplarning qaysi birida bogʻlama ishtirok etgan?",
+   "options": [
+    "Siz kelajagimiz yuldizisiz, Yoshlar!",
+    "Charosning maktabda tahsil olishi mumkinmi?",
+    "Anvar bugun tong sahardayoq maktabga otlandi.",
+    "Kiyimini yirtib olgach, urishishidan xavotir boʻldi. oyisi"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att8_24",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #8",
+   "question": "Sifatning hid bildiruvchi ma’no turi qaysi gapda qoʻllangan?",
+   "options": [
+    "Bir gʻuncha edingiz yel ham tegmagan, ifor taralardi sizdan muattar.",
+    "Mamat olachipor, yashil, tepalikdan pastlikka tomon yayov kelmoqda.",
+    "Yoʻllarimda zangori koʻllar, oyna kabi tiniq va bejon.",
+    "Koʻz tashlab koʻrilsa, koʻm-koʻk suv koʻk charxiga oʻxshaydi. Suvning etagi koʻk bilan birlashib ketgan."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att8_29",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #8",
+   "question": "Qaysi javobda ergashtiruvchi bogʻlovchi berilmagan?",
+   "options": [
+    "chunki",
+    "goʻyoki",
+    "balki",
+    "negaki"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att8_33",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #8",
+   "question": "Qaysi javobda fe’lning ravishdosh shakli holat(tarz) ni ifodalagan?",
+   "options": [
+    "Taxtga chiqqach, adolat bilan ish tutibdi.",
+    "Gapni bilib-bilmay gapirmaslik kerak.",
+    "Aslida, qosh qorayguncha yetib olish kerak.",
+    "Shamol tinmagach, safarni qoldirishga majbur boʻldi."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att8_38",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #8",
+   "question": "Ravishdoshning holat ma’nosini ifodalaydigan turi berilgan javobni toping.",
+   "options": [
+    "musiqa tingach, koʻrgani bormoq",
+    "qorongʻi tushguncha, yugurib kelmoq",
+    "qoʻrqib kirmadi, qaynayvermagach kuchaytirdi",
+    "yi’gʻlay-yigʻlay uxlamoq, tikilgancha oʻylanib qolmoq."
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att8_39",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #8",
+   "question": "Koʻmakchi fe’llarning belgilari toʻgʻri koʻrsatilgan javobni toping.",
+   "options": [
+    "Oʻz mustaqil ma’nolarni yoʻqotmagan fe’llar",
+    "asosdan anglashilgan harakatning bosqichlarini va tarzini bidiradigan fe’llar",
+    "ravishdoshning –a, -y, -(i)b, -gani qoʻshimchalariga qoʻshiladigan fe’llar",
+    "koʻmakchi fe’llar ot-kesim boʻlib keladi."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att8_40",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #8",
+   "question": "Belgiga ega emaslikni bildiruvchi qoʻshimcha qaysi gap tarkibida mavjud?",
+   "options": [
+    "Ishchan, zamonaviy fikrlaydigan odamsiz.",
+    "Sensiz yashay olishim dargumon.",
+    "Oʻrmonda odamsimon maymunlarning galasi tezlik bilan koʻpaymoqda.",
+    "Mehmon degan unaqa sergap boʻlmaydi, - dedi u ayyorlarcha kulib."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_5",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Geografik obyektlar (hududlar) va ularning nomlari…",
+   "options": [
+    "Antroponimlar deyiladi",
+    "Oykonimlar deyiladi",
+    "Gidronimlar deyiladi",
+    "Toponimlar deyiladi"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_8",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Yurtimizda yashayotgan har qaysi inson oʻzini, eng avvalo, Oʻzbekiston fuqorosi deb, shundan keyingina muayyan hudud vakili, aytaylik, xorazmlik, samarqandlik yoki Fargʻona vodiysi farzandi deb his qilishi lozim. Ushbu gapda ot yasovchi qoʻshimchalar necha oʻrinda qoʻllangan?",
+   "options": [
+    "2 ta",
+    "3 ta",
+    "4 ta",
+    "5 ta"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_10",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Bir boshing uchun muncha harakat qilasan! Sen ham men kabi rohatda yashasang boʻlmaydimi, chunki mening hayotimda hech bir mashaqqat yoʻq. Ushbu ikki gapda qanday yordamchilar ishtirok etgan?",
+   "options": [
+    "2 ta koʻmakchi, 1 ta bogʻlovchi, 2 ta yuklama",
+    "1 ta koʻmakchi, 1 ta bogʻlovchi, 2 ta yuklama",
+    "2 ta koʻmakchi 1 ta bogʻlovchi, 3 ta yuklama",
+    "2 ta koʻmakchi, 2 ta bogʻlovchi, 1 ta yuklama"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_13",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Bеrilgan gaplarning qaysi birida tub faoliyat-jarayon oti ishtirok etgan?",
+   "options": [
+    "Ta’tilda oʻqituvchi opamiz sayoxatga olib boradigan boʻldi.",
+    "Shoferlik kursini bitirib, konda ishlay boshladim.",
+    "Yoshlikdagi gunohlari uchun yangamdan kechirim soʻramoqchiman.",
+    "Oʻrindiqning bir chekkasida oʻtirgan ayol unga mehribonlik bilan turardi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_14",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Quyidagi qaysi gapda uch oʻrinda sifatdosh qoʻllangan?",
+   "options": [
+    "Bilmaslik ayb emas, bilmaganini boʻyniga olmaslik ayb.",
+    "Oʻz oʻrnida aytilmagan soʻz hech kim yoʻq yerda chalingan kuyga oʻxshaydi.",
+    "Shanbada toʻy keladigan, el-yurtga osh beriladigan boʻlgani uchun erta tongdanoq hovli gavjum edi.",
+    "Boʻladigan savdoning boʻlgani yaxshi. Boʻlmaslikdan saqlasin."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_17",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Nima? soʻrogʻiga javob boʻladigan soʻz bilan ifodalangan sifatlovchi aniqlovchi qaysi javobda berilgan?",
+   "options": [
+    "Bu yilgi bahorning kech kelishi odamlarning tinka-madorini quritdi.",
+    "Bir kishi ariq qaziydi, ming kishi suv ichadi.",
+    "Kumush qishdan zumrad bahordan qolishmaydi kuzning ziynati",
+    "Shu payt ichkaridan ship-ship qadam tovushi eshitildi."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_18",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Qaysi qatordagi gapda fe’lning ravishdosh shakli uyushib kelgan?",
+   "options": [
+    "Yoʻq, Arslonbek aka, kelajakni oʻylamaslik va unga intilmaslik yaxshi emas.",
+    "Botir, igʻvogarning gapiga bilib-bilmay ishonib oʻtirmang.",
+    "Alisher aka, uzoq vaqt tanqid koʻrmay, juda nozik boʻlib qolibsiz",
+    "Arslonbek aka ishni shovqin solmasdan, qizishmasdan yaxshilikcha bitirmoqchi edi."
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_25",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Ibora bilan ifodalangan toʻldiruvchini toping.",
+   "options": [
+    "Bechoraning ohu-dodini tinglang, uni xushnud qiling.",
+    "Bu ish ham xamirdan qil sugʻurganday joʻngina bitdi.",
+    "Ularning yumush oldidan yeng shimarganlarini koʻrsang edi.",
+    "Koʻrganni koʻrmagan yengibdi."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_26",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Quyidagi birliklarning qaysi birlari gap, qaysi birlari soʻz birikmasi hisoblanadi? 1. chiroyli gul 2. muhandis akam 3. gʻazalni yodlash 4. koʻchat oʻtkazing 5. gul chiroyli 6. bu qovun shirin 7. gʻazalni yodlaymiz",
+   "options": [
+    "1, 5, 6.7 – gap, 2, 3, 4 – soʻz birikmasi",
+    "1, 3, 5, 7 – gap, 2, 4, 6 – soʻz birikmasi",
+    "4, 5, 6, 7 – gap, 1, 2, 3 – soʻz birikmasi",
+    "4, 6, 7 – gap, 1, 2, 3, 5 – soʻz birikmasi"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_30",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Qoramtir soʻzida nechta yasovchi qoʻshimcha bor?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "tub soʻz"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_31",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Quyidagi gapda qanday boʻlak uyushgan? Yozuvchilar, kompozitorlar, rassomlar, turmushni chuqur oʻrganingiz!",
+   "options": [
+    "Undalma uyushgan",
+    "Ega uyushgan",
+    "Aniqlovchi uyushgan",
+    "Toʻldiruvchi uyushgan"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_32",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Qaysi gapdagi kelishik qoʻshimchasi koʻmakchi bilan almashtirib boʻlmaydi?",
+   "options": [
+    "Darsdan keyin kutubxonaga boramiz.",
+    "Akam qishloq xoʻjalik institutiga oʻqishga kirishga tayyorlanmoqda.",
+    "Oʻrtogʻim fikrimga qoʻshilmasa ham, jim boʻlib qoldi.",
+    "Bir kuni oʻrtogʻim bilan kinoga bordik."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_33",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Oʻzlik nisbatdagi fe’l qaysi qatorda qoʻllangan?",
+   "options": [
+    "Navoiy sehrli sadolarga beixtiyor berildi.",
+    "Koʻp oʻtmay dalalarda ertagi karam nihollari yashnadi.",
+    "Ularga javob berilsin.",
+    "Saida bir yigitga ashula ayttirdi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_35",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Qaysi javobda otga xos boʻlgan sintaktik vazifa notoʻgʻri koʻrsatilgan?",
+   "options": [
+    "Ega vazifasida keladi.",
+    "Kesim vazifasida qoʻllanadi.",
+    "Undalma vazifasida kelmaydi.",
+    "Toʻldiruvchi vazifasida keladi."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_37",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Teng bogʻlanishli soʻz qoʻshilmasi qaysi qatorda berilgan?",
+   "options": [
+    "chiroyli manzara",
+    "shoirlar bilan uchrashmoq",
+    "goʻzallik va yaxshilik",
+    "vahimadan qutulish"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_38",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Qaysi gapda ega bilan kesim orasida tire ishlatilishi kerak?",
+   "options": [
+    "Har bir bolaning muqaddas burchi oʻqishdir.",
+    "Bu qiz Mahbubaning dugonasi Ozoda edi.",
+    "Oʻqish juda katta baxt.",
+    "Suv bor yerda hayot bor."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_39",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Bogʻlamali kesim qoʻllangan gapni toping.",
+   "options": [
+    "Haq gapni tan oling.",
+    "Samarqand Sharqning koʻrkidir.",
+    "Kecha sinf majlisi boʻldi.",
+    "Shokir topgap-tutganini gapirib boʻldi."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att9_40",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #9",
+   "question": "Uyushmagan sifatlovchi-aniqlovchilar ishtirok etgan gapni toping.",
+   "options": [
+    "Gʻoʻza shoxlari oqish, pushti rang gullar bilan bezagan.",
+    "Yosh terak va tollarning yashil bargi shamolda tebranmoqda.",
+    "Bayram oldidan maktabning ichki va tashqi tomonlarini bezatdik.",
+    "Koʻl bilan qishloq oʻrtasida bepoyon, yashil maydon choʻzilib ketgan."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_2",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Or - bu oʻziga ep koʻrilmagan yoki yarashmagan ishdan, narsadan xijolat tortish, uyalish, uyat va nomus qilish tuygʻusidir. Mazkur gapda fe’lning qaysi vazifa shakllari qatnashgan?",
+   "options": [
+    "sof fe’l, harakat nomi va ravishdosh",
+    "harakat nomi va ravishdosh",
+    "sifatdosh va harakat nomi",
+    "harakat nomi, sifatdosh va ravishdosh"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_4",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Berilgan soʻzlardan joʻnalish kelishigi shaklidagi ismlarga qoʻshilib kela oladigan vazifadosh koʻmakchilarni aniqlang. 1) koʻra; 2) buyon; 3) tomon; 4) qaramay; 5) boshlab; 6) koʻrib; 7) qadar.",
+   "options": [
+    "2, 4, 6, 7",
+    "2, 3, 5, 6",
+    "1, 4, 5, 7 ;",
+    "1, 3, 4"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_5",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Buyruq-xitob undovi qatnashgan gapni aniqlang.",
+   "options": [
+    "Oh, qanday goʻzal bu olam!",
+    "Iya, sen mehmonga kelasan-u, ovoragarchiligi bormi?",
+    "Ey Luqmoni Hakim, sening dongʻing tutdi olamni.",
+    "Voy, sen hali yalpiz nimaligini bilmaysanmi?"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_13",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Mamlakat...(1) kichik bir qismi boʻlgan oila...(2) tinchligi...(3) asraylik. Mazkur gapda raqamlar bilan belgilangan koʻp nuqtalar oʻrnida adabiy til me’yorlariga . koʻra qaysi kelishik qoʻshimchalari qoʻllaniladi?",
+   "options": [
+    "1, 3 tushum kelishigi; 2 - qaratqich kelishigi",
+    "1, 2 - qaratqich kelishigi; 3 - tushum kelishigi",
+    "1, 2 - tushum kelishigi; 3 qaratqich kelishigi",
+    "1 - qaratqich kelishigi; 2, 3 - tushum kelishigi"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_14",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Qaysi javobda paronim qoʻllash bilan bogʻliq xatolik mavjud emas?",
+   "options": [
+    "Gunohkor boʻlmay turib oʻrinsiz tanalar eshitsang, yoqmas ekan.",
+    "Tekin boylik axtarguncha oʻzingga bob hunar top.",
+    "Bu obidalar necha asirlardan beri yer yuzini bezab turibdi.",
+    "San’at saroyiga konsert tomosha qilgani bordik."
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_15",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Qaysi javobda ilmiy uslub namunasi berilgan?",
+   "options": [
+    "Tobe soʻzning hokim soʻz talabiga koʻra ma’lum kelishik qoʻshimchasi yoki’ koʻmakchi yordamida bogʻlanishiga boshqaruv deyiladi.",
+    "Sizga yigʻilish har oyning soʻnggi jumasida oʻtkazilishini ma’lum qilainiz.",
+    "Bugungi koʻrsatuvimizda ta’lim sohasidagi islohotlar haqida soʻz yuritamiz.",
+    "Martning oxirgi kunlari. Koʻk yuzida suzib yurgan bulut parchalari oftobni bir zumda yuz koʻyga solyapti."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_16",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Qaysi gapda tire tinish belgisi tushirib qoldirilgan?",
+   "options": [
+    "Na qor, na yomgʻir, na toʻfon va na boʻron hech narsa dovyuraklarni qoʻrqita olmadi.",
+    "Shunday odamlar borki kelajakni oldindan bashorat qila oladilar.",
+    "Mening opam ham tajribali shifokor.",
+    "Ehtimol, sizda ham shunday hollar boʻlgandir tun yarmidan ogʻganda birdan uygʻonib ketasiz."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_20",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Quyida berilgan soʻzlardan nechtasi imloviy jihatdan xato yozilgan? hordiq, muxandis, xakam, koʻhna, ahd, muxojir, halqum.",
+   "options": [
+    "5 tasi’",
+    "2 tasi",
+    "3 tasi",
+    "4 tasi"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_22",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Qaysi javobda oʻzaro zid ma’noli iboralar berilgan?",
+   "options": [
+    "doʻppisini osmonga otmoq, koʻkka koʻtarmoq",
+    "koʻkka koʻtarmoq, yerga urmoq",
+    "tepa sochi tikka boʻlmoq, qovogʻidan qor yogʻmoq",
+    "tilining uchida turmoq, koʻz qorachigʻiday asramoq"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_26",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Qaysi gapda koʻmakchi fe’lli soʻz qoʻshilmasi mavjud emas?",
+   "options": [
+    "Mix bolgʻadan qutulaman deb, taxtaga kirib ketdi.",
+    "U boshlagan ishni chala tashlab qoʻya olmas edi.",
+    "Oshna, oy botib, yulduzlar birin-ketin soʻna boshladi.",
+    "Hozir dolzarb payt, barcha yeng shimarib ishlamoqda."
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_27",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Majhul nisbatdagi fe’l bilan ifodalangan kesim qatnashgan gapni aniqlang.",
+   "options": [
+    "Oʻzligini yoʻqotgan xalq boshqa bir xalqqa qoʻshilib ketadi.",
+    "Yuk orqalagan, ogʻir qoplar ostida ikki bukilgan aravakashlar koʻrinar edi.",
+    "Bayram arafasida mahallamizda yangi toʻyxona ochildi.",
+    "U qilgan ishlarini oʻylab, vijdon azobida qiynaldi."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_28",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Qaysi javobda miqdor-daraja ravishi qatnashgan?",
+   "options": [
+    "Gʻafurjon tashqariga chiqib boydan ketishga izn soʻradi.",
+    "U raisga muammoni yotigʻi bilan tushuntirdi.",
+    "Boʻying sal choʻzilsin, duradgorga shogirdlikka beraman.",
+    "Bugun bir qop somon, oʻn-oʻn beshta xoda olib kelindi."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_29",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Qaysi javobda yasama holat fe’li berilgan?",
+   "options": [
+    "tishlamoq",
+    "soʻlmoq",
+    "koʻkarmoq",
+    "gapirmoq"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_31",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Bostirib kelayotgan qoʻshinni toʻxtatish, magʻlubiyatni zafarga aylantirish va mamlakatni qutqarib qolish uchun goho oʻrnida aytilgan birgina soʻz ham kifoya boʻlgan. Ushbu gapda majhul nisbatdagi fe’l bilan ifodalangan aniqlovchi qaysi gap boʻlagini aniqlab kelgan?",
+   "options": [
+    "toʻldiruvchini",
+    "egani",
+    "aniqlovchini",
+    "kesimni"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_32",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Alisher uyga kirishi bilan qolganlar jim boʻlishdi. Mazkur gapda fe’lning otga xoslangan vazifa shakli qaysi gap boʻlagi vazifasida kelgan?",
+   "options": [
+    "aniqlovchi",
+    "hol",
+    "ega",
+    "kesim"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_34",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Qaysi gapda ayiruv-chegaralov yuklamalari qatnashgan?",
+   "options": [
+    "Nuqtadan bir qush uchar, g o ’ y o k i behush uchar.",
+    "Axir, bu muqaddas dargohda koʻplab buyuk kishilar ishlab ketganlar.",
+    "Uka, bu gaplar kitobdagina bor, xolos.",
+    "Bu yer mol oʻtlaydigan, bolalar chillak oʻynaydigan yer-da!"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_37",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Qaysi gapda hokim qismi ega vazifasida kelgan aniqlovchili soʻz birikmalari qatnashishi kuzatiladi?",
+   "options": [
+    "Har bir narsani tejash, bugungini erta uchun zaxiraga qoʻyish yaxshi fazilatdir.",
+    "Soʻz yovuzlarni yakson etadi, qal’alarni yiqadi, u koʻzga koʻrinmas quroldir.",
+    "Soʻz bilan ifodalangan ezgu fikr dunyoni harakatlantiruvchi kuchdir.",
+    "Til doʻstlik va hamjihatlikni qaror toptirishning eng qulay vositasidir."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_38",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Qaysi javobda egalik qoʻshimchasi qoʻshilganda tovush oʻzgarishi bilan yoziladigan tub soʻzlar qatori berilgan?",
+   "options": [
+    "bilak, qovoq, chelak",
+    "axloq, tirnoq, pishloq",
+    "yurak, buyruq, kerak",
+    "sovuq, sana, oʻyin"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att10_39",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #10",
+   "question": "Qaysi javobdagi barcha soʻzlar toʻgʻri yozilgan?",
+   "options": [
+    "kakао, teatr, kosmanavt",
+    "orkestr, muovin, pomidor",
+    "pamidor, drama, kokao",
+    "movin, arkestr, dialog"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att11_2",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #11",
+   "question": "Qaysi javobda aniqlovchi vazifasidagi soʻz imlosida xatolikka yoʻl qoʻyilgan?",
+   "options": [
+    "Bu koʻrsatuv tamoshabinlar olqishiga sazovor boʻldi.",
+    "Kotiba qiz tanlovda mukofotlanganlar roʻyxatini yozib chiqdi.",
+    "Bugungi farovon hayotimizning qadriga yetmogʻimiz kerak.",
+    "Doʻstim, ta’magirlik insonni qabohat sari yetaklaydi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att11_11",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #11",
+   "question": "Qaysi javobda bogʻlovchisiz qoʻshma gap berilgan?",
+   "options": [
+    "Yer ham, koʻklam moviy rang, havoning yuzi tiniq.",
+    "Yo biz bu ishni baja.ramiz, yo ular bilganlarini qilishadi.",
+    "Halol mehnat roʻzgʻorga qut-baraka olib kiradi, dangasalik esa yalqovlik eshigini ocha.di.",
+    "Yigitlar suv tashirdi, qizlar hovlila.rni supurardi, keksalar esa gaplashib oʻtirishardi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att11_12",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #11",
+   "question": "Tumanimizda yangi inshoot barpo qildi. Ushbu gapning kesimi majhul nisbatdagi fe’lga aylantirilganda sodir boʻladigan grammatik oʻzgarish toʻgʻri koʻrsatilgan javobni aniqlang.",
+   "options": [
+    "Fe’lda ifodalangan mayl ma’nosi oʻzgaradi.",
+    "Oʻtimli fe’lning oʻtimsiz fe’lga aylanishi kuzatiladi.",
+    "Ushbu gap shaxsi noma’lum gapga aylanadi.",
+    "Fe’lda ifodalangan zamon ma’nosida oʻzgarish kuzatiladi."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att11_14",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #11",
+   "question": "Qaysi soʻzlar qatorida boshqalari bilan oʻzaro ma’nodoshlik hosil qila olmaydigan soʻz ishtirok etgan?",
+   "options": [
+    "eplamoq, uddalamoq, sarflamoq",
+    "yalqov, ishyoqmas, tanbal",
+    "betob, bemor, xasta",
+    "ayyor, quv, mugʻombir"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att11_15",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #11",
+   "question": "Yigit boshingdan baxt-u davlat yiroq ketmasin. Ushbu gapda yigit soʻzidan keyin vergul qoʻyilsa, qanday grammatik oʻzgarish kuzatiladi?",
+   "options": [
+    "Gapdagi aniqlovchi undalmaga aylanadi.",
+    "Gapdagi ega undalmaga aylanadi.",
+    "Gapda uyushiq boʻlaklar hosil boʻladi.",
+    "Gapdagi ega kirish soʻzga aylanadi"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att11_21",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #11",
+   "question": "Qaysi javobdagi gapda aniqlovchi vazifasida kelgan tovushga taqlidni bildirgan soʻz qoʻllangan?",
+   "options": [
+    "Shoikrom onasining barmoqlari tars-tars yorilib ketganini endi payqadi.",
+    "Kimdir ertalabdan darvozani taq-taq urardi.",
+    "Namoz gʻazabi oshib, dagʻ-dagʻ qaltiray boshladi.",
+    "Yetti qaroqchi yulduzi tik kelganda gʻoʻngʻir-gʻoʻngʻir ovozdan uygʻonib ketdim."
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att11_23",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #11",
+   "question": "Tarkibida sof koʻmakchi qatnashgan gapni aniqlang.",
+   "options": [
+    "\"Yomonlar qoshida yalinish yaxshilar ishi emas\", -dedi shunda otam.",
+    "Oʻrtancha botir voqeani aytib, nishona uchun tasmani oʻrtaga tashladi.",
+    "Ertalabki choydan keyin biroz hangomalashgach, hammamiz yoʻlga otlandik.",
+    "Qish oʻtib, yana Samarqand tomon yoʻlimiz tushdi."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att11_24",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #11",
+   "question": "Tobe qismi koʻchma ma’noda qoʻllangan bitishuvli birikmalarni aniqlang.",
+   "options": [
+    "uygʻongan mehr, issiq suv",
+    "masala yechmoq, gap sotmoq",
+    "ogʻir xoʻrsinmoq, oʻynoqi shabada",
+    "yengil jarohat, siquv ostida"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att11_28",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #11",
+   "question": "Qaysi javobdagi soʻzlar imloviy jihatdan toʻgʻri yozilgan? 1) mukofot; 2) tayziq; 3) taxlit; 4) dafatan; 5) favqulodda; 6) har chogʻ",
+   "options": [
+    "2, 4, 5",
+    "2, 3, 6",
+    "1, 4, 5, 6",
+    "1, 3, 5, 6"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att11_29",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #11",
+   "question": "Hayotimizda kitobning ahamiyati beqiyosdir. Ushbu gapdagi qaratqich aniqlovchi tarkibida qatnashgan undoshlar haqidagi toʻgʻri ma’lumotni toping.",
+   "options": [
+    "Jarangsiz lab-lab undoshi qatnashgan.",
+    "Jarangsiz til orqa undoshi qatnashgan.",
+    "Jarangli til orqa undoshi 2 oʻrinda qatnashgan.",
+    "Jarangli til oldi undoshi 2 oʻrinda qatnashgan."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att12_5",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #12",
+   "question": "Koʻmakchi, bogʻlovchi, yuklamaga oid birliklar qatnashgan gapni belgilang.",
+   "options": [
+    "Yozuvchining vazifasi faqat yaxshi asarlar yozish, xalq dilining tarjimoni boʻlish bilan cheklanmaydi.",
+    "Yuragini ezib turgan bu ezgin oʻy-u fikrlar bilan chalgʻib, kech tushganini ham sezmay qolibdi.",
+    "Boshqalar qatori oʻzbek adabiyotida millatning oʻziga xos olami chuqur hamda ishonarli tasvirlangan asarlar bor.",
+    "Yaxshilarni mahv etgan tuhmat va igʻvodan oldin yomonlarning chirkin qalbida hasad oʻti yongan."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att12_12",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #12",
+   "question": "Sovuqdan dagʻ-dagʻ qaltirayotgan choʻpon uzoqdan miltiqning ovozini eshitdi. Ushbu gapda qatnashgan taqlid soʻz tarkibidagi undoshlar haqida berilgan qaysi ma’lumot toʻgʻri emas?",
+   "options": [
+    "Jarangsiz lab undoshi ishtirok etgan.",
+    "Til oldi undoshi 2 oʻrinda ishtirok etgan.",
+    "Chuqur til orqa undoshi 2 oʻrinda ishtirok etgan.",
+    "Jarangli undoshlar ishtirok etgan."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att12_13",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #12",
+   "question": "Qaysi gapda -ar qoʻshimchasi bilan hosil qilingan orttirma nisbatdagi fe’l qatnashgan?",
+   "options": [
+    "Kampirning koʻzlari allanechuk olayib ketdi, yuzining suyakka yopishgan chandir terisi oqardi.",
+    "Ey volida, duolaring sharofatidan Olloh oʻgʻlingga koʻrish ne’matini qaytardi!",
+    "Koʻklam. Butun mavjudot qaytadan yasharmoqda.",
+    "Oʻroq mahali oʻroqchilarga goʻja, ayron olib chiqardik."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att12_15",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #12",
+   "question": "Izohlovchi bilan kengaygan yoyiq undalma qatnashgan gapni aniqlang.",
+   "options": [
+    "Hoy Jalil, nega bular radioni gapirtira biladi-yu, sen bilmaysan?",
+    "Men senga koʻksimni tutay, dardlarimni yuvib ket, yomgʻir!",
+    "Usta Farfi, bormisiz, sizni kutaverib koʻzim toʻrt boʻlib ketdi?!",
+    "Tura qoling, adasining erkatoyi, kun yorishib ketdi."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att12_16",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #12",
+   "question": "Zamonamiz yoshlari, siz shavkatli tariximizni qadrlashingiz, uni oʻz hissalaringiz bilan boyitishingiz kerak. Ushbu gapda qatnashgan yasama soʻzlar haqidagi toʻgʻri ma’lumotni toping.",
+   "options": [
+    "Sifatdan yasalgan ot qatnashgan.",
+    "Otdan yasalgan sifat qatnashgan.",
+    "Fe’ldan yasalgan ot qatnashgan.",
+    "Fe’ldan yasalgan sifat qatnashgan."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att12_18",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #12",
+   "question": "Quyida berilganlardan qaysilari modal soʻz hisoblanadi? 1) xullas; 2) faqat; 3) darhaqiqat; 4) xayriyat; 5) chunki; 6) biroq.",
+   "options": [
+    "1, 3, 4",
+    "2, 3, 6",
+    "3, 4, 5, 6",
+    "1, 2, 4, 5"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att12_19",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #12",
+   "question": "Ravish holi uyushib kelgan bogʻlangan qoʻshma gapni aniqlang.",
+   "options": [
+    "Nizomjon yigʻ ilib qolgan gaplarini entikib, shoshilib gapirardi, Dildor boʻlsa beparvogina uning gaplariga quloq solib borardi.",
+    "Kunbotar tomondan koʻtarilgan bulutni shamol haydab keldi-da, shatirshutir qilib jala quya boshladi.",
+    "Toʻsatdan daraxtlarning biri qattiq va vahimali silkindi, yomgʻ irdek duv toʻkilgan olmalar uning boshiga, yelkasiga tushdi.",
+    "U bolakayni sevintirish, uning kayfiyatini koʻtarish uchun shunday qilgan edi, lekin onasi buni oʻzgacha tushundi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att12_25",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #12",
+   "question": "Quyidagi gapda qaysi qatorda tire ega va ot kesim oʻrtasiga qoʻyilgan?",
+   "options": [
+    "Suv keldi – nur keldi.",
+    "Yaxshi qiz – yoqadagi qunduz.",
+    "Bulbul chamanni sevar, Odan – Vatanni.",
+    "Qor yogʻdi – don yogʻdi."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att12_27",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #12",
+   "question": "Qaysi gapda fe’l+fe’l tipidagi qoʻshma fe’l qatnashgan?",
+   "options": [
+    "Kech kuz kelib barglar sargʻayib toʻkilmoqda.",
+    "Oygul turishi bilan saroy charaqlab ketdi.",
+    "Majnuntol suvga egilib, salom berayotir.",
+    "Xushxabar olib kelgan yigitga hamma quvonch bilan tikildi."
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att12_28",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #12",
+   "question": "Oʻzingiz koʻrib turgan edingiz: mening hayotim masalasi, qalbim masalasi hal boʻlmoqda edi. Ushbu gapdagi ikki nuqtaning qoʻllanish sababi qaysi javobda toʻgʻri izohlangan?",
+   "options": [
+    "oʻzidan oldin kelgan boʻlak ma’nosini izohlab kelgan ajratilgan boʻlak qoʻllangani uchun",
+    "qoʻshma gap qismlari orasida izohlash munosabati ifodalangani uchun",
+    "uyushiq boʻlaklardan oldin umumlashtiruvchi boʻlak qoʻllanganligi uchun",
+    "qoʻshma gap qismlari orasida oʻxshatish munosabati ifodalangani uchun"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att12_29",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #12",
+   "question": "Qaysi gapda 2 oʻrinda buyruq-istak maylidagi oʻtimsiz fe’l qatnashgan?",
+   "options": [
+    "« 0 ’rningdan tura qol, doʻstim, tashqariga chiqaylik», - dedi u.",
+    "Yomgʻir tezroq tinsa edi, qishloqqa qiynalmay yetib olardik.",
+    "Akangni chaqir, bugungi ishi uchun javob bersin.",
+    "«Qani, qoʻlni bering, bir tabriklab qoʻyay», - dedi zavqi oshib."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att12_38",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #12",
+   "question": "Tarkibidagi portlovchi undosh sirgʻaluvchi undosh kabi talaffuz qilinadigan soʻzlarni belgilang.",
+   "options": [
+    "tuzsiz, ijtirnoiy",
+    "obod, fabrika",
+    "iztirob, Matiz",
+    "maqsad, taqsim"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att13_3",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #13",
+   "question": "Qutida qizil ruchka bilan yozilgan xat bor ekan. Mazkur gapdagi bilan koʻmakchisi oʻzi bogʻlangan soʻzga qanday ma’no yuklagan?",
+   "options": [
+    "vosita ma’nosini",
+    "holat ma’nosini",
+    "payt ma’nosini",
+    "birgalik ma’nosini"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att13_7",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #13",
+   "question": "Viloyat, shahar, tuman, korxona, muassasa nomlarida qoʻllanilgan III shaxs egalik qoʻshimchasi qanday ma’noni bildiradi?",
+   "options": [
+    "shaxsga qarashlilik ma’nosini",
+    "xoslik, umumdan ajratilganlik ma’nosini",
+    "A va B",
+    "bajaruvchining shaxs va sonini bildiradi"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att13_8",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #13",
+   "question": "Qaysi gapda egalik qoʻshimchasi ma’nosini yoʻqotmagan?",
+   "options": [
+    "Kunduzi havo issiq boʻldi",
+    "Navoiy respublikamizning kenja viloyatlaridan biri sanaladi",
+    "Toshkent shahriga bordik",
+    "Tuni bilan mijja qoqmadi"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att13_14",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #13",
+   "question": "Qaysi gapda holatga taqlid asosli fe’l qatnashgan?",
+   "options": [
+    "﴿Pastda esa odamni oqizadigan katta suv xarsanglarga bosh urib shovullab oqyapti.",
+    "﴿Hamma yoq jim. Faqat pashsha gʻingʻillaydi, bemor inqillaydi. (Abdulla Qahhor)",
+    "﴿ Mahallamizdagi oʻrtoqlarim ham otlarini loʻkillatib kelib qoldilar.",
+    "﴿Yuragim hayajondan gupullab uradi. (Said Ahmad)"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att13_21",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #13",
+   "question": "Qaysi javobdagi ajratib koʻrsatilgan soʻzda sinekdoxa usuli orqali ma’no koʻchishi yuz bergan?",
+   "options": [
+    "\"Nasaf\" Toshkentdan gʻalaba bilan qaytdi.",
+    "Yoqimli hid dimogʻini qitiqladi.",
+    "Bir boshga bir oʻlim.",
+    "Och nazarim tushar suratga."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att13_23",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #13",
+   "question": "Qaysi javobda berilgan soʻzlardagi nuqtalar oʻrniga boʻgʻiz undoshi yoziladi?",
+   "options": [
+    "...iyla, ...ulosa",
+    "sa...iy, i...tiro",
+    "...ayot, ...aridor",
+    "...ushyor, ...ozirjavob"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att13_27",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #13",
+   "question": "Tarkibidagi jarangsiz undoshni jarangli jufti bilan almashtirib yangi ma’noli soʻz hosil qilish mumkin boʻlgan soʻzlar qatorini aniqlang.",
+   "options": [
+    "tarz, tovon, ganch",
+    "tom, solih, qarz",
+    "togʻ, sogʻ, xiyla",
+    "don, oʻz, dil"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att13_32",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #13",
+   "question": "Qaysi javobdagi barcha soʻzlar notoʻgʻri yozilgan?",
+   "options": [
+    "toifa, maxsulot, musobaqa,",
+    "jarroh, xususiy, jangovar",
+    "toyifa, jarrox, tamosha",
+    "mahsulot, musoboqa, hususiy"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att13_33",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #13",
+   "question": "Qaysi javobda ot turkumiga oid ma’nodosh soʻzlar qatori berilgan?",
+   "options": [
+    "yer, osmon",
+    "ma’no, mazmun",
+    "inoq, ahil",
+    "chopish, yugurish"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att13_34",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #13",
+   "question": "Tilning eng orqa qismida hosil boʻladigan undosh tovushlar qaysi qatorda toʻgʻri berilgan?",
+   "options": [
+    "q,x",
+    "gʻ,k",
+    "h,g",
+    "y,n"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att14_4",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #14",
+   "question": "Oʻrin ravishi qaysi gapda ishtirok etgan?",
+   "options": [
+    "Jiydazordan hozirgina keldim.",
+    "Ular yerni kovlab kirolmabdilar, lekin bir zumda allaqancha yerni oʻyib yuboribdilar.",
+    "Sherqoʻziga nari ketishni buyurdi.",
+    "Yarim kechadan keyin bogʻda yotgan Salmon otaning uyqusi butunlay qochdi."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att14_5",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #14",
+   "question": "Qaysi javobda ega qatnashgan undalmali gap berilgan?",
+   "options": [
+    "Yetar, ey cholgʻuvchi, bas qil sozingni.",
+    "Nechun kerak, rubob, senga shuncha gʻam?",
+    "Qani, ayt, maqsading nimadir sening?",
+    "Nega tilkalaysan bagʻrimni, ohang?"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att14_9",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #14",
+   "question": "Ravishning ma’nosiga koʻra uch turi qatnashgan gapni aniqlang.",
+   "options": [
+    "Men avvallari shu yoʻldan oʻtayotganimda tabiatni tomosha qilish uchun ataylab sekin yurar edim.",
+    "Koʻp yaxshi oʻylabsiz, saltanatning gullab-yashnashi uchun ancha ishlar qilishimiz kerak.",
+    "Oldiga dasturxon yozibdi, kechqurun palov qilib olib chiqibdi.",
+    "Ertalab tursa koʻcha eshik lang ochiq, yongʻoqqa bogʻliqlik sigir yoʻq"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att14_11",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #14",
+   "question": "Qaysi javobda toʻldiruvchili soʻz birikmasi ishtirok etmagan?",
+   "options": [
+    "Adolatning hayotbaxsh shamollari yeldimi, Haq, nihoyat, xalqimning arzin qabul qildimi...",
+    "Bu hikmat sharhini oʻyladim uzoq, Rostdan ona erur qiblai olam.",
+    "Odam bolalari turfa naqadar, Biri moʻmin boʻlsa, boshqasi asov",
+    "Yurt senga she’r bitdim bu kun, Qiyosingni topmadim also"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att14_13",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #14",
+   "question": "Qaysi javobda otlashgan sonlar hol vazifasida kelgan?",
+   "options": [
+    "Тayogʻi yoʻgʻon birni urar, soʻzi yoʻgʻon mingni urar.",
+    "Beshovining ham fikri bir yerdan chiqdi.",
+    "Oltovlon ola boʻlsa, ogʻzidagin oldirar.",
+    "Тoʻqqizida boʻlmagan aql toʻqsonida ham boʻlmas"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att14_14",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #14",
+   "question": "Tobe qismi koʻchma ma’noda qoʻllangan otli soʻz birikmalarini aniqlang.",
+   "options": [
+    "tilla uzuk, shirin bola",
+    "qarzini uzmoq, diqqatini boʻlmoq",
+    "qattiq ranjimoq, shirin gapirmoq",
+    "sovuq xabar, achchiq haqiqat"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att14_21",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #14",
+   "question": "Qaysi gapda hokim qismi sifat bilan ifodalangan boshqaruv munosabatli soʻz birikmasi qatnashgan?",
+   "options": [
+    "Dunyoda onadan mehribonroq inson boʻlmasa kerak.",
+    "Agar birorta kichikroq baliq suv yuziga suzib chiqsa, mushuk bir hamla bilan ushlab olarkan.",
+    "Shunda pastakkina bir uydan dahshatli faryod eshitildi.",
+    "Bu ish juda nozik, nihoyatda muhim edi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att14_24",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #14",
+   "question": "Otlashgan sifat bilan ifodalangan egani toping.",
+   "options": [
+    "Eng qiyini oʻzingni anglay bilishingdir.",
+    "Katta maydonni ishgʻol etgan gulzorga chiqdik.",
+    "Gʻulomjonning oppoq yuzi issiqdan qizargan edi.",
+    "Koʻkimtir qora osmonda behisob yulduzlar chaqnab turibdi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att14_27",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #14",
+   "question": "Qaysi gapda fe’l nisbatlarining ikki turi qoʻllangan?",
+   "options": [
+    "Giloslar ostidagi panjaralari koʻk boʻyoq bilan sirlangan yogʻoch karavotda uxlab yotardi.",
+    "Hovliga suvlar sepilgan, xontaxta atrofiga duxoba koʻrpachalar toʻshalgan.",
+    "Bir kuni chol bechora qoʻli titrab, osh suzib berilgan kosani tushirib sindiribdi.",
+    "Shamol toy ekan, kuchga boy ekan, yengil koʻcharkan, koʻkka ucharkan."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att14_29",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #14",
+   "question": "Qaysi gapda tire tinish belgisi tushirib qoldirilgan?",
+   "options": [
+    "Ehtimol, sizda ham shunday hollar boʻlgandir tun yarmidan ogʻganda birdan uygʻonib ketasiz.",
+    "Yaxshi niyatli kishilarning ahdi shu edi.",
+    "Mening opam ham mohir tikuvchi, ular bejirim koʻylaklar tikib charchamaydilar.",
+    "Vatan har bir inson tugʻilib oʻsgan, kindik qoni toʻkilgan tabarruk goʻsha!"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att14_30",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #14",
+   "question": "Qaysi javobda badiiy uslubga oid gap berilgan?",
+   "options": [
+    "Ikki til - oʻzbek va fors tillari - ikki pahlavon, ular goh mantiqning gurzisini koʻtaradilar, goh husn va salobatlarini namoyish qiladilar.",
+    "Uchrashuv 15-may kuni soat 15:00 da maktabning majlislar zalida boshlanadi.",
+    "Tovush tolqinlarining vujudga kelishi va tarqalishi bilan bogʻliq hodisalar akustik hodisalar deb yuritiladi.",
+    "Ushbu ma’lumotnoma soʻralgan joyga koʻrsatish uchun berildi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att14_32",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #14",
+   "question": "Bosh gapi egasi yashiringan gap boʻlgan ega ergash gapli qoʻshma gapni aniqlang.",
+   "options": [
+    "Agar onang aytmasa, bu yerga qadam bosmasding.",
+    "Manzilga kechgacha yetib olish kerak, shuning uchun qisqaroq yoʻldan yuraylik.",
+    "Kim izlansa, albatta, u koʻzlagan maqsadiga erishadi.",
+    "Kimki boshqalarni hurmat qilmasa, hurmatga sazovor boʻla olmaydi."
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att15_4",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #15",
+   "question": "Qaysi javobda yasama oʻrin – joy otlari berilgan?",
+   "options": [
+    "Sharqiy, gʻarbiy",
+    "Oʻzbekiston, qabriston",
+    "olmazor, oʻtloq",
+    "doʻkoncha , oʻyingoh"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att15_6",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #15",
+   "question": "Ravish ishtirok etgan gapni toping.",
+   "options": [
+    "Uyida chaksa uni yoʻq, Tom boshida qoʻsh tandir.",
+    "Buvim meni aldab ketib qolmasin deb , undan hech ajralmayman",
+    "Toza hayron boʻlasiz-a, otaxon",
+    "Mingboshining qizi bir-ikki aylanib toʻxtadi, kichik xotini esa koʻrinmadi"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att15_13",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #15",
+   "question": "Gullar quyoshsiz ochilmaydi . ushbu gapda qanday unlilar qatnashmagan?",
+   "options": [
+    "Tor unlilar",
+    "Oʻrta keng unlilar",
+    "Keng unlilar",
+    "Lablangan unlilar"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att15_21",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #15",
+   "question": "Chor atrof yaproqlarning mungli shivir-shiviriga toʻldi. Ushby gapda qatnashgan bitishuvli birikma tarkibidagi hokim soʻz qanday gap boʻlagi vazifasini bajargan?",
+   "options": [
+    "Vositali toʻldiruvchi",
+    "Qaratqich aniqlovchi",
+    "Hol",
+    "Vositasiz toʻldiruvchi"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att15_28",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #15",
+   "question": "Muzaffar, qoʻli ogʻriyotgan boʻlsa kerak, ingradi. Ostiga chizilgan birlik haqida toʻgʻri hukmi aniqlang",
+   "options": [
+    "Undalma",
+    "Kiritma",
+    "Ajratilgan boʻlak",
+    "Uyushiq boʻlak"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att15_30",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #15",
+   "question": "Har bir inson ustozlarining e’zozlashi, ularning hurmat va ehtiromini ado qilishi shartdir. Negaki bu zotlar insonni ruhini tarbiyalaydilar. Ushbu parchada nechta qoshimcha adabiy til me’yorlariga amal qilinmasdan xato qoʻllangan?",
+   "options": [
+    "1 ta",
+    "4 ta",
+    "3 ta",
+    "2 ta"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att15_31",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #15",
+   "question": "Qaysi gapda tinish belgisi bilan bogʻliq xatolik mavjud emas?",
+   "options": [
+    "«Odob oʻrgatsalar, quloq sol, - deydi Yusufiy. - Birov odob oʻrgatsa, oʻrganmagan kishi hayvon kabidir».",
+    "«Ha, - dedi Nafisa qat’iy qilib, aytmoqchi emas edim, endi aytadigan boʻldim».",
+    "«Anvarjon uka - dedim unga, - siz oʻsishingiz kerak».",
+    "«Kenjatoyingiz qani? - deb soʻradi u Yordam bersa boʻlmasmidi?»"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att15_34",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #15",
+   "question": "Monografiya soʻzida urgʻu tushgan boʻgʻin qanday tovushlardan tashkil topgan?",
+   "options": [
+    "1ta undosh, 1ta unli",
+    "2ta undosh , 1ta unli",
+    "3ta undosh , 1ta unli",
+    "2ta undosh, 2ta unli"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att16_2",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #16",
+   "question": "Qaysi gapning egasi harakat nomi bilan ifodalangan?",
+   "options": [
+    "Balandda yashash qiziq boʻlar ekan.",
+    "Oʻqiganlar kengroq fikrlaydi",
+    "Mehnat qilish va kurashish natijasi muvaffaqiyatdir.",
+    "A va C javoblar toʻgʻri"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att16_6",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #16",
+   "question": "Qaysi gapda soʻz imlosida xatolikka yoʻl qoʻyilgan?",
+   "options": [
+    "Barcha sayyoralar quyosh atrofida aylanadilar.",
+    "Nega ayb menda boʻladi, xola, men oʻgʻrilik qilibmanmi?",
+    "Urush , jankal koʻpaymasin deb , dardimni ichga yutaman",
+    "Daraxtlar orasidan tushgan quyoshning oltin halqalari gilamda oʻynardi"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att16_8",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #16",
+   "question": "Qaysi soʻz morfemalarga notoʻgʻri ajratilgan?",
+   "options": [
+    "hor-ma-ng",
+    "tup-la-moq",
+    "qol-di-r-il-moq",
+    "hori-moq"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att16_9",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #16",
+   "question": "Koʻziga nima koʻrinsa, shu uni qiziqtira boshladi. Bu gap…",
+   "options": [
+    "Hol ergash gapli qoʻshma gap",
+    "Toʻldiruvchi ergash gapli qoʻshma gap",
+    "Kesim ergash gapli qoʻshma gap",
+    "Ega ergash gapli qoʻshma gap"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att16_12",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #16",
+   "question": "Qaysi javobda oʻz shakldoshi bilan oʻzaro bir xil turkumga oid boʻla oladigan omonim soʻz berilgan?",
+   "options": [
+    "qon",
+    "taxt",
+    "qovoq",
+    "koʻz"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att16_13",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #16",
+   "question": "Harakat nomi shaklini toping",
+   "options": [
+    "qaymoq",
+    "koʻmaklash",
+    "qargʻish",
+    "yopish"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att16_22",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #16",
+   "question": "Men ikkoviga uchtadan hil-hil pishgan shaftoli berdim. Mazkur gapda qatnashgan taqsim son haqidagi qaysi ma’lumot toʻgʻri?",
+   "options": [
+    "Taqsim son asosi yopiq boʻgʻindan iborat.",
+    "Taqsim son tarkibida faqat jarangli undoshlar ishtirok etgan.",
+    "Taqsim son imlosida bir unlining tushib qolishi kuzatiladi.",
+    "Taqsim son qoʻshimchasi tarkibida lab undoshi ishtirok etgan."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att16_30",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #16",
+   "question": "Oʻz vataningga muhabbatingni oʻz tilingga muhabbating bilan tasavvur qilasan. Mazkur gapdagi atash ma’nosiga ega ismlar guruhiga kiruvchi soʻzlar sonini toping.",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "6"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att16_32",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #16",
+   "question": "Sonorlar berilgan qatorni toping",
+   "options": [
+    "b,p,m,v,f",
+    "l,m,n,ng,r",
+    "m,n,ng,l,y",
+    "f,m,n,r,y"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att16_33",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #16",
+   "question": "Qaysi javobda jarangsiz juftiga ega boʻlgan til orqa tovushi ishtirok etgan?",
+   "options": [
+    "b",
+    "g",
+    "ng",
+    "f"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att16_35",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #16",
+   "question": "Ma’no koʻchish turini aniqlang. Shunday qilib majlis qaror qiladi.",
+   "options": [
+    "metafora",
+    "sinekdoxa",
+    "metonimiya",
+    "vazifadoshlik"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att17_2",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #17",
+   "question": "Pichoq bilan avval anor tojini kesdi. Ma’no koʻchishi turini aniqlang.",
+   "options": [
+    "metafora",
+    "metonimiya",
+    "sinekdoxa",
+    "vazifadoshlik"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att17_3",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #17",
+   "question": "Qaysi javobdagi soʻzlarning barchasi imloviy jihatdan notoʻgʻri yozilgan?",
+   "options": [
+    "uzluksiz, maddohlik, mahmadona",
+    "uzliksiz, maddoxlik, mahmadona",
+    "uzluksiz, maddoxlik, mahmadona",
+    "uzliksiz, maddoxlik, maxmadona"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att17_4",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #17",
+   "question": "Qaysi gapda yordamchi soʻzlarning har uch turi ishtirok etgan?",
+   "options": [
+    "Bir kuni tong ila toʻsatdan bahor jangchilari – qaldirgʻochlar ham paydo boʻlishdi.",
+    "E’tibor berganmisiz yoki yoʻqmi, bilmadim-ku, sizning sadoqatda tengsiz doʻstingiz bor.",
+    "Ey farzand, aqlli, farosatli va ilm-u hunarli kishilar bilan doʻst boʻlsang boʻlmaydimi?",
+    "Soʻz yoki soʻzlar orqali ifoda etilgan fikr gapdir."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att17_9",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #17",
+   "question": "Qaysi gapda ravishning ma’nosiga koʻra ikki turi qatnashgan?",
+   "options": [
+    "Allamahalgacha fargʻonalik chorvadorlar oʻtovida gurunglashib oʻtirdik.",
+    "U kamtarona tabassum bilan sekin qarab qoʻydi.",
+    "Koʻchada hamon yomgʻir chelaklab quyar edi.",
+    "Norozilik bilan toʻngʻillab oʻrnimizdan turishga majbur boʻldik."
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att17_12",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #17",
+   "question": "Quyida keltirilgan gapda ma’no koʻchishining qaysi turi qoʻllangan? Rost aytasiz, Maxsum aka, men axir maktabda ishlayman, boshlangʻich sinflar uchun \"Gʻuncha\" yaxshi.",
+   "options": [
+    "metafora",
+    "metonimiya",
+    "sinekdoxa",
+    "gapda ma’no koʻchishi kuzatilmaydi"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att17_15",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #17",
+   "question": "Aniqlovchi aniqlovchini aniqlab kelgan javobni toping.",
+   "options": [
+    "Tadbirkor insonning ishlariga havasim ketadi.",
+    "Mehnat faxriylari bilan yangi bogʻda uchrashdik.",
+    "Ilgʻor ishchilarga mukofotlar topshirildi.",
+    "Bahaybat samolyot yerga ohista qoʻndi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att17_16",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #17",
+   "question": "Faqat bir turkum doirasida omonim boʻla oladigan soʻzlarni belgilang.",
+   "options": [
+    "bogʻ, koʻk, tush",
+    "uch, ort, chogʻ",
+    "davlat, hadis, havo",
+    "toʻp, tik, suz"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att17_17",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #17",
+   "question": "Chuqur va xayolchan koʻzlarida sirli va sehrli bir holat aks etadi. Yasama soʻzlar soni nechta?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att17_20",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #17",
+   "question": "Tinchliksevarlik soʻzining yasalish asosida nechta jarangli undosh bor?",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "2"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att17_21",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #17",
+   "question": "Bogʻlovchi ishtirok etgan gapni aniqlang.",
+   "options": [
+    "Bu ham yetmaganday, oʻz ishiga ham mas’uliyatsiz",
+    "Odamlarni koʻrib ba’zan oʻylab qolasan kishi",
+    "Kim koʻrubdur, ey koʻngil, ahli jahondan yaxshiligʻ",
+    "Gar shul eshitganim boʻlmasa roʻyo"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att17_29",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #17",
+   "question": "Ot turkumiga mansub soʻz sifatlovchi aniqlovchi vazifasida kelgan gapni toping.",
+   "options": [
+    "Tursunboy qamish kapa oldida tizzasini quchoqlab, darveshsifat qiyofada oʻtirardi.",
+    "Uning bir vaqtlar qizlarni shaydo qilgan qop-qora koʻzlari endi ma’yus, atrofga ma’nosiz boqardi.",
+    "Shonazar nima boʻlganini bilolmay, devorga suyanganicha dagʻ-dagʻ titrab turardi.",
+    "Turna ovozi unga juda koʻp narsalarni eslatdi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att17_34",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #17",
+   "question": "Qaysi javobda otlashgan sonlar toʻldiruvchi vazifasida kelgan?",
+   "options": [
+    "Tayogʻi yoʻgʻon birni urar, soʻzi yoʻgʻon mingni urar.",
+    "Beshovining ham fikri bir yerdan chiqdi.",
+    "Oltovlon ola boʻlsa, ogʻzidagin oldirar.",
+    "Toʻqqizida boʻlmagan aql toʻqsonida ham boʻlmas"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att17_37",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #17",
+   "question": "Uning ilmoqdor, shoʻx so ’zlari dillarni toʻlqinlantirar, gur-gur kulgiga sabab boʻlardi. Ushbu gap tarkibida nechta sodda yasama soʻz qatnashgan?",
+   "options": [
+    "2 ta",
+    "4 ta",
+    "3 ta",
+    "1 ta"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att17_38",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #17",
+   "question": "Qaysi gapda kelishik qoʻshimchasining qoʻllanishi bilan bogʻliq xatolik mavjud emas?",
+   "options": [
+    "Ziyolilar ma’rifat urugʻini sochishda fidoyilik koʻrsatdilar.",
+    "Insofli, diyonatli, boy-badavlat va xalqparvar kishilarni moddiy yordamisiz ma’rifatchilar faoliyat koʻrsata olmas edilar.",
+    "Xalq orasida: “Maqtanganni uyini koʻr” degan gap bor.",
+    "Men oʻtgan yili yozga anhor boʻyidagi hovlimizda dam oldim."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att18_2",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #18",
+   "question": "Ega ishtirok etgan gaplarni aniqlang 1) Burgaga achchiq qilib koʻrpani kuydirish yaxshi emas. 2) Sabr qilsang, gʻoʻradan halvo bitar. 3) Yaxshi boʻlsang yasharsan, nasibangdan osharsan. 4) Shakarning ozi shirin 5) Beli ogʻrimaganning non yeyeshini koʻr.",
+   "options": [
+    "1.2.3",
+    "2.3.4",
+    "1.4.5",
+    "1.2.4"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att18_3",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #18",
+   "question": "Toʻgʻri yozilgan soʻzni toping",
+   "options": [
+    "Mahzun",
+    "suxbat",
+    "xangomatalab",
+    "ohirat"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att18_8",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #18",
+   "question": "Tarkibidagi har bir soʻz bosh harf bilan yoziladigan soʻzlarni toping. 1)xalqaro tashkilot nomlari 2)oliy davlat tashkilotlari 3)vazirliklar nomlari 4)oliy mansablarning nomlari 5)tarixiy sana nomlari",
+   "options": [
+    "1.2.3.4.5",
+    "1.2.4",
+    "2.3",
+    "2.3.4"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att18_15",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #18",
+   "question": "Eshik ochildi// koʻchadan pochtalyon turardi. Ushbu parchadagi // oʻrnida qanday tinish belgisi qoʻyiladi?",
+   "options": [
+    "ikki nuqta",
+    "nuqtali vergul",
+    "vergul",
+    "tire"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att18_20",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #18",
+   "question": "Berilgan gapdagi uyushiq boʻlak va umumlashtiruvchi boʻlaklar gapning qaysi boʻlagi hisoblanadi? Bogʻda yetishtirilgan olma, anor, uzumlardan — hammasidan oldikk.",
+   "options": [
+    "hol",
+    "toʻldiruvchi",
+    "aniqlovchi",
+    "ega"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att18_22",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #18",
+   "question": "Qaysi gapda oʻzlik nisbatidagi fe’l qatnashgan?",
+   "options": [
+    "Bizning tumanimizda bir qancha sport inshootlari qurildi.",
+    "Daraxtlarning soʻnggi yaproqlari qishning ilk kunlarida toʻkildi.",
+    "Zangori ekran orqali “Qishloqdagi tengdoshim” koʻrsatuvi namoyish etildi.",
+    "Qanotli doʻstlarimiz haqida film yaratildi."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att18_24",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #18",
+   "question": "Qaysi javobda ravish qatnashgan?",
+   "options": [
+    "Qish qoʻynidan baxt singari yoz uchib kelur.",
+    "Avval oʻyla, keyin soʻyla.",
+    "Bu kitob qoʻliga tushganda keyin bosh koʻtarmay mutolaaga tushdi.",
+    "Siz bilan hamsuhbat boʻlmasdan avval boshqacha xayolda edim."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att18_25",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #18",
+   "question": "Koʻchalarda odam siyrak, shuning uchun ular otlarni yoʻrttirib borar edilar. Ushbu gap….",
+   "options": [
+    "Murakkab qoʻshma gap",
+    "Bogʻlangan qoʻshma gap",
+    "Bogʻlovchisiz qoʻshma gap",
+    "Ergashgan qoʻshma gap"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att18_30",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #18",
+   "question": "Qaysi uslub ma’lum bir voqelikni badiiy tasvir vositalari orqali obrazli ifodalovchi va shu yoʻl bilan tinglovchiga estetik ta’sir etuvchi nutq uslubi hisoblanadi?",
+   "options": [
+    "publisistik",
+    "badiiy",
+    "soʻzlashuv",
+    "rasmiy"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att18_39",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #18",
+   "question": "Qaysi gapda uyushiq ega qatnashgan?",
+   "options": [
+    "Bugun Anvar bilan Sobir navbatchilik qiladi.",
+    "Bilimli biladi bilim hurmatin, Bilimsiz ne bilgay bilim qiymatin.",
+    "Kitob bilan daftarni keltirdi.",
+    "Olma va shaftolining hosili moʻl boʻldi"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att18_40",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #18",
+   "question": "Quyidagi gapda ibora qanday gap boʻlagi vazifasida kelgan? Dalaning hosilini koʻgan raisning boshi osmonga yetdi",
+   "options": [
+    "toʻldiruvchi",
+    "kesim",
+    "ega",
+    "hol"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att19_6",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #19",
+   "question": "Derazaning siniq koʻzidan xira nur tushib turardi. Ostiga chizilgan soʻzda qanday ma’no koʻchishi yuz bergan?",
+   "options": [
+    "sinekdoxa",
+    "vazifadoshlik",
+    "metonimiya",
+    "metafora"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att19_8",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #19",
+   "question": "Haqiqatni arzon shov-shuvga qurbon berishadi.Gapda qanday ma’no koʻchishi bor?",
+   "options": [
+    "sinekdoxa",
+    "vazifadoshlik",
+    "metonimiya",
+    "metafora"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att19_11",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #19",
+   "question": "Bulbu gulzorni izlaydi, boyoʻgʻli esa hamisha vayronani koʻzlaydi.Ushbu gap toʻgʻrisida qaysi hukm toʻgʻri emas?",
+   "options": [
+    "kesim va toʻldiruvchi yasama soʻz bilan ifodalangan.",
+    "bogʻlovchisiz qoʻshma gap",
+    "oʻrin-joy oti yasovchi qoʻshimcha mavjud.",
+    "payt holi qoʻllangan"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att19_12",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #19",
+   "question": "Kunduzi oʻralashib yurganlardan bu yerda qittay ham qolmagan. Gapda ravishning nehcta ma’no turi bor?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att19_14",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #19",
+   "question": "Qoʻrqoqning koʻziga tik qara, bolam, Biror soʻz demasdan uzoqroq qara. Gap yuzasidagi notoʻgʻri fikrni aniqlang.",
+   "options": [
+    "kesimi bir xil mayl va bir xil zamonni ifodalagan",
+    "Sifatdoshning boʻlishsiz shakli qoʻllangan",
+    "Hol shakldosh soʻz bilan qoʻllangan",
+    "undalma shaxs oti bilan ifodalangan."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att19_17",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #19",
+   "question": "Salimni joʻrttaga koʻrgani borgan Sharifa birdan hayajonlanib eshikka qarab yugurdi. Gapdagi kelishik qoʻshimchalarining soni?",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "2"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att19_18",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #19",
+   "question": "Vositasiz toʻldiruvchi vositali toʻldiruvchiga ergashib kelgan gapni aniqlang.",
+   "options": [
+    "Dilshod maktubni xolasiga berib, koʻchaga chiqib ketdi.",
+    "Sizni kutib olish uchun keldim",
+    "Sizni xafa qilishga botinolmaydi",
+    "Qiy-chuv bilan ularni yengib boʻlmaydi."
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att20_2",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #20",
+   "question": "Qaysi gapda imloviy xatolikka yoʻl qoʻyilmagan?",
+   "options": [
+    "Bolalar atrofni toʻyibtoʻyib tomosha qilishdi.",
+    "Shunda uchchala ayolning oʻgʻillari kelib qolishibdi.",
+    "Vatan muqaddas tushincha sanaladi.",
+    "Darxaqiqat, endi uning qoʻlidatt osonlikchf qutulib boʻlmaydi."
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att20_23",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #20",
+   "question": "Ulkan teleskopning qudratli koʻzlari koinotning puchmoq goʻshalarini ham ilgʻay oladi.Gapda qanday ma’no koʻchishi bor?",
+   "options": [
+    "sinekdoxa",
+    "vazifadoshlik",
+    "metonimiya",
+    "metafora"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att20_24",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #20",
+   "question": "Salimni joʻrttaga koʻrgani borgan Sharifa birdan hayajonlanib eshikka qarab yugurdi. Gapdagi ravishlarning soni nechta?",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "2"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att20_27",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #20",
+   "question": "Tarkibida nisbat qoʻshimchasi mavjud boʻlgan tub fe’l ishtirok etgan gapni aniqlang.",
+   "options": [
+    "Boshida tashvishi boʻlishiga qaramay, bolani erkalashga, tarbiyalashga vaqt topdi.",
+    "Daryoga doimiy ravishda irmoqlar kelib qoʻshilib turmasa, uning oqimi joʻshqin boʻla olmaydi.",
+    "Shunisi borki, yarador oyogʻi koʻproq lat yegan boʻlsa kerak, u qop koʻtarganda qiynalib yurdi.",
+    "Uning xayollarini toʻlin oy togʻ daralariga olib ketardi."
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att21_6",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #21",
+   "question": "Xalq bunday yolborishlarga quloq solmaydi, chunki gʻisht qolibdan koʻchgan edi. Ergash gapli qoʻshma gap turini toping",
+   "options": [
+    "ega ergash gapli qoʻshma gap",
+    "hol ergash gapli qoʻshma gap",
+    "aniqlovchi ergash gapli qoʻshma gap",
+    "toʻldiruvchi ergash gapli qoʻshma gap"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att21_7",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #21",
+   "question": "Choʻpon otaning katta hovlisi, otlar bogʻlangan bostirmasi,sigirlar boqiladigan molxonasi va qoʻylar turadigan ikkita katta qoʻrasi bor edi. Ushbu gapdagi oʻrin-joy otlari qaysi boʻlak vazifasida?",
+   "options": [
+    "ega va kesim",
+    "ega",
+    "toʻldiruvchi",
+    "kesim"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att21_12",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #21",
+   "question": "Soʻzlarning nutq jarayoniga bogʻliq boʻlmagan atash ma’nosi qanday ma’no sanaladi?",
+   "options": [
+    "Grammatik ma’no",
+    "uslubiy ma’no",
+    "oʻz(bosh) ma’no",
+    "koʻchma ma’no"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att21_14",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #21",
+   "question": "Kuchaytiruv-ta’kid yuklamasi ishtirok etgan gapni aniqlang.",
+   "options": [
+    "Otasining xuddi oʻzi",
+    "Oʻshanda dadam ham frontda edi.",
+    "Yurmasman hech behishtni izlab",
+    "Goʻyo sharpa oʻtganday boʻldi"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att21_15",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #21",
+   "question": "Qaysi soʻzdagi til oldi undoshi ogʻzaki nutqda lab-lab undoshi sifatida talaffuz qilinadi?",
+   "options": [
+    "shanba",
+    "ichdim",
+    "taqsim",
+    "borib"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att21_16",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #21",
+   "question": "Qaysi qatorda narsa otlarini yasovchi qoʻshimchalar berilgan ?",
+   "options": [
+    "–gi, -k, don,-gich",
+    "-ma,-boz, -kor , gʻich",
+    "–indi , -goh , -im , -lik",
+    "-oq, -gʻI, -gar, -ak"
+   ],
+   "correct_option_id": 0,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att21_17",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #21",
+   "question": "Qaysi qatordagi soʻzlarda imloviy xatolik mavjud?",
+   "options": [
+    "mudofaa",
+    "taassurot",
+    "odamzot",
+    "sunbula"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att21_21",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #21",
+   "question": "Nodirjon uydagi jihozlarni hovliga koʻchirdi. Ushbu gapdagi fe’l nisbatini toping.",
+   "options": [
+    "aniq",
+    "oʻzlik",
+    "majhul",
+    "orttirma"
+   ],
+   "correct_option_id": 3,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att21_22",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #21",
+   "question": "Quyidagi birikmalardan qaysilarida shaxs yoki narsaga qarashlilik ma’nosi ifodalanmagan?",
+   "options": [
+    "ozodlik qadri, ona mehri",
+    "Toshkent koʻchasi, mahalla idorasi",
+    "Mustaqillik bayrami , oʻqish kitobi",
+    "erk tuygʻusi, ilon zahri"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att21_23",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #21",
+   "question": "Tadbirni har oyning juma kunida o ’tkazishga ma’muriyat kafolat beradi. Ushbu gap qaysi uslubga xosdir?",
+   "options": [
+    "publitsistik uslub",
+    "rasmiy uslub",
+    "ilmiy uslub",
+    "soʻzlashuv uslubi"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att21_25",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #21",
+   "question": "Qaysi javobda toʻldiruvchili soʻz birikmasi ishtirok etmagan?",
+   "options": [
+    "Adolatning hayotbaxsh shamollari yeldimi, Haq, nihoyat, xalqimning arzin qabul qildimi...",
+    "Bu hikmat sharhini oʻyladim uzoq, Rostdan ona erur qiblai olam.",
+    "Odam bolalari turfa naqadar, Biri moʻmin boʻlsa, boshqasi asov.",
+    "Yurt uni senga she’r bitdim bu kun, Qiyosingni topmadim also"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att21_26",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #21",
+   "question": "Shu kunlarda Feruzaning sevinchi ichiga sigʻmaydi Ushbu gapda soʻz birikmasi soni nechta?",
+   "options": [
+    "2 ta",
+    "4 ta",
+    "3 ta",
+    "5 ta"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att21_28",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #21",
+   "question": "Dalada ekinlar ekildi. Ushbu gapning kesimi aniq nisbatdagi fe’lga aylantirilganda sodir boʻladigan grammatik oʻzgarish(lar) toʻliq koʻrsatilgan javobni aniqlang. 1) fe’lda ifodalangan zamon ma’nosi oʻzgaradi; 2) oʻtimsiz fe’l oʻtimli fe’lga aylanadi; 3) ushbu gapning egasi toʻldiruvchiga aylanadi; 4) ushbu gap egasi yashiringan gapga aylanadi.",
+   "options": [
+    "1, 2, 3, 4",
+    "2, 3, 4",
+    "2",
+    "1, 2"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att21_37",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #21",
+   "question": "Qaysi gapda sifatdan yasalgan fe’l mavjud?",
+   "options": [
+    "Peshonangiz devorga qarsillab urilgandan keyin koʻzi yoshlandi.",
+    "Bir-birimiz bilan tezda eski qadrdonlardek suhbatlashdik.",
+    "Dunyoda pok odamlar qanchalik koʻpaysa, nopok odamlar shunchalik kamayadi.",
+    "Koʻklam. Butun mavjudot qaytadan yasharmoqda"
+   ],
+   "correct_option_id": 2,
+   "explanation": ""
+  },
+  {
+   "id": "tezkor_att21_39",
+   "type": "quiz",
+   "bolim": "Attestatsiya blok test #21",
+   "question": "Itning belida ikkita: qora va jigarrang chizigʻi bor. Mazkur gapdagi yasama sifat haqida berilgan qaysi ma’lumot toʻgʻri?",
+   "options": [
+    "yasama sifat hajmoʻlchov sifati hisoblanadi",
+    "yasama sifat ega vazifasidagi otga bogʻlangan",
+    "yasama sifat ot+sifat tipida yasalgan qoʻshma sifat hisoblanadi",
+    "yasama sifat hol vazifasida kelgan"
+   ],
+   "correct_option_id": 1,
+   "explanation": ""
+  }
+ ]
+}

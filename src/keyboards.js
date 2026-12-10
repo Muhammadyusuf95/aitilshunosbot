@@ -1,5 +1,6 @@
 import { MODES } from "./translit.js";
 import { MILLIY_COUNTS } from "./milliy_bank.js";
+import { ATTEST_COUNTS, attestCount } from "./attest_bank.js";
 
 export const BTN_QUIZ = "🎯 Testlar";
 export const BTN_CONTEST = "🏆 Musobaqa";
@@ -100,7 +101,9 @@ export function certMenu() {
   return {
     inline_keyboard: [
       [btn("🏛 BMB 30 talik blok (63 ballik)", "cert:bmb30")],
-      [btn("👩‍🏫 Attestatsiya testi (40 savol)", "cert:attest")],
+      attestCount() > 0
+        ? [btn("👩‍🏫 Attestatsiya (40 savol)", "cert:attest"), btn("🎚 Soni / bo'lim", "cert:an")]
+        : [btn("👩‍🏫 Attestatsiya testi (40 savol)", "cert:attest")],
       [btn("🎓 Milliy sertifikat testi", "cert:mn")],
       [btn("📐 Til me'yorlari (15)", "cert:norms"), btn("📖 Adabiyot (15)", "cert:lit")],
       [btn("✍️ Esse tekshirish", "essay:menu"), btn("📂 Materiallar", "cert:res")],
@@ -130,6 +133,32 @@ export function milliySectionCountKb(idx) {
     inline_keyboard: [
       MILLIY_COUNTS.map(n => btn(`${n} ta`, `cert:msc:${idx}:${n}`)),
       [btn("🔙 Bo'limlar", "cert:mb")],
+    ],
+  };
+}
+
+/** Attestatsiya testi: savollar sonini tanlash (+ bo'lim bo'yicha). */
+export function attestCountKb(withSections) {
+  const rows = [ATTEST_COUNTS.map(n => btn(`${n} ta`, `cert:ac:${n}`))];
+  if (withSections) rows.push([btn("📚 Bo'lim bo'yicha", "cert:ab")]);
+  rows.push([btn("🔙 Sertifikat", "cert:back")]);
+  return { inline_keyboard: rows };
+}
+
+export function attestSectionsKb(sections, counts) {
+  const rows = [];
+  for (let i = 0; i < sections.length; i += 2) {
+    rows.push(sections.slice(i, i + 2).map((s, k) => btn(`${s} (${counts[s] || 0})`.slice(0, 58), `cert:as:${i + k}`)));
+  }
+  rows.push([btn("🔙 Orqaga", "cert:an")]);
+  return { inline_keyboard: rows };
+}
+
+export function attestSectionCountKb(idx) {
+  return {
+    inline_keyboard: [
+      ATTEST_COUNTS.map(n => btn(`${n} ta`, `cert:asc:${idx}:${n}`)),
+      [btn("🔙 Bo'limlar", "cert:ab")],
     ],
   };
 }

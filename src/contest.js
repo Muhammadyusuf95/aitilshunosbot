@@ -2,6 +2,7 @@
 import {
   allQuestions, questionsOfSection, pollEligible, SECTIONS, seededRng, seededShuffle, shuffleOptions,
 } from "./bank.js";
+import { attestContestPool } from "./attest_bank.js";
 
 /** Kanalda quiz-poll ko'rinishida beriladigan aralash test (19:00). */
 export const MIX = { kind: "mix", slot: "19:00", count: 10, per: 30, label: "Aralash test", emoji: "🎲" };
@@ -13,6 +14,12 @@ export const CONTESTS = {
   attest: { kind: "attest", slot: "21:00", count: 40, per: 30, label: "Attestatsiya testi", emoji: "👩‍🏫", slug: "attest" },
 };
 export const CONTEST_KINDS = Object.keys(CONTESTS);
+
+/** Attestatsiya musobaqasi/mashqi manbai: alohida Attestatsiya bazasi (kamida 40 ta pollga yaroqli savol bo'lsa), aks holda asosiy baza. */
+function attestSource(ALL) {
+  const own = attestContestPool();
+  return own.length >= CONTESTS.attest.count ? own : ALL;
+}
 
 /** Shu vaqtdan keyin yangi urinish boshlab bo'lmaydi (eng uzun test 20 daqiqa — 23:05 gacha tugaydi). */
 export const START_DEADLINE = "22:45";
@@ -59,7 +66,7 @@ export function selectPractice(kind, topic = null) {
     return { title: `${topic} (${picked.length} ta)`, questions: picked.map(q => frozen(q, rng)) };
   }
   if (kind === "attest") {
-    const picked = seededShuffle(ALL, rng).slice(0, CONTESTS.attest.count);
+    const picked = seededShuffle(attestSource(ALL), rng).slice(0, CONTESTS.attest.count);
     return { title: `${CONTESTS.attest.label} (${picked.length} ta)`, questions: picked.map(q => frozen(q, rng)) };
   }
   return { title: "", questions: [] };
@@ -152,7 +159,7 @@ export function selectQuestions(day, kind, usedQuestions = []) {
   }
 
   if (kind === "attest") {
-    const picked = seededShuffle(fresh(ALL, CONTESTS.attest.count, used), rng).slice(0, CONTESTS.attest.count);
+    const picked = seededShuffle(fresh(attestSource(ALL), CONTESTS.attest.count, used), rng).slice(0, CONTESTS.attest.count);
     return { title: `${CONTESTS.attest.label} (${picked.length} ta)`, questions: picked.map(q => frozen(q, rng)) };
   }
 
