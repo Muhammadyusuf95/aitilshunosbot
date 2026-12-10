@@ -22811,6 +22811,752 @@
   "manba": "Adabiyotshunoslik: tahlil — Ortiqali To‘lanboyev (@onatilitestlar)",
   "javob_turi": "yechilgan",
   "variant_izoh": "Baytlardagi badiiy san’atlar muallif tahlili asosida"
- }
-]
+ },
+ {
+ "questions": [
+  {
+   "id": "mt_xoldorov_onatili_01",
+   "type": "test",
+   "bolim": "Imlo",
+   "question": "Qaysi javobda imloviy to‘g‘ri yozilgan so‘z berilgan?",
+   "options": {
+    "A": "boshibuzuqlar, diskvalifikatsiya, eksperimentchi",
+    "B": "fonogramma, fundamentalizm, gimnasyorka",
+    "C": "hayajonlantiruvchi, kam chiqim, kardiogramma",
+    "D": "kondisioner, konstitutsiyalashtirmoq, legioner"
+   },
+   "answer": "A) boshibuzuqlar, diskvalifikatsiya, eksperimentchi",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_02",
+   "type": "test",
+   "bolim": "Imlo",
+   "question": "Imloviy jihatdan xato yozilgan so‘z ishtirok etgan javobni aniqlang.",
+   "options": {
+    "A": "no‘xatfurushlik, pariruxsor, qat’iyatlilik",
+    "B": "qaynog‘ali, qipqizarmoq, qopqorong‘ilik",
+    "C": "radioeshittirish, regeniratsiya, rossiyalik",
+    "D": "sekundant, siyqalashtirish, tarifikatsiya"
+   },
+   "answer": "C) radioeshittirish, regeniratsiya, rossiyalik",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_03",
+   "type": "test",
+   "bolim": "Imlo",
+   "question": "Qaysi javobda imloviy xatolik chiziqcha bilan bog‘liq?",
+   "options": {
+    "A": "fotoaparat, ko‘rganov, tim qora",
+    "B": "birvarakayiga, birmuncha, jiqqaho‘l",
+    "C": "dardi bedavo, nuqtayi nazar, tarjimayi xol",
+    "D": "ko‘cha-mako‘cha, yaxshiku, qo‘ye"
+   },
+   "answer": "D) ko‘cha-mako‘cha, yaxshiku, qo‘ye",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_04",
+   "type": "test",
+   "bolim": "Leksikologiya",
+   "question": "Qaysi javobda «havo» so‘zi ko‘chma ma’noda qo‘llangan? 1. Qushlar gur etib havoga ko‘tarildi. 2. Bir umr ko‘nikib, havosini olgan bu ishi endi o‘ziga ham vahimali bo‘lib qoldimi? 3. Endi guzarda shovqinli katta o‘yin havosi emas, hujrabazm ovozi oqa ketdi. 4. Men o‘ylaymanki, bu besh yil mobaynida siyosiy havolar o‘zgarib, hammasi o‘rniga qaytadi.",
+   "options": {
+    "A": "1, 2",
+    "B": "2, 3",
+    "C": "3, 4",
+    "D": "4"
+   },
+   "answer": "D) 4",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_05",
+   "type": "test",
+   "bolim": "Leksikologiya",
+   "question": "Qaysi javobda «qochmoq» so‘zi «siljimoq» ma’nosini anglatgan?",
+   "options": {
+    "A": "Pol taxtalari bir-biridan qochibdi.",
+    "B": "Ish ishtaha ochar, dangasa ishdan qochar.",
+    "C": "Boshi g‘ir-g‘ir aylanar, devorlar undan qochayotgandek edi.",
+    "D": "Bog‘i qochib ketgan xalta og‘zini mahkam bo‘g‘ib, qayta bog‘ladi."
+   },
+   "answer": "C) Boshi g‘ir-g‘ir aylanar, devorlar undan qochayotgandek edi.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_06",
+   "type": "test",
+   "bolim": "Leksikologiya: sinonimlar",
+   "question": "Quyidagi javoblardan qaysi birida so‘zlar o‘zaro sinonim bo‘la olmaydi?",
+   "options": {
+    "A": "vijdonli, nomusli, to‘g‘ri, halol, sof dil",
+    "B": "barvasta, gavdali, jussali, qomatdor, barzangi",
+    "C": "gulshan, gulbog‘, chamanzor, guliston, bo‘ston",
+    "D": "dang‘illama, koshona, hashamatli, muhtasham, serhasham"
+   },
+   "answer": "D) dang‘illama, koshona, hashamatli, muhtasham, serhasham",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_07",
+   "type": "test",
+   "bolim": "Uslubiyat",
+   "question": "Qo‘shimcha qo‘llash bilan bog‘liq xatolik qaysi javobda mavjud?",
+   "options": {
+    "A": "Boya ikki kishilashib urib, yerto‘laga tiqqanlarida, uzinib-uchib bitganmi, qo‘sqi shinelining bittayam tugmasi qolmagan, surmarang yolg‘iz bebog‘i demasa, ko‘ksi valangor, ozi bir alpozda edi.",
+    "B": "Yo‘lchi birinchi boqishdayoq u qizning chehrasida Gulnorning ruhini ko‘rdi.",
+    "C": "Muhrdor chaqirtirildi, va qog‘ozdagi farmonga podshohning muhri bosildi.",
+    "D": "Nilufar miyasi g‘ovlab ketayotganini sezib, sanchib og‘rigan chakka tomirlarini siladi, bir nuqtaga tikilib, uzoq o‘tirdi."
+   },
+   "answer": "A) Boya ikki kishilashib urib, yerto‘laga tiqqanlarida, uzinib-uchib bitganmi, qo‘sqi shinelining bittayam tugmasi qolmagan, surmarang yolg‘iz bebog‘i demasa, ko‘ksi valangor, ozi bir alpozda edi.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_08",
+   "type": "test",
+   "bolim": "Morfologiya: fe’l",
+   "question": "Har uchala gapda ham ishtirok etgan fe’l shakllarini aniqlang. I. Tarixning barcha bosqichlarida ular bo‘lib o‘tgan voqealarni, dunyoga o‘zining borligini goh mardlik, jasorat bilan, goh tadbir-u oqilalik bilan bildirib, tanilib, tan oldirib kelganlar. II. Bular shag‘al to‘kilgan katta yo‘lni kesib o‘tib, adirga tomon chiqib ketayotganda botayotgan quyoshning horg‘in nuri ro‘paradagi qorli tog‘ cho‘qqisini, uning tepasida uvadaday osilib turgan qora bulutni bir lahza qizardi-da, so‘ndi. III. U o‘ziga hayratomuz tikilib turgan Oqbo‘yinga boshini u yon-bu yon burib qarab qo‘yadi-da, qanotlarini tap-tap qoqqanicha, birdan qichqirib qoladiki, sho‘rlik Oqto‘sh qochaman deb umbaloq oshib tushadi. 1) 3-shaxs birlikdagi fe’l; 2) qo‘shma fe’l; 3) o‘tgan zamon sifatdoshi; 4) ko‘makchi fe’lli so‘z qo‘shilmasi; 5) sodda yasama fe’l; 6) 1-shaxs birlikdagi fe’l; 7) majhul nisbat shaklidagi ko‘makchi fe’lli so‘z qo‘shilmasi; 8) bo‘lishsiz fe’l; 9) o‘zlik nisbatdagi fe’l.",
+   "options": {
+    "A": "1, 2, 7",
+    "B": "3, 4, 9",
+    "C": "3, 6, 7",
+    "D": "4, 6, 9"
+   },
+   "answer": "B) 3, 4, 9",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_09",
+   "type": "test",
+   "bolim": "Morfologiya: ot",
+   "question": "Umidjon Qo‘ziyev she’ridagi aniq otlar haqida to‘g‘ri hukmni aniqlang. She’r: «Ma’ruzalar zali — oltinchi parta. / Sen menga jilmayib boqding ilk marta, / Nurlarga belangan nigohing bilan, / Chizding ko‘nglim tomon borar xarita. // Endi bu yo‘llardan yurmagay hech kim, / Faqat sen yetarsan ko‘nglim qa’riga. / Qadaming muborak bo‘lsin, farishtam, / Dilning yolg‘izoyoq so‘qmoqlariga. // Jismingda hurlarning ruhini anglab / Birdan baxtga do‘ndi ma’yus qarashim / Qismatning ming yillik lavhasin bezab, / Umrimga xush kelding, go‘zal naqqoshim!» Hukmlar: 1) she’rda paronimiga ega o‘rin-joy oti ko‘chma ma’noda qo‘llangan; 2) ko‘makchi yordamida ot kesimga tobelangan ot mavjud; 3) qisqargan tushum kelishigi shaklidagi otga bog‘langan qaratqich mavjud; 4) kengaygan undalma vazifasida kelgan ot qatnashgan; 5) sifatlanmish vazifasidagi ot kesimga boshqaruv usulida birikkan; 6) sodda yasama ot qatnashgan; 7) sodda tub ot to‘ldiruvchi vazifada kelgan.",
+   "options": {
+    "A": "1, 4, 7",
+    "B": "2, 3, 4",
+    "C": "5, 6, 7",
+    "D": "1, 2, 4"
+   },
+   "answer": "A) 1, 4, 7",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_10",
+   "type": "test",
+   "bolim": "Sintaksis",
+   "question": "Berilgan gap haqidagi noto‘g‘ri hukmni aniqlang. «Yomg‘ir tomchilari tovlangan, xushbo‘y / Sochlaring ko‘ksimga sochilar edi. / Endi bu – xotira, / Endi bular – o‘y, / Men seni hech qachon ko‘rmayman endi.»",
+   "options": {
+    "A": "kesim uyushib kelgan",
+    "B": "bog‘lamasiz ot kesim va ega o‘rtasiga tire qo‘yilgan",
+    "C": "ega ta’kidlab ko‘rsatilgan",
+    "D": "qaralmish vazifasidagi ega mavjud"
+   },
+   "answer": "A) kesim uyushib kelgan",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_11",
+   "type": "test",
+   "bolim": "Sintaksis: so‘z birikmasi",
+   "question": "Berilgan gapda mazmun va grammatik jihatdan to‘g‘ri bog‘langan birikmalarni aniqlang. «Ilmli inson ilmga amal qilish vaqtida o‘zi tirik qolish uchun emas, ilmi tirik qolishi uchun unga amal qilib qahramon bo‘ladi!»",
+   "options": {
+    "A": "ilmi uchun amal qilmoq, ilm vaqtida",
+    "B": "unga amal qilmoq, qahramon bo‘lmoq",
+    "C": "ilmga amal qilmoq, ilmining tirik qolishi",
+    "D": "vaqtida amal qilmoq, ilmli inson"
+   },
+   "answer": "C) ilmga amal qilmoq, ilmining tirik qolishi",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_12",
+   "type": "test",
+   "bolim": "Punktuatsiya",
+   "question": "Qaysi gaplarda tire o‘zaro bir xil punktuatsion qoida asosida qo‘yilgan? 1. – Amaki, o‘ylab gapiryapsizmi? Qayerdan kelayotganimizni bilasizmi? – Bilmayman. Qayerdan kelganingizning menga farqi yo‘q. 2. «Oddiylik – axloqiy barkamollikning bosh sharti», – deb yozadi Lev Tolstoy. 3. Olamni Quyosh yoritadi, insonni – ilm. 4. Biz – yoshlar – millatning tayanchi, Vatanning ishongan tog‘imiz. 5. Ulug‘ ustozlarim so‘zi – qoida. 6. Rashk – avvalo, kuchli muhabbat belgisi.",
+   "options": {
+    "A": "2, 3",
+    "B": "3, 6",
+    "C": "2, 6",
+    "D": "2, 5"
+   },
+   "answer": "D) 2, 5",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_13",
+   "type": "test",
+   "bolim": "Adabiyot: «Hellados»",
+   "question": "«Hellados» hikoyasi voqealari mantiqan noto‘g‘ri berilgan javobni aniqlang.",
+   "options": {
+    "A": "Jamoldan tortib olingan skripka ovozini bolalardan faqatgina Koka bir marta radiodan eshitgan edi.",
+    "B": "Jamol va Yangulining birinchi to‘qnashuvidan so‘ng Jamolning musiqa olamidagi sarguzashtlari tugab, yashash uchun kurash davri boshlanadi.",
+    "C": "Yanguli va Jamolning uchinchi jangidan so‘ng venetsiyalik zolim yengilib, g‘olibga dahanaki kurash taklif qiladi.",
+    "D": "Tbilisilik qahramon hamda mushtumzo‘r zolim o‘rtasidagi so‘kinishlar yarim yil davom etadi."
+   },
+   "answer": "A) Jamoldan tortib olingan skripka ovozini bolalardan faqatgina Koka bir marta radiodan eshitgan edi.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_14",
+   "type": "test",
+   "bolim": "Adabiyot: «Dunyoning ishlari»",
+   "question": "Quyidagi voqealardan qaysi biri «Dunyoning ishlari» qissasida uchramaydi?",
+   "options": {
+    "A": "Asarda o‘z dilbandiga ikki ertakni qayta-qayta aytaverishdan charchamaydigan ona obrazi uchraydi.",
+    "B": "Asar qahramoni bo‘lgan bolakay kichkina bir yong‘og‘i chaqilgani uchun nonni to‘kib, yer bilan yakson qiladi.",
+    "C": "Asarda yaqin do‘sti, hatto akasidan xiyonat ko‘rgan bola obrazi uchraydi.",
+    "D": "Asarda Shayx ismli, choyxonaning bir chetidan o‘ziga baland imorat qurgan telbasifat obraz uchraydi."
+   },
+   "answer": "D) Asarda Shayx ismli, choyxonaning bir chetidan o‘ziga baland imorat qurgan telbasifat obraz uchraydi.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_15",
+   "type": "test",
+   "bolim": "Fard tahlili",
+   "question": "Quyidagi fard haqida to‘g‘ri hukmni aniqlang. «Muruvvat – barcha bermakdur, yemak yo‘q, / Futuvvat – barcha qilmakdur, demak yo‘q.»",
+   "options": {
+    "A": "Fardda tarse’ san’atidan mohirona foydalanilgan.",
+    "B": "Fardning radifi yoyiq radif.",
+    "C": "r undoshi raviy vazifasida kelgan.",
+    "D": "Fardning bosh g‘oyasi barchaga qilingan yaxshilikni xalqqa bayon qilishdan iborat."
+   },
+   "answer": "A) Fardda tarse’ san’atidan mohirona foydalanilgan.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_16",
+   "type": "test",
+   "bolim": "Fard tahlili",
+   "question": "Fard haqida noto‘g‘ri hukmni aniqlang. «Kishi aybing desa, dam urmag‘ilkim, ul erur ko‘zgu, / Chu ko‘zgu tiyra bo‘ldi, o‘zga aybing zohir aylarmu?»",
+   "options": {
+    "A": "Fardda aytilishicha, o‘zganing aybini boshqalarga oshkor qilmay, undan xulosa chiqarish kerak.",
+    "B": "Fardda ko‘zguga o‘xshamaslik haqida fikr boradi, chunki u ayblarni boshqalarga zohir, ya’ni bayon qiladi.",
+    "C": "Shoir kishilarni ko‘zgudan ibrat olishga chaqiradi, xuddiki u o‘zingning aybingni o‘zingga ko‘rsatadi.",
+    "D": "Birovning aybini oshkor qilishdan ko‘ra inson o‘z kamchiliklarini bartaraf qilish g‘oyasi fardda ilgari surilmoqda."
+   },
+   "answer": "B) Fardda ko‘zguga o‘xshamaslik haqida fikr boradi, chunki u ayblarni boshqalarga zohir, ya’ni bayon qiladi.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_17",
+   "type": "test",
+   "bolim": "Adabiyot",
+   "question": "Quyidagilardan qaysi asarda onalarning doim baxti chopmagan farzandlari bilan birga bo‘lishlari va shu orqali ularning go‘zal xulqlari haqida so‘z boradi?",
+   "options": {
+    "A": "«Dunyoning ishlari» qissasida",
+    "B": "«Qorako‘z majnun» hikoyasida",
+    "C": "«Ruhlar isyoni» dostonida",
+    "D": "«Hellados» hikoyasida"
+   },
+   "answer": "B) «Qorako‘z majnun» hikoyasida",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_18",
+   "type": "test",
+   "bolim": "Matn bilan ishlash",
+   "matn": "I. Tuya — tuyasimonlar oilasi, qadoq oyoqlilar turkumiga mansub juft tuyoqli sut emizuvchi hayvon. Ikki mustaqil turi bor: bir o‘rkachli lo‘k tuyalar, bo‘yi 210 sm gacha, qizg‘ish-kulrang, ikki o‘rkachli tuyalar, pastroq, to‘q qo‘ng‘ir tusda. Tuyalar evolyutsiyasi jarayonida quruq cho‘l va dashtlarda yashashga moslashgan (tog‘li joylar va nam iqlimli yerlarda yashay olmaydi). Ular cho‘l va dashtlarda dag‘al o‘t va xashaklar, yantoq, saksovul bilan oziqlanadi, suvni kam ichadi (sho‘r suvni ham ichaveradi). Yuqori jag‘ida 2 ta kurak tishi borligi bilan boshqa kavsh qaytaruvchilardan ajralib turadi. Yotganda gavdasining yerga tegib turadigan qismlarida, ko‘kragi, tirsagi va tizzasida qadoqli tuzilmalar bor. Shu tufayli issiq (70° gacha qizigan) yerda ham yota oladi. Bu ikki tur tuyalar o‘zaro chatishtirilganda urchishga qobiliyatli duragaylar beradi. Birinchi bo‘g‘in duragaylari (o‘zbeklar, qozoqlar ularni nor tuya, urg‘ochilarini nor moya, turkmanlar inerlar, deb ataydilar) yirik gavdali, kuchli va ishchan bo‘ladi. Ammo ular nasl berish jihatidan o‘zlarining sof zotli ota-onalaridan past turadi (shu bois nor tuyalarni bichib qo‘yish tavsiya etiladi).\nII. Tuya miloddan 2000 yil muqaddam xonakilashtirilgan. Tuyalar 35—40 yil yashaydi, ulardan 20—25 yil foydalaniladi. Katta yoshdagi tuya vazni 500–800 kg, 2—3 yoshida jinsiy yetiladi, urg‘ochilari 3—4 yoshida qochiriladi, erkaklari 4—5 yoshga to‘lgach, qochirishga qo‘yiladi. Qochirish mavsumi — yanvar-may oylari. Suvsizlikka ancha chidamli bo‘lishadi. Bo‘g‘ozlik davri dromedarlarda 13 oy (388—389 kun), baktrianlarda 14 oy (414—415 kun). Urg‘ochi tuya (moya) 2 yilda 1 marta bo‘talaydi.\nIII. Tuyalarning egiz tug‘ish holati kuzatilmagan. Bo‘taloqlar 18 oyligida onasidan (sutdan) ajratiladi. 2000 kg gacha (yog‘liligi 5,4%) sut beradi. 20—25 yoshli va qari tuyalar semirtirilib so‘yiladi, go‘shti iste’mol qilinadi, konserva va dudlangan kolbasalar tayyorlanadi. Yosh, semiz tuyalar go‘shti to‘yimliligi jihatidan qoramol go‘shtidan qolishmaydi. Ikki o‘rkachli tuyalardan 5–10 kg, bir o‘rkachlilaridan 2–4 kg jun qirqib olinadi, junidan movut, trikotaj, gilam, har xil kiyim-bosh, paypoq, ro‘mol, adyol kabi buyumlar, sutidan shifobaxsh qimron tayyorlanadi.\nIV. Tuyalar o‘z vaznining yarmiga teng — 250–300 kg yukni ko‘tara oladi, vazniga nisbatan 10—12% og‘irlikdagi yukni tortish kuchiga ega. Soatiga 10–12 km tezlikda, kuniga 35–40 km masofani bosib o‘tadi. Tuyalar qadimdan yukchi hayvon bo‘lgan. Qadimda va o‘rta asrlarda Buyuk ipak yo‘lida ham asosiy yuk tashish vositasi tuyalar edi. Tuya ko‘chmanchi xalqlar hayotida qadimdan muhim rol o‘ynagan. Ayniqsa, oq tuyalar ko‘proq qadrlangan. Boy-badavlat va yuqori martabali kishilarning o‘tovlari oq tuya junidan bostirilgan kigizdan tiklanganligi bilan qora o‘tovlardan ajralib turgan. O‘zbekiston hududlarida, ayniqsa, Qoraqalpog‘iston Respublikasi, Buxoro, Navoiy viloyatlarida tuyachilikka hozir ham e’tibor kam emas. O‘zbekiston tuyachilik xo‘jaliklarida, shuningdek, xususiy xo‘jaliklar, shirkatlar va fermalarda 25 mingdan ortiq tuyalar boqiladi.",
+   "question": "«Tuya» matni mazmuniga mos to‘g‘ri shakllantirilgan javobni aniqlang.",
+   "options": {
+    "A": "Tuya ko‘chmanchi xalqlar, hatto o‘troq aholi turmush tarzida ham muhim ahamiyat kasb etgan, buning asosiy sababi esa uning junidan bostirilgan kigizdan tikilgan o‘tovlar edi.",
+    "B": "Tuyalar o‘z vaznining yarmiga teng yukni bemalol ko‘tara oladi, tortish kuchi esa ko‘targan yukning 10–12 foizidan iborat.",
+    "C": "Tuyalar o‘rkachiga qarab ularning jun berish qobiliyati farqlanadi, ikki o‘rkachli tuyalar bir o‘rkachlilarga qaraganda ikki barobar ko‘proq jun beradi.",
+    "D": "Urg‘ochi tuyalar qoramolga nisbatan kam bola beradi, ular egiz tug‘maydi."
+   },
+   "answer": "D) Urg‘ochi tuyalar qoramolga nisbatan kam bola beradi, ular egiz tug‘maydi.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_19",
+   "type": "test",
+   "bolim": "Matn bilan ishlash",
+   "matn": "I. Tuya — tuyasimonlar oilasi, qadoq oyoqlilar turkumiga mansub juft tuyoqli sut emizuvchi hayvon. Ikki mustaqil turi bor: bir o‘rkachli lo‘k tuyalar, bo‘yi 210 sm gacha, qizg‘ish-kulrang, ikki o‘rkachli tuyalar, pastroq, to‘q qo‘ng‘ir tusda. Tuyalar evolyutsiyasi jarayonida quruq cho‘l va dashtlarda yashashga moslashgan (tog‘li joylar va nam iqlimli yerlarda yashay olmaydi). Ular cho‘l va dashtlarda dag‘al o‘t va xashaklar, yantoq, saksovul bilan oziqlanadi, suvni kam ichadi (sho‘r suvni ham ichaveradi). Yuqori jag‘ida 2 ta kurak tishi borligi bilan boshqa kavsh qaytaruvchilardan ajralib turadi. Yotganda gavdasining yerga tegib turadigan qismlarida, ko‘kragi, tirsagi va tizzasida qadoqli tuzilmalar bor. Shu tufayli issiq (70° gacha qizigan) yerda ham yota oladi. Bu ikki tur tuyalar o‘zaro chatishtirilganda urchishga qobiliyatli duragaylar beradi. Birinchi bo‘g‘in duragaylari (o‘zbeklar, qozoqlar ularni nor tuya, urg‘ochilarini nor moya, turkmanlar inerlar, deb ataydilar) yirik gavdali, kuchli va ishchan bo‘ladi. Ammo ular nasl berish jihatidan o‘zlarining sof zotli ota-onalaridan past turadi (shu bois nor tuyalarni bichib qo‘yish tavsiya etiladi).\nII. Tuya miloddan 2000 yil muqaddam xonakilashtirilgan. Tuyalar 35—40 yil yashaydi, ulardan 20—25 yil foydalaniladi. Katta yoshdagi tuya vazni 500–800 kg, 2—3 yoshida jinsiy yetiladi, urg‘ochilari 3—4 yoshida qochiriladi, erkaklari 4—5 yoshga to‘lgach, qochirishga qo‘yiladi. Qochirish mavsumi — yanvar-may oylari. Suvsizlikka ancha chidamli bo‘lishadi. Bo‘g‘ozlik davri dromedarlarda 13 oy (388—389 kun), baktrianlarda 14 oy (414—415 kun). Urg‘ochi tuya (moya) 2 yilda 1 marta bo‘talaydi.\nIII. Tuyalarning egiz tug‘ish holati kuzatilmagan. Bo‘taloqlar 18 oyligida onasidan (sutdan) ajratiladi. 2000 kg gacha (yog‘liligi 5,4%) sut beradi. 20—25 yoshli va qari tuyalar semirtirilib so‘yiladi, go‘shti iste’mol qilinadi, konserva va dudlangan kolbasalar tayyorlanadi. Yosh, semiz tuyalar go‘shti to‘yimliligi jihatidan qoramol go‘shtidan qolishmaydi. Ikki o‘rkachli tuyalardan 5–10 kg, bir o‘rkachlilaridan 2–4 kg jun qirqib olinadi, junidan movut, trikotaj, gilam, har xil kiyim-bosh, paypoq, ro‘mol, adyol kabi buyumlar, sutidan shifobaxsh qimron tayyorlanadi.\nIV. Tuyalar o‘z vaznining yarmiga teng — 250–300 kg yukni ko‘tara oladi, vazniga nisbatan 10—12% og‘irlikdagi yukni tortish kuchiga ega. Soatiga 10–12 km tezlikda, kuniga 35–40 km masofani bosib o‘tadi. Tuyalar qadimdan yukchi hayvon bo‘lgan. Qadimda va o‘rta asrlarda Buyuk ipak yo‘lida ham asosiy yuk tashish vositasi tuyalar edi. Tuya ko‘chmanchi xalqlar hayotida qadimdan muhim rol o‘ynagan. Ayniqsa, oq tuyalar ko‘proq qadrlangan. Boy-badavlat va yuqori martabali kishilarning o‘tovlari oq tuya junidan bostirilgan kigizdan tiklanganligi bilan qora o‘tovlardan ajralib turgan. O‘zbekiston hududlarida, ayniqsa, Qoraqalpog‘iston Respublikasi, Buxoro, Navoiy viloyatlarida tuyachilikka hozir ham e’tibor kam emas. O‘zbekiston tuyachilik xo‘jaliklarida, shuningdek, xususiy xo‘jaliklar, shirkatlar va fermalarda 25 mingdan ortiq tuyalar boqiladi.",
+   "question": "«Tuya» matni mazmuniga mos bo‘lgan javobni aniqlang.",
+   "options": {
+    "A": "Tuyalarning shakllanish davriga ko‘ra ular asosan namlik kam bo‘lgan hududlarda yashashga moslashgan.",
+    "B": "Tuyalar ikki yoshidayoq ona sutidan ajraladi.",
+    "C": "Tuyalarning bo‘g‘ozlik davri ularning turlariga ko‘ra har xil bo‘ladi, ayrimlari bir yarim yilga yetmay bolalasa, ayrimlariga undan sal ko‘proq vaqt ketadi.",
+    "D": "Tuyalarning juftlashish jarayoni erkaklariga nisbatan urg‘ochilarniki ertaroq bo‘ladi."
+   },
+   "answer": "A) Tuyalarning shakllanish davriga ko‘ra ular asosan namlik kam bo‘lgan hududlarda yashashga moslashgan.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_20",
+   "type": "test",
+   "bolim": "Matn bilan ishlash",
+   "matn": "I. Tuya — tuyasimonlar oilasi, qadoq oyoqlilar turkumiga mansub juft tuyoqli sut emizuvchi hayvon. Ikki mustaqil turi bor: bir o‘rkachli lo‘k tuyalar, bo‘yi 210 sm gacha, qizg‘ish-kulrang, ikki o‘rkachli tuyalar, pastroq, to‘q qo‘ng‘ir tusda. Tuyalar evolyutsiyasi jarayonida quruq cho‘l va dashtlarda yashashga moslashgan (tog‘li joylar va nam iqlimli yerlarda yashay olmaydi). Ular cho‘l va dashtlarda dag‘al o‘t va xashaklar, yantoq, saksovul bilan oziqlanadi, suvni kam ichadi (sho‘r suvni ham ichaveradi). Yuqori jag‘ida 2 ta kurak tishi borligi bilan boshqa kavsh qaytaruvchilardan ajralib turadi. Yotganda gavdasining yerga tegib turadigan qismlarida, ko‘kragi, tirsagi va tizzasida qadoqli tuzilmalar bor. Shu tufayli issiq (70° gacha qizigan) yerda ham yota oladi. Bu ikki tur tuyalar o‘zaro chatishtirilganda urchishga qobiliyatli duragaylar beradi. Birinchi bo‘g‘in duragaylari (o‘zbeklar, qozoqlar ularni nor tuya, urg‘ochilarini nor moya, turkmanlar inerlar, deb ataydilar) yirik gavdali, kuchli va ishchan bo‘ladi. Ammo ular nasl berish jihatidan o‘zlarining sof zotli ota-onalaridan past turadi (shu bois nor tuyalarni bichib qo‘yish tavsiya etiladi).\nII. Tuya miloddan 2000 yil muqaddam xonakilashtirilgan. Tuyalar 35—40 yil yashaydi, ulardan 20—25 yil foydalaniladi. Katta yoshdagi tuya vazni 500–800 kg, 2—3 yoshida jinsiy yetiladi, urg‘ochilari 3—4 yoshida qochiriladi, erkaklari 4—5 yoshga to‘lgach, qochirishga qo‘yiladi. Qochirish mavsumi — yanvar-may oylari. Suvsizlikka ancha chidamli bo‘lishadi. Bo‘g‘ozlik davri dromedarlarda 13 oy (388—389 kun), baktrianlarda 14 oy (414—415 kun). Urg‘ochi tuya (moya) 2 yilda 1 marta bo‘talaydi.\nIII. Tuyalarning egiz tug‘ish holati kuzatilmagan. Bo‘taloqlar 18 oyligida onasidan (sutdan) ajratiladi. 2000 kg gacha (yog‘liligi 5,4%) sut beradi. 20—25 yoshli va qari tuyalar semirtirilib so‘yiladi, go‘shti iste’mol qilinadi, konserva va dudlangan kolbasalar tayyorlanadi. Yosh, semiz tuyalar go‘shti to‘yimliligi jihatidan qoramol go‘shtidan qolishmaydi. Ikki o‘rkachli tuyalardan 5–10 kg, bir o‘rkachlilaridan 2–4 kg jun qirqib olinadi, junidan movut, trikotaj, gilam, har xil kiyim-bosh, paypoq, ro‘mol, adyol kabi buyumlar, sutidan shifobaxsh qimron tayyorlanadi.\nIV. Tuyalar o‘z vaznining yarmiga teng — 250–300 kg yukni ko‘tara oladi, vazniga nisbatan 10—12% og‘irlikdagi yukni tortish kuchiga ega. Soatiga 10–12 km tezlikda, kuniga 35–40 km masofani bosib o‘tadi. Tuyalar qadimdan yukchi hayvon bo‘lgan. Qadimda va o‘rta asrlarda Buyuk ipak yo‘lida ham asosiy yuk tashish vositasi tuyalar edi. Tuya ko‘chmanchi xalqlar hayotida qadimdan muhim rol o‘ynagan. Ayniqsa, oq tuyalar ko‘proq qadrlangan. Boy-badavlat va yuqori martabali kishilarning o‘tovlari oq tuya junidan bostirilgan kigizdan tiklanganligi bilan qora o‘tovlardan ajralib turgan. O‘zbekiston hududlarida, ayniqsa, Qoraqalpog‘iston Respublikasi, Buxoro, Navoiy viloyatlarida tuyachilikka hozir ham e’tibor kam emas. O‘zbekiston tuyachilik xo‘jaliklarida, shuningdek, xususiy xo‘jaliklar, shirkatlar va fermalarda 25 mingdan ortiq tuyalar boqiladi.",
+   "question": "Quyidagi qaysi fikr «Tuya» matnida aks ettirilmagan?",
+   "options": {
+    "A": "Tuyalarning ko‘payishga tayyorlov davri qish-bahor oylarida bo‘lib o‘tadi.",
+    "B": "Tuyalar yuk tashuvchi hayvon hisoblanib, kunlik belgilangan masofani 3,5–4 soatda bosib o‘tadi.",
+    "C": "Tuyalar asosan yuk tashish uchun boqiladi, shunday bo‘lsa-da, ularning birmuncha ozg‘inroq turlari qoramolga nisbatan sifatli va to‘yimli go‘sht berishadi.",
+    "D": "Yurtimizning g‘arbiy va unga tutash hududlarida haligacha tuya boqishga e’tibor berilmoqda."
+   },
+   "answer": "C) Tuyalar asosan yuk tashish uchun boqiladi, shunday bo‘lsa-da, ularning birmuncha ozg‘inroq turlari qoramolga nisbatan sifatli va to‘yimli go‘sht berishadi.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_21",
+   "type": "test",
+   "bolim": "Matn bilan ishlash",
+   "matn": "I. Tuya — tuyasimonlar oilasi, qadoq oyoqlilar turkumiga mansub juft tuyoqli sut emizuvchi hayvon. Ikki mustaqil turi bor: bir o‘rkachli lo‘k tuyalar, bo‘yi 210 sm gacha, qizg‘ish-kulrang, ikki o‘rkachli tuyalar, pastroq, to‘q qo‘ng‘ir tusda. Tuyalar evolyutsiyasi jarayonida quruq cho‘l va dashtlarda yashashga moslashgan (tog‘li joylar va nam iqlimli yerlarda yashay olmaydi). Ular cho‘l va dashtlarda dag‘al o‘t va xashaklar, yantoq, saksovul bilan oziqlanadi, suvni kam ichadi (sho‘r suvni ham ichaveradi). Yuqori jag‘ida 2 ta kurak tishi borligi bilan boshqa kavsh qaytaruvchilardan ajralib turadi. Yotganda gavdasining yerga tegib turadigan qismlarida, ko‘kragi, tirsagi va tizzasida qadoqli tuzilmalar bor. Shu tufayli issiq (70° gacha qizigan) yerda ham yota oladi. Bu ikki tur tuyalar o‘zaro chatishtirilganda urchishga qobiliyatli duragaylar beradi. Birinchi bo‘g‘in duragaylari (o‘zbeklar, qozoqlar ularni nor tuya, urg‘ochilarini nor moya, turkmanlar inerlar, deb ataydilar) yirik gavdali, kuchli va ishchan bo‘ladi. Ammo ular nasl berish jihatidan o‘zlarining sof zotli ota-onalaridan past turadi (shu bois nor tuyalarni bichib qo‘yish tavsiya etiladi).\nII. Tuya miloddan 2000 yil muqaddam xonakilashtirilgan. Tuyalar 35—40 yil yashaydi, ulardan 20—25 yil foydalaniladi. Katta yoshdagi tuya vazni 500–800 kg, 2—3 yoshida jinsiy yetiladi, urg‘ochilari 3—4 yoshida qochiriladi, erkaklari 4—5 yoshga to‘lgach, qochirishga qo‘yiladi. Qochirish mavsumi — yanvar-may oylari. Suvsizlikka ancha chidamli bo‘lishadi. Bo‘g‘ozlik davri dromedarlarda 13 oy (388—389 kun), baktrianlarda 14 oy (414—415 kun). Urg‘ochi tuya (moya) 2 yilda 1 marta bo‘talaydi.\nIII. Tuyalarning egiz tug‘ish holati kuzatilmagan. Bo‘taloqlar 18 oyligida onasidan (sutdan) ajratiladi. 2000 kg gacha (yog‘liligi 5,4%) sut beradi. 20—25 yoshli va qari tuyalar semirtirilib so‘yiladi, go‘shti iste’mol qilinadi, konserva va dudlangan kolbasalar tayyorlanadi. Yosh, semiz tuyalar go‘shti to‘yimliligi jihatidan qoramol go‘shtidan qolishmaydi. Ikki o‘rkachli tuyalardan 5–10 kg, bir o‘rkachlilaridan 2–4 kg jun qirqib olinadi, junidan movut, trikotaj, gilam, har xil kiyim-bosh, paypoq, ro‘mol, adyol kabi buyumlar, sutidan shifobaxsh qimron tayyorlanadi.\nIV. Tuyalar o‘z vaznining yarmiga teng — 250–300 kg yukni ko‘tara oladi, vazniga nisbatan 10—12% og‘irlikdagi yukni tortish kuchiga ega. Soatiga 10–12 km tezlikda, kuniga 35–40 km masofani bosib o‘tadi. Tuyalar qadimdan yukchi hayvon bo‘lgan. Qadimda va o‘rta asrlarda Buyuk ipak yo‘lida ham asosiy yuk tashish vositasi tuyalar edi. Tuya ko‘chmanchi xalqlar hayotida qadimdan muhim rol o‘ynagan. Ayniqsa, oq tuyalar ko‘proq qadrlangan. Boy-badavlat va yuqori martabali kishilarning o‘tovlari oq tuya junidan bostirilgan kigizdan tiklanganligi bilan qora o‘tovlardan ajralib turgan. O‘zbekiston hududlarida, ayniqsa, Qoraqalpog‘iston Respublikasi, Buxoro, Navoiy viloyatlarida tuyachilikka hozir ham e’tibor kam emas. O‘zbekiston tuyachilik xo‘jaliklarida, shuningdek, xususiy xo‘jaliklar, shirkatlar va fermalarda 25 mingdan ortiq tuyalar boqiladi.",
+   "question": "Tuyalarning qaysi xususiyati oddiy uy hayvonlaridan farq qiladi?",
+   "options": {
+    "A": "ko‘payish davrining qisqaligi",
+    "B": "ko‘payish miqdorining kamligi",
+    "C": "faqat go‘shti uchun boqilishi",
+    "D": "umr ko‘rish davrining uzoqligi"
+   },
+   "answer": "B) ko‘payish miqdorining kamligi",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_22",
+   "type": "test",
+   "bolim": "Matn bilan ishlash",
+   "matn": "I. Tuya — tuyasimonlar oilasi, qadoq oyoqlilar turkumiga mansub juft tuyoqli sut emizuvchi hayvon. Ikki mustaqil turi bor: bir o‘rkachli lo‘k tuyalar, bo‘yi 210 sm gacha, qizg‘ish-kulrang, ikki o‘rkachli tuyalar, pastroq, to‘q qo‘ng‘ir tusda. Tuyalar evolyutsiyasi jarayonida quruq cho‘l va dashtlarda yashashga moslashgan (tog‘li joylar va nam iqlimli yerlarda yashay olmaydi). Ular cho‘l va dashtlarda dag‘al o‘t va xashaklar, yantoq, saksovul bilan oziqlanadi, suvni kam ichadi (sho‘r suvni ham ichaveradi). Yuqori jag‘ida 2 ta kurak tishi borligi bilan boshqa kavsh qaytaruvchilardan ajralib turadi. Yotganda gavdasining yerga tegib turadigan qismlarida, ko‘kragi, tirsagi va tizzasida qadoqli tuzilmalar bor. Shu tufayli issiq (70° gacha qizigan) yerda ham yota oladi. Bu ikki tur tuyalar o‘zaro chatishtirilganda urchishga qobiliyatli duragaylar beradi. Birinchi bo‘g‘in duragaylari (o‘zbeklar, qozoqlar ularni nor tuya, urg‘ochilarini nor moya, turkmanlar inerlar, deb ataydilar) yirik gavdali, kuchli va ishchan bo‘ladi. Ammo ular nasl berish jihatidan o‘zlarining sof zotli ota-onalaridan past turadi (shu bois nor tuyalarni bichib qo‘yish tavsiya etiladi).\nII. Tuya miloddan 2000 yil muqaddam xonakilashtirilgan. Tuyalar 35—40 yil yashaydi, ulardan 20—25 yil foydalaniladi. Katta yoshdagi tuya vazni 500–800 kg, 2—3 yoshida jinsiy yetiladi, urg‘ochilari 3—4 yoshida qochiriladi, erkaklari 4—5 yoshga to‘lgach, qochirishga qo‘yiladi. Qochirish mavsumi — yanvar-may oylari. Suvsizlikka ancha chidamli bo‘lishadi. Bo‘g‘ozlik davri dromedarlarda 13 oy (388—389 kun), baktrianlarda 14 oy (414—415 kun). Urg‘ochi tuya (moya) 2 yilda 1 marta bo‘talaydi.\nIII. Tuyalarning egiz tug‘ish holati kuzatilmagan. Bo‘taloqlar 18 oyligida onasidan (sutdan) ajratiladi. 2000 kg gacha (yog‘liligi 5,4%) sut beradi. 20—25 yoshli va qari tuyalar semirtirilib so‘yiladi, go‘shti iste’mol qilinadi, konserva va dudlangan kolbasalar tayyorlanadi. Yosh, semiz tuyalar go‘shti to‘yimliligi jihatidan qoramol go‘shtidan qolishmaydi. Ikki o‘rkachli tuyalardan 5–10 kg, bir o‘rkachlilaridan 2–4 kg jun qirqib olinadi, junidan movut, trikotaj, gilam, har xil kiyim-bosh, paypoq, ro‘mol, adyol kabi buyumlar, sutidan shifobaxsh qimron tayyorlanadi.\nIV. Tuyalar o‘z vaznining yarmiga teng — 250–300 kg yukni ko‘tara oladi, vazniga nisbatan 10—12% og‘irlikdagi yukni tortish kuchiga ega. Soatiga 10–12 km tezlikda, kuniga 35–40 km masofani bosib o‘tadi. Tuyalar qadimdan yukchi hayvon bo‘lgan. Qadimda va o‘rta asrlarda Buyuk ipak yo‘lida ham asosiy yuk tashish vositasi tuyalar edi. Tuya ko‘chmanchi xalqlar hayotida qadimdan muhim rol o‘ynagan. Ayniqsa, oq tuyalar ko‘proq qadrlangan. Boy-badavlat va yuqori martabali kishilarning o‘tovlari oq tuya junidan bostirilgan kigizdan tiklanganligi bilan qora o‘tovlardan ajralib turgan. O‘zbekiston hududlarida, ayniqsa, Qoraqalpog‘iston Respublikasi, Buxoro, Navoiy viloyatlarida tuyachilikka hozir ham e’tibor kam emas. O‘zbekiston tuyachilik xo‘jaliklarida, shuningdek, xususiy xo‘jaliklar, shirkatlar va fermalarda 25 mingdan ortiq tuyalar boqiladi.",
+   "question": "«Tuya» matnining ajratib ko‘rsatilgan qaysi qismi matn mazmuniga mos bo‘lmagan uslubiy g‘alizlik yuzaga keltirgan?",
+   "options": {
+    "A": "I",
+    "B": "II",
+    "C": "III",
+    "D": "IV"
+   },
+   "answer": "B) II",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_23",
+   "type": "test",
+   "bolim": "Badiiy matn tahlili",
+   "matn": "SAN’AT-1. Mamlakat podshosining oldiga bir kishi keldi. – Men rassomman, – dedi u. – Umrim qashshoqlikda o‘tdi, hayotimda shunday kunlar bo‘ldiki, eslashning o‘zi dahshat. Men endi ochlikdan juda qo‘rqaman. Senga o‘zimning suratlarimni sotishim mumkin. Suratlarim juda g‘aroyib, u odam qurbi yetmaydigan ishlarga qodir. Agar xohlasang, senga g‘alabaning suratini chizib beraman, u orqali sen qo‘shni shohlikni osongina bosib olasan yoki bo‘lmasa go‘zal bir qizning suratini chizib beraman. Shoh endi oyog‘ini uzatib yotadigan darajada qarib qolgan, lekin yuragi tinch emas edi. Shohlikda tez-tez g‘alayon bo‘lib turardi. Odamlar o‘z haq-huquqlarini talab qilib, goh narx-navoning oshib ketganiga, goh uzluksiz soliqlarga qarshi norozilik bildirib turishar, saroy ahli juda bezovta edi. Odamlarda shohga nisbatan ishonchsizlik kuchayib borar, ba’zi joylarda hukumat qo‘shinlari bilan to‘qnashuvlar sodir bo‘layotgan edi. – Menga qo‘shni yerning keragi yo‘q, – dedi shoh rassomga. – O‘zimda ham ortiqcha yerlar oshib-toshib yotibdi. Agar sen rostdan ham shunday mo‘jizali suratlar chiza olsang, unda menga osoyishtalikning suratini chizib ber. Odamlar hech qachon g‘avg‘o qilmasinlar, g‘alayon ham bo‘lmasin, mening chizgan chizig‘imdan chiqishmasin. Mamlakatdagi masalalarni hal etishga faqat mening haqqim bo‘lsin. Rassom darrov ishga kirishdi. U har xil bo‘yoqlarda avval shohlikning, so‘ng unda yashayotgan fuqarolarning suratini chizdi, lekin suratdagi odamlar favqulodda itoatkor, mo‘min va mehnatkash edi. Rassom ularni g‘oyat qunt va ustalik bilan chizar, uning qo‘li jodugarlarnikidek harakat qilardi. Surat chizilgan sayin shohlikdagi odamlarning ham tabiati asta-sekin o‘zgarib borardi: shaharlarda g‘alayonlar birin-ketin tinchiy boshlagan edi. Qandaydir sehrli kuch ularning ko‘ngillaridagi norozilik iplarini uzib tashlardi: odamlar ishlashar, nima berishsa, qanoat qilishar, teatrga, kinolarga borishar, qo‘shiq ham eshitishardi, biroq g‘alayon qilishmasdi. Rassom shohning talabiga binoan ularni rostdan ham madaniyatli qilib tasvirlagandi. Mamlakatda hamma shohona kiyinib yurar va shoh bilan bir qozondan ovqat ham yeya olardi. Eng qashshoqchilik yillari ham bu shohlik fuqarolari to‘qlardek, shod-u xurram kun kechirishardi. Surat shohga juda ma’qul bo‘ldi. Ayniqsa, fuqarolarning o‘ziga haddan ortiq sodiqligidan xursand edi. U rassomni ko‘ngli tusaganicha taqdirladi va suratni abadiy asrash uchun saroyning to‘riga osib qo‘ydi. Rassom tirikchilik ilinjida hamma joyda – shaharda, qishloqlarda, kent va viloyatlarda, qo‘rg‘on va qal’alarda, qarorgoh va jang maydonlarida kezib yurar va uning suratlari hamma joyda munosib taqdirlanardi. U uzoq yillar qirollarga va vazirlarga goh sirli qurolning, goh kishanning, goh boylikning, goh ochlikning, goh qullikning, goh xiyonatning, goh urushning suratini chizib berib yurdi. U uzoq umr ko‘rdi, biroq undan biron marta ham baxtning suratini chizib berishni so‘rashmadi.\nKO‘NGIL MANZARASI (San’at-2). Bir mamlakatda kambag‘al rassom yashardi. U ayanchli darajada qashshoq, ustiga-ustak juda ham yolg‘iz edi: u hayotni qanday tushunsa, shunday ko‘rinishda chizar, lekin uni hech kim tushunmas, suratlari past narxda sotilardi. Omadsiz rassom bir kuni ko‘chada – aynan ko‘chada, chunki malikalarni boshqa joyda uchratish mumkin emas, buni ertaklar ham tasdiqlaydi, – shahar aylanib yurgan malikani ko‘rdi-yu, unga oshiq bo‘lib qoldi; muhabbat uni devonaga aylantirdi: u malikaning ismini aytib, ko‘cha-ko‘yda sang‘ib yuradigan va esiga tushib qolgan joyda – toshga ham, devorga ham uning suratini chizadigan bo‘lib qoldi. Bu holni malikaga yetkazdilar. Malika qah-qah urib kuldi-yu, rassomni chaqirib, avval masxara qildi. Lekin malika rassomning ko‘zlariga boqib dong qotdi. Bu ko‘z emas, tun qo‘ynida porlab turgan mash’ala edi: u yerda musibat va sitamlarning yog‘dulangan bo‘yoqlari jilva qilardi. «Agar mening suratimni xuddi o‘zimdek qilib chizolsang, men senga tegishga roziman, – dedi malika. – Faqat surat ham men kabi jonli bo‘lishi shart.» U qashshoq kishilarni yoqtirmasdi, biroq mamlakatdagi yagona rassomning ko‘nglini qoldirishdan ham qo‘rqardi, shuning uchun hech qachon amalga oshmaydigan shart bilan uning muhabbatini rad etmoqchi edi. Rassom mashaqqat bilan uzoq yillar yolg‘iz surat ustida ishladi. U yana ham qashshoqlashdi, egnidagi kiyimlar juldurga aylandi, yeyishga noni qolmadi, tushkunlikning barcha ayanchli va xaroba ko‘chalarini bir-bir kezib chiqdi, lekin ixlos bilan ishlayverdi. Charchagan yoki umidsizlikka tushgan paytlari malikaning go‘zal chehrasini ko‘z oldiga keltirib, unga yalinib yolvordi, iltijo qildi, yig‘ladi, sog‘inch va visol onlariga umid hamda yolg‘izlik musibati unga kuch bag‘ishladi: u bo‘yoqqa o‘zining qonini qo‘shib yangi-yangi ranglar topdi, qorachiqlarga ko‘zlarining nurini baxshida etdi. Oradan yillar o‘tib, rassomni masxara qilish uchun malikaning o‘zi unikiga tashrif buyurdi. U rassomni ko‘rib, yanada hayratda qoldi – rassom juda ham yasharib ketgan, ko‘zlarida baxt va muhabbatning olovlari yonar, yuzida ulug‘vorlik aks etar, yonida esa xuddi malikaga o‘xshash, go‘yo malikaning egizagiday, xuddi malikaning ko‘zga tashlanar va tashlanmas nuqsonlari taroshlab chiqilganday malikadan-da latofatliroq, endigina ochilgan guldek so‘lim va nazokatli qiz ham turardi. Qiz malikadan ham go‘zalroq va jozibaliroq edi – rassom unga xayolning ranglarini bergandi, muhabbatning buyukligi bilan ishlangan go‘zal bir iloha yaralgan edi: u qah-qah otib kula olar, rassomning xonasini mushk-u anbarga va gul hidiga to‘ldirib farishtalarday raqs tushib yurardi. Bu rassom qalbi va muhabbatining timsoli edi. Rassom o‘zi yaratgan ilohani ko‘rib, aqli-hushidan ayrilgan, u malikani ham, bergan va’dasini ham unutgandi. «Malikam, – dedi rassom, – men sizning muhabbatingizda yillar mashaqqat chekdim, yig‘ladim-siqtadim, qalbimni g‘am-anduh so‘ndirdi. Ko‘zlarim yo‘lingizda nogiron bo‘ldi, lekin siz shu yillarda hatto mendan biron marta ham hol so‘ramadingiz, aksincha, ustimdan kulib, meni telba, deya ovoza qildingiz. Men uchun eng og‘ir bo‘lgan uqubatli davrda menga faqat shu suratgina taskin berdi, menga qunt va ishonch bag‘ishlab turdi. Suratni chizib bo‘lgach tushundim, men sizni emas, aslida sizning qiyofangizda bo‘lgan bu siymoni sevgan ekanman. Men izlaganimni topdim, biz ahd-u paymon qildik, mendek bir qashshoq rassom faqat shu malakning tengiman, sizning emas, malikam». Shunday deya rassom chehrasidan malohat taralib turgan qizni yetaklab uyiga kirib ketdi...",
+   "question": "«San’at» hikoyasining birinchi qismidagi mazmuniy g‘oyani aniqlang.",
+   "options": {
+    "A": "Rassom qobiliyati tufayli mamlakat aholisining shohga bo‘lgan muhabbati yanada jo‘sh urdi, endi uni oldingidan-da kuchliroq alqashardi.",
+    "B": "Rassomning qobiliyati podshohni yanada yoshartiradi, darmonsiz tanasini quvvatga to‘ldiradi.",
+    "C": "Insonlarning rassomning haqiqiy iqtidoridan unumli foydalanmaganligi aytiladi, faqatgina shoh undan manfaat topib, boshqa qatlam vakillari bu iste’doddan bebahra yashashardi.",
+    "D": "Suratkashdagi bu talant bir mamlakat tinchligini saqlab qolgan bo‘lsa, kimlargadir shaxsiy manfaat yo‘lida ham xizmat qiladi."
+   },
+   "answer": "D) Suratkashdagi bu talant bir mamlakat tinchligini saqlab qolgan bo‘lsa, kimlargadir shaxsiy manfaat yo‘lida ham xizmat qiladi.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_24",
+   "type": "test",
+   "bolim": "Badiiy matn tahlili",
+   "matn": "SAN’AT-1. Mamlakat podshosining oldiga bir kishi keldi. – Men rassomman, – dedi u. – Umrim qashshoqlikda o‘tdi, hayotimda shunday kunlar bo‘ldiki, eslashning o‘zi dahshat. Men endi ochlikdan juda qo‘rqaman. Senga o‘zimning suratlarimni sotishim mumkin. Suratlarim juda g‘aroyib, u odam qurbi yetmaydigan ishlarga qodir. Agar xohlasang, senga g‘alabaning suratini chizib beraman, u orqali sen qo‘shni shohlikni osongina bosib olasan yoki bo‘lmasa go‘zal bir qizning suratini chizib beraman. Shoh endi oyog‘ini uzatib yotadigan darajada qarib qolgan, lekin yuragi tinch emas edi. Shohlikda tez-tez g‘alayon bo‘lib turardi. Odamlar o‘z haq-huquqlarini talab qilib, goh narx-navoning oshib ketganiga, goh uzluksiz soliqlarga qarshi norozilik bildirib turishar, saroy ahli juda bezovta edi. Odamlarda shohga nisbatan ishonchsizlik kuchayib borar, ba’zi joylarda hukumat qo‘shinlari bilan to‘qnashuvlar sodir bo‘layotgan edi. – Menga qo‘shni yerning keragi yo‘q, – dedi shoh rassomga. – O‘zimda ham ortiqcha yerlar oshib-toshib yotibdi. Agar sen rostdan ham shunday mo‘jizali suratlar chiza olsang, unda menga osoyishtalikning suratini chizib ber. Odamlar hech qachon g‘avg‘o qilmasinlar, g‘alayon ham bo‘lmasin, mening chizgan chizig‘imdan chiqishmasin. Mamlakatdagi masalalarni hal etishga faqat mening haqqim bo‘lsin. Rassom darrov ishga kirishdi. U har xil bo‘yoqlarda avval shohlikning, so‘ng unda yashayotgan fuqarolarning suratini chizdi, lekin suratdagi odamlar favqulodda itoatkor, mo‘min va mehnatkash edi. Rassom ularni g‘oyat qunt va ustalik bilan chizar, uning qo‘li jodugarlarnikidek harakat qilardi. Surat chizilgan sayin shohlikdagi odamlarning ham tabiati asta-sekin o‘zgarib borardi: shaharlarda g‘alayonlar birin-ketin tinchiy boshlagan edi. Qandaydir sehrli kuch ularning ko‘ngillaridagi norozilik iplarini uzib tashlardi: odamlar ishlashar, nima berishsa, qanoat qilishar, teatrga, kinolarga borishar, qo‘shiq ham eshitishardi, biroq g‘alayon qilishmasdi. Rassom shohning talabiga binoan ularni rostdan ham madaniyatli qilib tasvirlagandi. Mamlakatda hamma shohona kiyinib yurar va shoh bilan bir qozondan ovqat ham yeya olardi. Eng qashshoqchilik yillari ham bu shohlik fuqarolari to‘qlardek, shod-u xurram kun kechirishardi. Surat shohga juda ma’qul bo‘ldi. Ayniqsa, fuqarolarning o‘ziga haddan ortiq sodiqligidan xursand edi. U rassomni ko‘ngli tusaganicha taqdirladi va suratni abadiy asrash uchun saroyning to‘riga osib qo‘ydi. Rassom tirikchilik ilinjida hamma joyda – shaharda, qishloqlarda, kent va viloyatlarda, qo‘rg‘on va qal’alarda, qarorgoh va jang maydonlarida kezib yurar va uning suratlari hamma joyda munosib taqdirlanardi. U uzoq yillar qirollarga va vazirlarga goh sirli qurolning, goh kishanning, goh boylikning, goh ochlikning, goh qullikning, goh xiyonatning, goh urushning suratini chizib berib yurdi. U uzoq umr ko‘rdi, biroq undan biron marta ham baxtning suratini chizib berishni so‘rashmadi.\nKO‘NGIL MANZARASI (San’at-2). Bir mamlakatda kambag‘al rassom yashardi. U ayanchli darajada qashshoq, ustiga-ustak juda ham yolg‘iz edi: u hayotni qanday tushunsa, shunday ko‘rinishda chizar, lekin uni hech kim tushunmas, suratlari past narxda sotilardi. Omadsiz rassom bir kuni ko‘chada – aynan ko‘chada, chunki malikalarni boshqa joyda uchratish mumkin emas, buni ertaklar ham tasdiqlaydi, – shahar aylanib yurgan malikani ko‘rdi-yu, unga oshiq bo‘lib qoldi; muhabbat uni devonaga aylantirdi: u malikaning ismini aytib, ko‘cha-ko‘yda sang‘ib yuradigan va esiga tushib qolgan joyda – toshga ham, devorga ham uning suratini chizadigan bo‘lib qoldi. Bu holni malikaga yetkazdilar. Malika qah-qah urib kuldi-yu, rassomni chaqirib, avval masxara qildi. Lekin malika rassomning ko‘zlariga boqib dong qotdi. Bu ko‘z emas, tun qo‘ynida porlab turgan mash’ala edi: u yerda musibat va sitamlarning yog‘dulangan bo‘yoqlari jilva qilardi. «Agar mening suratimni xuddi o‘zimdek qilib chizolsang, men senga tegishga roziman, – dedi malika. – Faqat surat ham men kabi jonli bo‘lishi shart.» U qashshoq kishilarni yoqtirmasdi, biroq mamlakatdagi yagona rassomning ko‘nglini qoldirishdan ham qo‘rqardi, shuning uchun hech qachon amalga oshmaydigan shart bilan uning muhabbatini rad etmoqchi edi. Rassom mashaqqat bilan uzoq yillar yolg‘iz surat ustida ishladi. U yana ham qashshoqlashdi, egnidagi kiyimlar juldurga aylandi, yeyishga noni qolmadi, tushkunlikning barcha ayanchli va xaroba ko‘chalarini bir-bir kezib chiqdi, lekin ixlos bilan ishlayverdi. Charchagan yoki umidsizlikka tushgan paytlari malikaning go‘zal chehrasini ko‘z oldiga keltirib, unga yalinib yolvordi, iltijo qildi, yig‘ladi, sog‘inch va visol onlariga umid hamda yolg‘izlik musibati unga kuch bag‘ishladi: u bo‘yoqqa o‘zining qonini qo‘shib yangi-yangi ranglar topdi, qorachiqlarga ko‘zlarining nurini baxshida etdi. Oradan yillar o‘tib, rassomni masxara qilish uchun malikaning o‘zi unikiga tashrif buyurdi. U rassomni ko‘rib, yanada hayratda qoldi – rassom juda ham yasharib ketgan, ko‘zlarida baxt va muhabbatning olovlari yonar, yuzida ulug‘vorlik aks etar, yonida esa xuddi malikaga o‘xshash, go‘yo malikaning egizagiday, xuddi malikaning ko‘zga tashlanar va tashlanmas nuqsonlari taroshlab chiqilganday malikadan-da latofatliroq, endigina ochilgan guldek so‘lim va nazokatli qiz ham turardi. Qiz malikadan ham go‘zalroq va jozibaliroq edi – rassom unga xayolning ranglarini bergandi, muhabbatning buyukligi bilan ishlangan go‘zal bir iloha yaralgan edi: u qah-qah otib kula olar, rassomning xonasini mushk-u anbarga va gul hidiga to‘ldirib farishtalarday raqs tushib yurardi. Bu rassom qalbi va muhabbatining timsoli edi. Rassom o‘zi yaratgan ilohani ko‘rib, aqli-hushidan ayrilgan, u malikani ham, bergan va’dasini ham unutgandi. «Malikam, – dedi rassom, – men sizning muhabbatingizda yillar mashaqqat chekdim, yig‘ladim-siqtadim, qalbimni g‘am-anduh so‘ndirdi. Ko‘zlarim yo‘lingizda nogiron bo‘ldi, lekin siz shu yillarda hatto mendan biron marta ham hol so‘ramadingiz, aksincha, ustimdan kulib, meni telba, deya ovoza qildingiz. Men uchun eng og‘ir bo‘lgan uqubatli davrda menga faqat shu suratgina taskin berdi, menga qunt va ishonch bag‘ishlab turdi. Suratni chizib bo‘lgach tushundim, men sizni emas, aslida sizning qiyofangizda bo‘lgan bu siymoni sevgan ekanman. Men izlaganimni topdim, biz ahd-u paymon qildik, mendek bir qashshoq rassom faqat shu malakning tengiman, sizning emas, malikam». Shunday deya rassom chehrasidan malohat taralib turgan qizni yetaklab uyiga kirib ketdi...",
+   "question": "«San’at» hikoyasining ikkinchi qismida («Ko‘ngil manzarasi») qanday g‘oya ilgari suriladi?",
+   "options": {
+    "A": "Insonning birinchi muhabbati abadiyligi, buning ortidan ko‘plab mashaqqatlarni yengib o‘tishga qodirligi aytiladi.",
+    "B": "Biz aslida sevganimiz timsolidagi boshqa qiyofani sevamiz. Buni anglash uchun rassom kabi xo‘rlikni boshdan kechirishimiz kerakligi to‘g‘risida.",
+    "C": "Inson ixlos bilan harakat qilsa, barcha ishni uddalay olishi, hatto o‘z qo‘llari bilan o‘z baxtini topa olishi yoki yo‘qotishi mumkinligi, muhimi o‘zi uchun emas, o‘zgalar xohishiga ko‘ra yashash zavqining go‘zalligi haqida.",
+    "D": "Hayotda doim ham tashqi qiyofa, ijtimoiy holat muhim rol o‘ynashi haqida."
+   },
+   "answer": "B) Biz aslida sevganimiz timsolidagi boshqa qiyofani sevamiz. Buni anglash uchun rassom kabi xo‘rlikni boshdan kechirishimiz kerakligi to‘g‘risida.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_25",
+   "type": "test",
+   "bolim": "Badiiy matn tahlili",
+   "matn": "SAN’AT-1. Mamlakat podshosining oldiga bir kishi keldi. – Men rassomman, – dedi u. – Umrim qashshoqlikda o‘tdi, hayotimda shunday kunlar bo‘ldiki, eslashning o‘zi dahshat. Men endi ochlikdan juda qo‘rqaman. Senga o‘zimning suratlarimni sotishim mumkin. Suratlarim juda g‘aroyib, u odam qurbi yetmaydigan ishlarga qodir. Agar xohlasang, senga g‘alabaning suratini chizib beraman, u orqali sen qo‘shni shohlikni osongina bosib olasan yoki bo‘lmasa go‘zal bir qizning suratini chizib beraman. Shoh endi oyog‘ini uzatib yotadigan darajada qarib qolgan, lekin yuragi tinch emas edi. Shohlikda tez-tez g‘alayon bo‘lib turardi. Odamlar o‘z haq-huquqlarini talab qilib, goh narx-navoning oshib ketganiga, goh uzluksiz soliqlarga qarshi norozilik bildirib turishar, saroy ahli juda bezovta edi. Odamlarda shohga nisbatan ishonchsizlik kuchayib borar, ba’zi joylarda hukumat qo‘shinlari bilan to‘qnashuvlar sodir bo‘layotgan edi. – Menga qo‘shni yerning keragi yo‘q, – dedi shoh rassomga. – O‘zimda ham ortiqcha yerlar oshib-toshib yotibdi. Agar sen rostdan ham shunday mo‘jizali suratlar chiza olsang, unda menga osoyishtalikning suratini chizib ber. Odamlar hech qachon g‘avg‘o qilmasinlar, g‘alayon ham bo‘lmasin, mening chizgan chizig‘imdan chiqishmasin. Mamlakatdagi masalalarni hal etishga faqat mening haqqim bo‘lsin. Rassom darrov ishga kirishdi. U har xil bo‘yoqlarda avval shohlikning, so‘ng unda yashayotgan fuqarolarning suratini chizdi, lekin suratdagi odamlar favqulodda itoatkor, mo‘min va mehnatkash edi. Rassom ularni g‘oyat qunt va ustalik bilan chizar, uning qo‘li jodugarlarnikidek harakat qilardi. Surat chizilgan sayin shohlikdagi odamlarning ham tabiati asta-sekin o‘zgarib borardi: shaharlarda g‘alayonlar birin-ketin tinchiy boshlagan edi. Qandaydir sehrli kuch ularning ko‘ngillaridagi norozilik iplarini uzib tashlardi: odamlar ishlashar, nima berishsa, qanoat qilishar, teatrga, kinolarga borishar, qo‘shiq ham eshitishardi, biroq g‘alayon qilishmasdi. Rassom shohning talabiga binoan ularni rostdan ham madaniyatli qilib tasvirlagandi. Mamlakatda hamma shohona kiyinib yurar va shoh bilan bir qozondan ovqat ham yeya olardi. Eng qashshoqchilik yillari ham bu shohlik fuqarolari to‘qlardek, shod-u xurram kun kechirishardi. Surat shohga juda ma’qul bo‘ldi. Ayniqsa, fuqarolarning o‘ziga haddan ortiq sodiqligidan xursand edi. U rassomni ko‘ngli tusaganicha taqdirladi va suratni abadiy asrash uchun saroyning to‘riga osib qo‘ydi. Rassom tirikchilik ilinjida hamma joyda – shaharda, qishloqlarda, kent va viloyatlarda, qo‘rg‘on va qal’alarda, qarorgoh va jang maydonlarida kezib yurar va uning suratlari hamma joyda munosib taqdirlanardi. U uzoq yillar qirollarga va vazirlarga goh sirli qurolning, goh kishanning, goh boylikning, goh ochlikning, goh qullikning, goh xiyonatning, goh urushning suratini chizib berib yurdi. U uzoq umr ko‘rdi, biroq undan biron marta ham baxtning suratini chizib berishni so‘rashmadi.\nKO‘NGIL MANZARASI (San’at-2). Bir mamlakatda kambag‘al rassom yashardi. U ayanchli darajada qashshoq, ustiga-ustak juda ham yolg‘iz edi: u hayotni qanday tushunsa, shunday ko‘rinishda chizar, lekin uni hech kim tushunmas, suratlari past narxda sotilardi. Omadsiz rassom bir kuni ko‘chada – aynan ko‘chada, chunki malikalarni boshqa joyda uchratish mumkin emas, buni ertaklar ham tasdiqlaydi, – shahar aylanib yurgan malikani ko‘rdi-yu, unga oshiq bo‘lib qoldi; muhabbat uni devonaga aylantirdi: u malikaning ismini aytib, ko‘cha-ko‘yda sang‘ib yuradigan va esiga tushib qolgan joyda – toshga ham, devorga ham uning suratini chizadigan bo‘lib qoldi. Bu holni malikaga yetkazdilar. Malika qah-qah urib kuldi-yu, rassomni chaqirib, avval masxara qildi. Lekin malika rassomning ko‘zlariga boqib dong qotdi. Bu ko‘z emas, tun qo‘ynida porlab turgan mash’ala edi: u yerda musibat va sitamlarning yog‘dulangan bo‘yoqlari jilva qilardi. «Agar mening suratimni xuddi o‘zimdek qilib chizolsang, men senga tegishga roziman, – dedi malika. – Faqat surat ham men kabi jonli bo‘lishi shart.» U qashshoq kishilarni yoqtirmasdi, biroq mamlakatdagi yagona rassomning ko‘nglini qoldirishdan ham qo‘rqardi, shuning uchun hech qachon amalga oshmaydigan shart bilan uning muhabbatini rad etmoqchi edi. Rassom mashaqqat bilan uzoq yillar yolg‘iz surat ustida ishladi. U yana ham qashshoqlashdi, egnidagi kiyimlar juldurga aylandi, yeyishga noni qolmadi, tushkunlikning barcha ayanchli va xaroba ko‘chalarini bir-bir kezib chiqdi, lekin ixlos bilan ishlayverdi. Charchagan yoki umidsizlikka tushgan paytlari malikaning go‘zal chehrasini ko‘z oldiga keltirib, unga yalinib yolvordi, iltijo qildi, yig‘ladi, sog‘inch va visol onlariga umid hamda yolg‘izlik musibati unga kuch bag‘ishladi: u bo‘yoqqa o‘zining qonini qo‘shib yangi-yangi ranglar topdi, qorachiqlarga ko‘zlarining nurini baxshida etdi. Oradan yillar o‘tib, rassomni masxara qilish uchun malikaning o‘zi unikiga tashrif buyurdi. U rassomni ko‘rib, yanada hayratda qoldi – rassom juda ham yasharib ketgan, ko‘zlarida baxt va muhabbatning olovlari yonar, yuzida ulug‘vorlik aks etar, yonida esa xuddi malikaga o‘xshash, go‘yo malikaning egizagiday, xuddi malikaning ko‘zga tashlanar va tashlanmas nuqsonlari taroshlab chiqilganday malikadan-da latofatliroq, endigina ochilgan guldek so‘lim va nazokatli qiz ham turardi. Qiz malikadan ham go‘zalroq va jozibaliroq edi – rassom unga xayolning ranglarini bergandi, muhabbatning buyukligi bilan ishlangan go‘zal bir iloha yaralgan edi: u qah-qah otib kula olar, rassomning xonasini mushk-u anbarga va gul hidiga to‘ldirib farishtalarday raqs tushib yurardi. Bu rassom qalbi va muhabbatining timsoli edi. Rassom o‘zi yaratgan ilohani ko‘rib, aqli-hushidan ayrilgan, u malikani ham, bergan va’dasini ham unutgandi. «Malikam, – dedi rassom, – men sizning muhabbatingizda yillar mashaqqat chekdim, yig‘ladim-siqtadim, qalbimni g‘am-anduh so‘ndirdi. Ko‘zlarim yo‘lingizda nogiron bo‘ldi, lekin siz shu yillarda hatto mendan biron marta ham hol so‘ramadingiz, aksincha, ustimdan kulib, meni telba, deya ovoza qildingiz. Men uchun eng og‘ir bo‘lgan uqubatli davrda menga faqat shu suratgina taskin berdi, menga qunt va ishonch bag‘ishlab turdi. Suratni chizib bo‘lgach tushundim, men sizni emas, aslida sizning qiyofangizda bo‘lgan bu siymoni sevgan ekanman. Men izlaganimni topdim, biz ahd-u paymon qildik, mendek bir qashshoq rassom faqat shu malakning tengiman, sizning emas, malikam». Shunday deya rassom chehrasidan malohat taralib turgan qizni yetaklab uyiga kirib ketdi...",
+   "question": "«San’at» hikoyasidagi malika obraziga mos ta’rif berilgan javobni aniqlang.",
+   "options": {
+    "A": "Hammadan ko‘ra o‘zini ko‘proq sevuvchi, o‘zidan quyi tabaqa vakillarini xushlamaydigan, yakunda esa barchasini tushunib yetgan obraz.",
+    "B": "Erka qiz, o‘ziga bino qo‘ygan, biroq o‘z oshig‘ining talabini kuchli muhabbat bilan qabul qilgan qahramon.",
+    "C": "O‘ziga oshiq bo‘lgan rassomning muhabbatini uning iste’dodiga amin bo‘lib, so‘ng qabul qilish niyatidagi obraz.",
+    "D": "Mamlakatning eng go‘zal qizi, shu bilan birgalikda anchagina oqila, kamtar obraz."
+   },
+   "answer": "A) Hammadan ko‘ra o‘zini ko‘proq sevuvchi, o‘zidan quyi tabaqa vakillarini xushlamaydigan, yakunda esa barchasini tushunib yetgan obraz.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_26",
+   "type": "test",
+   "bolim": "Badiiy matn tahlili",
+   "matn": "SAN’AT-1. Mamlakat podshosining oldiga bir kishi keldi. – Men rassomman, – dedi u. – Umrim qashshoqlikda o‘tdi, hayotimda shunday kunlar bo‘ldiki, eslashning o‘zi dahshat. Men endi ochlikdan juda qo‘rqaman. Senga o‘zimning suratlarimni sotishim mumkin. Suratlarim juda g‘aroyib, u odam qurbi yetmaydigan ishlarga qodir. Agar xohlasang, senga g‘alabaning suratini chizib beraman, u orqali sen qo‘shni shohlikni osongina bosib olasan yoki bo‘lmasa go‘zal bir qizning suratini chizib beraman. Shoh endi oyog‘ini uzatib yotadigan darajada qarib qolgan, lekin yuragi tinch emas edi. Shohlikda tez-tez g‘alayon bo‘lib turardi. Odamlar o‘z haq-huquqlarini talab qilib, goh narx-navoning oshib ketganiga, goh uzluksiz soliqlarga qarshi norozilik bildirib turishar, saroy ahli juda bezovta edi. Odamlarda shohga nisbatan ishonchsizlik kuchayib borar, ba’zi joylarda hukumat qo‘shinlari bilan to‘qnashuvlar sodir bo‘layotgan edi. – Menga qo‘shni yerning keragi yo‘q, – dedi shoh rassomga. – O‘zimda ham ortiqcha yerlar oshib-toshib yotibdi. Agar sen rostdan ham shunday mo‘jizali suratlar chiza olsang, unda menga osoyishtalikning suratini chizib ber. Odamlar hech qachon g‘avg‘o qilmasinlar, g‘alayon ham bo‘lmasin, mening chizgan chizig‘imdan chiqishmasin. Mamlakatdagi masalalarni hal etishga faqat mening haqqim bo‘lsin. Rassom darrov ishga kirishdi. U har xil bo‘yoqlarda avval shohlikning, so‘ng unda yashayotgan fuqarolarning suratini chizdi, lekin suratdagi odamlar favqulodda itoatkor, mo‘min va mehnatkash edi. Rassom ularni g‘oyat qunt va ustalik bilan chizar, uning qo‘li jodugarlarnikidek harakat qilardi. Surat chizilgan sayin shohlikdagi odamlarning ham tabiati asta-sekin o‘zgarib borardi: shaharlarda g‘alayonlar birin-ketin tinchiy boshlagan edi. Qandaydir sehrli kuch ularning ko‘ngillaridagi norozilik iplarini uzib tashlardi: odamlar ishlashar, nima berishsa, qanoat qilishar, teatrga, kinolarga borishar, qo‘shiq ham eshitishardi, biroq g‘alayon qilishmasdi. Rassom shohning talabiga binoan ularni rostdan ham madaniyatli qilib tasvirlagandi. Mamlakatda hamma shohona kiyinib yurar va shoh bilan bir qozondan ovqat ham yeya olardi. Eng qashshoqchilik yillari ham bu shohlik fuqarolari to‘qlardek, shod-u xurram kun kechirishardi. Surat shohga juda ma’qul bo‘ldi. Ayniqsa, fuqarolarning o‘ziga haddan ortiq sodiqligidan xursand edi. U rassomni ko‘ngli tusaganicha taqdirladi va suratni abadiy asrash uchun saroyning to‘riga osib qo‘ydi. Rassom tirikchilik ilinjida hamma joyda – shaharda, qishloqlarda, kent va viloyatlarda, qo‘rg‘on va qal’alarda, qarorgoh va jang maydonlarida kezib yurar va uning suratlari hamma joyda munosib taqdirlanardi. U uzoq yillar qirollarga va vazirlarga goh sirli qurolning, goh kishanning, goh boylikning, goh ochlikning, goh qullikning, goh xiyonatning, goh urushning suratini chizib berib yurdi. U uzoq umr ko‘rdi, biroq undan biron marta ham baxtning suratini chizib berishni so‘rashmadi.\nKO‘NGIL MANZARASI (San’at-2). Bir mamlakatda kambag‘al rassom yashardi. U ayanchli darajada qashshoq, ustiga-ustak juda ham yolg‘iz edi: u hayotni qanday tushunsa, shunday ko‘rinishda chizar, lekin uni hech kim tushunmas, suratlari past narxda sotilardi. Omadsiz rassom bir kuni ko‘chada – aynan ko‘chada, chunki malikalarni boshqa joyda uchratish mumkin emas, buni ertaklar ham tasdiqlaydi, – shahar aylanib yurgan malikani ko‘rdi-yu, unga oshiq bo‘lib qoldi; muhabbat uni devonaga aylantirdi: u malikaning ismini aytib, ko‘cha-ko‘yda sang‘ib yuradigan va esiga tushib qolgan joyda – toshga ham, devorga ham uning suratini chizadigan bo‘lib qoldi. Bu holni malikaga yetkazdilar. Malika qah-qah urib kuldi-yu, rassomni chaqirib, avval masxara qildi. Lekin malika rassomning ko‘zlariga boqib dong qotdi. Bu ko‘z emas, tun qo‘ynida porlab turgan mash’ala edi: u yerda musibat va sitamlarning yog‘dulangan bo‘yoqlari jilva qilardi. «Agar mening suratimni xuddi o‘zimdek qilib chizolsang, men senga tegishga roziman, – dedi malika. – Faqat surat ham men kabi jonli bo‘lishi shart.» U qashshoq kishilarni yoqtirmasdi, biroq mamlakatdagi yagona rassomning ko‘nglini qoldirishdan ham qo‘rqardi, shuning uchun hech qachon amalga oshmaydigan shart bilan uning muhabbatini rad etmoqchi edi. Rassom mashaqqat bilan uzoq yillar yolg‘iz surat ustida ishladi. U yana ham qashshoqlashdi, egnidagi kiyimlar juldurga aylandi, yeyishga noni qolmadi, tushkunlikning barcha ayanchli va xaroba ko‘chalarini bir-bir kezib chiqdi, lekin ixlos bilan ishlayverdi. Charchagan yoki umidsizlikka tushgan paytlari malikaning go‘zal chehrasini ko‘z oldiga keltirib, unga yalinib yolvordi, iltijo qildi, yig‘ladi, sog‘inch va visol onlariga umid hamda yolg‘izlik musibati unga kuch bag‘ishladi: u bo‘yoqqa o‘zining qonini qo‘shib yangi-yangi ranglar topdi, qorachiqlarga ko‘zlarining nurini baxshida etdi. Oradan yillar o‘tib, rassomni masxara qilish uchun malikaning o‘zi unikiga tashrif buyurdi. U rassomni ko‘rib, yanada hayratda qoldi – rassom juda ham yasharib ketgan, ko‘zlarida baxt va muhabbatning olovlari yonar, yuzida ulug‘vorlik aks etar, yonida esa xuddi malikaga o‘xshash, go‘yo malikaning egizagiday, xuddi malikaning ko‘zga tashlanar va tashlanmas nuqsonlari taroshlab chiqilganday malikadan-da latofatliroq, endigina ochilgan guldek so‘lim va nazokatli qiz ham turardi. Qiz malikadan ham go‘zalroq va jozibaliroq edi – rassom unga xayolning ranglarini bergandi, muhabbatning buyukligi bilan ishlangan go‘zal bir iloha yaralgan edi: u qah-qah otib kula olar, rassomning xonasini mushk-u anbarga va gul hidiga to‘ldirib farishtalarday raqs tushib yurardi. Bu rassom qalbi va muhabbatining timsoli edi. Rassom o‘zi yaratgan ilohani ko‘rib, aqli-hushidan ayrilgan, u malikani ham, bergan va’dasini ham unutgandi. «Malikam, – dedi rassom, – men sizning muhabbatingizda yillar mashaqqat chekdim, yig‘ladim-siqtadim, qalbimni g‘am-anduh so‘ndirdi. Ko‘zlarim yo‘lingizda nogiron bo‘ldi, lekin siz shu yillarda hatto mendan biron marta ham hol so‘ramadingiz, aksincha, ustimdan kulib, meni telba, deya ovoza qildingiz. Men uchun eng og‘ir bo‘lgan uqubatli davrda menga faqat shu suratgina taskin berdi, menga qunt va ishonch bag‘ishlab turdi. Suratni chizib bo‘lgach tushundim, men sizni emas, aslida sizning qiyofangizda bo‘lgan bu siymoni sevgan ekanman. Men izlaganimni topdim, biz ahd-u paymon qildik, mendek bir qashshoq rassom faqat shu malakning tengiman, sizning emas, malikam». Shunday deya rassom chehrasidan malohat taralib turgan qizni yetaklab uyiga kirib ketdi...",
+   "question": "«San’at» hikoyasining birinchi qismidagi rassom obraziga mos ta’rif berilgan javobni aniqlang.",
+   "options": {
+    "A": "Kuchli iste’dod egasi, qo‘lining kaltaligi tufayli o‘zi xohlamasa-da, o‘zgalar istagiga binoan ko‘plab suratlar chizgan va bundan ko‘p bor afsuslangan obraz.",
+    "B": "Pul topish maqsadida mijozlarning talabiga muvofiq ko‘plab asarlar yaratgan, suratlariga jon kirishini juda yaxshi biladigan fikr odami.",
+    "C": "Talantini ko‘z-ko‘z qilib shohning g‘azabiga tekkan, buning ortidan aziyat chekkan obraz.",
+    "D": "Aniq bir fikrga ega bo‘lmagan, shu uchun ham muallif tomonidan ismsiz qoldirilgan juda iste’dodli qahramon."
+   },
+   "answer": "D) Aniq bir fikrga ega bo‘lmagan, shu uchun ham muallif tomonidan ismsiz qoldirilgan juda iste’dodli qahramon.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_27",
+   "type": "test",
+   "bolim": "Badiiy matn tahlili",
+   "matn": "SAN’AT-1. Mamlakat podshosining oldiga bir kishi keldi. – Men rassomman, – dedi u. – Umrim qashshoqlikda o‘tdi, hayotimda shunday kunlar bo‘ldiki, eslashning o‘zi dahshat. Men endi ochlikdan juda qo‘rqaman. Senga o‘zimning suratlarimni sotishim mumkin. Suratlarim juda g‘aroyib, u odam qurbi yetmaydigan ishlarga qodir. Agar xohlasang, senga g‘alabaning suratini chizib beraman, u orqali sen qo‘shni shohlikni osongina bosib olasan yoki bo‘lmasa go‘zal bir qizning suratini chizib beraman. Shoh endi oyog‘ini uzatib yotadigan darajada qarib qolgan, lekin yuragi tinch emas edi. Shohlikda tez-tez g‘alayon bo‘lib turardi. Odamlar o‘z haq-huquqlarini talab qilib, goh narx-navoning oshib ketganiga, goh uzluksiz soliqlarga qarshi norozilik bildirib turishar, saroy ahli juda bezovta edi. Odamlarda shohga nisbatan ishonchsizlik kuchayib borar, ba’zi joylarda hukumat qo‘shinlari bilan to‘qnashuvlar sodir bo‘layotgan edi. – Menga qo‘shni yerning keragi yo‘q, – dedi shoh rassomga. – O‘zimda ham ortiqcha yerlar oshib-toshib yotibdi. Agar sen rostdan ham shunday mo‘jizali suratlar chiza olsang, unda menga osoyishtalikning suratini chizib ber. Odamlar hech qachon g‘avg‘o qilmasinlar, g‘alayon ham bo‘lmasin, mening chizgan chizig‘imdan chiqishmasin. Mamlakatdagi masalalarni hal etishga faqat mening haqqim bo‘lsin. Rassom darrov ishga kirishdi. U har xil bo‘yoqlarda avval shohlikning, so‘ng unda yashayotgan fuqarolarning suratini chizdi, lekin suratdagi odamlar favqulodda itoatkor, mo‘min va mehnatkash edi. Rassom ularni g‘oyat qunt va ustalik bilan chizar, uning qo‘li jodugarlarnikidek harakat qilardi. Surat chizilgan sayin shohlikdagi odamlarning ham tabiati asta-sekin o‘zgarib borardi: shaharlarda g‘alayonlar birin-ketin tinchiy boshlagan edi. Qandaydir sehrli kuch ularning ko‘ngillaridagi norozilik iplarini uzib tashlardi: odamlar ishlashar, nima berishsa, qanoat qilishar, teatrga, kinolarga borishar, qo‘shiq ham eshitishardi, biroq g‘alayon qilishmasdi. Rassom shohning talabiga binoan ularni rostdan ham madaniyatli qilib tasvirlagandi. Mamlakatda hamma shohona kiyinib yurar va shoh bilan bir qozondan ovqat ham yeya olardi. Eng qashshoqchilik yillari ham bu shohlik fuqarolari to‘qlardek, shod-u xurram kun kechirishardi. Surat shohga juda ma’qul bo‘ldi. Ayniqsa, fuqarolarning o‘ziga haddan ortiq sodiqligidan xursand edi. U rassomni ko‘ngli tusaganicha taqdirladi va suratni abadiy asrash uchun saroyning to‘riga osib qo‘ydi. Rassom tirikchilik ilinjida hamma joyda – shaharda, qishloqlarda, kent va viloyatlarda, qo‘rg‘on va qal’alarda, qarorgoh va jang maydonlarida kezib yurar va uning suratlari hamma joyda munosib taqdirlanardi. U uzoq yillar qirollarga va vazirlarga goh sirli qurolning, goh kishanning, goh boylikning, goh ochlikning, goh qullikning, goh xiyonatning, goh urushning suratini chizib berib yurdi. U uzoq umr ko‘rdi, biroq undan biron marta ham baxtning suratini chizib berishni so‘rashmadi.\nKO‘NGIL MANZARASI (San’at-2). Bir mamlakatda kambag‘al rassom yashardi. U ayanchli darajada qashshoq, ustiga-ustak juda ham yolg‘iz edi: u hayotni qanday tushunsa, shunday ko‘rinishda chizar, lekin uni hech kim tushunmas, suratlari past narxda sotilardi. Omadsiz rassom bir kuni ko‘chada – aynan ko‘chada, chunki malikalarni boshqa joyda uchratish mumkin emas, buni ertaklar ham tasdiqlaydi, – shahar aylanib yurgan malikani ko‘rdi-yu, unga oshiq bo‘lib qoldi; muhabbat uni devonaga aylantirdi: u malikaning ismini aytib, ko‘cha-ko‘yda sang‘ib yuradigan va esiga tushib qolgan joyda – toshga ham, devorga ham uning suratini chizadigan bo‘lib qoldi. Bu holni malikaga yetkazdilar. Malika qah-qah urib kuldi-yu, rassomni chaqirib, avval masxara qildi. Lekin malika rassomning ko‘zlariga boqib dong qotdi. Bu ko‘z emas, tun qo‘ynida porlab turgan mash’ala edi: u yerda musibat va sitamlarning yog‘dulangan bo‘yoqlari jilva qilardi. «Agar mening suratimni xuddi o‘zimdek qilib chizolsang, men senga tegishga roziman, – dedi malika. – Faqat surat ham men kabi jonli bo‘lishi shart.» U qashshoq kishilarni yoqtirmasdi, biroq mamlakatdagi yagona rassomning ko‘nglini qoldirishdan ham qo‘rqardi, shuning uchun hech qachon amalga oshmaydigan shart bilan uning muhabbatini rad etmoqchi edi. Rassom mashaqqat bilan uzoq yillar yolg‘iz surat ustida ishladi. U yana ham qashshoqlashdi, egnidagi kiyimlar juldurga aylandi, yeyishga noni qolmadi, tushkunlikning barcha ayanchli va xaroba ko‘chalarini bir-bir kezib chiqdi, lekin ixlos bilan ishlayverdi. Charchagan yoki umidsizlikka tushgan paytlari malikaning go‘zal chehrasini ko‘z oldiga keltirib, unga yalinib yolvordi, iltijo qildi, yig‘ladi, sog‘inch va visol onlariga umid hamda yolg‘izlik musibati unga kuch bag‘ishladi: u bo‘yoqqa o‘zining qonini qo‘shib yangi-yangi ranglar topdi, qorachiqlarga ko‘zlarining nurini baxshida etdi. Oradan yillar o‘tib, rassomni masxara qilish uchun malikaning o‘zi unikiga tashrif buyurdi. U rassomni ko‘rib, yanada hayratda qoldi – rassom juda ham yasharib ketgan, ko‘zlarida baxt va muhabbatning olovlari yonar, yuzida ulug‘vorlik aks etar, yonida esa xuddi malikaga o‘xshash, go‘yo malikaning egizagiday, xuddi malikaning ko‘zga tashlanar va tashlanmas nuqsonlari taroshlab chiqilganday malikadan-da latofatliroq, endigina ochilgan guldek so‘lim va nazokatli qiz ham turardi. Qiz malikadan ham go‘zalroq va jozibaliroq edi – rassom unga xayolning ranglarini bergandi, muhabbatning buyukligi bilan ishlangan go‘zal bir iloha yaralgan edi: u qah-qah otib kula olar, rassomning xonasini mushk-u anbarga va gul hidiga to‘ldirib farishtalarday raqs tushib yurardi. Bu rassom qalbi va muhabbatining timsoli edi. Rassom o‘zi yaratgan ilohani ko‘rib, aqli-hushidan ayrilgan, u malikani ham, bergan va’dasini ham unutgandi. «Malikam, – dedi rassom, – men sizning muhabbatingizda yillar mashaqqat chekdim, yig‘ladim-siqtadim, qalbimni g‘am-anduh so‘ndirdi. Ko‘zlarim yo‘lingizda nogiron bo‘ldi, lekin siz shu yillarda hatto mendan biron marta ham hol so‘ramadingiz, aksincha, ustimdan kulib, meni telba, deya ovoza qildingiz. Men uchun eng og‘ir bo‘lgan uqubatli davrda menga faqat shu suratgina taskin berdi, menga qunt va ishonch bag‘ishlab turdi. Suratni chizib bo‘lgach tushundim, men sizni emas, aslida sizning qiyofangizda bo‘lgan bu siymoni sevgan ekanman. Men izlaganimni topdim, biz ahd-u paymon qildik, mendek bir qashshoq rassom faqat shu malakning tengiman, sizning emas, malikam». Shunday deya rassom chehrasidan malohat taralib turgan qizni yetaklab uyiga kirib ketdi...",
+   "question": "«San’at» hikoyasidagi ajratib ko‘rsatilgan gap (asl testda belgilangan) orqali qanday ma’no ifodalanmoqda?",
+   "options": {
+    "A": "Shohning o‘z mulki ko‘pligi, faqat xalq qo‘zg‘olonidan qo‘rqishi, chunki isyon bilan davlatidan ayrilishidan xavotirda.",
+    "B": "Shoh uchun muhimi xalqning tinch-osoyishta yashashi, noroziliklarning tezroq yakun topishi.",
+    "C": "Eng katta baxt tinchlik ekanligini o‘quvchiga uqtirish, mol-davlat esa me’yordan oshib ketsa, boshga kulfat yog‘dirishi mumkinligi.",
+    "D": "Rassomning asl san’atidan bahramand bo‘lish, uning gaplari chinligiga ishonch hosil qilish."
+   },
+   "answer": "B) Shoh uchun muhimi xalqning tinch-osoyishta yashashi, noroziliklarning tezroq yakun topishi.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob kalit asosida. Asl testda «San’at» hikoyasidan bir gap ajratib ko‘rsatilgan, PDF matnida qaysi gap ekani belgilanmagan"
+  },
+  {
+   "id": "mt_xoldorov_onatili_28",
+   "type": "test",
+   "bolim": "G‘azal tahlili",
+   "matn": "1. Soqiyo, talx o‘ldi ayshim hajr bedodi bila, / Tut achig‘ maykim, ichay Mirzo Chuchuk yodi bila.\n2. Sipqorib jomi sipehr, aqdohin aylay rez-rez, / Necha chekkayman zabunlug‘ charx bedodi bila.\n3. Zuhd ko‘nglum ko‘zgusin qilmish muqaddar, ey harif, / Sindirurmen tavba piri itiq irshodi bila.\n4. Bevafolik gar budurkim qildi ul to‘x, ey ko‘ngul, / Sirfa qilmas oshnolig‘ odam avlodi bila.\n5. Vahki sindi naxli ummedim, xusho ul bog‘bon, / Kim erur xushhol bir navrasta shamshodi bila.\n6. Chun xudo Layli qulog‘in yolqitur, Majnun, ne sud / Tog‘ni gar keltirur afg‘onga faryodi bila.\n7. Ey Navoiy, ishq sahrosida xud qo‘yding qadam, / To nechuk loshkaysan ul poyoni yo‘q vodiy bila.\nIzoh: sipehr — osmon, falak; aqdoh — qadahlar; zuhd — parhez, tiyinish, uzlat; harif — suhbatdosh, do‘st; irshod — to‘g‘ri yo‘l ko‘rsatish, hidoyat; muqaddar — g‘uborli, qora, g‘amgin.",
+   "question": "Navoiyning «Soqiyo, talx o‘ldi ayshim...» g‘azali matlasi haqida berilgan to‘g‘ri hukmni aniqlang. Matla: «Soqiyo, talx o‘ldi ayshim hajr bedodi bila, / Tut achig‘ maykim, ichay Mirzo Chuchuk yodi bila.»",
+   "options": {
+    "A": "Lirik qahramon soqiyga murojaat qilib, hayoti hijronda achchiq o‘tganligini aytib, yana achchiq may berishi va bu mayni talmehlangan shaxsning shirin yodi bilan ichishini aytadi.",
+    "B": "Lirik qahramon soqiyga murojaat qilib, hayoti hijronda achchiq o‘tganligini aytib, yana achchiq may berishi va bu mayni shirin Mirzo yodi bilan ichishini aytadi.",
+    "C": "Lirik qahramon soqiyga shikoyat qilib, ayriliqda turmushi achchiq bo‘lganligini aytadi va soqiydan yana achchiq may berishini so‘ramoqda, shunda bu may Mirzo Chuchuk kabi shirin bo‘ladi.",
+    "D": "Oshiq yordan alamzada, uning achchiq mayi bilan turmushi achchiq bo‘ldi, endigi achchiq may Mirzo Chuchuk mayi kabi shirin bo‘lishidan umidvor."
+   },
+   "answer": "A) Lirik qahramon soqiyga murojaat qilib, hayoti hijronda achchiq o‘tganligini aytib, yana achchiq may berishi va bu mayni talmehlangan shaxsning shirin yodi bilan ichishini aytadi.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_29",
+   "type": "test",
+   "bolim": "G‘azal tahlili",
+   "matn": "1. Soqiyo, talx o‘ldi ayshim hajr bedodi bila, / Tut achig‘ maykim, ichay Mirzo Chuchuk yodi bila.\n2. Sipqorib jomi sipehr, aqdohin aylay rez-rez, / Necha chekkayman zabunlug‘ charx bedodi bila.\n3. Zuhd ko‘nglum ko‘zgusin qilmish muqaddar, ey harif, / Sindirurmen tavba piri itiq irshodi bila.\n4. Bevafolik gar budurkim qildi ul to‘x, ey ko‘ngul, / Sirfa qilmas oshnolig‘ odam avlodi bila.\n5. Vahki sindi naxli ummedim, xusho ul bog‘bon, / Kim erur xushhol bir navrasta shamshodi bila.\n6. Chun xudo Layli qulog‘in yolqitur, Majnun, ne sud / Tog‘ni gar keltirur afg‘onga faryodi bila.\n7. Ey Navoiy, ishq sahrosida xud qo‘yding qadam, / To nechuk loshkaysan ul poyoni yo‘q vodiy bila.\nIzoh: sipehr — osmon, falak; aqdoh — qadahlar; zuhd — parhez, tiyinish, uzlat; harif — suhbatdosh, do‘st; irshod — to‘g‘ri yo‘l ko‘rsatish, hidoyat; muqaddar — g‘uborli, qora, g‘amgin.",
+   "question": "Navoiyning «Soqiyo, talx o‘ldi ayshim...» g‘azali, 3-bayt: «Zuhd ko‘nglum ko‘zgusin qilmish muqaddar, ey harif, / Sindirurmen tavba piri itiq irshodi bila.» Bayt mazmuni noto‘g‘ri izohlangan javobni aniqlang.",
+   "options": {
+    "A": "Bu baytda do‘stga murojaat qilgan qahramon ichgan qasamining oshkoraligidan nolib, bu qasamni unutish istagida.",
+    "B": "Zohidlik qasamini ichgan oshiqning bu tavbasi ko‘ngil ko‘zini g‘uborga to‘ldirdi, shuning uchun bunday tavbani pir hamrohligida sindirmoqchi.",
+    "C": "Lirik qahramonning yor ko‘yidagi birinchi maqsadi amalga oshdi, endi ikkinchi yurish uchun pir hamrohligida achchiq hayotidan voz kechmoqchi.",
+    "D": "Oshiq oshkora qasamni unutmoqchi, u haqiqiy hidoyat yo‘liga kirishda pirdan madad so‘raydi."
+   },
+   "answer": "C) Lirik qahramonning yor ko‘yidagi birinchi maqsadi amalga oshdi, endi ikkinchi yurish uchun pir hamrohligida achchiq hayotidan voz kechmoqchi.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_30",
+   "type": "test",
+   "bolim": "G‘azal tahlili",
+   "matn": "1. Soqiyo, talx o‘ldi ayshim hajr bedodi bila, / Tut achig‘ maykim, ichay Mirzo Chuchuk yodi bila.\n2. Sipqorib jomi sipehr, aqdohin aylay rez-rez, / Necha chekkayman zabunlug‘ charx bedodi bila.\n3. Zuhd ko‘nglum ko‘zgusin qilmish muqaddar, ey harif, / Sindirurmen tavba piri itiq irshodi bila.\n4. Bevafolik gar budurkim qildi ul to‘x, ey ko‘ngul, / Sirfa qilmas oshnolig‘ odam avlodi bila.\n5. Vahki sindi naxli ummedim, xusho ul bog‘bon, / Kim erur xushhol bir navrasta shamshodi bila.\n6. Chun xudo Layli qulog‘in yolqitur, Majnun, ne sud / Tog‘ni gar keltirur afg‘onga faryodi bila.\n7. Ey Navoiy, ishq sahrosida xud qo‘yding qadam, / To nechuk loshkaysan ul poyoni yo‘q vodiy bila.\nIzoh: sipehr — osmon, falak; aqdoh — qadahlar; zuhd — parhez, tiyinish, uzlat; harif — suhbatdosh, do‘st; irshod — to‘g‘ri yo‘l ko‘rsatish, hidoyat; muqaddar — g‘uborli, qora, g‘amgin.",
+   "question": "Navoiyning «Soqiyo, talx o‘ldi ayshim...» g‘azali, 4-bayt: «Bevafolik gar budurkim qildi ul to‘x, ey ko‘ngul, / Sirfa qilmas oshnolig‘ odam avlodi bila.» Bayt mazmuni to‘g‘ri izohlangan javobni aniqlang.",
+   "options": {
+    "A": "Oshiq ko‘ngilga murojaat qilib aytadiki, yorning bevafoligi shu darajada bo‘lsa, u odam bolasi bilan oshnolik qilmaydi.",
+    "B": "Yorning jabr-sitami qanchalik og‘ir bo‘lmasin, ko‘ngil bunga bardosh berishi zarurligi ta’kidlanmoqda.",
+    "C": "Oshiq yorning bevafoligidan xavotirda, qachonki ko‘ngil bu sitamga chidasa, shunda oshiqning yorga yetishishi oydinlashadi.",
+    "D": "Odam avlodi bilan yor aslo oshnolik qilmaydi, shuning uchun ko‘ngilga murojaat qilib, yana biroz sabr berishini tilamoqdaki, unga yetolsa."
+   },
+   "answer": "A) Oshiq ko‘ngilga murojaat qilib aytadiki, yorning bevafoligi shu darajada bo‘lsa, u odam bolasi bilan oshnolik qilmaydi.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_31",
+   "type": "test",
+   "bolim": "G‘azal tahlili",
+   "matn": "1. Soqiyo, talx o‘ldi ayshim hajr bedodi bila, / Tut achig‘ maykim, ichay Mirzo Chuchuk yodi bila.\n2. Sipqorib jomi sipehr, aqdohin aylay rez-rez, / Necha chekkayman zabunlug‘ charx bedodi bila.\n3. Zuhd ko‘nglum ko‘zgusin qilmish muqaddar, ey harif, / Sindirurmen tavba piri itiq irshodi bila.\n4. Bevafolik gar budurkim qildi ul to‘x, ey ko‘ngul, / Sirfa qilmas oshnolig‘ odam avlodi bila.\n5. Vahki sindi naxli ummedim, xusho ul bog‘bon, / Kim erur xushhol bir navrasta shamshodi bila.\n6. Chun xudo Layli qulog‘in yolqitur, Majnun, ne sud / Tog‘ni gar keltirur afg‘onga faryodi bila.\n7. Ey Navoiy, ishq sahrosida xud qo‘yding qadam, / To nechuk loshkaysan ul poyoni yo‘q vodiy bila.\nIzoh: sipehr — osmon, falak; aqdoh — qadahlar; zuhd — parhez, tiyinish, uzlat; harif — suhbatdosh, do‘st; irshod — to‘g‘ri yo‘l ko‘rsatish, hidoyat; muqaddar — g‘uborli, qora, g‘amgin.",
+   "question": "Navoiyning «Soqiyo, talx o‘ldi ayshim...» g‘azali maqtasi: «Ey Navoiy, ishq sahrosida xud qo‘yding qadam, / To nechuk loshkaysan ul poyoni yo‘q vodiy bila.» Maqta mazmuni to‘g‘ri aks ettirilmagan javobni belgilang.",
+   "options": {
+    "A": "Baytda ishq vodiysining poyonsizligiga ishora qilinmoqda.",
+    "B": "Lirik qahramon Navoiyga murojaat qilib, uning ishq yo‘lidan chekinmasligini aytadi.",
+    "C": "Navoiyning ishq yo‘lida bo‘shashmasligi, ildamlashi haqida gap boradi.",
+    "D": "Ishq sahrosida bardavom ildamlayotgan Navoiyga qarata qachongacha bu yo‘lda borishi so‘ralmoqda."
+   },
+   "answer": "D) Ishq sahrosida bardavom ildamlayotgan Navoiyga qarata qachongacha bu yo‘lda borishi so‘ralmoqda.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_32",
+   "type": "test",
+   "bolim": "G‘azal tahlili",
+   "matn": "1. Soqiyo, talx o‘ldi ayshim hajr bedodi bila, / Tut achig‘ maykim, ichay Mirzo Chuchuk yodi bila.\n2. Sipqorib jomi sipehr, aqdohin aylay rez-rez, / Necha chekkayman zabunlug‘ charx bedodi bila.\n3. Zuhd ko‘nglum ko‘zgusin qilmish muqaddar, ey harif, / Sindirurmen tavba piri itiq irshodi bila.\n4. Bevafolik gar budurkim qildi ul to‘x, ey ko‘ngul, / Sirfa qilmas oshnolig‘ odam avlodi bila.\n5. Vahki sindi naxli ummedim, xusho ul bog‘bon, / Kim erur xushhol bir navrasta shamshodi bila.\n6. Chun xudo Layli qulog‘in yolqitur, Majnun, ne sud / Tog‘ni gar keltirur afg‘onga faryodi bila.\n7. Ey Navoiy, ishq sahrosida xud qo‘yding qadam, / To nechuk loshkaysan ul poyoni yo‘q vodiy bila.\nIzoh: sipehr — osmon, falak; aqdoh — qadahlar; zuhd — parhez, tiyinish, uzlat; harif — suhbatdosh, do‘st; irshod — to‘g‘ri yo‘l ko‘rsatish, hidoyat; muqaddar — g‘uborli, qora, g‘amgin.",
+   "question": "Navoiyning «Soqiyo, talx o‘ldi ayshim...» g‘azalida qo‘llanilmagan she’riy san’atni toping.",
+   "options": {
+    "A": "talmeh",
+    "B": "tasdir",
+    "C": "nido",
+    "D": "tazod"
+   },
+   "answer": "B) tasdir",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_33",
+   "type": "moslashtirish",
+   "bolim": "Sintaktik tahlil",
+   "question": "Gapga mos sintaktik tahlilni aniqlang: «She’rlari mag‘zini bola ermas, kattalar ham chaqa bilmaydurlar, ammo ulug‘ shoirning otashin nafasidan bul go‘dak bolaning yuragiga bir alanga tushibdir.»",
+   "options": {
+    "A": "Otlashgan so‘zning ega vazifasida kelishi kuzatiladi.",
+    "B": "Ergash gap tarkibida fonetik hodisaga uchragan vositasiz to‘ldiruvchi qatnashgan.",
+    "C": "Hokim qismga bitishuv usulida birikkan aniqlovchi qatnashgan.",
+    "D": "Sifatlovchi aniqlovchi vazifasida kelgan yasama fe’l mavjud.",
+    "E": "Kesimga bevosita tobelangan iboraning hol vazifasida kelishi kuzatiladi.",
+    "F": "Ko‘plikdagi ot qaratqich aniqlovchi vazifasida kelgan."
+   },
+   "answer": "F) Ko‘plikdagi ot qaratqich aniqlovchi vazifasida kelgan.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "33–35-savollar moslashtirish; A–F dan ikkitasi ortiqcha. Javob kalit asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_34",
+   "type": "moslashtirish",
+   "bolim": "Sintaktik tahlil",
+   "question": "Gapga mos sintaktik tahlilni aniqlang: «“Ko‘rganing – seniki”, – der edi bobom, / Ellarni, dillarni kerak ko‘rishim. / Ochilmagan qo‘riq, noma’lum yulduz / Bari-bari – mening ulushim.»",
+   "options": {
+    "A": "Otlashgan so‘zning ega vazifasida kelishi kuzatiladi.",
+    "B": "Ergash gap tarkibida fonetik hodisaga uchragan vositasiz to‘ldiruvchi qatnashgan.",
+    "C": "Hokim qismga bitishuv usulida birikkan aniqlovchi qatnashgan.",
+    "D": "Sifatlovchi aniqlovchi vazifasida kelgan yasama fe’l mavjud.",
+    "E": "Kesimga bevosita tobelangan iboraning hol vazifasida kelishi kuzatiladi.",
+    "F": "Ko‘plikdagi ot qaratqich aniqlovchi vazifasida kelgan."
+   },
+   "answer": "A) Otlashgan so‘zning ega vazifasida kelishi kuzatiladi.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "33–35-savollar moslashtirish; A–F dan ikkitasi ortiqcha. Javob kalit asosida"
+  },
+  {
+   "id": "mt_xoldorov_onatili_35",
+   "type": "moslashtirish",
+   "bolim": "Sintaktik tahlil",
+   "question": "Gapga mos sintaktik tahlilni aniqlang: «Hikoyadagi mahalliy amaldorlar yurtga qanchalik achinmasin, ular chor hukumati amaldorlariga qarshi bosh ko‘tara olmaydigan insonlar sanaladi.»",
+   "options": {
+    "A": "Otlashgan so‘zning ega vazifasida kelishi kuzatiladi.",
+    "B": "Ergash gap tarkibida fonetik hodisaga uchragan vositasiz to‘ldiruvchi qatnashgan.",
+    "C": "Hokim qismga bitishuv usulida birikkan aniqlovchi qatnashgan.",
+    "D": "Sifatlovchi aniqlovchi vazifasida kelgan yasama fe’l mavjud.",
+    "E": "Kesimga bevosita tobelangan iboraning hol vazifasida kelishi kuzatiladi.",
+    "F": "Ko‘plikdagi ot qaratqich aniqlovchi vazifasida kelgan."
+   },
+   "answer": "C) Hokim qismga bitishuv usulida birikkan aniqlovchi qatnashgan.",
+   "manba": "Milliy test: Ona tili va adabiyot — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "33–35-savollar moslashtirish; A–F dan ikkitasi ortiqcha. Javob kalit asosida"
+  },
+  {
+   "id": "mt_xoldorov_tilshunoslik_01",
+   "type": "test",
+   "bolim": "Leksikologiya: sinonimlar",
+   "question": "Quyidagi javoblar orasidan o‘zaro sinonim bo‘lmagan so‘zlarni aniqlang.",
+   "options": {
+    "A": "ba’zan, o‘qtin-o‘qtin, har zamon, ahyon-ahyon, goho",
+    "B": "bahs, mubohasa, mushohada, tortishuv, munozara",
+    "C": "begona, o‘zga, ag‘yor, g‘ayir, notanish",
+    "D": "bezovta, betinch, halak, notinch, betoqat"
+   },
+   "answer": "B) bahs, mubohasa, mushohada, tortishuv, munozara",
+   "manba": "Milliy test: Tilshunoslik nazariyasi — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_tilshunoslik_02",
+   "type": "test",
+   "bolim": "Sintaksis: qo‘shma gap",
+   "question": "Qo‘shma gap haqida qaysi javobda noto‘g‘ri ma’lumot berilgan? «Do‘stlarimga Ra’noning bu gapi chunonan dastak bo‘ldiki, o‘zlarini qushdek yengil sezganlaridan ochilib-sochilib, avvalgiday bordi-keldini avjlantirib yubordilar.»",
+   "options": {
+    "A": "Ergash gap tarkibidagi ega ot bilan ifodalangan.",
+    "B": "Bosh gap tarkibida aniqlanmishga aniqlovchi va qaratqich tobelangan.",
+    "C": "Gapdagi morfologik vositalardan biri uslubiy vazifa bajargan.",
+    "D": "Ergash gap tarkibidagi kesim sabab holi, ravish holini bevosita tobelantirgan."
+   },
+   "answer": "A) Ergash gap tarkibidagi ega ot bilan ifodalangan.",
+   "manba": "Milliy test: Tilshunoslik nazariyasi — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_tilshunoslik_03",
+   "type": "test",
+   "bolim": "Sintaksis: qo‘shma gap",
+   "question": "Ikkinchi va uchinchi sodda gaplarni o‘zaro bog‘lovchi vositani aniqlang. 1. Adabiyot so‘z san’ati ekanligi, uning birinchi unsuri til ekanligi haqidagi haqiqatni hech kim hech bir zamonda inkor etgan emas. 2. Kishilik tarixida adabiyot atalmish dunyoni obrazli idrok etish san’ati yaralibdi. 3. Bu san’atning ifodasi bo‘lgan so‘z, tilni tugal talqin etmoqday mashaqqatli yumush inson tafakkuri va tasavvurini band etib keladi.",
+   "options": {
+    "A": "ko‘makchili qurilma",
+    "B": "shart mayli",
+    "C": "-ki yuklamasi",
+    "D": "ayiruv bog‘lovchisi"
+   },
+   "answer": "C) -ki yuklamasi",
+   "manba": "Milliy test: Tilshunoslik nazariyasi — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_tilshunoslik_04",
+   "type": "test",
+   "bolim": "Morfologiya: fe’l",
+   "question": "Birinchi va ikkinchi gaplardagi fe’llar tarkibida mavjud fe’l shakllarini aniqlang. 1. Yoshligida ko‘p ertak tinglagan, kattalar ovoz chiqarib kitob o‘qiganida, diqqat bilan eshitgan bolalar voyaga yetgach, faqat o‘zlarining emas, boshqalarning fikrini ham e’tiborga oladigan bo‘lishadi. 2. Yaxshi tarbiya ko‘rgan odamning hislatlaridan biri shuki, bunday odam o‘z faoliyatida boshqalardan bir qadam oldinga o‘tsa, darrov orqaga qaraydi, sheriklariga yordam qo‘lini cho‘zadi, safini kengaytirib, yangi marralarni ko‘zlaydi. Shakllar: 1) uchinchi shaxs birlik shakli; 2) o‘tgan zamon sifatdoshi; 3) payt ravishdoshi; 4) orttirma nisbat shakli; 5) fe’l yasovchi qo‘shimcha; 6) hozirgi-kelasi zamon shakli; 7) birgalik nisbat shakli; 8) shart mayli shakli; 9) ikkinchi shaxs buyruq mayli.",
+   "options": {
+    "A": "1, 2, 3, 4, 6",
+    "B": "1, 2, 4, 6, 9",
+    "C": "1, 3, 4, 6, 8",
+    "D": "1, 2, 4, 6, 8"
+   },
+   "answer": "A) 1, 2, 3, 4, 6",
+   "manba": "Milliy test: Tilshunoslik nazariyasi — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_tilshunoslik_05",
+   "type": "test",
+   "bolim": "Imlo",
+   "question": "Quyidagi javoblar orasidan imloviy jihatdan to‘g‘ri yozilgan so‘zlarni aniqlang.",
+   "options": {
+    "A": "buterbrod, butunittifoq, bo‘lmag‘ur, bulbuli go‘yo, buryat-mo‘g‘il, buyrakosti",
+    "B": "bo‘ri tumshuq, bulduruq, bo‘xton, brak, boshdan oxir, bronepoyezd",
+    "C": "boshdan oyoq, bozoro‘char, bronenoses, bratselloz, boltayutar, bog‘log‘liq",
+    "D": "baynalmilal, bekinmachoq, badaz, birakayiga, beshkurash, birqozon (qush)"
+   },
+   "answer": "A) buterbrod, butunittifoq, bo‘lmag‘ur, bulbuli go‘yo, buryat-mo‘g‘il, buyrakosti",
+   "manba": "Milliy test: Tilshunoslik nazariyasi — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_tilshunoslik_06",
+   "type": "test",
+   "bolim": "Leksikologiya: so‘z ma’nosi",
+   "question": "Qaysi javobda so‘z izohi noto‘g‘ri berilgan?",
+   "options": {
+    "A": "Ishshaymoq — tishlarining oqini ko‘rsatib, tovushsiz iljaymoq.",
+    "B": "Ishpech — chevarlarning ip, igna va boshqalari.",
+    "C": "Ishkal — poxol yoki qo‘g‘adan eshilgan arqon.",
+    "D": "Ifsho — yashirin sir, maxfiy xabar."
+   },
+   "answer": "D) Ifsho — yashirin sir, maxfiy xabar.",
+   "manba": "Milliy test: Tilshunoslik nazariyasi — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_tilshunoslik_07",
+   "type": "test",
+   "bolim": "Leksikologiya: shakldosh so‘zlar",
+   "question": "Qaysi qatorda shakldosh so‘zning ma’nolaridan biri noto‘g‘ri berilgan?",
+   "options": {
+    "A": "Bo‘sha: ipini uzmoq; yumshamoq; lavozimini tark etmoq",
+    "B": "Dam: kosiblar moslamasi; tig‘; vaqt",
+    "C": "Dov: qimorda o‘rtaga tikilgan pul; yo‘g‘on, qaddi baland; talab, da’vo",
+    "D": "Havodor: kibrli, dimog‘dor; toza havoli; to‘yda san’atkorlardan olinadigan pul"
+   },
+   "answer": "D) Havodor: kibrli, dimog‘dor; toza havoli; to‘yda san’atkorlardan olinadigan pul",
+   "manba": "Milliy test: Tilshunoslik nazariyasi — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "Javob test tuzuvchisi kaliti asosida"
+  },
+  {
+   "id": "mt_xoldorov_tilshunoslik_08",
+   "type": "moslashtirish",
+   "bolim": "Sintaksis: qo‘shma gap",
+   "question": "Gapga mos sintaktik izohni aniqlang: «Xalqimiz shuni istaydiki, yurtimiz tinch bo‘lsin, turmushimiz farovon bo‘lsin.»",
+   "options": {
+    "A": "To‘ldiruvchi ergash gapli qo‘shma gap.",
+    "B": "Aniqlovchi ergash gapli qo‘shma gap.",
+    "C": "Ergash gap qismining egasi ma’lum gap.",
+    "D": "Ega ergash gapli qo‘shma gap.",
+    "E": "Kiritmali gap."
+   },
+   "answer": "A) To‘ldiruvchi ergash gapli qo‘shma gap.",
+   "manba": "Milliy test: Tilshunoslik nazariyasi — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "8–10-savollar moslashtirish; A–E dan ikkitasi ortiqcha. Javob kalit asosida"
+  },
+  {
+   "id": "mt_xoldorov_tilshunoslik_09",
+   "type": "moslashtirish",
+   "bolim": "Sintaksis: qo‘shma gap",
+   "question": "Gapga mos sintaktik izohni aniqlang: «Butun dunyoga ma’lumki, Orolni saqlab qolish hammamizning burchimiz.»",
+   "options": {
+    "A": "To‘ldiruvchi ergash gapli qo‘shma gap.",
+    "B": "Aniqlovchi ergash gapli qo‘shma gap.",
+    "C": "Ergash gap qismining egasi ma’lum gap.",
+    "D": "Ega ergash gapli qo‘shma gap.",
+    "E": "Kiritmali gap."
+   },
+   "answer": "D) Ega ergash gapli qo‘shma gap.",
+   "manba": "Milliy test: Tilshunoslik nazariyasi — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "8–10-savollar moslashtirish; A–E dan ikkitasi ortiqcha. Javob kalit asosida"
+  },
+  {
+   "id": "mt_xoldorov_tilshunoslik_10",
+   "type": "moslashtirish",
+   "bolim": "Sintaksis: qo‘shma gap",
+   "question": "Gapga mos sintaktik izohni aniqlang: «Agar siringni saqlasang, u sening asiringdir, agar oshkor bo‘lsa, sen siringning asiri bo‘lib qolasan.»",
+   "options": {
+    "A": "To‘ldiruvchi ergash gapli qo‘shma gap.",
+    "B": "Aniqlovchi ergash gapli qo‘shma gap.",
+    "C": "Ergash gap qismining egasi ma’lum gap.",
+    "D": "Ega ergash gapli qo‘shma gap.",
+    "E": "Kiritmali gap."
+   },
+   "answer": "C) Ergash gap qismining egasi ma’lum gap.",
+   "manba": "Milliy test: Tilshunoslik nazariyasi — Xasanboy Xoldorov",
+   "javob_turi": "kalit",
+   "variant_izoh": "8–10-savollar moslashtirish; A–E dan ikkitasi ortiqcha. Javob kalit asosida"
+  }
+ ]
 }
