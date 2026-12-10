@@ -111,3 +111,12 @@ npm run db:init:local && npm run dev
 - `/sozlamalar` va `/stop` buyruqlari, eslatma/viktorina xabarlari ostida «🔕 o'chirish» tugmasi — foydalanuvchi botni bloklamasdan xabarlarni o'chira oladi.
 - Admin «Bloklash» tugmasi endi haqiqatan cheklaydi (`block:<id>` kaliti) va `block_by='admin'` bilan belgilanadi; admin bloklaganlar `my_chat_member` orqali o'z-o'zidan chiqib ketmaydi.
 - Ommaviy yuborishda faqat 403 va «chat not found» xatolari foydalanuvchini bloklangan deb belgilaydi (boshqa 400 xatolar endi belgilamaydi).
+
+## v17: Attestatsiya testi uchun alohida baza
+
+- Fayl: `src/data/attestatsiya.json` (namuna: `docs/attestatsiya.namuna.json`). Savol maydonlari `milliy_test.json` bilan bir xil: `question`, `options` (2–6 ta), `correct_option_id`, `explanation`, `bolim`, ixtiyoriy `parcha`, `manba`. Savollar `tests` ro'yxatiga qo'shiladi. Boshlang'ich to'plam `baza.json` dagi attestatsiya savollaridan **nusxa** (`baza.json` o'zgarmagan).
+- «Attestatsiya (40 savol)» tugmasi (Sertifikat menyusi va Testlar menyusi) endi shu bazadan ishlaydi; ball va toifa tahlili avvalgidek. «🎚 Soni / bo'lim» tugmasi — 10/20/30/40 ta savol yoki bo'lim bo'yicha test.
+- Baza bo'sh bo'lsa — eski usul (asosiy baza) ishlaydi, tugmalar o'lik bo'lib qolmaydi.
+- 21:00 «Attestatsiya testi» musobaqasi va mashq rejimi ham shu bazadan savol oladi (kamida 40 ta pollga yaroqli savol bo'lsa; aks holda asosiy baza).
+- Materiallarda `"test_baza": "attestatsiya"` yozilsa, «🎯 Shu mavzuda test» tugmasi `test_bolim` bo'yicha Attestatsiya bazasidan savol beradi (yozilmasa — Milliy sertifikat bazasi, avvalgidek).
+- Admin panelida Attestatsiya bazasidagi savollar soni ko'rinadi. Yangi D1 jadval/ustun kerak emas.
