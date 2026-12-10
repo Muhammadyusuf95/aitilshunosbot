@@ -1,0 +1,20 @@
+{
+  "_izoh": "Namuna: src/data/attestatsiya.json. «tests» ro‘yxatiga savollar qo‘shiladi.",
+  "tests": [
+    {
+      "id": "att_1",
+      "type": "quiz",
+      "bolim": "Imlo",
+      "question": "Qaysi qatorda barcha so‘zlar imlo qoidasiga mos yozilgan?",
+      "options": [
+        "A variant",
+        "B variant",
+        "C variant",
+        "D variant"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Nega aynan shu javob to‘g‘riligini qisqa izohlang.",
+      "manba": "Ixtiyoriy: manba nomi"
+    }
+  ]
+}
