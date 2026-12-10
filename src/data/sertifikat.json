@@ -1,4 +1,234 @@
 {
   "_izoh": "Milliy sertifikat materiallari bazasi (esse namunalari, qoidalar, manbalar). README.md dagi «Milliy sertifikat materiallari» bo'limiga qarang.",
   "materiallar": []
+},
+{
+  "_izoh": "Milliy sertifikat materiallari: she’riy san’atlar (muallif: Ortiqali To‘lanboyev). Tuzilishi: docs/sertifikat.namuna.json.",
+  "materiallar": [
+    {
+      "id": "umumiy-malumot",
+      "bolim": "Umumiy ma’lumot va farqlar",
+      "nom": "She’riy san’atlar haqida umumiy ma’lumot",
+      "matn": "She’riy san’atlar badiiy asarda ifodalangan g‘oyalarni hayotiyroq va ta’sirchanroq ifodalashga, lirik va epik timsollarni yorqinroq gavdalantirishga, misralar va bandlarning lafziy nazokati, musiqiyligi, jozibadorligini ta’minlashga xizmat qilgan.\n\nShe’riy san’atlar muayyan badiiy tamoyillarga asoslanadi. Ulardan eng muhimi — she’riy san’atlarning asar mazmuni bilan uzviy bog‘liqligi.\n\nIlmi badi’ga doir nisbatan mukammalroq asar — Atoulloh Husayniyning “Badoyi’ us-sanoyi’” risolasi. Unda ilmi badi’ tarixida ilk marta badiiy san’atlar uch katta guruhga ajratilgan:\n• lafziy,\n• ma’naviy,\n• mushtarak san’atlar.\n\nLafziy san’atlar ro‘yxati:\nTarsi’ (Muvozana), Zulqofiyatayn, Zulqavofiy, Rad san’atlar (Tasdir, Tasbi’, Musaddar, Rad ul-matla’, Rad ul-qofiya), Tardi aks, Tashtir, Tajziya, Masnu’ she’r, Tavzi’, Kitobot (Istixroj), Takrir, Mukarrar.\n\nMa’naviy san’atlardan bu bo‘limda: Tamsil va Husni ta’lil.\n\nDiqqat! Ushbu qo‘llanma abituriyent va milliy sertifikatga tayyorlanayotganlar uchun ona tili va adabiyot fani o‘qituvchisi Ortiqali To‘lanboyev tomonidan tuzilgan. Ma’lumotlarni to‘g‘ridan to‘g‘ri o‘zlashtirib olmang — misollarni o‘zingiz tahlil qiling.\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "yoki-juftliklar",
+      "bolim": "Umumiy ma’lumot va farqlar",
+      "nom": "U yoki BU: adashtiriladigan juftliklar",
+      "matn": "Quyidagi san’atlar bir-biriga yaqin bo‘lgani uchun testda adashtiriladi. Asosiy farqlari:\n\n1) Tarsi’ yoki Muvozana\n• Tarsi’da misralardagi barcha so‘zlar o‘zaro ohangdosh, vazndosh va qofiyadosh bo‘ladi.\n• Muvozanada so‘zlar qofiyadosh bo‘lmasligi mumkin: asoslar qofiya hosil qilmaydi, faqat qo‘shimchalar orqali o‘zaro vazndoshlik hosil bo‘ladi.\n\n2) Zulqofiyatayn yoki Tajziya\n• Zulqofiyatayn — baytda asosiy qofiyadan tashqari yana bir qofiyadosh so‘zlar juftligi keladi.\n• Tajziya — har misra teng ikki bo‘lakka bo‘linadi: 1-bo‘lak 3-bo‘lak bilan, 2-bo‘lak 4-bo‘lak bilan qofiyalanadi.\n\n3) Tasdir yoki Tasbi’\n• Tasdir — bayt boshidagi so‘z bayt oxirida takrorlanadi.\n• Tasbi’ — 1-misrani tugatgan so‘z 2-misra boshida keladi.\n\n4) Kitobot yoki Istixroj\n• Kitobotda yor yoki oshiq uzvlari arab harflariga o‘xshatiladi.\n• Istixrojda o‘xshatilgan harflar yig‘ilib, ulardan biror so‘z hosil qilinadi.\n\n5) Takrir yoki Mukarrar\n• Takrir — she’rda u yoki bu so‘zni takror qo‘llash.\n• Mukarrar — baytdagi so‘z muayyan o‘rinda juftlanib, takrorlanib keladi (masalan: zor-zor, xor-xor).\n\n6) Tamsil yoki Husni ta’lil\n• Tamsil — 1-misradagi fikrga dalil sifatida 2-misrada hayotiy hodisa misol keltiriladi.\n• Husni ta’lil — voqeaga bevosita daxli bo‘lmagan boshqa bir hodisa xayoliy, shoirona sabab qilib ko‘rsatiladi.\n• Tamsil irsoli masalga o‘xshaydi, lekin irsoli masalda dalil sifatida mashhur maqol, hadis yoki hikmat keltiriladi, tamsilda esa hayotiy dalil.\n\n7) Tarsi’ yoki Zulqavofiy\n• Zulqavofiyda 3 va undan ortiq so‘z qofiyadosh bo‘ladi, bir-ikki so‘z qofiyalanmay ochiq qolishi mumkin; tarsi’da barcha so‘zlar uyg‘un.\n\n8) Tajziya yoki Tashtir\n• Tajziya — har misra 2 bo‘lakka bo‘linadi (jami 4 bo‘lak): 1–3 va 2–4 qofiyalanadi, asosan matla’da.\n• Tashtir — bayt 4 teng bo‘lakka bo‘linadi: 1–2 va 3–4 qofiyalanadi, matla’da qo‘llanilmaydi.\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "sxema-yaqin-sanatlar",
+      "bolim": "Umumiy ma’lumot va farqlar",
+      "nom": "Yaqin san’atlar sxemasi (radif, hojib, anafora...)",
+      "matn": "So‘zning bayt ichidagi o‘rniga qarab san’atni aniqlang. «So‘z» — takrorlanuvchi so‘z; «___» — boshqa so‘zlar. Har juftlik — bayt (2 misra).\n\nRADIF — ikkala misra oxirida bir xil so‘z:\n___________ so‘z\n___________ so‘z\n\nHOJIB — ikkala misrada so‘z qofiyadan oldin takrorlanadi:\n___________ so‘z qofiya\n___________ so‘z qofiya\n\nANAFORA — ikkala misra boshida bir xil so‘z:\nso‘z ___________\nso‘z ___________\n\nTASDIR — 1-misra boshidagi so‘z 2-misra oxirida takrorlanadi:\nso‘z ___________\n___________ so‘z\n\nTASBI’ — 1-misra oxiridagi so‘z 2-misra boshida takrorlanadi:\n___________ so‘z\nso‘z ___________\n\nMUKARRAR — so‘zlar juftlanib (so‘z – so‘z) keladi:\n_____ so‘z – so‘z _____\n_____ so‘z – so‘z _____\n\nTAKRIR — so‘z misralarda qayta-qayta qo‘llanadi:\n_______ so‘z so‘z\nso‘z so‘z _______\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "tarsi",
+      "bolim": "Lafziy san’atlar: qofiya va bayt tuzilishi",
+      "nom": "Tarsi’ (gavharni ipga tizish)",
+      "matn": "Tarsi’ (ar. — gavharni ipga tizish) — klassik poeziyadagi poetik usullardan biri bo‘lib, unda misralardagi barcha so‘zlar (birinchi misradagi so‘zlar bilan ikkinchi misradagi so‘zlar) bir-biriga ohangdosh, vazndosh va qofiyadosh bo‘lib keladi.\n\nMisollar:\nUl bo‘lmasa bo‘lmagay kitobat,\nBul bo‘lmasa qolmay hikoyat.\n(Munis, “Savodi ta’lim”dan)\n\nSendek menga bir yori jafokor topilmas,\nMendek senga bir zori vafodor topilmas.\n(Bobur)\n\nYodda tuting!\nTarsi’ san’ati g‘azal yoki qasida janrida qo‘llanganda asosan matla’da yuzaga keladi, chunki bu janrlarning qofiyalanish tizimi shuni taqozo etadi.\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "muvozana",
+      "bolim": "Lafziy san’atlar: qofiya va bayt tuzilishi",
+      "nom": "Muvozana (Muvozina)",
+      "matn": "Muvozana (Muvozina) — bir qarashda barcha so‘zlar o‘zaro qofiyadosh bo‘lib ko‘rinsa-da, aslida so‘zlar tengligi va o‘zaro vazndoshligi hisobiga ritm hosil qilinadi.\n\nMisol:\nIshqing g‘amida diydayi giryonima rahm et,\nHajring tunida nolayi afg‘onima rahm et.\n(Ogahiy)\n\nTahlil:\nIshq+ing g‘am+ida diyda+yi giryon+ima rahm et\nHajr+ing tun+ida nola+yi afg‘on+ima rahm et\n\nBu baytda asoslar hech qanday qofiyani shakllantirmayapti, faqat qo‘shimchalar orqali o‘zaro vazndoshlik hosil bo‘lmoqda.\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "zulqofiyatayn",
+      "bolim": "Lafziy san’atlar: qofiya va bayt tuzilishi",
+      "nom": "Zulqofiyatayn (ikki qofiyali)",
+      "matn": "Zulqofiyatayn (ar. — ikki qofiyali) — qofiya bilan bog‘liq she’riy san’atlardan biri, ikki qofiyaga asoslangan san’at. Bunda bir bayt tarkibida asosiy qofiyadan tashqari yana bitta qofiyadosh so‘zlar juftligi keltiriladi.\n\nZulqofiyatayn she’rning ifodaliligini oshiradi, musiqiyligini kuchaytiradi, shoirdan katta mahorat va san’atkorlikni talab qiladi. Alisher Navoiy she’riyatida bu san’at ko‘p qo‘llangan.\n\nQofiyadosh so‘zlar:\n• misralar oxirida ketma-ket kelsa — mutakarrin qofiya;\n• misralarning turli o‘rinlarida kelsa — mahjub qofiya.\n\nMahjub qofiyali misol:\nLola qadahini toshqa urdung,\nJola guharini boshqa urdung.\n(“Layli va Majnun”)\n\nMutakarrin qofiyali misol:\nBog‘ anga bir sahfai gulshan misol,\nJadvali atrofida ravshan zulol.\n(Navoiy)\n\nTajnisli zulqofiyatayn\nIkki qofiyadan biri tajnis bo‘lsa, tajnisli zulqofiyatayn deyiladi.\nMashaqqatdin yigitni el qari der,\nKi, qozilmish ikki-uch yuz qari yer.\n(“Farhod va Shirin”)\nBu baytda “qari–qari”, “der–yer” zulqofiyatayndir. Birinchisi shakli bir xil, ma’nosi har xil so‘zlar bo‘lgani uchun tajnis: “qari” — keksa va 75 sm ni bildiruvchi o‘lchov.\n\nHiloliyning quyidagi baytida ham tajnisli zulqofiyatayn qo‘llangan:\nSuxandononi in shirin hikoyat,\nChunin kardand az Shirin rivoyat.\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "zulqavofiy",
+      "bolim": "Lafziy san’atlar: qofiya va bayt tuzilishi",
+      "nom": "Zulqavofiy (ko‘p qofiyalilik)",
+      "matn": "Zulqavofiy (ar. — ko‘p qofiyalilik) — bayt misralarida uch va undan ortiq so‘zni qofiyadosh qilib keltirishga asoslangan badiiy san’at. Bir yoki ikki so‘zning qofiyalanmay, ochiq qolishi bilan tarsi’dan farqlanadi.\n\nMisol:\nYo‘ldasa bu yo‘lda Nizomiy yo‘lum,\nQo‘ldasa Xusrav bila Jomiy qo‘lum.\n(Navoiy)\n\nBa’zan zulqavofiy san’ati muvozana bilan uyg‘unlik kasb etishi ham mumkin:\nEy musallam dilkusholig‘ g‘unchai xandonima,\nVay mujazzam jonguzolig‘ nargisi fattonima.\n(Ogahiy)\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "tajziya",
+      "bolim": "Lafziy san’atlar: qofiya va bayt tuzilishi",
+      "nom": "Tajziya (bo‘lak-bo‘lak qilmoq)",
+      "matn": "Tajziya (ar. “bo‘lak-bo‘lak qilmoq”) — bayt misralarining har birini teng ikki bo‘lakka ajratib, birinchi bo‘lakni uchinchi bo‘lak bilan, ikkinchi bo‘lakni to‘rtinchi bo‘lak bilan qofiyalash san’ati.\n\nMisollar (bo‘laklar «/» bilan ajratilgan):\nXatting aro uzoring / sabza ichida lola,\nUl chashmi pur xumoring / loladag‘i g‘azola.\n(Bobur) — uzoring–xumoring, lola–g‘azola\n\nOlur har lahza yuz jon / chashmi fattoningg‘a sallamno,\nTo‘kar har damda ming qon / tiyg‘i mujgoningg‘a sallamno.\n(Ogahiy) — jon–qon, fattoningg‘a–mujgoningg‘a\n\nYodda saqlang!\nBu san’at asosan g‘azal yoki qasidaning birinchi bayti, ya’ni matla’sida qo‘llaniladi.\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "tashtir",
+      "bolim": "Lafziy san’atlar: qofiya va bayt tuzilishi",
+      "nom": "Tashtir",
+      "matn": "Tashtir — baytni teng to‘rt bo‘lakka bo‘lib, 1–2-bo‘laklarni o‘zaro, 3–4-bo‘laklarni o‘zaro qofiyalash san’ati. Bu san’at haqida Atoulloh Husayniyning “Badoyi’ us-sanoyi’” asarida ma’lumot keltirilgan.\n\nMisol:\nZi javri habib, jafoyi raqib,\nDilam shud figor, tanam shud zor.\n(habib–raqib, figor–zor)\n\nYodda saqlang!\nTashtir san’ati matla’da qo‘llanilmaydi.\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "masnu-sher",
+      "bolim": "Lafziy san’atlar: qofiya va bayt tuzilishi",
+      "nom": "Masnu’ she’r (murabba’)",
+      "matn": "Masnu’ she’r («masnu’» — arabcha san’atli, sersan’at) — ham gorizontal, ham vertikal tomondan o‘qish mumkin bo‘lgan she’r: to‘rt misrani ham eniga, ham bo‘yiga o‘qilganda shakli saqlanib qolishiga asoslangan badiiy san’at. U murabba’ (to‘rtburchak), musoviyat tarafayn (ikki tomoni ham teng) atamalari bilan ham yuritiladi.\n\nMisol (jadval ko‘rinishida; qator ham, ustun ham bir xil o‘qiladi):\n1) Yetti meni | o‘lturgali | oxir | hijron\n2) O‘lturgali | qo‘yma | meni qutqar | ey jon\n3) Oxir | meni qutqar | bu firoq | asru yomon\n4) Hijron | ey jon | asru yomon | oh-u fig‘on\n\nYana bir misol (so‘zlar tartib raqami bilan; 3- va 4-misralar avvalgi misralarning teskari o‘qilishi):\nTishing dur, labing marjon, xading gul, xating rayhon,\nYuzung xur, soching anbar, so‘zung mul, menging mo‘lton.\nMo‘lton menging, so‘zing mul, anbar soching, yuzung hur,\nRayhon, xating, xading gul, marjon labing, tishing dur.\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "rad-sanatlar-haqida",
+      "bolim": "Lafziy san’atlar: rad va takror",
+      "nom": "Rad san’atlari: sadr, aruz, ibtido, ajuz, hashv",
+      "matn": "Sharq mumtoz poetikasida bayt qismlari:\n• birinchi misraning boshi — sadr;\n• shu misraning oxiri — aruz;\n• ikkinchi misraning boshi — ibtido;\n• ikkinchi misraning oxiri — ajuz (zarb);\n• har ikki misraning o‘rtasi — hashv.\n\nSxema:\nSadr ________ hashv ________ aruz\nIbtido ______ hashv ________ ajuz (zarb)\n\nRad san’atlari:\n• Tasdir (Radd us-sadr il-al ajuz) — sadrdagi so‘z ajuzda takrorlanadi;\n• Tasbi’ (Raddul aruz il-al ibtido) — aruzdagi so‘z ibtidoda takrorlanadi;\n• Musaddar (Radd ul-ajuz al as-sadr) — baytning oxiridagi so‘z keyingi baytning boshida takrorlanadi;\n• Rad ul-matla’ va Rad ul-qofiya.\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "tasdir",
+      "bolim": "Lafziy san’atlar: rad va takror",
+      "nom": "Tasdir (Radd us-sadr il-al ajuz)",
+      "matn": "Radd us-sadr il-al ajuz (sadrning ajuzda takrorlanishi) san’atida baytning boshida kelgan so‘z baytning oxirida ham takrorlanadi; ya’ni bayt qaysi so‘z bilan boshlangan bo‘lsa, shu so‘z bilan yakunlanadi. Bu san’at Tasdir (ar. — qaytish) deb ham ataladi.\n\nMisollar:\nTayyor qilib sipohi jarror,\nJarrorliq ichra barcha tayyor.\nSxema: Tayyor ____ hashv ____ aruz / Ibtido ____ hashv ____ tayyor\n\nGul chog‘i yori safar aylab Navoiy jonig‘a,\nHar biri bir toza qonlig‘ dog‘i hijron bo‘ldi gul.\nSxema: Gul ____ hashv ____ aruz / Ibtido ____ hashv ____ gul\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "tasbi",
+      "bolim": "Lafziy san’atlar: rad va takror",
+      "nom": "Tasbi’ (Raddul aruz il-al ibtido)",
+      "matn": "Raddul aruz il-al ibtido (aruzning ibtidoda takrorlanishi) yoki Tasbi’ — birinchi misrani tugatgan so‘zning ikkinchi misra boshida kelishi.\n\nMisollar:\nAlvon bila tok bargi ra’no,\nRa’no kaf aro nigori hino.\nSxema: Sadr ____ hashv ____ ra’no / Ra’no ____ hashv ____ ajuz\n\nFurqatingdin za’faron uzra to‘karmen lolalar,\nLolalar ermaski, bag‘rimdin erur pargolalar.\n(Navoiy)\nSxema: Sadr ____ hashv ____ lolalar / Lolalar ____ hashv ____ ajuz\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "musaddar",
+      "bolim": "Lafziy san’atlar: rad va takror",
+      "nom": "Musaddar (Radd ul-ajuz al as-sadr)",
+      "matn": "Radd ul-ajuz al as-sadr (ar. — ajuzdan sadrga borish) — qaytarishga asoslangan she’riy san’atlardan biri. Mutobiq va Musaddar deb ham ataladi. Bu san’atga ko‘ra, baytning oxirida kelgan so‘z keyingi baytning boshida takrorlanib keladi.\n\nMisol:\nQo‘yma minnat bizga g‘amgin aylabon ishq ahlini,\nBizni ham shod etmading, gar elni noshod aylading.\nAylading ko‘nglum imorat partavi ruxsor ila,\nKa’bani butxona qilmog‘liqqa obod aylading.\n(Navoiy)\nBu yerda 1-baytning oxiridagi “aylading” 2-baytning boshida takrorlangan.\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "rad-ul-matla",
+      "bolim": "Lafziy san’atlar: rad va takror",
+      "nom": "Rad ul-matla’ (matla’ning takrorlanishi)",
+      "matn": "Radd ul-matla’ (ar. — matla’ning takrorlanishi) — g‘azal yoki qasida matla’idagi birinchi misraning maqta’da, ba’zan she’r tarkibidagi baytlardan birida takrorlanib kelishiga asoslangan she’riy san’at. Bu takror tasodifiy emas, muayyan poetik maqsadga ega: matla’da ilgari surilgan fikr keyingi baytlarda rivojlantirilib boriladi va she’r nihoyasida misrani takrorlash orqali o‘sha fikr yana ta’kidlanadi.\n\nMisol (Navoiy):\nAgar ishqing havosida yog‘ar har jola tosh o‘lsun,\nNishona har biriga dermen ushbu xasta bosh o‘lsun. — matla’\n\nNavoiy ashk durridek, tilarkim, ko‘zda yer bergay,\nAgar ishqing havosida yog‘ar har jola tosh o‘lsun. — maqta’\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "rad-ul-qofiya",
+      "bolim": "Lafziy san’atlar: rad va takror",
+      "nom": "Rad ul-qofiya (qofiyaning takrorlanishi)",
+      "matn": "Radd ul-qofiya (ar. — qofiyaning takrorlanishi) — g‘azal yoki qasida matla’idagi qofiyaning undan keyingi baytlardan birida yoki maqta’da takrorlanishiga asoslangan badiiy san’at. XVI asrgacha yaratilgan poetikaga doir manbalarda “iyto” deb yuritilgan.\n\nDeyarli barcha manbalarda iyto qofiya nuqsonlaridan biri sifatida e’tirof etilgan. Agar takrorlanuvchi qofiyalar orasida muayyan masofa bo‘lsa (g‘azal va qit’ada 7 baytdan keyin, qasidada 14–20 baytdan keyin) yoki she’r ikki matla’ga ega bo‘lsa (o‘rtada yana bir qo‘sh qofiyalanuvchi bayt kelsa), iytodan foydalanish mumkin.\n\nMisol:\nYuz tuman mehnat o‘qi anduhlug‘ jonimdadur,\nTo havodin sarzanish sarvi xiromonimdadur.\nHojatim budur, xudoyokim, karomat qilg‘asen\nNotavon jonimg‘a har zahmatki, jononimdadur.\nDard menda sendin ortuq bo‘lsa, jono, ne ajab\nKim, sening jismingdadur zahmat, mening jonimdadur.\n\nAlisher Navoiy she’riyatida radd ul-qofiya shoirning maqsadi, tasvir jarayoni bilan aloqador san’at sifatida qo‘llanadi: Navoiy qofiyaga shunchaki shaklga oid hodisa deb emas, ma’noni yuzaga chiqaruvchi muhim vosita deb qaraydi. Bu san’at fikrni takrorlash uchun emas, yangi nutqiy jarayon doirasida yangicha uslubiy ko‘rinishlar ifodasi uchun xizmat qiladi:\nBahor sensiz o‘luptur manga ajab do‘zax,\nQizil gul anda o‘tu oq shukufalardur yax.\n\nBahor sensiz agar do‘zax o‘lsa tong ermas,\nBihisht ichinda liqo bo‘lmasa erur do‘zax...\n(Navoiy)\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "tardi-aks",
+      "bolim": "Lafziy san’atlar: rad va takror",
+      "nom": "Tardi aks (teskari takror)",
+      "matn": "Tardi aks (ar. — teskari qilib takrorlash) — bayt tarkibidagi ikki so‘z yoki birikmani avval muayyan tartibda keltirib, so‘ng ularning o‘rnini almashtirib takrorlash san’ati. Mumtoz poetikaga doir manbalarda “aks”, “tabdil” nomlari bilan ham keladi.\n\nTakrorning o‘rniga qarab ikki turga bo‘linadi:\n\n1) Komil (tugallangan) aks — tardi aksning bayt doirasida sodir bo‘lishi: birinchi misradagi ikki so‘z yoki birikma ikkinchi misrada o‘rin almashinib takrorlanadi.\nErursen shoh — agar ogohsen, sen,\nAgar ogohsen, sen — shohsen sen.\n(Navoiy)\nSxema: 1-misra: ... 1 ... 2 ...; 2-misra: ... 2 ... 1 ...\n\n2) Maxraj (tugallanmagan) aks — tardi aksning misra doirasida hosil qilinishi: bir misradagi ikki so‘z shu misraning o‘zida o‘rin almashinib takrorlanadi.\nSeni topmoq base mushkildurur, topmaslig‘ osonkim,\nErur paydolig‘ing pinhon, vale pinhonlig‘ing paydo.\n(Navoiy)\n\nKi, haq taqdiridindur olam ichra,\nYomon-u yaxshining yaxshi yomoni.\n(Navoiy)\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "takrir",
+      "bolim": "Lafziy san’atlar: rad va takror",
+      "nom": "Takrir (takrorlash)",
+      "matn": "Takrir (arabcha — takrorlash) san’ati — muayyan she’rda u yoki bu so‘zni takror qo‘llashdir. So‘zni takrorlashdan maqsad — o‘sha so‘zning ma’nosini, tub mohiyatini ta’kidlash, unga o‘quvchi diqqatini tortish.\n\nMisollar:\n“Layli, Layli!” — debon chekib un,\nEl deb: “Majnundir, ushbu Majnun”.\n(Alisher Navoiy)\n\nQayusi qo‘por, ko‘r, qayusi qo‘nar,\nQayusi chapor, ko‘r qayu suv ichar.\n(Yusuf Xos Hojib)\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "mukarrar",
+      "bolim": "Lafziy san’atlar: rad va takror",
+      "nom": "Mukarrar (qayta-qayta)",
+      "matn": "Mukarrar (“qayta-qayta”, “usti-usti” ma’nolarini beradi) — baytdagi so‘zning muayyan o‘rinda takrorlanib, juftlanib kelishi. Bu san’at takrirga yaqin turadi. Har bir baytda juft so‘zlarning qo‘llanishi mukarrarga xos xususiyat.\n\nMisollar:\nDo‘stlar, men telba ahvolig‘a yig‘lang zor-zor,\nKim, solodur gaz-gaz o‘t ko‘nglumga tushgan xor-xor.\n\nDam-badam ko‘nglum berib jon naqdi istar vaslini,\nOlloh-Olloh, telba ko‘nglumning ajab savdosi.\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "tavzi",
+      "bolim": "Lafziy san’atlar: harf va tovush",
+      "nom": "Tavzi’ (alliteratsiya)",
+      "matn": "Tavzi’ (ar. — tarqatish, taqsimlash, ulashish) — baytda bir xil tovushlarni bir necha marta takrorlashga asoslangan san’at. Bunda shoir o‘z fikrini ifodalash uchun yangroqdosh, ya’ni bir xil yangroq tovushga ega so‘zlardan foydalanadi.\n\nMisollar:\nZarrot aro har zarraki bor, zikringa zokir,\nAmtor aro har qatraki bor, hamdinga go‘yo.\n(A. Navoiy) — z tovushi takrorlangan\n\nJondin seni ko‘p sevarmen, ey umri aziz,\nSondin seni ko‘p sevarmen, ey umri aziz.\n(A. Navoiy) — s tovushi takrorlangan\n\nYodda saqlang!\nTavzi’ zamonaviy adabiyotda alliteratsiya deb ham yuritiladi.\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "kitobot",
+      "bolim": "Lafziy san’atlar: harf va tovush",
+      "nom": "Kitobot (harf)",
+      "matn": "Kitobot (harf) — arab alifbosidagi harflarning shaklidan foydalanib, timsol yaratish san’ati. Bunda:\nج (jim), ل (lom) — zulf;\nن (nun) — qosh;\nا (alif) — yorning qomati;\nد (dol) — oshiqning qomati;\nم (mim) — yorning og‘zi yoki o‘rilgan soch;\nس (sin) — tish;\nnuqtalar (.) — xol ma’nolarida keladi.\n\nMisollar:\n“Nuni”dag‘i anbarin hilolingg‘a fido,\nQolg‘an ikki nuqta ikki holingg‘a fido.\n\nDahr muqayyad bila ozodasi,\nBarcha erur “kof” ila “nun” zodasi.\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "istixroj",
+      "bolim": "Lafziy san’atlar: harf va tovush",
+      "nom": "Istixroj (so‘z yasash)",
+      "matn": "Istixroj — keltirib chiqarmoq, so‘z yasamoq. Istixroj kitobot san’ati yordamida yaratiladi. Farqi: kitobotda inson uzvlari arab harflariga o‘xshatiladi; istixrojda o‘xshatilgan harflar yig‘ilib, ulardan biror so‘z hosil qilinadi.\n\nMisol (Bobur):\nQadding chu alif, qoshing erur yo (y),\nDesam ne ajab, agar seni oy.\nBirinchi misrada kitobot qatnashdi. Ikkinchi misrada alif va yo (y) harflaridan “oy” so‘zi yasaldi — istixroj amal qildi.\n\nOgahiy baytida qosh (nun) va ko‘z (sod)ning tizilishidan “nas” (hukmnoma, qatl hujjati) yaratilgani ham istixrojdir.\n\nMavlono Nishotiy:\nIkki lomi zulf aro ko‘rgach alifdek qaddini,\nTong emas, ey ahli dark, bo‘lsa tilimning nutqi lol.\nBirinchi misrada kitobot amal qildi; ikkinchi misrada kitobot ko‘rsatkichlari bo‘lgan ikki lom va alifdan “lol” so‘zining yaratilishi — istixroj.\n\nIstixrojga ta’rif:\n1) aytilgan harflardan biror so‘z yasash usuli istixroj bo‘ladi;\n2) nazarda tutilgan harflardan so‘z yasash usuli ham istixroj bo‘ladi.\n\nNazarda tutilgan harflardan (Bobur):\nOg‘zi-yu ikki zulf-u qadi bo‘lmasa manga,\nRayhon-u sarv-u g‘uncha ko‘rardin maloldur.\nBu istixroj kitobot orqali to‘g‘ridan to‘g‘ri yasalmagan. Og‘iz — g‘uncha, zulf — rayhon, qad — sarv (bular laf va nashr san’ati). Ma’shuqa uzvlariga o‘xshash harflarni tizsak “malol” hosil bo‘ladi: og‘iz — mim, ikki zulf — ikki lom, qad — alif.\n\nYana bir misol (Bobur):\nKo‘zi-yu zulf-u og‘zi furqatida\nFalak oxir meni adam qildi.\n“Adam” so‘zi: yor ko‘zi — ayn, zulfi — dol, og‘zi — mim harfiga o‘xshaydi; qo‘shilsa “adam” hosil bo‘ladi. Istixrojning bu navi o‘ta ziyrak va malakali kitobxonlarga mo‘ljallangan.\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "tamsil",
+      "bolim": "Ma’naviy san’atlar",
+      "nom": "Tamsil (misol keltirish, dalillash)",
+      "matn": "Tamsil (ar. — misol keltirish, dalillash) — she’r baytining birinchi misrasida ifodalangan fikrga dalil sifatida ikkinchi misrada hayotiy bir hodisani misol qilib keltirishga asoslangan badiiy san’at. Birinchi misradagi fikr bilan keltirilgan misol o‘rtasidagi munosabat, ya’ni mantiqiy aloqa ko‘pincha qiyosiy yo‘nalishda bo‘ladi.\n\nTamsil irsoli masal san’atiga o‘xshab ketsa-da, fikrning isboti uchun hayotiy dalillar keltirishi bilan undan farqlanadi: irsoli masalda dalil sifatida mashhur maqol, hadis yoki hikmat keltiriladi.\n\nMisol (Lutfiy):\nEy ko‘ngil, jonni xayoli olida qil peshkash,\nHar nima bo‘lsa aziz, eltur kishi mehmon sori.\nIkkinchi misradagi hayotiy hodisa — mezbonning o‘zi uchun eng aziz narsani mehmon oldiga qo‘yishi — birinchi misradagi fikrni tasdiqlaydi: “Har nima aziz bo‘lsa, kishi mehmoniga tutadi, shuning uchun, ey ko‘ngil, sen ham joningni, ya’ni eng aziz narsangni yor xayoliga peshkash qil”.\n\nMustaqil tahlil uchun (manbada: “Tabdil va tahlil qiling!”):\nZaxmin ichra qoldi paykoning, ne yanglig‘ butkay ul,\nChunki qo‘ymas yarag‘a yopishqali malham su.\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "husni-tail",
+      "bolim": "Ma’naviy san’atlar",
+      "nom": "Husni ta’lil (chiroyli dalillash)",
+      "matn": "Husni ta’lil (ar. — chiroyli dalillash) — biror voqeani unga bevosita daxli bo‘lmagan boshqa bir hodisa bilan izohlash san’ati. Bunda shoir o‘zi tasvir etayotgan hodisaga biror go‘zal sabab ko‘rsatadi. Bu asoslash mantiqiy va hayotiy bo‘lmasdan, aksincha xayoliy, shoirona shaklda namoyon bo‘ladi.\n\nMisollar:\nLabingdin chun suchukluk qand o‘g‘urlar,\nSolurlar el ani suvg‘a yalang‘och.\n(Lutfiy)\n\nQutlug‘ oyog‘ing yerga tegibdur, oning uchun,\nEl yerga qo‘yub bosh, qilur barcha ibodat.\n(Lutfiy)\n\nMustaqil tahlil uchun (manbada: “Tabdil va tahlil qiling!”):\nNomai shavqum ne nav ul oyg‘a yetkay, chunki men,\nEl otin o‘qir hasaddin yozmadim unga unvon.\n(Alisher Navoiy)\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    },
+    {
+      "id": "mashq-manaviy-20",
+      "bolim": "Ma’naviy san’atlar",
+      "nom": "Mashq: 20 bayt — ma’naviy san’atni aniqlang",
+      "matn": "Har bayt uchun:\na) ushbu baytda ma’naviy she’riy san’atning qaysi biri ishtirok etgan?\nb) ushbu she’riy san’at haqida ma’lumot keltiring.\n(16-bayt uchun ikkita san’at so‘ralgan.)\n\n1. Nomai shavqum ne nav ul oyg‘a yetkay, chunki men,\nEl otin o‘qir hasaddin yozmadim unga unvon.\n\n2. Zaxmin ichra qoldi paykoning, ne yanglig‘ butkay ul,\nChunki qo‘ymas yarag‘a yopishqali malham su.\n\n3. Rumu chin bo‘ldilar anga mahkum,\nBalki xoqoni Chin qaysar-i Rum.\n\n4. Buki ko‘nglum yarasidan oqadur qonmu ekin,\nYo qizorib erigan suv kabi paykonmi ekan.\n\n5. O‘qlaring ko‘nglumga tushkach kuydi ham ko‘z, ham badan\nKim, kuyar o‘lu qurug‘ chun naysitong‘a tushti o‘t.\n\n6. Topmadim ahli zamon ichra bir andoq hamdame\nKim, zamon osibidin bir-birga aytishsoq g‘ame.\n\n7. Ul sanamkim, suv yaqosinda paritek o‘lturur,\nG‘oyati nozikligindin suv bila yutsa bo‘lur,\n\n8. Ko‘zumdin yoshunib ey bahri altof,\nKo‘zumning yoshini daryo qilibsan.\n\n9. Ul pari hajrinda men devona cheksam o‘tlug‘ oh,\nEy malak, gar bo‘lmasang vofiq, qanoting churkanur.\n\n10. Mehr eshitgach bu so‘zni soldi tanob,\nNe tanob, ikki gisuyi purtob.\n\n11. Vah muhabbat ko‘yida qon yig‘ladim.\nYetti iqlim g‘arq bo‘ldi yoshima.\n\n12. Nozuklik ichra belicha yo‘q tori gisuyi,\nO‘z haddini bilib belidin o‘lturur quyi.\n\n13. O‘qdayin qomatimizni qora qoshlig‘lar uchun\nMuttasil yo qiladurg‘on bu ko‘nguldur, bu ko‘ngul.\n\n14. Oy yuzung‘a ko‘z solg‘ali o‘zga kishi birla,\nYo‘qtur nazarim, xoh inon, xoh inonma.\n\n15. Bahor elga ayshu manga iztirob,\nKulub holima barq, yig‘lar Sahob.\n\n16. Furqatingdin za’faron uzra to‘karmen lolalar,\nLolalar ermaski, bag‘rimdin erur parg‘olalar.\n\n17. Zuljing cheriki jamol mulkin\nOldi ko‘zung ittifoqi birla.\n\n18. Uzun sochingdin uzmasmen ko‘ngulni,\nAyoqing qanda bo‘lsa boshim anda.\n\n19. Bu orazu zulfu qadu komatki seningdur,\nRashki sumanu sunbulu ar’ar yetilibsen.\n\n20. Ne girdobkim, charxi gardandadek,\nNe igrim, sipehri navardandadek.\n\n(Javoblar manbada berilmagan.)\n\n— Manba: Ortiqali To‘lanboyev (@onatilitestlar)",
+      "havola": "",
+      "fayl": "",
+      "test_bolim": ""
+    }
+  ]
 }
