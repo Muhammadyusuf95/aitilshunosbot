@@ -44,3 +44,23 @@ Savollar ro'yxati yoki `{"tests": [...]}`:
 - Yangi savol botda 45 soniya ichida hamma nusxada ko'rinadi (admin buyrug'idan keyin — darhol).
 - Bitta savolni tahrirlash/o'chirish: D1 Console da `UPDATE`/`DELETE ... FROM bank_questions`, so'ng botda `/reload`.
 - Eski `tests` jadvali (qo'lda yaratilgan) ishlatilmaydi — bo'sh qolsa zarar yo'q, xohlasangiz `DROP TABLE tests;`.
+
+## v19: baza.json ni D1 ga ko'chirish (BMBA, 10 talik, kun savoli)
+1. Zipni GitHub ga yuklang, deploy tugashini kuting.
+2. Botga admin sifatida `/import baza` yuboring. "✅" chiqquncha takrorlang ("⏳ davom ettirish" chiqsa — yana yuboring).
+3. `/testlar` bilan tekshiring. Shundan keyin yangi testlarni D1 Console orqali `baza = 'baza'` bilan qo'shasiz.
+
+## v19: Online dars materiallari
+Online dars bo'limida uchta doimiy bo'lim bor: 👩‍🏫 Attestatsiya (`attest`), 🎯 BMBA imtihoni (`bmba`), 🎓 Milliy sertifikat (`milliy`).
+Materiallar D1 dagi `lesson_materials` jadvalida saqlanadi (jadval o'zi yaratiladi).
+
+| Buyruq | Vazifasi |
+|---|---|
+| `/material bmba Mavzu nomi` + keyingi qatorlarda matn | Matnli material |
+| Fayl/rasm/video/audio + izoh `/material attest Mavzu nomi` | Fayl material |
+| Xabarga reply qilib `/material milliy Mavzu nomi` | Forward qilingan xabar (matni yoki fayli) material bo'ladi |
+| `/material milliy Video dars` + keyingi qatorda `https://...` | Havola |
+| `/materiallar` yoki `/materiallar bmba` | ID lari bilan ro'yxat |
+| `/materialdel 12` | O'chirish |
+
+/start xabarida endi har bir bazadagi testlar soni va Online darsdagi mavzular ko'rsatiladi.

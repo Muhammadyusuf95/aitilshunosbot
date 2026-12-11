@@ -109,7 +109,7 @@ test("📚 Online dars bo'sh bazada chiroyli xabar beradi; sertifikat menyusida 
   assert.ok(data.includes("essay:menu"));
   assert.ok(data.includes("cert:res"));
   await handleUpdate(ctx, cb(81, "cert:res"));
-  assert.match(sent.at(-1).text, /Materiallar tez orada/);
+  assert.match(sent.at(-1).text, /Milliy sertifikat materiallari/);
   await handleUpdate(ctx, cb(81, "essay:menu"));
   assert.match(sent.at(-1).text, /Esse tekshirish/);
   await handleUpdate(ctx, cb(81, "essay:rubric"));

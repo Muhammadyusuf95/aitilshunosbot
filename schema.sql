@@ -223,3 +223,16 @@ CREATE TABLE IF NOT EXISTS bank_questions (
   UNIQUE (baza, qk)
 );
 CREATE INDEX IF NOT EXISTS idx_bq_baza ON bank_questions(baza);
+
+-- v19: Online dars materiallari (Attestatsiya, BMBA imtihoni, Milliy sertifikat). Bot o'zi ham yaratadi.
+CREATE TABLE IF NOT EXISTS lesson_materials (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  bolim TEXT NOT NULL,
+  nom TEXT NOT NULL,
+  matn TEXT,
+  havola TEXT,
+  fayl TEXT,
+  fayl_turi TEXT,
+  created_at INTEGER
+);
+CREATE INDEX IF NOT EXISTS idx_lm_bolim ON lesson_materials(bolim);
