@@ -16,6 +16,8 @@ import { CONTESTS } from "./contest.js";
 import { showRating, showProfile, handleProfileCallback, handleClassCallback, createClassTest } from "./handlers/social.js";
 import { openAdminMenu, handleAdminCallback, handleAdminState, showAdminUserCard } from "./handlers/admin.js";
 import { importBundled, importFromDocument, addTest, showBankStats, reloadBanks, ADDTEST_HELP } from "./handlers/bank_admin.js";
+import { addMaterialCmd, listMaterialsCmd, deleteMaterialCmd } from "./handlers/material_admin.js";
+import { botOverview } from "./overview.js";
 import { handleGroupQuizCmd, handleGroupCallback, handlePollAnswer } from "./handlers/group.js";
 import { smartSampleQuestions } from "./bank.js";
 import { floodLimited } from "./guard.js";
@@ -147,6 +149,13 @@ async function onPrivateMessage(ctx, msg) {
 
     await sendWelcome(ctx, chatId, user);
     return;
+  }
+
+  // Online dars materiallari (D1) — faqat admin. Matn, fayl izohi yoki reply bilan ishlaydi.
+  if (ctx.isAdmin(uid)) {
+    if (/^\/material(@\w+)?(\s|$)/i.test(text)) return addMaterialCmd(ctx, chatId, msg);
+    if (/^\/materiallar(@\w+)?(\s|$)/i.test(text)) return listMaterialsCmd(ctx, chatId, text);
+    if (/^\/materialdel(@\w+)?(\s|$)/i.test(text)) return deleteMaterialCmd(ctx, chatId, text);
   }
 
   // Savollar ombori (D1) — faqat admin. Hujjat bilan kelgan /import (izohda) pastda, hujjat blokida ishlanadi.
@@ -478,19 +487,22 @@ async function onCallback(ctx, cq) {
 async function sendWelcome(ctx, chatId, user) {
   const st = await publicStats(ctx).catch(() => null);
   const proof = socialProofLine(st);
+  const isAdmin = ctx.isAdmin(user.id);
+  const overview = await botOverview(ctx, isAdmin).catch(e => { console.error("botOverview:", e?.message || e); return ""; });
   const txt = card(
     "🎓 AI Tilshunos",
     `Xush kelibsiz, ${esc(user.first_name || "Do'st")}!`,
     (proof ? `${proof}\n\n` : "") +
-    `🎯 <b>Testlar</b> — ${totalCount()} ta savol: tezkor, BMB 30, Attestatsiya 40\n` +
+    "🎯 <b>Testlar</b> — tezkor, BMB 30, Attestatsiya 40\n" +
     "🏆 <b>Musobaqa</b> — har kuni 19:30, 20:00, 21:00 (reytingli)\n" +
     "🎓 <b>Milliy sertifikat</b> — mock, esse tekshirish, materiallar\n" +
-    "📚 <b>Online dars</b> — mavzuli darslar (offline)\n" +
+    "📚 <b>Online dars</b> — Attestatsiya, BMBA, Milliy sertifikat materiallari\n" +
     "🔤 <b>Alifbo o'girish</b> · 🛠 <b>Til vositalari</b>\n" +
-    "🥇 <b>Oylik reyting</b>, seriya va yutuqlar\n\n" +
-    "<i>Pastdagi menyudan boshlang yoki /test ni yuboring 👇</i>"
+    "🥇 <b>Oylik reyting</b>, seriya va yutuqlar" +
+    (overview ? `\n\n${overview}` : "") +
+    "\n\n<i>Pastdagi menyudan boshlang yoki /test ni yuboring 👇</i>"
   );
-  await ctx.tg.sendHtml(chatId, txt, mainMenu(ctx.isAdmin(user.id)));
+  await ctx.tg.sendHtml(chatId, txt, mainMenu(isAdmin));
   const prefs = await ctx.db.getPrefs(user.id);
   if (!prefs.audience) {
     await ctx.tg.sendHtml(chatId, "🙋 <b>Siz kimsiz?</b> Shunga qarab maslahat beramiz:", audienceKb());

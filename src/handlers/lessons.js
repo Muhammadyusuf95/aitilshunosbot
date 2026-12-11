@@ -3,8 +3,9 @@ import { LESSONS } from "../content_data.js";
 import { esc, card, splitSource } from "../textfmt.js";
 import { btn } from "../keyboards.js";
 import { searchTopicQuestions } from "../bank.js";
-import { startQuiz } from "./quiz.js";
+import { startQuiz, handleCertCallback } from "./quiz.js";
 import { sendAttachment } from "./attach.js";
+import { MAT_SECTIONS, MAT_KEYS, MATERIAL_HELP, materialCounts, listMaterials, getMaterial } from "../materials.js";
 
 const PAGE_LIMITS = [2800, 1800, 900, 400];
 const FIRST_VIEW_XP = 3;
@@ -18,6 +19,7 @@ export function lessonPages(text) {
   return splitSource(text, 200);
 }
 
+/** Eski testlar uchun saqlangan (endi menyu bo'sh bo'lsa ham bo'limlar ko'rinadi). */
 export function lessonsEmptyText() {
   return card(
     "📚 Online dars",
@@ -27,25 +29,80 @@ export function lessonsEmptyText() {
 }
 
 export async function openLessonsMenu(ctx, chatId, uid, editMid = null) {
-  if (!LESSONS.length) {
-    if (editMid) await ctx.tg.editHtml(chatId, editMid, lessonsEmptyText());
-    else await ctx.tg.sendHtml(chatId, lessonsEmptyText());
-    return;
-  }
+  const counts = await materialCounts(ctx.db);
   const seen = await ctx.db.lessonsViewed(uid);
-  const kb = LESSONS.map((b, bi) => {
+  const kb = MAT_KEYS.map(k => [btn(`${MAT_SECTIONS[k].emoji} ${MAT_SECTIONS[k].nom} (${counts[k]})`, `ds:m:${k}:0`)]);
+  LESSONS.forEach((b, bi) => {
     const done = b.darslar.filter(d => seen.has(d.key)).length;
-    return [btn(`${b.emoji} ${b.nom} (${done}/${b.darslar.length})`, `ds:b:${bi}`)];
+    kb.push([btn(`${b.emoji} ${b.nom} (${done}/${b.darslar.length})`, `ds:b:${bi}`)]);
   });
-  const total = LESSONS.reduce((n, b) => n + b.darslar.length, 0);
+  if (ctx.isAdmin(uid)) kb.push([btn("➕ Material qo'shish", "ds:mh")]);
+  const matTotal = MAT_KEYS.reduce((n, k) => n + counts[k], 0);
+  const lessonTotal = LESSONS.reduce((n, b) => n + b.darslar.length, 0);
   const done = LESSONS.reduce((n, b) => n + b.darslar.filter(d => seen.has(d.key)).length, 0);
+  const sub = lessonTotal ? `${matTotal} ta material · ${lessonTotal} ta dars · ko'rilgan: ${done}` : `${matTotal} ta material`;
   const txt = card(
     "📚 Online dars",
-    `${total} ta dars · ko'rilgan: ${done}`,
-    "Mavzuni tanlang. Darslar bot ichida o'qiladi, har bir dars oxirida shu mavzu bo'yicha test bor.\n<i>✅ — ko'rilgan darslar</i>"
+    sub,
+    "Bo'limni tanlang. Materiallar bot ichida o'qiladi, fayllar shu yerning o'zida yuboriladi.\n" +
+    (matTotal || lessonTotal ? "" : "<i>Materiallar tez orada joylanadi. Hozircha 🎯 Testlar va 🏆 Musobaqa bo'limlaridan foydalaning.</i>")
   );
   if (editMid) await ctx.tg.editHtml(chatId, editMid, txt, { inline_keyboard: kb });
   else await ctx.tg.sendHtml(chatId, txt, { inline_keyboard: kb });
+}
+
+const MAT_PAGE = 10;
+const TYPE_ICON = { document: "📄", photo: "🖼", video: "🎬", audio: "🎧", voice: "🎙" };
+
+async function openMatSection(ctx, chatId, uid, key, page, mid) {
+  const sec = MAT_SECTIONS[key];
+  if (!sec) return openLessonsMenu(ctx, chatId, uid, mid);
+  const counts = await materialCounts(ctx.db);
+  const total = counts[key];
+  const pages = Math.max(1, Math.ceil(total / MAT_PAGE));
+  const pg = Math.max(0, Math.min(pages - 1, page));
+  const rows = await listMaterials(ctx.db, key, pg * MAT_PAGE, MAT_PAGE);
+  const seen = await ctx.db.lessonsViewed(uid);
+  const kb = rows.map(r => {
+    const icon = r.fayl_turi ? TYPE_ICON[r.fayl_turi] || "📎" : r.havola ? "🔗" : seen.has(`mat/${r.id}`) ? "✅" : "▫️";
+    return [btn(`${icon} ${r.nom}`.slice(0, 60), `ds:mi:${r.id}:0`)];
+  });
+  const nav = [];
+  if (pg > 0) nav.push(btn("⬅️", `ds:m:${key}:${pg - 1}`));
+  if (pg + 1 < pages) nav.push(btn("➡️", `ds:m:${key}:${pg + 1}`));
+  if (nav.length) kb.push(nav);
+  kb.push([btn(`🎯 ${sec.nom} testi`, `ds:mt:${key}`)]);
+  kb.push([btn("🔙 Bo'limlar", "ds:menu")]);
+  const body = total
+    ? `Mavzuni tanlang:${pages > 1 ? ` <i>(sahifa ${pg + 1}/${pages})</i>` : ""}`
+    : "Bu bo'limga materiallar tez orada joylanadi. Hozircha shu bo'lim testini ishlab ko'ring.";
+  await ctx.tg.editHtml(chatId, mid, card(`${sec.emoji} ${sec.nom}`, `${total} ta material`, body), { inline_keyboard: kb });
+}
+
+async function openMaterial(ctx, chatId, uid, id, page, mid) {
+  const m = await getMaterial(ctx.db, id);
+  const sec = m && MAT_SECTIONS[m.bolim];
+  if (!m || !sec) return openLessonsMenu(ctx, chatId, uid, mid);
+  const pages = m.matn ? lessonPages(m.matn) : [""];
+  const pg = Math.max(0, Math.min(pages.length - 1, page));
+  let xpLine = "";
+  if (pg === 0 && await ctx.db.markLessonViewed(uid, `mat/${m.id}`)) {
+    await ctx.db.addPoints(uid, FIRST_VIEW_XP);
+    xpLine = `\n\n<i>✨ Yangi material ochildi: +${FIRST_VIEW_XP} XP</i>`;
+  }
+  const fallback = m.fayl ? "<i>Material fayl ko'rinishida — pastdagi tugmani bosing.</i>" : "<i>Material havola ko'rinishida — pastdagi tugmani bosing.</i>";
+  const body = (pages[pg] ? esc(pages[pg]) : fallback) + xpLine;
+  const txt = card(`${sec.emoji} ${esc(m.nom)}`, `${sec.nom}${pages.length > 1 ? ` · sahifa ${pg + 1}/${pages.length}` : ""}`, body);
+  const kb = [];
+  const nav = [];
+  if (pg > 0) nav.push(btn("⬅️ Oldingi", `ds:mi:${m.id}:${pg - 1}`));
+  if (pg + 1 < pages.length) nav.push(btn("Keyingi ➡️", `ds:mi:${m.id}:${pg + 1}`));
+  if (nav.length) kb.push(nav);
+  if (m.fayl) kb.push([btn(`${TYPE_ICON[m.fayl_turi] || "📎"} Faylni olish`, `ds:mf:${m.id}`)]);
+  if (m.havola) kb.push([{ text: "🔗 Havolani ochish", url: m.havola }]);
+  kb.push([btn(`🎯 ${sec.nom} testi`, `ds:mt:${m.bolim}`)]);
+  kb.push([btn("📂 Mavzular", `ds:m:${m.bolim}:0`), btn("🔙 Bo'limlar", "ds:menu")]);
+  await ctx.tg.editHtml(chatId, mid, txt, { inline_keyboard: kb });
 }
 
 async function openSection(ctx, chatId, uid, bi, mid) {
@@ -100,6 +157,24 @@ export async function handleLessonCallback(ctx, cq, data) {
   const p = data.split(":");
 
   if (p[1] === "menu") { await openLessonsMenu(ctx, chatId, uid, mid); return true; }
+  if (p[1] === "m") { await openMatSection(ctx, chatId, uid, p[2], Number(p[3] || 0), mid); return true; }
+  if (p[1] === "mi") { await openMaterial(ctx, chatId, uid, Number(p[2]), Number(p[3] || 0), mid); return true; }
+  if (p[1] === "mf") {
+    const m = await getMaterial(ctx.db, Number(p[2]));
+    if (m?.fayl && !await sendAttachment(ctx, chatId, m.fayl, m.nom, m.fayl_turi || "document")) {
+      await ctx.tg.sendHtml(chatId, "⚠️ Faylni yuborib bo'lmadi. Keyinroq urinib ko'ring.");
+    }
+    return true;
+  }
+  if (p[1] === "mt") {
+    const sec = MAT_SECTIONS[p[2]];
+    if (sec) await handleCertCallback(ctx, cq, sec.test);
+    return true;
+  }
+  if (p[1] === "mh") {
+    if (ctx.isAdmin(uid)) await ctx.tg.sendHtml(chatId, MATERIAL_HELP);
+    return true;
+  }
   if (p[1] === "b") { await openSection(ctx, chatId, uid, Number(p[2]), mid); return true; }
   if (p[1] === "l") { await openLesson(ctx, chatId, uid, Number(p[2]), Number(p[3]), Number(p[4] || 0), mid); return true; }
   if (p[1] === "f") {
