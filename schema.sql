@@ -212,3 +212,14 @@ CREATE TABLE IF NOT EXISTS lesson_views (
     viewed_at TEXT,
     PRIMARY KEY (user_id, lesson_id)
 );
+
+-- v18: savollar ombori (fayl hajmi chegarasidan qutulish uchun). Bot jadvalni o'zi ham yaratadi.
+CREATE TABLE IF NOT EXISTS bank_questions (
+  pk INTEGER PRIMARY KEY AUTOINCREMENT,
+  baza TEXT NOT NULL,          -- 'baza' | 'milliy' | 'attest'
+  qk TEXT NOT NULL,            -- savol kaliti (takrorni oldini oladi)
+  data TEXT NOT NULL,          -- savol JSON ko'rinishida
+  created_at INTEGER,
+  UNIQUE (baza, qk)
+);
+CREATE INDEX IF NOT EXISTS idx_bq_baza ON bank_questions(baza);
