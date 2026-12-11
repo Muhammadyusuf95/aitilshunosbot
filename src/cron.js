@@ -1,4 +1,5 @@
 import { tashkentDate, tashkentNow, nowHHMM } from "./config.js";
+import { refreshBanks } from "./bank_store.js";
 import { card, esc } from "./textfmt.js";
 import { processJobs, enqueueReminder, enqueueQuizAlert } from "./jobs.js";
 import { publicStats, shortDescription, fmtNum, refreshProfileCounter } from "./stats.js";
@@ -27,6 +28,7 @@ export async function runScheduled(ctx, _cronExpr) {
   const today = tashkentDate();
 
   await ctx.db.ensureSchema().catch(e => logErr(ctx, "schema", e));
+  await refreshBanks(ctx.db, true); // kanal/musobaqa savollari D1 dagi yangi savollarni ham ko'rsin
   // Tizim "yurak urishi": admin diagnostikada cron ishlayotganini ko'radi
   await ctx.db.kvSet("cron:last", Date.now()).catch(() => {});
 

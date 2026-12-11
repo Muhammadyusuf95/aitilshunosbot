@@ -1,7 +1,7 @@
 // 👩‍🏫 Attestatsiya testlari bazasi (src/data/attestatsiya.json) — asosiy baza.json va Milliy sertifikat bazasidan alohida.
 // Foydalanuvchi «Attestatsiya testi»ni tanlasa, savollar shu bazadan olinadi. Baza bo'sh bo'lsa — eski usul (asosiy baza) ishlaydi.
 import ATT from "./data/attestatsiya.json";
-import { buildPool, pickNonRepeating, shuffle, isPollSafe } from "./bank.js";
+import { buildPool, extractRawList, pickNonRepeating, shuffle, isPollSafe } from "./bank.js";
 
 /** To'liq attestatsiya testi — 40 savol. Boshqa sonlar — «Savol soni / bo'lim» menyusi uchun. */
 export const ATTEST_FULL = 40;
@@ -18,6 +18,18 @@ function make(raw) {
 }
 
 let POOL = make(ATT);
+
+const ATT_RAW = extractRawList(ATT);
+
+/** D1 dagi qo'shimcha savollarni fayldagilarga qo'shadi (takrorlar olib tashlanadi). */
+export function setAttestExtra(extra = []) {
+  POOL = make(extra.length ? [...ATT_RAW, ...extra] : ATT);
+}
+
+/** Faqat fayldagi (D1 siz) savollar — /import uchun manba. */
+export function attestBaseList() {
+  return make(ATT).all;
+}
 
 /** Faqat testlar uchun: bazani almashtirish. */
 export function setAttestData(raw) {

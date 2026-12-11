@@ -4,6 +4,7 @@ import { TelegramClient } from "./telegram.js";
 import { BotContext } from "./context.js";
 import { handleUpdate } from "./router.js";
 import { runScheduled } from "./cron.js";
+import { refreshBanks } from "./bank_store.js";
 import { safeEqual, claimUpdate } from "./guard.js";
 import { publicStats } from "./stats.js";
 import { landingHtml } from "./landing.js";
@@ -81,6 +82,7 @@ export default {
           try {
             await ctx.db.ensureSchema().catch(e => console.error("ensureSchema:", e.message));
             if (!await claimUpdate(ctx.db, update.update_id)) return; // takroriy update
+            await refreshBanks(ctx.db); // D1 dagi qo'shimcha savollar (45 soniyada bir marta tekshiriladi)
             await handleUpdate(ctx, update);
           } catch (err) {
             console.error("Update error:", err);

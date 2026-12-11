@@ -1,9 +1,10 @@
 // 🎓 Milliy sertifikat testlari bazasi (src/data/milliy_test.json) — asosiy baza.json dan butunlay alohida.
 // Foydalanuvchi «Milliy sertifikat testi»ni tanlasa, kerakli miqdordagi savol shu bazadan olinadi.
 import MILLIY from "./data/milliy_test.json";
-import { buildPool, pickNonRepeating, shuffle } from "./bank.js";
+import { buildPool, extractRawList, pickNonRepeating, shuffle } from "./bank.js";
 
-const POOL = buildPool(MILLIY, true);
+const MILLIY_RAW = extractRawList(MILLIY);
+let POOL = buildPool(MILLIY, true);
 
 /** Bir martalik testda tanlash mumkin bo'lgan savollar soni. */
 export const MILLIY_COUNTS = [10, 20, 30, 50];
@@ -11,7 +12,18 @@ export const MILLIY_COUNTS = [10, 20, 30, 50];
 /** Bitta savolga ajratiladigan vaqt (sekund) — eski «Mock»dagi 25 savol / 30 daqiqa nisbati. */
 export const SEC_PER_QUESTION = 72;
 
-export const MILLIY_SECTIONS = POOL.sections;
+export let MILLIY_SECTIONS = POOL.sections;
+
+/** D1 dagi qo'shimcha savollarni fayldagilarga qo'shadi (takrorlar olib tashlanadi). */
+export function setMilliyExtra(extra = []) {
+  POOL = extra.length ? buildPool([...MILLIY_RAW, ...extra], true) : buildPool(MILLIY, true);
+  MILLIY_SECTIONS = POOL.sections;
+}
+
+/** Faqat fayldagi (D1 siz) savollar — /import uchun manba. */
+export function milliyBaseList() {
+  return buildPool(MILLIY, true).all;
+}
 
 export function milliyCount() {
   return POOL.all.length;

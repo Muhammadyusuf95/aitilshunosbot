@@ -157,6 +157,15 @@ export class TelegramClient {
     return { base64, mime };
   }
 
+  /** Hujjatni matn sifatida yuklab oladi (admin JSON import uchun). Telegram chegarasi: 20 MB. */
+  async downloadText(fileId) {
+    const info = await this.call("getFile", { file_id: fileId });
+    if (!info?.file_path) throw new Error("Fayl topilmadi yoki 20 MB dan katta");
+    const resp = await fetch(`https://api.telegram.org/file/bot${this.token}/${info.file_path}`);
+    if (!resp.ok) throw new Error(`Yuklab olishda xato: ${resp.status}`);
+    return await resp.text();
+  }
+
   async sendDocumentBytes(chatId, bytes, filename, caption = "") {
     const form = new FormData();
     form.append("chat_id", String(chatId));

@@ -1,7 +1,7 @@
 import BAZA from "./data/baza.json";
 import { tashkentDate } from "./config.js";
 
-function extractRawList(input) {
+export function extractRawList(input) {
   const data =
     input && typeof input === "object" && "default" in input && !Array.isArray(input)
       ? input.default
@@ -143,11 +143,29 @@ export function buildPool(input, keyWithOptions = false) {
   return { all, bySec, sections: Object.keys(bySec).sort() };
 }
 
-const MAIN = buildPool(BAZA);
-const ALL = MAIN.all;
-const BY_SEC = MAIN.bySec;
+const BAZA_RAW = extractRawList(BAZA);
+let MAIN = buildPool(BAZA);
+let ALL = MAIN.all;
+let BY_SEC = MAIN.bySec;
 
-export const SECTIONS = MAIN.sections;
+export let SECTIONS = MAIN.sections;
+
+/**
+ * D1 (bank_questions jadvali) dagi qo'shimcha savollarni asosiy bazaga qo'shadi.
+ * Faylga bog'langan savollar (src/data/baza.json) o'zgarmaydi; takrorlar buildPool ichida olib tashlanadi.
+ * extra bo'sh bo'lsa — faqat fayldagi savollar qoladi.
+ */
+export function setMainExtra(extra = []) {
+  MAIN = extra.length ? buildPool([...BAZA_RAW, ...extra]) : buildPool(BAZA);
+  ALL = MAIN.all;
+  BY_SEC = MAIN.bySec;
+  SECTIONS = MAIN.sections;
+}
+
+/** Faqat fayldagi (D1 siz) asosiy baza savollari — /import uchun manba. */
+export function mainBaseList() {
+  return buildPool(BAZA).all;
+}
 
 export function sectionCounts() {
   const out = {};

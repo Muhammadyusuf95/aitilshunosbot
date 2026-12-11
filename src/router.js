@@ -15,6 +15,7 @@ import { openContestHub, startContest, handleContestCallback, handlePracticeCall
 import { CONTESTS } from "./contest.js";
 import { showRating, showProfile, handleProfileCallback, handleClassCallback, createClassTest } from "./handlers/social.js";
 import { openAdminMenu, handleAdminCallback, handleAdminState, showAdminUserCard } from "./handlers/admin.js";
+import { importBundled, importFromDocument, addTest, showBankStats, reloadBanks, ADDTEST_HELP } from "./handlers/bank_admin.js";
 import { handleGroupQuizCmd, handleGroupCallback, handlePollAnswer } from "./handlers/group.js";
 import { smartSampleQuestions } from "./bank.js";
 import { floodLimited } from "./guard.js";
@@ -148,6 +149,19 @@ async function onPrivateMessage(ctx, msg) {
     return;
   }
 
+  // Savollar ombori (D1) — faqat admin. Hujjat bilan kelgan /import (izohda) pastda, hujjat blokida ishlanadi.
+  if (ctx.isAdmin(uid) && !msg.document) {
+    if (/^\/import(@\w+)?(\s|$)/i.test(text)) {
+      return importBundled(ctx, chatId, text.split(/\s+/)[1] || "");
+    }
+    if (/^\/addtest(@\w+)?(\s|$)/i.test(text)) {
+      if (text.split(/\r?\n/).length < 3) return ctx.tg.sendHtml(chatId, ADDTEST_HELP);
+      return addTest(ctx, chatId, text);
+    }
+    if (/^\/(testlar|bankstat)(@\w+)?$/i.test(text)) return showBankStats(ctx, chatId);
+    if (/^\/reload(@\w+)?$/i.test(text)) return reloadBanks(ctx, chatId);
+  }
+
   if (text === "/admin" && ctx.isAdmin(uid)) {
     await ctx.db.clearState(uid);
     await openAdminMenu(ctx, chatId);
@@ -235,6 +249,9 @@ async function onPrivateMessage(ctx, msg) {
   if (/^\/(taklif|invite)(@\w+)?$/i.test(text)) return sendInvite(ctx, chatId, uid);
 
   // Admin: hujjat/video/audio yuborsa, uning file_id si qaytariladi (darslar va materiallar bazasi uchun)
+  if (ctx.isAdmin(uid) && msg.document && /^\/import(@\w+)?(\s|$)/i.test(text)) {
+    return importFromDocument(ctx, chatId, msg, text);
+  }
   if (ctx.isAdmin(uid) && (msg.document || msg.video || msg.audio)) {
     const f = msg.document || msg.video || msg.audio;
     await ctx.tg.sendHtml(chatId, `📎 <b>file_id</b> (darslar.json / sertifikat.json dagi <code>"fayl"</code> maydoniga qo'ying):\n\n<code>${esc(f.file_id)}</code>`);
