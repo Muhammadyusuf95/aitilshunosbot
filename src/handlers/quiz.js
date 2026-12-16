@@ -1,4 +1,3 @@
-import { linksFooter } from "../partner_links.js";
 import {
   smartSampleQuestions, sampleBmb30, sampleAttestatsiya,
   SECTIONS, sectionCounts, totalCount, questionKey, dailyQuestion, shuffleOptions,
@@ -346,7 +345,6 @@ export async function finishQuiz(ctx, chatId, uid, s) {
     const rk = await ctx.db.channelRank(meta.tid, uid);
     const cnt = await ctx.db.channelCount(meta.tid);
     if (rk) extraNote += `\n📣 Kanal testi jadvalida o'rningiz: <b>${rk.rank}/${cnt}</b>`;
-    extraNote += `\n\n${linksFooter(ctx.cfg)}`;
   } else if (s.mode === "duel" && meta.duel_id) {
     extraNote += await resolveDuel(ctx, meta.duel_id, uid, name, cor, total, dur);
   }

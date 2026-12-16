@@ -185,12 +185,13 @@ export async function openMaterials(ctx, chatId, editMid = null) {
       "Qoidalar · namunalar · manbalar",
       "Materiallar tez orada joylanadi. Shu orada <b>✍️ Esse tekshirish</b> va test bo'limlaridan foydalaning."
     );
-    const kb = { inline_keyboard: [[btn("🔙 Sertifikat", "cert:back")]] };
+    const kb = { inline_keyboard: [[btn("📚 Online dars materiallari", "ds:m:milliy:0")], [btn("🔙 Sertifikat", "cert:back")]] };
     if (editMid) await ctx.tg.editHtml(chatId, editMid, txt, kb);
     else await ctx.tg.sendHtml(chatId, txt, kb);
     return;
   }
   const kb = MATERIALS.map((g, gi) => [btn(`📁 ${g.nom} (${g.items.length})`, `cert:rs:${gi}`)]);
+  kb.push([btn("📚 Online dars materiallari", "ds:m:milliy:0")]);
   kb.push([btn("🔙 Sertifikat", "cert:back")]);
   const txt = card("📂 Milliy sertifikat materiallari", "Bo'limni tanlang", "Barcha materiallar bot ichida — internetsiz manbalarsiz ham ochiladi.");
   if (editMid) await ctx.tg.editHtml(chatId, editMid, txt, { inline_keyboard: kb });

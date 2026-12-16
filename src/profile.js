@@ -9,24 +9,11 @@ export const COMMANDS = [
   { command: "taklif", description: "🤝 Do'st taklif qilish" },
   { command: "musobaqa", description: "🏆 Kunlik musobaqalar" },
   { command: "dars", description: "📚 Online dars" },
-  { command: "kanal", description: "📣 Kanal/guruhimga test yuborish" },
   { command: "sozlamalar", description: "⚙️ Sozlamalar (eslatmalar)" },
   { command: "stop", description: "🔕 Xabarlarni o'chirish" },
   { command: "qoidalar", description: "📜 Qoidalar" },
   { command: "maxfiylik", description: "🔒 Maxfiylik va ma'lumotlarim" },
   { command: "yordam", description: "❓ Yordam" },
-];
-
-// Guruhlarda ko'rinadigan buyruqlar (hamma uchun) va administratorlar uchun kengaytirilgan ro'yxat.
-export const GROUP_COMMANDS = [
-  { command: "quiz", description: "🏆 Guruh viktorinasi (lobby bilan)" },
-  { command: "reyting", description: "🏆 Guruhning oylik reytingi" },
-];
-export const ADMIN_GROUP_COMMANDS = [
-  ...GROUP_COMMANDS,
-  { command: "test", description: "📝 Test yuborish: /test bmb 20" },
-  { command: "kunlik", description: "📅 Kunlik savolni yoqish/o'chirish" },
-  { command: "ulash", description: "🔗 Guruhni botga ulash" },
 ];
 
 export const DESCRIPTION =

@@ -14,11 +14,10 @@ export const BTN_TOOLS = "🛠 Til vositalari";
 export const BTN_RATING = "🥇 Reyting";
 export const BTN_PROFILE = "👤 Profil va sinf";
 export const BTN_ADMIN = "🛡 Admin panel";
-export const BTN_PARTNER = "📣 Kanal va guruhim";
 
 export const MENU_BUTTONS = new Set([
   BTN_QUIZ, BTN_CONTEST, BTN_CERT, BTN_LESSONS, BTN_DAILY, BTN_MISTAKES,
-  BTN_RESEARCH, BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE, BTN_ADMIN, BTN_PARTNER,
+  BTN_RESEARCH, BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE, BTN_ADMIN,
 ]);
 
 export const btn = (text, callback_data) => ({ text, callback_data });
@@ -31,7 +30,7 @@ export function mainMenu(isAdmin = false) {
     [{ text: BTN_DAILY }, { text: BTN_MISTAKES }],
     [{ text: BTN_RESEARCH }, { text: BTN_TRANSLIT }],
     [{ text: BTN_TOOLS }, { text: BTN_RATING }],
-    [{ text: BTN_PROFILE }, { text: BTN_PARTNER }],
+    [{ text: BTN_PROFILE }],
   ];
   if (isAdmin) rows.push([{ text: BTN_ADMIN }]);
   return {

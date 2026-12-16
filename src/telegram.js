@@ -185,10 +185,9 @@ export class TelegramClient {
   }
 
   // ===== v14: bot profili va inline rejim =====
-  async setMyCommands(commands, language_code = undefined, scope = undefined) {
+  async setMyCommands(commands, language_code = undefined) {
     const payload = { commands };
     if (language_code) payload.language_code = language_code;
-    if (scope) payload.scope = scope;
     return this.call("setMyCommands", payload);
   }
 

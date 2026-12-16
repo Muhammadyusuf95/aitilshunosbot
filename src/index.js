@@ -8,10 +8,9 @@ import { refreshBanks } from "./bank_store.js";
 import { safeEqual, claimUpdate } from "./guard.js";
 import { publicStats } from "./stats.js";
 import { landingHtml } from "./landing.js";
-import { COMMANDS, GROUP_COMMANDS, ADMIN_GROUP_COMMANDS, DESCRIPTION } from "./profile.js";
+import { COMMANDS, DESCRIPTION } from "./profile.js";
 export { QuizRoom } from "./quiz_room.js";
 export { ContestRunner } from "./contest_runner.js";
-export { PartnerRunner } from "./partner_runner.js";
 
 const MAX_BODY = 256 * 1024; // webhook tanasi uchun yuqori chegara
 
@@ -66,11 +65,6 @@ export default {
       const extra = {};
       try { extra.commands = await ctx.tg.setMyCommands(COMMANDS); } catch (e) { extra.commands = e.message; }
       try { extra.description = await ctx.tg.setMyDescription(DESCRIPTION); } catch (e) { extra.description = e.message; }
-      try {
-        await ctx.tg.setMyCommands(GROUP_COMMANDS, undefined, { type: "all_group_chats" });
-        await ctx.tg.setMyCommands(ADMIN_GROUP_COMMANDS, undefined, { type: "all_chat_administrators" });
-        extra.group_commands = true;
-      } catch (e) { extra.group_commands = e.message; }
       return Response.json({ ok: true, webhook: target, telegram: res, profile: extra });
     }
 

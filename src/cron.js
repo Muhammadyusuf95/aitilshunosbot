@@ -8,7 +8,6 @@ import {
   once, logErr, postDailyPoll, pollTick, postSlotAnnouncement, postDailyResults, maybeAnnounceMonth,
 } from "./channel.js";
 import { CONTESTS, CONTEST_KINDS, RESULTS_AT, MIX } from "./contest.js";
-import { postPartnerDaily } from "./handlers/partner.js";
 
 const MILESTONES = [100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000, 250000, 500000, 1000000];
 
@@ -55,14 +54,6 @@ export async function runScheduled(ctx, _cronExpr) {
   if (inWindow(hhmm, "07:30", 30) && await once(ctx, "cron:daily_ch", today)) {
     const ok = await postDailyPoll(ctx, today).catch(e => { logErr(ctx, "daily poll", e); return false; });
     if (!ok) await ctx.db.kvSet("cron:daily_ch", "retry").catch(() => {}); // keyingi daqiqada qayta uriniladi
-  }
-
-  // 4b) 08:00–12:00 — hamkor kanal/guruhlarga Kun savoli (har tickda bir nechtadan: yuklama tekis taqsimlanadi)
-  if (inWindow(hhmm, "08:00", 240)) await postPartnerDaily(ctx, today, 6).catch(e => logErr(ctx, "partner daily", e));
-
-  // 4c) 03:00 — hamkor guruhlarning eski poll/javoblarini tozalash (reyting uchun joriy va o'tgan oy yetarli)
-  if (inWindow(hhmm, "03:00", 30) && await once(ctx, "cron:partner_gc", today)) {
-    await ctx.db.partnerPurge(tashkentDate(-70)).catch(e => logErr(ctx, "partner gc", e));
   }
 
   // 5) 18:00 — eslatmalar (navbatga qo'yiladi)
