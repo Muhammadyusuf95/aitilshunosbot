@@ -16,6 +16,7 @@ const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 export async function openAdminMenu(ctx, chatId, editMid = null) {
   const c = await ctx.db.userCounts();
   const s = await ctx.db.summaryCounts();
+  const pc = await ctx.db.partnerCount().catch(() => ({ total: 0, channels: 0 }));
   const txt = card(
     "🛡 Admin boshqaruv paneli",
     `Cloudflare Workers · ${ctx.cfg.BOT_VERSION}`,
@@ -24,7 +25,8 @@ export async function openAdminMenu(ctx, chatId, editMid = null) {
     (c.adminBlocked ? `🚫 Admin bloklagan: <b>${c.adminBlocked}</b>\n` : "") +
     `📅 Bugun faol: <b>${c.today}</b> · Haftada: <b>${c.week}</b>\n` +
     `📝 Yechilgan testlar: <b>${s.tests}</b> (${s.participants} qatnashchi)\n` +
-    `📚 Savollar bazasi: <b>${totalCount()} ta</b> · 🎓 Milliy sertifikat bazasi: <b>${milliyCount()} ta</b> · 👩‍🏫 Attestatsiya bazasi: <b>${attestCount()} ta</b>`
+    `📚 Savollar bazasi: <b>${totalCount()} ta</b> · 🎓 Milliy sertifikat bazasi: <b>${milliyCount()} ta</b> · 👩‍🏫 Attestatsiya bazasi: <b>${attestCount()} ta</b>\n` +
+    `📣 Hamkor kanal/guruhlar: <b>${pc.total}</b> (kanal: ${pc.channels}, guruh: ${pc.total - pc.channels})`
   );
   if (editMid) await ctx.tg.editHtml(chatId, editMid, txt, adminMenu());
   else await ctx.tg.sendHtml(chatId, txt, adminMenu());

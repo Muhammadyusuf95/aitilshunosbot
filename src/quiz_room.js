@@ -4,6 +4,7 @@ import { getConfig } from "./config.js";
 import { esc, card } from "./textfmt.js";
 import { groupLobbyKb, groupQuizControl, groupPausedKb } from "./keyboards.js";
 import { shuffleOptions } from "./bank.js";
+import { linksFooter, linksKb } from "./partner_links.js";
 
 const LOBBY_WARN_BEFORE = 120;
 const AUTO_PAUSE_SILENT = 3;
@@ -340,7 +341,8 @@ export class QuizRoom {
     await this.clearSession();
     await this.tg.sendHtml(
       s.chat_id,
-      card(`🏆 ${status}`, esc(s.topic), lines.join("\n") || "Ishtirokchilar yo'q")
+      card(`🏆 ${status}`, esc(s.topic), lines.join("\n") || "Ishtirokchilar yo'q", linksFooter(this.cfg)),
+      linksKb(this.cfg)
     );
   }
 

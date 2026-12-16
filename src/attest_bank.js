@@ -84,3 +84,12 @@ export function searchAttest(topic, count = 10) {
 export function attestContestPool() {
   return POOL.all.filter(isPollSafe);
 }
+
+/** Hamkor kanal/guruh testlari uchun: butun baza va bo'limlar (hamma savol — pollga yaroqlisi keyin saralanadi). */
+export function attestAllQuestions() {
+  return POOL.all;
+}
+
+export function attestQuestionsOfSection(name) {
+  return POOL.bySec[name] || [];
+}
