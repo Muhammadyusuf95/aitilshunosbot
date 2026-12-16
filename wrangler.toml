@@ -15,10 +15,6 @@ class_name = "QuizRoom"
 name = "CONTEST_RUNNER"
 class_name = "ContestRunner"
 
-[[durable_objects.bindings]]
-name = "PARTNER_RUNNER"
-class_name = "PartnerRunner"
-
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["QuizRoom"]
@@ -26,10 +22,6 @@ new_sqlite_classes = ["QuizRoom"]
 [[migrations]]
 tag = "v2"
 new_sqlite_classes = ["ContestRunner"]
-
-[[migrations]]
-tag = "v3"
-new_sqlite_classes = ["PartnerRunner"]
 
 [triggers]
 # Bitta trigger yetarli: har daqiqa ishlaydi, jadval (07:30, 18:00, 19:00-19:09 pollar, 19:30, 20:00, 21:00, 23:10, oy oxiri)
