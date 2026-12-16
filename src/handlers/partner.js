@@ -74,6 +74,12 @@ async function authPartner(ctx, uid, cid) {
   return p;
 }
 
+/** Botning o'z asosiy kanali (@onatilidanyordam) hamkor sifatida ulanmaydi — unda o'z jadvali ishlaydi. */
+export function isMainChannel(ctx, chat) {
+  const main = String(ctx.cfg.CHANNEL_USERNAME || "").replace(/^@/, "").toLowerCase();
+  return !!main && String(chat?.username || "").toLowerCase() === main;
+}
+
 // ---------- ulash ----------
 const HELP_TEXT = card(
   "➕ Kanal yoki guruhni ulash",
@@ -127,6 +133,7 @@ export async function connectChat(ctx, uid, ref) {
   try { chat = await ctx.tg.getChat(ref); }
   catch { return { ok: false, text: "❌ Bunday kanal/guruh topilmadi. Botni avval u yerga qo'shing, so'ng <code>@username</code> yoki kanaldan xabar yuboring." }; }
   if (!chat || chat.type === "private") return { ok: false, text: "❌ Bu kanal yoki guruh emas." };
+  if (isMainChannel(ctx, chat)) return { ok: false, text: "ℹ️ Bu botning asosiy kanali — unda kunlik jadval o'zi ishlaydi." };
   const kind = kindOf(chat.type);
   const bot = await checkBot(ctx, chat.id, kind);
   if (!bot.ok) return { ok: false, text: `❌ ${esc(bot.reason)}` };
@@ -587,6 +594,7 @@ export async function onPartnerMemberUpdate(ctx, ev) {
   const cid = String(chat.id);
   const status = ev.new_chat_member?.status;
   const kind = kindOf(chat.type);
+  if (isMainChannel(ctx, chat)) return; // asosiy kanal jadvaliga tegmaymiz
 
   if (status === "left" || status === "kicked") {
     const cur = await ctx.db.partnerGet(cid);

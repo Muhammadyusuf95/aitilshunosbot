@@ -8,6 +8,14 @@ const V15_DDL = [
   `CREATE TABLE IF NOT EXISTS contest_results ( day TEXT NOT NULL, kind TEXT NOT NULL, user_id INTEGER NOT NULL, name TEXT, correct INTEGER DEFAULT 0, total INTEGER DEFAULT 0, score REAL DEFAULT 0, duration REAL DEFAULT 0, created_at TEXT, PRIMARY KEY (day, kind, user_id) )`,
   `CREATE INDEX IF NOT EXISTS idx_cr_rank ON contest_results(day, kind, score DESC, duration ASC)`,
   `CREATE TABLE IF NOT EXISTS lesson_views ( user_id INTEGER NOT NULL, lesson_id TEXT NOT NULL, viewed_at TEXT, PRIMARY KEY (user_id, lesson_id) )`,
+  `CREATE TABLE IF NOT EXISTS partner_chats ( chat_id TEXT PRIMARY KEY, kind TEXT NOT NULL, title TEXT, username TEXT, owner_id INTEGER NOT NULL, daily INTEGER DEFAULT 1, active INTEGER DEFAULT 1, last_daily TEXT DEFAULT '', tests_day TEXT DEFAULT '', tests_today INTEGER DEFAULT 0, created_at INTEGER, updated_at INTEGER )`,
+  `CREATE INDEX IF NOT EXISTS idx_pc_owner ON partner_chats(owner_id)`,
+  `CREATE TABLE IF NOT EXISTS partner_tests ( id INTEGER PRIMARY KEY AUTOINCREMENT, chat_id TEXT NOT NULL, owner_id INTEGER, base TEXT, title TEXT, total INTEGER, per_sec INTEGER, status TEXT DEFAULT 'running', created_at INTEGER )`,
+  `CREATE INDEX IF NOT EXISTS idx_pt_chat ON partner_tests(chat_id, id DESC)`,
+  `CREATE TABLE IF NOT EXISTS partner_polls ( poll_id TEXT PRIMARY KEY, chat_id TEXT NOT NULL, job_id INTEGER DEFAULT 0, correct INTEGER NOT NULL, day TEXT, sent_ms INTEGER )`,
+  `CREATE INDEX IF NOT EXISTS idx_pp_chat ON partner_polls(chat_id, day)`,
+  `CREATE INDEX IF NOT EXISTS idx_pp_job ON partner_polls(job_id)`,
+  `CREATE TABLE IF NOT EXISTS partner_answers ( poll_id TEXT NOT NULL, user_id INTEGER NOT NULL, name TEXT, ok INTEGER DEFAULT 0, ms INTEGER DEFAULT 0, PRIMARY KEY (poll_id, user_id) )`,
 ];
 
 // blocked_at — bloklagan vaqti (UTC); block_by — 'user' (botni to'xtatgan) yoki 'admin';
@@ -830,5 +838,154 @@ export class Database {
   async lessonsViewed(uid) {
     const rows = await this.all("SELECT lesson_id FROM lesson_views WHERE user_id = ?", [Number(uid)]);
     return new Set(rows.map(r => r.lesson_id));
+  }
+
+  // ===== v19: hamkor kanal va guruhlar =====
+  async partnerGet(chatId) {
+    return this.one("SELECT * FROM partner_chats WHERE chat_id = ?", [String(chatId)]);
+  }
+
+  async partnersOf(ownerId) {
+    return this.all("SELECT * FROM partner_chats WHERE owner_id = ? AND active = 1 ORDER BY created_at DESC LIMIT 30", [Number(ownerId)]);
+  }
+
+  /** Kanal/guruhni ulaydi (yoki qayta faollashtiradi). Mavjud faol yozuvning egasi setOwner bo'lmasa o'zgarmaydi. */
+  async partnerUpsert({ chat_id, kind, title = "", username = "", owner_id }, setOwner = false) {
+    const now = Math.floor(Date.now() / 1000);
+    const cur = await this.partnerGet(chat_id);
+    if (!cur) {
+      await this.run(
+        "INSERT INTO partner_chats (chat_id, kind, title, username, owner_id, daily, active, created_at, updated_at) VALUES (?, ?, ?, ?, ?, 1, 1, ?, ?)",
+        [String(chat_id), kind, String(title).slice(0, 120), String(username || "").slice(0, 64), Number(owner_id), now, now]
+      );
+      return { created: true };
+    }
+    const owner = (setOwner || !cur.active) ? Number(owner_id) : Number(cur.owner_id);
+    await this.run(
+      "UPDATE partner_chats SET kind = ?, title = ?, username = ?, owner_id = ?, active = 1, updated_at = ? WHERE chat_id = ?",
+      [kind, String(title).slice(0, 120), String(username || "").slice(0, 64), owner, now, String(chat_id)]
+    );
+    return { created: false, reactivated: !cur.active };
+  }
+
+  async partnerSetDaily(chatId, on) {
+    await this.run("UPDATE partner_chats SET daily = ?, updated_at = ? WHERE chat_id = ?", [on ? 1 : 0, Math.floor(Date.now() / 1000), String(chatId)]);
+  }
+
+  async partnerDeactivate(chatId) {
+    await this.run("UPDATE partner_chats SET active = 0, updated_at = ? WHERE chat_id = ?", [Math.floor(Date.now() / 1000), String(chatId)]);
+  }
+
+  async partnerCount() {
+    const r = await this.one("SELECT COUNT(*) AS n, COALESCE(SUM(CASE WHEN kind = 'channel' THEN 1 ELSE 0 END), 0) AS ch FROM partner_chats WHERE active = 1");
+    return { total: Number(r?.n || 0), channels: Number(r?.ch || 0) };
+  }
+
+  /** Bugungi kunlik savol hali yuborilmagan faol kanal/guruhlar. */
+  async partnerDailyDue(today, limit = 8) {
+    return this.all(
+      "SELECT * FROM partner_chats WHERE active = 1 AND daily = 1 AND COALESCE(last_daily, '') != ? ORDER BY chat_id LIMIT ?",
+      [today, Number(limit)]
+    );
+  }
+
+  /** true = bugungi kunlik savolni yuborish huquqi shu ishchiga berildi (takroriy yuborishdan himoya). */
+  async partnerClaimDaily(chatId, today) {
+    return (await this.run(
+      "UPDATE partner_chats SET last_daily = ? WHERE chat_id = ? AND COALESCE(last_daily, '') != ?",
+      [today, String(chatId), today]
+    )) > 0;
+  }
+
+  /** Kuniga maxPerDay tadan ko'p test yuborib bo'lmaydi. true = ruxsat berildi va hisobga olindi. */
+  async partnerClaimTest(chatId, today, maxPerDay) {
+    return (await this.run(
+      "UPDATE partner_chats SET tests_today = CASE WHEN COALESCE(tests_day, '') = ? THEN COALESCE(tests_today, 0) + 1 ELSE 1 END, tests_day = ? " +
+      "WHERE chat_id = ? AND (COALESCE(tests_day, '') != ? OR COALESCE(tests_today, 0) < ?)",
+      [today, today, String(chatId), today, Number(maxPerDay)]
+    )) > 0;
+  }
+
+  async partnerTestAdd(chatId, ownerId, base, title, total, perSec) {
+    const r = await this.db
+      .prepare("INSERT INTO partner_tests (chat_id, owner_id, base, title, total, per_sec, status, created_at) VALUES (?, ?, ?, ?, ?, ?, 'running', ?)")
+      .bind(String(chatId), Number(ownerId), String(base), String(title).slice(0, 100), Number(total), Number(perSec), Math.floor(Date.now() / 1000))
+      .run();
+    return Number(r.meta?.last_row_id || 0);
+  }
+
+  async partnerTestStatus(id, status) {
+    await this.run("UPDATE partner_tests SET status = ? WHERE id = ?", [status, Number(id)]);
+  }
+
+  async partnerRecentTests(chatId, limit = 5) {
+    return this.all("SELECT id, base, title, total, per_sec, status, created_at FROM partner_tests WHERE chat_id = ? ORDER BY id DESC LIMIT ?", [String(chatId), Number(limit)]);
+  }
+
+  async partnerPollAdd(pollId, chatId, jobId, correct, day, sentMs) {
+    await this.run(
+      "INSERT INTO partner_polls (poll_id, chat_id, job_id, correct, day, sent_ms) VALUES (?, ?, ?, ?, ?, ?) " +
+      "ON CONFLICT (poll_id) DO UPDATE SET chat_id = excluded.chat_id, job_id = excluded.job_id, correct = excluded.correct, day = excluded.day, sent_ms = excluded.sent_ms",
+      [String(pollId), String(chatId), Number(jobId || 0), Number(correct), day, Number(sentMs)]
+    );
+  }
+
+  async partnerPoll(pollId) {
+    return this.one("SELECT poll_id, chat_id, job_id, correct, day, sent_ms FROM partner_polls WHERE poll_id = ?", [String(pollId)]);
+  }
+
+  /** Guruh a'zosining javobi: bir poll — bir javob (qayta belgilash hisobga olinmaydi). */
+  async partnerAnswer(pollId, uid, name, ok, ms) {
+    return (await this.run(
+      "INSERT INTO partner_answers (poll_id, user_id, name, ok, ms) VALUES (?, ?, ?, ?, ?) ON CONFLICT (poll_id, user_id) DO NOTHING",
+      [String(pollId), Number(uid), String(name || "").slice(0, 60), ok ? 1 : 0, Math.max(0, Math.min(600000, Math.round(Number(ms) || 0)))]
+    )) > 0;
+  }
+
+  /** Bitta test natijalari: ko'p to'g'ri javob, teng bo'lsa — tezroq. */
+  async partnerJobBoard(jobId, limit = 10) {
+    return this.all(
+      "SELECT a.user_id AS user_id, MAX(a.name) AS name, SUM(a.ok) AS correct, COUNT(*) AS answered, SUM(a.ms) AS ms " +
+      "FROM partner_answers a JOIN partner_polls p ON p.poll_id = a.poll_id WHERE p.job_id = ? " +
+      "GROUP BY a.user_id ORDER BY correct DESC, ms ASC LIMIT ?",
+      [Number(jobId), Number(limit)]
+    );
+  }
+
+  async partnerJobPlayers(jobId) {
+    const r = await this.one(
+      "SELECT COUNT(DISTINCT a.user_id) AS n FROM partner_answers a JOIN partner_polls p ON p.poll_id = a.poll_id WHERE p.job_id = ?",
+      [Number(jobId)]
+    );
+    return Number(r?.n || 0);
+  }
+
+  /** Guruhning oylik reytingi (kunlik savol + testlar): month = «2026-12». */
+  async partnerMonthBoard(chatId, month, limit = 10) {
+    return this.all(
+      "SELECT a.user_id AS user_id, MAX(a.name) AS name, SUM(a.ok) AS correct, COUNT(*) AS answered, SUM(a.ms) AS ms " +
+      "FROM partner_answers a JOIN partner_polls p ON p.poll_id = a.poll_id WHERE p.chat_id = ? AND p.day LIKE ? " +
+      "GROUP BY a.user_id ORDER BY correct DESC, ms ASC LIMIT ?",
+      [String(chatId), `${month}%`, Number(limit)]
+    );
+  }
+
+  /** Eski poll va javoblarni tozalaydi (reyting uchun joriy va o'tgan oy yetarli). */
+  async partnerPurge(beforeDay) {
+    await this.run("DELETE FROM partner_answers WHERE poll_id IN (SELECT poll_id FROM partner_polls WHERE day < ?)", [beforeDay]);
+    await this.run("DELETE FROM partner_polls WHERE day < ?", [beforeDay]);
+  }
+
+  /** Test ishga tushmay qolsa, kunlik limitdan olingan o'rin qaytariladi. */
+  async partnerRefundTest(chatId, today) {
+    await this.run(
+      "UPDATE partner_chats SET tests_today = MAX(0, COALESCE(tests_today, 0) - 1) WHERE chat_id = ? AND COALESCE(tests_day, '') = ?",
+      [String(chatId), today]
+    );
+  }
+
+  /** Kunlik savolni yuborib bo'lmasa, keyingi daqiqada qayta urinish uchun «yuborildi» belgisi olib tashlanadi. */
+  async partnerUnclaimDaily(chatId, today) {
+    await this.run("UPDATE partner_chats SET last_daily = '' WHERE chat_id = ? AND last_daily = ?", [String(chatId), today]);
   }
 }

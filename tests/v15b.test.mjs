@@ -94,7 +94,7 @@ test("lessonPages: uzun matn sahifalarga bo'linadi, har bir sahifa Telegram cheg
 
 test("bosh menyu: yangi tuzilma, mavjud funksiyalar (Ilmiy tadqiqot ham) saqlangan", () => {
   const kb = mainMenu(false).keyboard.flat().map(b => b.text);
-  assert.deepEqual(kb, ["🎯 Testlar", "🏆 Musobaqa", "🎓 Milliy sertifikat", "📚 Online dars", "📅 Kun savoli", "🔁 Xatolar ustida", "📚 Ilmiy tadqiqot", "🔤 Alifbo o'girish", "🛠 Til vositalari", "🥇 Reyting", "👤 Profil va sinf"]);
+  assert.deepEqual(kb, ["🎯 Testlar", "🏆 Musobaqa", "🎓 Milliy sertifikat", "📚 Online dars", "📅 Kun savoli", "🔁 Xatolar ustida", "📚 Ilmiy tadqiqot", "🔤 Alifbo o'girish", "🛠 Til vositalari", "🥇 Reyting", "👤 Profil va sinf", "📣 Kanal va guruhim"]);
   assert.ok(mainMenu(true).keyboard.flat().some(b => b.text === "🛡 Admin panel"));
   for (const t of kb) assert.ok(MENU_BUTTONS.has(t));
 });

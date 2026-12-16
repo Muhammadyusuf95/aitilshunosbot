@@ -3,7 +3,7 @@ import { RULES_TEXT, CATEGORY_LABEL, BLOCKED_TEXT } from "./security.js";
 import { esc, card } from "./textfmt.js";
 import {
   mainMenu, MENU_BUTTONS, BTN_QUIZ, BTN_CONTEST, BTN_CERT, BTN_LESSONS, BTN_DAILY, BTN_MISTAKES,
-  BTN_RESEARCH, BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE, BTN_ADMIN,
+  BTN_RESEARCH, BTN_TRANSLIT, BTN_TOOLS, BTN_RATING, BTN_PROFILE, BTN_ADMIN, BTN_PARTNER,
   btn,
 } from "./keyboards.js";
 import { openQuizMenu, handleQuizCallback, openCertMenu, handleCertCallback, startQuiz, handleTextAnswer } from "./handlers/quiz.js";
@@ -19,6 +19,10 @@ import { importBundled, importFromDocument, addTest, showBankStats, reloadBanks,
 import { addMaterialCmd, listMaterialsCmd, deleteMaterialCmd } from "./handlers/material_admin.js";
 import { botOverview } from "./overview.js";
 import { handleGroupQuizCmd, handleGroupCallback, handlePollAnswer } from "./handlers/group.js";
+import {
+  openPartnerMenu, handlePartnerCallback, handlePartnerState, handlePartnerGroupCommand,
+  onPartnerMemberUpdate, handlePartnerPollAnswer, connectChat, parseChatRef,
+} from "./handlers/partner.js";
 import { smartSampleQuestions } from "./bank.js";
 import { floodLimited } from "./guard.js";
 import { publicStats, socialProofLine, fmtNum } from "./stats.js";
@@ -38,6 +42,7 @@ export async function handleUpdate(ctx, update) {
     return;
   }
   if (update.poll_answer) {
+    if (await handlePartnerPollAnswer(ctx, update.poll_answer)) return; // hamkor guruh testi/kunlik savol
     await handlePollAnswer(ctx, update.poll_answer);
     return;
   }
@@ -53,7 +58,10 @@ export async function handleUpdate(ctx, update) {
     const txt = msg.text || "";
     if (/^\/quiz(?:@|\s|$)/i.test(txt)) {
       await handleGroupQuizCmd(ctx, msg);
+      return;
     }
+    // Hamkor guruh buyruqlari: /ulash, /test, /kunlik, /reyting
+    await handlePartnerGroupCommand(ctx, msg).catch(e => ctx.reportError(e, { message: msg }));
     return;
   }
   if (chatType !== "private") return;
@@ -110,6 +118,10 @@ async function onPrivateMessage(ctx, msg) {
     }
     if (arg === "cert") {
       await openCertMenu(ctx, chatId);
+      return;
+    }
+    if (arg === "partner") {
+      await openPartnerMenu(ctx, chatId, uid);
       return;
     }
     if (arg === "lessons") {
@@ -256,6 +268,20 @@ async function onPrivateMessage(ctx, msg) {
   if (/^\/(dars|darslar)(@\w+)?$/i.test(text)) return openLessonsMenu(ctx, chatId, uid);
   if (/^\/(profil|profile)(@\w+)?$/i.test(text)) return showProfile(ctx, chatId, user);
   if (/^\/(taklif|invite)(@\w+)?$/i.test(text)) return sendInvite(ctx, chatId, uid);
+  if (/^\/(kanal|guruh|hamkor)(@\w+)?$/i.test(text)) {
+    await ctx.db.clearState(uid);
+    return openPartnerMenu(ctx, chatId, uid);
+  }
+  {
+    // /kanal @username — kanal yoki guruhni to'g'ridan-to'g'ri ulash
+    const cm = text.match(/^\/(?:kanal|guruh|hamkor)(?:@\w+)?\s+(\S+)/i);
+    if (cm) {
+      const ref = parseChatRef(null, cm[1]);
+      if (!ref) return ctx.tg.sendHtml(chatId, "⚠️ Namuna: <code>/kanal @kanal_nomi</code>");
+      const r = await connectChat(ctx, uid, ref);
+      return ctx.tg.sendHtml(chatId, r.text, r.ok ? { inline_keyboard: [[btn("📝 Test tayyorlash", `pt:t:${r.chatId}`)], [btn("⚙️ Panel", `pt:c:${r.chatId}`)]] } : null);
+    }
+  }
 
   // Admin: hujjat/video/audio yuborsa, uning file_id si qaytariladi (darslar va materiallar bazasi uchun)
   if (ctx.isAdmin(uid) && msg.document && /^\/import(@\w+)?(\s|$)/i.test(text)) {
@@ -281,11 +307,13 @@ async function onPrivateMessage(ctx, msg) {
     if (text === BTN_TOOLS) return openToolsMenu(ctx, chatId);
     if (text === BTN_RATING) return showRating(ctx, chatId, uid, "m");
     if (text === BTN_PROFILE) return showProfile(ctx, chatId, user);
+    if (text === BTN_PARTNER) return openPartnerMenu(ctx, chatId, uid);
   }
 
   const st = await ctx.db.getState(uid, 1800);
   if (st && st.action !== "quiz") {
     if (await handleAdminState(ctx, chatId, uid, st, text)) return;
+    if (await handlePartnerState(ctx, chatId, uid, st, text, msg)) return;
 
     if (st.action === "await_essay") {
       const photo = msg.photo ? msg.photo[msg.photo.length - 1].file_id : null;
@@ -461,6 +489,10 @@ async function onCallback(ctx, cq) {
     await handleClassCallback(ctx, cq, data);
     return;
   }
+  if (data.startsWith("pt:")) {
+    await handlePartnerCallback(ctx, cq, data);
+    return;
+  }
   if (data.startsWith("adm:")) {
     await handleAdminCallback(ctx, cq, data);
     return;
@@ -540,6 +572,10 @@ async function sendInvite(ctx, chatId, uid) {
  * Admin o'zi bloklagan foydalanuvchi bu yo'l bilan blokdan chiqmaydi.
  */
 async function onMyChatMember(ctx, ev) {
+  if (["channel", "group", "supergroup"].includes(ev.chat?.type)) {
+    await onPartnerMemberUpdate(ctx, ev); // bot kanal/guruhga qo'shildi yoki chiqarildi
+    return;
+  }
   if (ev.chat?.type !== "private") return;
   const uid = ev.from?.id;
   if (!uid) return;

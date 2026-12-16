@@ -64,3 +64,12 @@ export function searchMilliy(topic, count = 10) {
   if (!pool.length) return { questions: [], label: null, exactCount: 0 };
   return { questions: shuffle(pool).slice(0, Math.min(count, pool.length)), label: secs.length ? secs.join(", ") : topic, exactCount: pool.length };
 }
+
+/** Hamkor kanal/guruh testlari uchun: butun baza va bo'limlar (hamma savol — pollga yaroqlisi keyin saralanadi). */
+export function milliyAllQuestions() {
+  return POOL.all;
+}
+
+export function milliyQuestionsOfSection(name) {
+  return POOL.bySec[name] || [];
+}
