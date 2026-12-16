@@ -224,15 +224,49 @@ CREATE TABLE IF NOT EXISTS bank_questions (
 );
 CREATE INDEX IF NOT EXISTS idx_bq_baza ON bank_questions(baza);
 
--- v19: Online dars materiallari (Attestatsiya, BMBA imtihoni, Milliy sertifikat). Bot o'zi ham yaratadi.
-CREATE TABLE IF NOT EXISTS lesson_materials (
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
-  bolim TEXT NOT NULL,
-  nom TEXT NOT NULL,
-  matn TEXT,
-  havola TEXT,
-  fayl TEXT,
-  fayl_turi TEXT,
-  created_at INTEGER
+-- v19: hamkor kanal va guruhlar (o'z kanal/guruhiga test tashlash, kunlik savol, guruh reytingi)
+CREATE TABLE IF NOT EXISTS partner_chats (
+    chat_id TEXT PRIMARY KEY,
+    kind TEXT NOT NULL,                 -- 'channel' | 'group'
+    title TEXT,
+    username TEXT,
+    owner_id INTEGER NOT NULL,
+    daily INTEGER DEFAULT 1,            -- kunlik savol yoqilganmi
+    active INTEGER DEFAULT 1,
+    last_daily TEXT DEFAULT '',
+    tests_day TEXT DEFAULT '',
+    tests_today INTEGER DEFAULT 0,
+    created_at INTEGER,
+    updated_at INTEGER
 );
-CREATE INDEX IF NOT EXISTS idx_lm_bolim ON lesson_materials(bolim);
+CREATE INDEX IF NOT EXISTS idx_pc_owner ON partner_chats(owner_id);
+CREATE TABLE IF NOT EXISTS partner_tests (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    chat_id TEXT NOT NULL,
+    owner_id INTEGER,
+    base TEXT,
+    title TEXT,
+    total INTEGER,
+    per_sec INTEGER,
+    status TEXT DEFAULT 'running',
+    created_at INTEGER
+);
+CREATE INDEX IF NOT EXISTS idx_pt_chat ON partner_tests(chat_id, id DESC);
+CREATE TABLE IF NOT EXISTS partner_polls (
+    poll_id TEXT PRIMARY KEY,
+    chat_id TEXT NOT NULL,
+    job_id INTEGER DEFAULT 0,           -- partner_tests.id (kunlik savol uchun 0)
+    correct INTEGER NOT NULL,
+    day TEXT,
+    sent_ms INTEGER
+);
+CREATE INDEX IF NOT EXISTS idx_pp_chat ON partner_polls(chat_id, day);
+CREATE INDEX IF NOT EXISTS idx_pp_job ON partner_polls(job_id);
+CREATE TABLE IF NOT EXISTS partner_answers (
+    poll_id TEXT NOT NULL,
+    user_id INTEGER NOT NULL,
+    name TEXT,
+    ok INTEGER DEFAULT 0,
+    ms INTEGER DEFAULT 0,
+    PRIMARY KEY (poll_id, user_id)
+);
