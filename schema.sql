@@ -283,3 +283,8 @@ CREATE TABLE IF NOT EXISTS partner_answers (
     ms INTEGER DEFAULT 0,
     PRIMARY KEY (poll_id, user_id)
 );
+
+-- v20: bot qo'shilgan kanal va guruhlar (bot o'zi ham yaratadi)
+CREATE TABLE IF NOT EXISTS bot_chats (
+  chat_id TEXT PRIMARY KEY, kind TEXT NOT NULL, title TEXT, username TEXT, active INTEGER DEFAULT 1, updated_at INTEGER
+);
