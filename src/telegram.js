@@ -1,3 +1,4 @@
+import { toNew, convertPayload } from "./alifbo.js";
 import { MAX_LEN, splitSource, mdToHtml, stripTags } from "./textfmt.js";
 
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
@@ -8,7 +9,11 @@ export class TelegramClient {
     this.base = `https://api.telegram.org/bot${token}`;
   }
 
+  /** true bo'lsa ko'rinadigan matnlar yangi alifboda yuboriladi (BotContext ulaydi). */
+  async newAlphabet() { return false; }
+
   async call(method, payload = {}, retries = 2) {
+    if (await this.newAlphabet()) payload = convertPayload(payload);
     for (let attempt = 0; attempt <= retries; attempt++) {
       const resp = await fetch(`${this.base}/${method}`, {
         method: "POST",
@@ -170,7 +175,7 @@ export class TelegramClient {
     const form = new FormData();
     form.append("chat_id", String(chatId));
     form.append("document", new Blob([bytes], { type: "text/csv;charset=utf-8" }), filename);
-    if (caption) form.append("caption", caption);
+    if (caption) form.append("caption", await this.newAlphabet() ? toNew(caption) : caption);
     const resp = await fetch(`${this.base}/sendDocument`, { method: "POST", body: form });
     return resp.json();
   }
@@ -178,8 +183,9 @@ export class TelegramClient {
   async sendPhotoSvgOrPng(chatId, svgText, filename, caption = "") {
     const form = new FormData();
     form.append("chat_id", String(chatId));
-    form.append("document", new Blob([svgText], { type: "image/svg+xml" }), filename);
-    if (caption) form.append("caption", caption);
+    const svg = await this.newAlphabet() ? toNew(svgText) : svgText;
+    form.append("document", new Blob([svg], { type: "image/svg+xml" }), filename);
+    if (caption) form.append("caption", await this.newAlphabet() ? toNew(caption) : caption);
     const resp = await fetch(`${this.base}/sendDocument`, { method: "POST", body: form });
     return resp.json();
   }

@@ -1,8 +1,8 @@
 // 🛠 Admin: Online dars materiallarini boshqarish — /material, /materiallar, /materialdel.
-import { esc } from "../textfmt.js";
+import { esc, card } from "../textfmt.js";
 import { btn } from "../keyboards.js";
 import {
-  MAT_SECTIONS, MAT_KEYS, MATERIAL_HELP, parseMaterial, addMaterial, listSubMaterials, deleteMaterial, getMaterial, materialCounts, matSection, MAT_SUBS, matSub, setMaterialSub, classifyMaterial,
+  MAT_SECTIONS, MAT_KEYS, MATERIAL_HELP, parseMaterial, addMaterial, listSubMaterials, deleteMaterial, getMaterial, materialCounts, matSection, MAT_SUBS, matSub, setMaterialSub, classifyMaterial, fileOf,
 } from "../materials.js";
 
 const KIND = { document: "fayl", photo: "rasm", video: "video", audio: "audio", voice: "ovozli xabar" };
@@ -72,4 +72,76 @@ export async function deleteMaterialCmd(ctx, chatId, text) {
   if (!m) return ctx.tg.sendHtml(chatId, `❌ #${id} raqamli material topilmadi.`);
   await deleteMaterial(ctx.db, id);
   await ctx.tg.sendHtml(chatId, `🗑 <b>${esc(m.nom)}</b> (#${id}) o'chirildi.`);
+}
+
+// ===== Tugmalar bilan qo'shish: bo'lim → ichki bo'lim → nom → matn / fayl / havola =====
+
+const cancelRow = [btn("❌ Bekor qilish", "ds:add:x")];
+
+/** ds:add[:bolim[:ichki]] tugmalari. */
+export async function addWizardCallback(ctx, cq, parts) {
+  const uid = cq.from.id;
+  if (!ctx.isAdmin(uid)) return;
+  const chatId = cq.message.chat.id;
+  const mid = cq.message.message_id;
+  const [, , a, b] = parts;
+  await ctx.db.clearState(uid);
+  if (a === "x") return ctx.tg.editHtml(chatId, mid, "❌ Material qo'shish yakunlandi.", { inline_keyboard: [[btn("📚 Online dars", "ds:menu")]] });
+  if (a === "help") return ctx.tg.sendHtml(chatId, MATERIAL_HELP);
+  const sec = MAT_SECTIONS[a];
+  if (!sec) {
+    const kb = MAT_KEYS.map(k => [btn(`${MAT_SECTIONS[k].emoji} ${MAT_SECTIONS[k].nom}`, `ds:add:${k}`)]);
+    kb.push([btn("📄 Buyruq bilan qo'shish", "ds:add:help")], cancelRow);
+    return ctx.tg.editHtml(chatId, mid, card("➕ Material qo'shish", "1-qadam", "Bo'limni tanlang:"), { inline_keyboard: kb });
+  }
+  const s = MAT_SUBS[a][b];
+  if (!s) {
+    const kb = Object.entries(MAT_SUBS[a]).map(([k, v]) => [btn(`${v.emoji} ${v.nom}`, `ds:add:${a}:${k}`)]);
+    kb.push([btn("🔙 Orqaga", "ds:add")], cancelRow);
+    return ctx.tg.editHtml(chatId, mid, card("➕ Material qo'shish", `2-qadam · ${sec.nom}`, "Yo'nalishni tanlang:"), { inline_keyboard: kb });
+  }
+  await ctx.db.setState(uid, "adm_mat_name", { bolim: a, ichki: b });
+  await ctx.tg.editHtml(chatId, mid, card("➕ Material qo'shish", `${sec.nom} → ${s.nom}`,
+    "<b>Mavzu nomini yozing.</b>\n\nYoki darrov faylni (PDF, rasm, video, audio) yuboring — nomi izohdan yoki fayl nomidan olinadi."),
+    { inline_keyboard: [cancelRow] });
+}
+
+/** adm_mat_name / adm_mat_content holatidagi admin xabari. */
+export async function handleAddWizard(ctx, chatId, uid, msg, st) {
+  const d = st.data;
+  const file = fileOf(msg);
+  const text = String(msg.text || msg.caption || "").trim();
+  if (st.action === "adm_mat_name") {
+    const fileName = (msg.document?.file_name || msg.audio?.file_name || msg.video?.file_name || "").replace(/\.[A-Za-z0-9]{1,5}$/, "").replace(/_+/g, " ").trim();
+    const nom = (file ? text.split(/\r?\n/)[0] || fileName : text.replace(/\s+/g, " ")).slice(0, 120);
+    if (file && nom) return saveWizard(ctx, chatId, uid, { ...d, nom, matn: "", havola: "", ...file });
+    if (!file && (!nom || text.length > 120)) {
+      return ctx.tg.sendHtml(chatId, "⚠️ Avval qisqa <b>mavzu nomini</b> yozing (120 belgigacha).", { inline_keyboard: [cancelRow] });
+    }
+    if (file) await ctx.db.setState(uid, "adm_mat_content", { ...d, ...file });
+    else await ctx.db.setState(uid, "adm_mat_content", { ...d, nom });
+    return ctx.tg.sendHtml(chatId, file ? "✍️ Bu fayl uchun mavzu nomini yozing."
+      : `📌 <b>${esc(nom)}</b>\nEndi <b>matn, fayl yoki havola</b> yuboring.`, { inline_keyboard: [cancelRow] });
+  }
+  // Nomsiz fayl yuborilgan edi: endi nomi keldi
+  if (!d.nom) {
+    if (!text || file) return ctx.tg.sendHtml(chatId, "✍️ Mavzu nomini matn qilib yozing.", { inline_keyboard: [cancelRow] });
+    return saveWizard(ctx, chatId, uid, { ...d, nom: text.replace(/\s+/g, " ").slice(0, 120), matn: "", havola: "" });
+  }
+  const isLink = !file && /^https?:\/\/\S+$/i.test(text);
+  if (!file && !text) return ctx.tg.sendHtml(chatId, "⚠️ Matn, fayl yoki havola yuboring.", { inline_keyboard: [cancelRow] });
+  return saveWizard(ctx, chatId, uid, { ...d, matn: isLink ? "" : text.slice(0, 20000), havola: isLink ? text : "", ...(file || {}) });
+}
+
+async function saveWizard(ctx, chatId, uid, m) {
+  await ctx.db.clearState(uid);
+  const id = await addMaterial(ctx.db, m);
+  await ctx.tg.sendHtml(
+    chatId,
+    `✅ <b>${esc(m.nom)}</b> qo'shildi (#${id}).\n${MAT_SECTIONS[m.bolim].nom} → ${MAT_SUBS[m.bolim][m.ichki].nom}`,
+    { inline_keyboard: [
+      [btn("➕ Yana shu yo'nalishga", `ds:add:${m.bolim}:${m.ichki}`)],
+      [btn("👁 Ko'rish", `ds:mi:${id}:0`), btn("📂 Boshqa bo'lim", "ds:add:menu")],
+    ] }
+  );
 }

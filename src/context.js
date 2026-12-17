@@ -1,4 +1,5 @@
 import { esc } from "./textfmt.js";
+import { newAlphabetOn } from "./alifbo.js";
 import { isHard, warningFor, BLOCKED_TEXT, SELFHARM_TEXT, STRIKE_LIMIT, STRIKE_WINDOW } from "./security.js";
 import { subscribeKb } from "./keyboards.js";
 
@@ -8,6 +9,7 @@ export class BotContext {
     this.cfg = cfg;
     this.db = db;
     this.tg = tg;
+    if (tg && "call" in tg) tg.newAlphabet = () => newAlphabetOn(db);
   }
 
   isAdmin(uid) {

@@ -7,6 +7,7 @@ import { startQuiz, handleCertCallback } from "./quiz.js";
 import { sendAttachment } from "./attach.js";
 import { MAT_SECTIONS, MAT_KEYS, MATERIAL_HELP, materialCounts, getMaterial,
   MAT_SUBS, subCounts, listSubMaterials, newestMaterials, setMaterialSub, deleteMaterial } from "../materials.js";
+import { addWizardCallback } from "./material_admin.js";
 
 const PAGE_LIMITS = [2800, 1800, 900, 400];
 const FIRST_VIEW_XP = 3;
@@ -37,7 +38,7 @@ export async function openLessonsMenu(ctx, chatId, uid, editMid = null) {
     const done = b.darslar.filter(d => seen.has(d.key)).length;
     kb.push([btn(`${b.emoji} ${b.nom} (${done}/${b.darslar.length})`, `ds:b:${bi}`)]);
   });
-  if (ctx.isAdmin(uid)) kb.push([btn("➕ Material qo'shish", "ds:mh")]);
+  if (ctx.isAdmin(uid)) kb.push([btn("➕ Material qo'shish", "ds:add")]);
   const matTotal = MAT_KEYS.reduce((n, k) => n + counts[k], 0);
   const lessonTotal = LESSONS.reduce((n, b) => n + b.darslar.length, 0);
   const done = LESSONS.reduce((n, b) => n + b.darslar.filter(d => seen.has(d.key)).length, 0);
@@ -180,6 +181,9 @@ export async function handleLessonCallback(ctx, cq, data) {
   const mid = cq.message.message_id;
   const p = data.split(":");
 
+  if (p[1] === "add") { await addWizardCallback(ctx, cq, p); return true; }
+  // Boshqa bo'limga o'tilsa, boshlangan qo'shish bekor bo'ladi
+  if (ctx.isAdmin(uid) && (await ctx.db.getState(uid, 1800))?.action?.startsWith("adm_mat_")) await ctx.db.clearState(uid);
   if (p[1] === "menu") { await openLessonsMenu(ctx, chatId, uid, mid); return true; }
   if (p[1] === "m") { await openMatSection(ctx, chatId, uid, p[2], mid); return true; }
   if (p[1] === "s") { await openMatSub(ctx, chatId, uid, p[2], p[3], Number(p[4] || 0), mid); return true; }

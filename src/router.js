@@ -16,7 +16,8 @@ import { CONTESTS } from "./contest.js";
 import { showRating, showProfile, handleProfileCallback, handleClassCallback, createClassTest } from "./handlers/social.js";
 import { openAdminMenu, handleAdminCallback, handleAdminState, showAdminUserCard } from "./handlers/admin.js";
 import { importBundled, importFromDocument, addTest, showBankStats, reloadBanks, ADDTEST_HELP } from "./handlers/bank_admin.js";
-import { addMaterialCmd, listMaterialsCmd, deleteMaterialCmd, moveMaterialCmd } from "./handlers/material_admin.js";
+import { addMaterialCmd, listMaterialsCmd, deleteMaterialCmd, moveMaterialCmd, handleAddWizard } from "./handlers/material_admin.js";
+import { normalizeUpdate } from "./alifbo.js";
 import { trackMembership, trackGroupMessage } from "./chats.js";
 import { handleChatsMessage, handleChatsState } from "./handlers/chat_admin.js";
 import { botOverview } from "./overview.js";
@@ -35,6 +36,7 @@ import { handleInlineQuery } from "./inline.js";
 const LETTER = ["A", "B", "C", "D"];
 
 export async function handleUpdate(ctx, update) {
+  normalizeUpdate(update, MENU_BUTTONS);
   if (update.my_chat_member) {
     await onMyChatMember(ctx, update.my_chat_member);
     return;
@@ -91,6 +93,12 @@ async function onPrivateMessage(ctx, msg) {
     const bs = await ctx.db.getState(uid, 1800);
     if (bs?.action === "adm_bc_msg") return handleChatsMessage(ctx, chatId, uid, msg, bs);
     if (bs?.action === "adm_bc_add") return handleChatsState(ctx, chatId, uid, bs, text, msg);
+    if (bs?.action?.startsWith("adm_mat_")) return handleAddWizard(ctx, chatId, uid, msg, bs);
+  }
+
+  // Buyruq yoki menyu tugmasi material qo'shishni bekor qiladi
+  if (ctx.isAdmin(uid) && (text.startsWith("/") || MENU_BUTTONS.has(text))) {
+    if ((await ctx.db.getState(uid, 1800))?.action?.startsWith("adm_mat_")) await ctx.db.clearState(uid);
   }
 
   // Maxfiylik va ma'lumotlarni boshqarish — kanalga a'zolikni talab qilmaydi

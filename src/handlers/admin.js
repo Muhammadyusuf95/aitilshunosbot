@@ -9,6 +9,7 @@ import {
   postMonthlyRanking, postDailyResults, channelGuideText, channelGuideKb, channelDescription,
   postDailyPoll, pollTick, postEveningProgram, postSlotAnnouncement, logErr,
 } from "../channel.js";
+import { newAlphabetOn, setNewAlphabet } from "../alifbo.js";
 import { handleChatsCallback } from "./chat_admin.js";
 import { buildDiagnostics, lastErrText } from "../diagnostics.js";
 
@@ -41,6 +42,17 @@ export async function handleAdminCallback(ctx, cq, data) {
   const parts = data.split(":");
   const sub = parts[1];
 
+  if (sub === "alifbo") {
+    let on = await newAlphabetOn(ctx.db);
+    if (parts[2]) { on = parts[2] === "new"; await setNewAlphabet(ctx.db, on); }
+    await ctx.tg.editHtml(cq.message.chat.id, cq.message.message_id,
+      `🔤 <b>Alifbo</b>\n\nHozir: <b>${on ? "yangi (Ö, Ğ, Ş, Ç)" : "eski"}</b>\nBazadagi matnlar o'zgarmaydi.`,
+      { inline_keyboard: [
+        [{ text: on ? "↩️ Eski alifboga qaytarish" : "✅ Yangi alifboni yoqish", callback_data: `adm:alifbo:${on ? "old" : "new"}` }],
+        [{ text: "🔙 Admin panel", callback_data: "adm:menu" }],
+      ] });
+    return true;
+  }
   if (sub === "bc") return handleChatsCallback(ctx, cq, parts);
   if (sub === "menu" || sub === "stats") {
     await openAdminMenu(ctx, chatId, mid);
