@@ -49,6 +49,8 @@ test("admin matn, fayl va reply orqali material qo'shadi; ular o'z bo'limida ko'
   assert.ok(!kbData(menu.markup).includes("ds:mh"), "oddiy foydalanuvchiga qo'shish tugmasi ko'rinmaydi");
 
   await handleUpdate(ctx, cb(55, "ds:m:bmba:0"));
+  assert.ok(kbData(sent.at(-1).markup).includes("ds:s:bmba:ona:0"));
+  await handleUpdate(ctx, cb(55, "ds:s:bmba:ona:0"));
   const list = sent.at(-1);
   assert.match(list.text, /BMBA imtihoni/);
   const open = kbData(list.markup).find(d => d.startsWith("ds:mi:"));
