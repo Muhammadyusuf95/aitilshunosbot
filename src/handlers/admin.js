@@ -9,6 +9,7 @@ import {
   postMonthlyRanking, postDailyResults, channelGuideText, channelGuideKb, channelDescription,
   postDailyPoll, pollTick, postEveningProgram, postSlotAnnouncement, logErr,
 } from "../channel.js";
+import { handleChatsCallback } from "./chat_admin.js";
 import { buildDiagnostics, lastErrText } from "../diagnostics.js";
 
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
@@ -40,6 +41,7 @@ export async function handleAdminCallback(ctx, cq, data) {
   const parts = data.split(":");
   const sub = parts[1];
 
+  if (sub === "bc") return handleChatsCallback(ctx, cq, parts);
   if (sub === "menu" || sub === "stats") {
     await openAdminMenu(ctx, chatId, mid);
     return true;

@@ -267,6 +267,7 @@ export function adminMenu() {
     inline_keyboard: [
       [btn("📊 Statistika", "adm:stats"), btn("👥 Foydalanuvchilar", "adm:users:0")],
       [btn("🔍 Foydalanuvchi qidirish", "adm:user_find"), btn("📥 CSV eksport", "adm:export")],
+      [btn("💬 Kanal va guruhlarga xabar", "adm:bc:p:0")],
       [btn("📢 Hammaga xabar", "adm:broadcast"), btn("📣 Kanalga post", "adm:ch_post")],
       [btn("📝 Kanalga test", "adm:ch_test"), btn("🗓 Kanalga oylik reyting", "adm:ch_board")],
       [btn("📌 Kanal qo'llanmasi (pin)", "adm:ch_guide"), btn("🏁 Bugungi natijalar", "adm:ch_day")],

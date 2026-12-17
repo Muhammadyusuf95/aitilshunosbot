@@ -2,7 +2,7 @@
 import { esc } from "../textfmt.js";
 import { btn } from "../keyboards.js";
 import {
-  MAT_SECTIONS, MAT_KEYS, MATERIAL_HELP, parseMaterial, addMaterial, listMaterials, deleteMaterial, getMaterial, materialCounts, matSection,
+  MAT_SECTIONS, MAT_KEYS, MATERIAL_HELP, parseMaterial, addMaterial, listSubMaterials, deleteMaterial, getMaterial, materialCounts, matSection, MAT_SUBS, matSub, setMaterialSub, classifyMaterial,
 } from "../materials.js";
 
 const KIND = { document: "fayl", photo: "rasm", video: "video", audio: "audio", voice: "ovozli xabar" };
@@ -21,7 +21,7 @@ export async function addMaterialCmd(ctx, chatId, msg) {
   if (m.havola) parts.push("havola");
   await ctx.tg.sendHtml(
     chatId,
-    `✅ <b>${esc(m.nom)}</b> — ${sec.emoji} ${sec.nom} bo'limiga qo'shildi (#${id}).\nTarkibi: ${parts.join(", ")}.\nO'chirish: <code>/materialdel ${id}</code>`,
+    `✅ <b>${esc(m.nom)}</b> — ${sec.emoji} ${sec.nom} bo'limiga qo'shildi (#${id}).\nYo'nalish: <b>${MAT_SUBS[m.bolim][m.ichki || classifyMaterial(m.bolim, m.nom)].nom}</b>.\nTarkibi: ${parts.join(", ")}.\nO'chirish: <code>/materialdel ${id}</code>`,
     { inline_keyboard: [[btn("👁 Ko'rish", `ds:mi:${id}:0`), btn("📚 Online dars", "ds:menu")]] }
   );
 }
@@ -35,12 +35,33 @@ export async function listMaterialsCmd(ctx, chatId, text) {
   for (const k of keys) {
     const sec = MAT_SECTIONS[k];
     out.push(`\n${sec.emoji} <b>${sec.nom}</b> — ${counts[k]} ta`);
-    const rows = await listMaterials(ctx.db, k, Math.max(0, counts[k] - 30), 30);
-    if (counts[k] > 30) out.push(`<i>… oxirgi 30 tasi</i>`);
-    for (const r of rows) out.push(`<code>${r.id}</code> · ${esc(r.nom)}`);
+    for (const [sk, sv] of Object.entries(MAT_SUBS[k])) {
+      const rows = await listSubMaterials(ctx.db, k, sk, 0, 500);
+      if (!rows.length) continue;
+      out.push(`<u>${sv.nom}</u> (${rows.length})`);
+      for (const r of rows) out.push(`<code>${r.id}</code> · ${esc(r.nom)}`);
+    }
   }
-  out.push("\nO'chirish: <code>/materialdel ID</code> · Qo'shish: <code>/material</code>");
-  await ctx.tg.sendHtml(chatId, out.join("\n").slice(0, 4000));
+  out.push("\nKo'chirish: <code>/materialkochir ID bo'lim</code> · O'chirish: <code>/materialdel ID</code> · Qo'shish: <code>/material</code>");
+  // Uzun ro'yxat bir nechta xabarga bo'linadi (hech narsa qirqilmaydi)
+  let part = "";
+  for (const line of out) {
+    if (part && part.length + line.length > 3800) { await ctx.tg.sendHtml(chatId, part); part = ""; }
+    part += (part ? "\n" : "") + line;
+  }
+  await ctx.tg.sendHtml(chatId, part);
+}
+
+/** /materialkochir <id> <ichki bo'lim> */
+export async function moveMaterialCmd(ctx, chatId, text) {
+  const [, idRaw, subRaw] = text.split(/\s+/);
+  const m = Number(idRaw) ? await getMaterial(ctx.db, Number(idRaw)) : null;
+  const sk = m && matSub(m.bolim, subRaw);
+  if (!sk) {
+    return ctx.tg.sendHtml(chatId, "Foydalanish: <code>/materialkochir 12 imlo</code>\nattest, bmba: ona, adabiyot\nmilliy: imlo, lugat, uslub, grammatika, punktuatsiya, adabiyot, esse");
+  }
+  await setMaterialSub(ctx.db, m.id, sk);
+  await ctx.tg.sendHtml(chatId, `✅ <b>${esc(m.nom)}</b> → ${MAT_SUBS[m.bolim][sk].nom}`);
 }
 
 /** /materialdel <id> */

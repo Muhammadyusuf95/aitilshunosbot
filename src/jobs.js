@@ -55,10 +55,42 @@ function messageFor(kind, payload, user) {
   return null;
 }
 
+const CHAT_BATCH = 15;
+
+/** Kanal/guruhlarga xabar: admin xabarining nusxasi (copyMessage). cursor — targets ichidagi o'rin. */
+export async function runChatsJob(ctx, job) {
+  let p = {};
+  try { p = JSON.parse(job.payload || "{}"); } catch {}
+  const targets = p.targets || [];
+  const from = Number(job.cursor) || 0;
+  const batch = targets.slice(from, from + CHAT_BATCH);
+  const to = from + batch.length;
+  if (batch.length && !await ctx.db.claimJobBatch(job.id, from, to)) return;
+  let sent = 0;
+  const errors = [];
+  for (const cid of batch) {
+    try {
+      await ctx.tg.call("copyMessage", { chat_id: cid, from_chat_id: p.from, message_id: p.mid });
+      sent++;
+    } catch (e) {
+      errors.push(`<code>${esc(cid)}</code>: ${esc(String(e?.message || e).slice(0, 100))}`);
+    }
+  }
+  const done = to >= targets.length;
+  const total = Number(job.sent) + sent;
+  const failed = Number(job.failed) + errors.length;
+  await ctx.db.updateJob(job.id, to, total, failed, done ? "done" : "pending");
+  if (!job.notify_chat) return;
+  const report = (done ? `✅ Kanal/guruhlarga yuborish yakunlandi.\nYetkazildi: <b>${total}</b> · Xato: <b>${failed}</b>` : "") +
+    (errors.length ? `\n\n<b>Yuborilmadi:</b>\n${errors.join("\n")}` : "");
+  if (report) await ctx.tg.sendHtml(job.notify_chat, report.trim()).catch(() => {});
+}
+
 /** Har daqiqada chaqiriladi: navbatdagi ishning keyingi bo'lagini yuboradi. */
 export async function processJobs(ctx) {
   const job = await ctx.db.nextJob();
   if (!job) return;
+  if (job.kind === "chats") return runChatsJob(ctx, job);
   let payload = {};
   try { payload = JSON.parse(job.payload || "{}"); } catch {}
 

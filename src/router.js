@@ -16,7 +16,9 @@ import { CONTESTS } from "./contest.js";
 import { showRating, showProfile, handleProfileCallback, handleClassCallback, createClassTest } from "./handlers/social.js";
 import { openAdminMenu, handleAdminCallback, handleAdminState, showAdminUserCard } from "./handlers/admin.js";
 import { importBundled, importFromDocument, addTest, showBankStats, reloadBanks, ADDTEST_HELP } from "./handlers/bank_admin.js";
-import { addMaterialCmd, listMaterialsCmd, deleteMaterialCmd } from "./handlers/material_admin.js";
+import { addMaterialCmd, listMaterialsCmd, deleteMaterialCmd, moveMaterialCmd } from "./handlers/material_admin.js";
+import { trackMembership, trackGroupMessage } from "./chats.js";
+import { handleChatsMessage, handleChatsState } from "./handlers/chat_admin.js";
 import { botOverview } from "./overview.js";
 import { handleGroupQuizCmd, handleGroupCallback, handlePollAnswer } from "./handlers/group.js";
 import {
@@ -56,6 +58,7 @@ export async function handleUpdate(ctx, update) {
   const chatType = msg.chat?.type;
   if (chatType === "group" || chatType === "supergroup") {
     const txt = msg.text || "";
+    await trackGroupMessage(ctx.db, msg).catch(e => console.error("trackGroup:", e.message));
     if (/^\/quiz(?:@|\s|$)/i.test(txt)) {
       await handleGroupQuizCmd(ctx, msg);
       return;
@@ -82,6 +85,13 @@ async function onPrivateMessage(ctx, msg) {
   }
 
   await ctx.touchAndNotify(user, chatId);
+
+  // Kanal/guruhlarga yuboriladigan xabar: fayl va rasm ham shu yerda ushlanadi (buyruq va menyu tugmalari bundan mustasno)
+  if (ctx.isAdmin(uid) && !text.startsWith("/") && !MENU_BUTTONS.has(text)) {
+    const bs = await ctx.db.getState(uid, 1800);
+    if (bs?.action === "adm_bc_msg") return handleChatsMessage(ctx, chatId, uid, msg, bs);
+    if (bs?.action === "adm_bc_add") return handleChatsState(ctx, chatId, uid, bs, text, msg);
+  }
 
   // Maxfiylik va ma'lumotlarni boshqarish — kanalga a'zolikni talab qilmaydi
   if (/^\/(maxfiylik|privacy)(@\w+)?$/i.test(text)) {
@@ -167,6 +177,7 @@ async function onPrivateMessage(ctx, msg) {
   if (ctx.isAdmin(uid)) {
     if (/^\/material(@\w+)?(\s|$)/i.test(text)) return addMaterialCmd(ctx, chatId, msg);
     if (/^\/materiallar(@\w+)?(\s|$)/i.test(text)) return listMaterialsCmd(ctx, chatId, text);
+    if (/^\/materialkochir(@\w+)?(\s|$)/i.test(text)) return moveMaterialCmd(ctx, chatId, text);
     if (/^\/materialdel(@\w+)?(\s|$)/i.test(text)) return deleteMaterialCmd(ctx, chatId, text);
   }
 
@@ -573,6 +584,7 @@ async function sendInvite(ctx, chatId, uid) {
  */
 async function onMyChatMember(ctx, ev) {
   if (["channel", "group", "supergroup"].includes(ev.chat?.type)) {
+    await trackMembership(ctx.db, ev).catch(e => console.error("trackMembership:", e.message));
     await onPartnerMemberUpdate(ctx, ev); // bot kanal/guruhga qo'shildi yoki chiqarildi
     return;
   }

@@ -5,7 +5,8 @@ import { btn } from "../keyboards.js";
 import { searchTopicQuestions } from "../bank.js";
 import { startQuiz, handleCertCallback } from "./quiz.js";
 import { sendAttachment } from "./attach.js";
-import { MAT_SECTIONS, MAT_KEYS, MATERIAL_HELP, materialCounts, listMaterials, getMaterial } from "../materials.js";
+import { MAT_SECTIONS, MAT_KEYS, MATERIAL_HELP, materialCounts, getMaterial,
+  MAT_SUBS, subCounts, listSubMaterials, newestMaterials, setMaterialSub, deleteMaterial } from "../materials.js";
 
 const PAGE_LIMITS = [2800, 1800, 900, 400];
 const FIRST_VIEW_XP = 3;
@@ -54,29 +55,50 @@ export async function openLessonsMenu(ctx, chatId, uid, editMid = null) {
 const MAT_PAGE = 10;
 const TYPE_ICON = { document: "📄", photo: "🖼", video: "🎬", audio: "🎧", voice: "🎙" };
 
-async function openMatSection(ctx, chatId, uid, key, page, mid) {
+const matButtons = (rows, seen) => rows.map(r => {
+  const icon = r.fayl_turi ? TYPE_ICON[r.fayl_turi] || "📎" : r.havola ? "🔗" : seen.has(`mat/${r.id}`) ? "✅" : "▫️";
+  return [btn(`${icon} ${r.nom}`.slice(0, 60), `ds:mi:${r.id}:0`)];
+});
+
+/** Bo'lim: ichki bo'limlar ro'yxati. */
+async function openMatSection(ctx, chatId, uid, key, mid) {
   const sec = MAT_SECTIONS[key];
   if (!sec) return openLessonsMenu(ctx, chatId, uid, mid);
-  const counts = await materialCounts(ctx.db);
-  const total = counts[key];
-  const pages = Math.max(1, Math.ceil(total / MAT_PAGE));
-  const pg = Math.max(0, Math.min(pages - 1, page));
-  const rows = await listMaterials(ctx.db, key, pg * MAT_PAGE, MAT_PAGE);
-  const seen = await ctx.db.lessonsViewed(uid);
-  const kb = rows.map(r => {
-    const icon = r.fayl_turi ? TYPE_ICON[r.fayl_turi] || "📎" : r.havola ? "🔗" : seen.has(`mat/${r.id}`) ? "✅" : "▫️";
-    return [btn(`${icon} ${r.nom}`.slice(0, 60), `ds:mi:${r.id}:0`)];
-  });
-  const nav = [];
-  if (pg > 0) nav.push(btn("⬅️", `ds:m:${key}:${pg - 1}`));
-  if (pg + 1 < pages) nav.push(btn("➡️", `ds:m:${key}:${pg + 1}`));
-  if (nav.length) kb.push(nav);
+  const counts = await subCounts(ctx.db, key);
+  const total = Object.values(counts).reduce((a, b) => a + b, 0);
+  const kb = Object.entries(MAT_SUBS[key]).map(([k, s]) => [btn(`${s.emoji} ${s.nom} (${counts[k]})`, `ds:s:${key}:${k}:0`)]);
+  if (total) kb.push([btn("🆕 Yangi qo'shilganlar", `ds:n:${key}`)]);
   kb.push([btn(`🎯 ${sec.nom} testi`, `ds:mt:${key}`)]);
   kb.push([btn("🔙 Bo'limlar", "ds:menu")]);
+  await ctx.tg.editHtml(chatId, mid, card(`${sec.emoji} ${sec.nom}`, `${total} ta material`, "Yo'nalishni tanlang:"), { inline_keyboard: kb });
+}
+
+async function openMatSub(ctx, chatId, uid, key, sub, page, mid) {
+  const sec = MAT_SECTIONS[key];
+  const s = sec && MAT_SUBS[key][sub];
+  if (!s) return openLessonsMenu(ctx, chatId, uid, mid);
+  const total = (await subCounts(ctx.db, key))[sub];
+  const pages = Math.max(1, Math.ceil(total / MAT_PAGE));
+  const pg = Math.max(0, Math.min(pages - 1, page));
+  const kb = matButtons(await listSubMaterials(ctx.db, key, sub, pg * MAT_PAGE, MAT_PAGE), await ctx.db.lessonsViewed(uid));
+  const nav = [];
+  if (pg > 0) nav.push(btn("⬅️", `ds:s:${key}:${sub}:${pg - 1}`));
+  if (pg + 1 < pages) nav.push(btn("➡️", `ds:s:${key}:${sub}:${pg + 1}`));
+  if (nav.length) kb.push(nav);
+  kb.push([btn(`🎯 ${sec.nom} testi`, `ds:mt:${key}`)]);
+  kb.push([btn("🔙 Orqaga", `ds:m:${key}:0`), btn("📚 Bo'limlar", "ds:menu")]);
   const body = total
     ? `Mavzuni tanlang:${pages > 1 ? ` <i>(sahifa ${pg + 1}/${pages})</i>` : ""}`
-    : "Bu bo'limga materiallar tez orada joylanadi. Hozircha shu bo'lim testini ishlab ko'ring.";
-  await ctx.tg.editHtml(chatId, mid, card(`${sec.emoji} ${sec.nom}`, `${total} ta material`, body), { inline_keyboard: kb });
+    : "Bu yo'nalishga materiallar tez orada joylanadi.";
+  await ctx.tg.editHtml(chatId, mid, card(`${s.emoji} ${s.nom}`, `${sec.nom} · ${total} ta material`, body), { inline_keyboard: kb });
+}
+
+async function openNewest(ctx, chatId, uid, key, mid) {
+  const sec = MAT_SECTIONS[key];
+  if (!sec) return openLessonsMenu(ctx, chatId, uid, mid);
+  const kb = matButtons(await newestMaterials(ctx.db, key, MAT_PAGE), await ctx.db.lessonsViewed(uid));
+  kb.push([btn("🔙 Orqaga", `ds:m:${key}:0`)]);
+  await ctx.tg.editHtml(chatId, mid, card("🆕 Yangi qo'shilganlar", sec.nom, "Eng so'nggi materiallar:"), { inline_keyboard: kb });
 }
 
 async function openMaterial(ctx, chatId, uid, id, page, mid) {
@@ -101,7 +123,9 @@ async function openMaterial(ctx, chatId, uid, id, page, mid) {
   if (m.fayl) kb.push([btn(`${TYPE_ICON[m.fayl_turi] || "📎"} Faylni olish`, `ds:mf:${m.id}`)]);
   if (m.havola) kb.push([{ text: "🔗 Havolani ochish", url: m.havola }]);
   kb.push([btn(`🎯 ${sec.nom} testi`, `ds:mt:${m.bolim}`)]);
-  kb.push([btn("📂 Mavzular", `ds:m:${m.bolim}:0`), btn("🔙 Bo'limlar", "ds:menu")]);
+  if (ctx.isAdmin(uid)) kb.push([btn("↔️ Bo'limini o'zgartirish", `ds:mv:${m.id}`), btn("🗑 O'chirish", `ds:md:${m.id}`)]);
+  const sub = MAT_SUBS[m.bolim][m.ichki] ? `ds:s:${m.bolim}:${m.ichki}:0` : `ds:m:${m.bolim}:0`;
+  kb.push([btn("📂 Mavzular", sub), btn("🔙 Bo'limlar", "ds:menu")]);
   await ctx.tg.editHtml(chatId, mid, txt, { inline_keyboard: kb });
 }
 
@@ -157,7 +181,29 @@ export async function handleLessonCallback(ctx, cq, data) {
   const p = data.split(":");
 
   if (p[1] === "menu") { await openLessonsMenu(ctx, chatId, uid, mid); return true; }
-  if (p[1] === "m") { await openMatSection(ctx, chatId, uid, p[2], Number(p[3] || 0), mid); return true; }
+  if (p[1] === "m") { await openMatSection(ctx, chatId, uid, p[2], mid); return true; }
+  if (p[1] === "s") { await openMatSub(ctx, chatId, uid, p[2], p[3], Number(p[4] || 0), mid); return true; }
+  if (p[1] === "n") { await openNewest(ctx, chatId, uid, p[2], mid); return true; }
+  if (["mv", "ms", "md", "mdy"].includes(p[1])) {
+    if (!ctx.isAdmin(uid)) return true;
+    const m = await getMaterial(ctx.db, Number(p[2]));
+    if (!m || !MAT_SECTIONS[m.bolim]) { await openLessonsMenu(ctx, chatId, uid, mid); return true; }
+    if (p[1] === "ms" && MAT_SUBS[m.bolim][p[3]]) {
+      await setMaterialSub(ctx.db, m.id, p[3]);
+      await openMaterial(ctx, chatId, uid, m.id, 0, mid);
+    } else if (p[1] === "mv") {
+      const kb = Object.entries(MAT_SUBS[m.bolim]).map(([k, s]) => [btn(`${k === m.ichki ? "✅ " : ""}${s.nom}`, `ds:ms:${m.id}:${k}`)]);
+      kb.push([btn("🔙 Orqaga", `ds:mi:${m.id}:0`)]);
+      await ctx.tg.editHtml(chatId, mid, card("↔️ Bo'limini tanlang", esc(m.nom), "Material qaysi yo'nalishga tegishli?"), { inline_keyboard: kb });
+    } else if (p[1] === "md") {
+      await ctx.tg.editHtml(chatId, mid, card("🗑 O'chirilsinmi?", esc(m.nom), "Bu amalni qaytarib bo'lmaydi."),
+        { inline_keyboard: [[btn("🗑 Ha, o'chirish", `ds:mdy:${m.id}`), btn("↩️ Yo'q", `ds:mi:${m.id}:0`)]] });
+    } else if (p[1] === "mdy") {
+      await deleteMaterial(ctx.db, m.id);
+      await openMatSection(ctx, chatId, uid, m.bolim, mid);
+    }
+    return true;
+  }
   if (p[1] === "mi") { await openMaterial(ctx, chatId, uid, Number(p[2]), Number(p[3] || 0), mid); return true; }
   if (p[1] === "mf") {
     const m = await getMaterial(ctx.db, Number(p[2]));
