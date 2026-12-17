@@ -44,3 +44,26 @@ test("kanal va guruhlarga tanlab xabar yuborish", async () => {
   await handleUpdate(ctx, cb(55, "adm:bc:every"));
   assert.equal(calls.filter(([m]) => m === "copyMessage").length, 0);
 });
+
+test("tugmalar bilan material qo'shish: matn va PDF", async () => {
+  _resetMaterials();
+  const { ctx, sent } = makeCtx();
+  await handleUpdate(ctx, cb(ADMIN, "ds:add"));
+  assert.ok(kbData(sent.at(-1).markup).includes("ds:add:milliy"));
+  await handleUpdate(ctx, cb(ADMIN, "ds:add:milliy:imlo"));
+  await handleUpdate(ctx, priv(ADMIN, "X va H imlosi"));
+  await handleUpdate(ctx, priv(ADMIN, "Dars matni"));
+  await handleUpdate(ctx, cb(ADMIN, "ds:add:attest:ona"));
+  await handleUpdate(ctx, priv(ADMIN, "", { document: { file_id: "PDF1", file_name: "Fel_takrorlash.pdf" } }));
+  const rows = await ctx.db.all("SELECT bolim, ichki, nom, matn, fayl FROM lesson_materials ORDER BY id");
+  assert.deepEqual(rows.map(r => [r.bolim, r.ichki, r.nom, r.matn, r.fayl]), [
+    ["milliy", "imlo", "X va H imlosi", "Dars matni", ""],
+    ["attest", "ona", "Fel takrorlash", "", "PDF1"],
+  ]);
+  await handleUpdate(ctx, cb(ADMIN, "ds:add:attest:ona"));
+  await handleUpdate(ctx, cb(ADMIN, "ds:menu"));
+  await handleUpdate(ctx, priv(ADMIN, "tasodifiy xabar"));
+  await handleUpdate(ctx, cb(55, "ds:add:attest:ona"));
+  await handleUpdate(ctx, priv(55, "begona"));
+  assert.equal((await ctx.db.all("SELECT id FROM lesson_materials")).length, 2);
+});
