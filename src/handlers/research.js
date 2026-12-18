@@ -1,6 +1,7 @@
 // 📚 Ilmiy tadqiqot yordamchisi (OAK / GOST): tayyor akademik andozalar — avvalgi funksiya o'zgarishsiz saqlandi.
 import { esc, card } from "../textfmt.js";
 import { researchMenu } from "../keyboards.js";
+import { startUdk } from "./udk.js";
 
 export async function openResearchMenu(ctx, chatId, editMid = null) {
   const txt = card(
@@ -16,6 +17,12 @@ export async function handleResearchCallback(ctx, cq, data) {
   const uid = cq.from.id;
   const chatId = cq.message.chat.id;
   const kind = data.split(":")[1];
+
+  // UO'K (UDK) aniqlash: qo'llanma jadvallari asosida, qadamma-qadam (eski "res:keywords" tugmasi ham shu yerga keladi)
+  if (kind === "udk" || kind === "keywords") {
+    await startUdk(ctx, chatId, uid, cq.message.message_id);
+    return true;
+  }
 
   if (kind === "refs") {
     const body =
@@ -65,11 +72,7 @@ export async function runResearch(ctx, chatId, uid, kind, text) {
   } else if (kind === "keywords") {
     body =
       `<b>Mavzu:</b> «${topic}»\n\n` +
-      `• <b>Tavsiya etiladigan UDK indekslari:</b>\n` +
-      `  – <code>811.512.133</code> — O'zbek tili (umumiy tilshunoslik)\n` +
-      `  – <code>81'37</code> — Semantika va ma'no tahlili\n` +
-      `  – <code>81'42</code> — Matn lingvistikasi va diskurs\n` +
-      `  – <code>821.512.133.09</code> — O'zbek adabiyotshunosligi`;
+      `UO'K indeksi endi qo'llanma jadvallari asosida, qadamma-qadam aniqlanadi: «📚 Ilmiy tadqiqot» → «🔢 UO'K (UDK) aniqlash».`;
   } else {
     body =
       `<b>Mavzu:</b> «${topic}»\n\n` +

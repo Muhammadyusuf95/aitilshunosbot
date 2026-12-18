@@ -8,6 +8,7 @@ import {
 } from "./keyboards.js";
 import { openQuizMenu, handleQuizCallback, openCertMenu, handleCertCallback, startQuiz, handleTextAnswer } from "./handlers/quiz.js";
 import { openResearchMenu, handleResearchCallback, runResearch } from "./handlers/research.js";
+import { handleUdkCallback, handleUdkText } from "./handlers/udk.js";
 import { handleEssayCallback, runEssayReview, handleMaterialCallback } from "./handlers/cert.js";
 import { openTranslitMenu, handleTranslitCallback, runTranslit, openToolsMenu, handleToolCallback, runTool } from "./handlers/tools.js";
 import { openLessonsMenu, handleLessonCallback } from "./handlers/lessons.js";
@@ -344,6 +345,10 @@ async function onPrivateMessage(ctx, msg) {
       await runEssayReview(ctx, chatId, uid, text, photo);
       return;
     }
+    if (st.action === "udk" && text) {
+      await handleUdkText(ctx, chatId, uid, st, text);
+      return;
+    }
     if (st.action === "await_research" && text) {
       await ctx.db.clearState(uid);
       await runResearch(ctx, chatId, uid, st.data.kind, text);
@@ -490,6 +495,10 @@ async function onCallback(ctx, cq) {
   }
   if (data.startsWith("res:")) {
     await handleResearchCallback(ctx, cq, data);
+    return;
+  }
+  if (data.startsWith("uk:")) {
+    await handleUdkCallback(ctx, cq, data);
     return;
   }
   if (data.startsWith("pr:")) {

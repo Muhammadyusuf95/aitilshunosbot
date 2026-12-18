@@ -185,7 +185,7 @@ export function researchMenu() {
     inline_keyboard: [
       [btn("🔬 Tadqiqot metodlari", "res:analyze"), btn("📝 Annotatsiya (UZ/RU/EN)", "res:abstract")],
       [btn("📖 OAK / GOST namunalari", "res:refs"), btn("🗂 Dissertatsiya rejasi", "res:outline")],
-      [btn("🔑 UDK va kalit so'zlar", "res:keywords")],
+      [btn("🔢 UO'K (UDK) aniqlash", "res:udk")],
     ],
   };
 }
