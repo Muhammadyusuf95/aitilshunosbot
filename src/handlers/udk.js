@@ -162,8 +162,46 @@ export function searchRows(tbl, query, { limit = 8, allow = null } = {}) {
   return { rows: partialRows.slice(0, limit).map((x) => x[3]), partial: true };
 }
 
+// ---------- qo'llanmada alohida yozuvi yo'q atamalar ----------
+// Qisqartirilgan nashrda bunday atamalar uchun alohida indeks yo'q. Bot indeks "o'ylab topmaydi": faqat qo'llanma qoidasi
+// (":" — oddiy nisbat belgisi, Ib jadvali, 9-bet) bo'yicha ikki mavjud sinfni bog'lashni taklif qiladi va buni aniq belgilaydi.
+const HINTS = [
+  { key: "etno", re: /e(n)?tn?o\s?ling/, nom: "Etnolingvistika", base: "81", rels: ["39"], near: [] },
+  { key: "kult", re: /lingvo\s?(kultur|madaniy)|lingv\w*\s?kulturolog/, nom: "Lingvokulturologiya", base: "81", rels: ["008", "130.2", "39"], near: [] },
+  { key: "neyro", re: /n(e(y|i)|ev)ro\s?ling/, nom: "Neyrolingvistika", base: "81", rels: ["612.8", "616.8"], near: ["81’23"] },
+  { key: "sud", re: /sud\s?(ling|tilshun)|forens\w*\s?ling|(yuridik|huquqiy)\s?(ling|tilshun)|lingvoeksp|lingvistik\s?eksp/, nom: "Sud lingvistikasi", base: "81", rels: ["34", "343.9", "340.6"], near: [] },
+  { key: "media", re: /media\s?(ling|tilshun)|mediatil|ommaviy\s?axborot\s?ling|jurnalistik\s?ling/, nom: "Medialingvistika", base: "81", rels: ["070", "659.3"], near: ["81’42"] },
+];
+function hintFor(query) {
+  const q = prepQuery(query);
+  return HINTS.find((h) => h.re.test(q)) || null;
+}
+const rowByCode = (code) => row("m", idx("m").byCode.get(code));
+function hintView(S, h) {
+  const b = rowByCode(h.base);
+  const rs = h.rels.map(rowByCode);
+  const r0 = rs[0];
+  let text =
+    `🔎 «${esc(h.nom)}» qo'llanmada <b>alohida indeks sifatida yo'q</b> (qisqartirilgan nashr).\n\n` +
+    `Qo'llanma qoidasi bo'yicha uni ikki mavjud sinfning nisbati sifatida ifodalash mumkin (<code>:</code> — oddiy nisbat belgisi, Ib jadvali, 9-bet):\n` +
+    `• <code>${esc(b.code)}</code> — ${esc(short(b.text, 60))} (${b.page}-bet)\n` +
+    `• <code>${esc(r0.code)}</code> — ${esc(short(r0.text, 60))} (${r0.page}-bet)\n` +
+    `Natija: <code>${esc(b.code)}:${esc(r0.code)}</code>`;
+  if (rs.length > 1) text += `\n\nMuqobil (ikkinchi sinf sifatida):\n` + rs.slice(1).map((r) => `• <code>${esc(r.code)}</code> — ${esc(short(r.text, 60))}`).join("\n");
+  if (h.near.length) text += `\n\nYaqin mavjud bo'limlar (boshqa yo'nalish, aynan shu emas):\n` + h.near.map(rowByCode).map((r) => `• <code>${esc(r.code)}</code> — ${esc(short(r.text, 60))}`).join("\n");
+  text +=
+    `\n\n⚠️ Bu aniq «${esc(h.nom)}» indeksi emas, qo'llanma qoidasi bo'yicha tuzilgan birikma; qaysi sinf mavzuingizga mos ekanini o'zingiz hal qilasiz. ` +
+    `Til tanlangan bo'lsa (masalan, O'zbek tili), asosiy indeks o'sha til bo'ladi. Rasmiy indeks kerak bo'lsa, to'liq UO'K jadvali yoki kutubxonachi bilan tekshiring.`;
+  const kb = [[btn(`✅ ${b.code}:${r0.code} ni tuzish`, `uk:hint:${h.key}:0`)]];
+  rs.slice(1).forEach((r, i) => kb.push([btn(`🔁 ${b.code}:${r.code} · ${short(r.text, 30)}`, `uk:hint:${h.key}:${i + 1}`)]));
+  h.near.forEach((c) => { const r = rowByCode(c); kb.push([btn(`📘 ${r.code} · ${short(r.text, 34)}`, `uk:ok:m:${r.i}`)]); });
+  kb.push([btn("🌳 Daraxt bo'yicha", "uk:b:m:r:0"), btn("🔎 Boshqa so'z", "uk:q:m")]);
+  kb.push([btn("🏠 Qadamga qaytish", `uk:${ORDER.includes(S.step) ? "s:" + S.step : "x"}`)]);
+  return { text, kb };
+}
+
 // ---------- seans ----------
-const fresh = () => ({ m: -1, r: -1, a: -1, l: -1, s: -1, f: -1, e: -1, p: -1, t: "", tc: null, k: -1, step: "m", slot: "m", mode: "" });
+const fresh = () => ({ h: "", m: -1, r: -1, a: -1, l: -1, s: -1, f: -1, e: -1, p: -1, t: "", tc: null, k: -1, step: "m", slot: "m", mode: "" });
 async function save(ctx, uid, S) { await ctx.db.setState(uid, "udk", S); }
 const stepSlot = (step) => (step === "x" ? "m" : step);
 
@@ -429,7 +467,10 @@ function resultView(S) {
   if (!res) return stepView({ ...S, step: "m" });
   const foot =
     `ℹ️ Indeks faqat qo'llanma jadvallaridagi yozuvlardan tuzildi (qisqartirilgan nashr); har bir qism yonida qo'llanma beti ko'rsatilgan — chop etilgan kitobda tekshirib olishingiz mumkin. Qo'llanma tartibni qat'iy belgilamaydi: qismlar mustaqil ma'noga ega, ko'rsatilgan tartib an'anaviy.`;
-  const mkBody = (withPath) => `<b>UO'K indeksi:</b>\n<code>${esc(res.index)}</code>\n\n<b>Qismlar izohi:</b>\n\n${explain(res, withPath)}\n\n${foot}`;
+  const warn = S.h && S.r >= 0
+    ? `⚠️ «${esc(S.h)}» qo'llanmada alohida indeks sifatida yo'q; bu indeks tilshunoslik (til) va «${esc(short(row("m", S.r).text, 50))}» nisbati sifatida qo'llanma qoidasi (":" belgisi, 9-bet) bo'yicha tuzildi.\n\n`
+    : "";
+  const mkBody = (withPath) => warn + `<b>UO'K indeksi:</b>\n<code>${esc(res.index)}</code>\n\n<b>Qismlar izohi:</b>\n\n${explain(res, withPath)}\n\n${foot}`;
   let body = mkBody(true);
   if (body.length > 3500) body = mkBody(false);
   const kb = [
@@ -556,6 +597,7 @@ export async function startUdk(ctx, chatId, uid, mid = null) {
 }
 
 function select(S, slot, i) {
+  if (slot === "r" || slot === "m") S.h = "";
   if (slot === "t") {
     S.t = T.t[i][0];
     S.tc = null;
@@ -598,6 +640,7 @@ export async function handleUdkCallback(ctx, cq, data) {
     const slot = a1;
     if (slot === "t") { S.t = ""; S.tc = null; } else if (slot in S) S[slot] = -1;
     if (slot === "l") S.s = -1;
+    if (slot === "r") S.h = "";
     if (slot === "m") { S.a = -1; }
     view = ORDER.includes(S.step) ? stepView(S) : resultView(S);
   } else if (op === "b") {
@@ -613,6 +656,18 @@ export async function handleUdkCallback(ctx, cq, data) {
       select(S, slot, i);
       view = S.step === "x" ? resultView(S) : stepView(S);
     }
+  } else if (op === "hint") {
+    const h = HINTS.find((x) => x.key === a1);
+    const code = h && h.rels[Number(a2) || 0];
+    if (h && code) {
+      const I = idx("m");
+      if (!(S.m >= 0)) S.m = I.byCode.get(h.base);
+      S.r = I.byCode.get(code);
+      S.h = h.nom;
+      if (S.a >= 0 && !aspectSet(S.m).has(S.a)) S.a = -1;
+      S.step = "x";
+    }
+    view = resultView(S);
   } else if (op === "q") {
     S.slot = a1 in SLOT_TBL ? a1 : "m";
     await save(ctx, uid, S);
@@ -672,6 +727,7 @@ export async function handleUdkText(ctx, chatId, uid, st, text) {
     return;
   }
   const found = searchRows(tbl, raw, { limit: 8, allow });
+  const hint = slot === "m" && (!found.rows.length || found.partial) ? hintFor(raw) : null;
   await save(ctx, uid, S);
-  await show(ctx, chatId, null, searchView(S, slot, raw, found));
+  await show(ctx, chatId, null, hint ? hintView(S, hint) : searchView(S, slot, raw, found));
 }

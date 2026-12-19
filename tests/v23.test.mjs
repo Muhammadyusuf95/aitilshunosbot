@@ -162,3 +162,88 @@ test("Ilmiy tadqiqot menyusida yangi tugma bor, eski funksiyalar saqlangan", asy
   await handleUpdate(ctx, cb(U, "res:refs"));
   assert.match(sent.at(-1).text, /GOST 7\.1/);
 });
+
+test("qo'llanmada yo'q atama (etnolingvistika): maslahat, to'g'ri birikma va ogohlantirish", async () => {
+  assert.equal(searchRows("m", "etnolingvistika").rows.length, 0); // alohida yozuv yo'q
+  let k = 0;
+  for (const q of ["etnolingvistika", "Entnolingistika", "etno lingvistika", "Этнолингвистика"]) {
+    const V = 500 + k++; // har safar yangi foydalanuvchi (router tezlik cheklovi testlar orasida umumiy)
+    const { ctx, sent } = makeCtx();
+    await handleUpdate(ctx, cb(V, "res:udk"));
+    await handleUpdate(ctx, priv(V, q));
+    const m = sent.at(-1);
+    assert.match(m.text, /alohida indeks sifatida yo'q/, q);
+    assert.match(m.text, /81:39/, q);
+    assert.ok(cbs(m.markup).includes("uk:hint:etno:0"), q);
+  }
+  const { ctx, sent } = makeCtx();
+  await handleUpdate(ctx, cb(600, "res:udk"));
+  await handleUpdate(ctx, priv(600, "etnolingvistika"));
+  await handleUpdate(ctx, cb(600, "uk:hint:etno:0"));
+  let m = sent.at(-1);
+  assert.ok(m.text.includes("81:39"));
+  assert.match(m.text, /alohida indeks sifatida yo'q/); // natijada ogohlantirish
+  assert.match(m.text, /Etnografiya/);
+  // til tanlangan bo'lsa — asosiy indeks o'sha til
+  const c2 = makeCtx();
+  await handleUpdate(c2.ctx, cb(601, "res:udk"));
+  await handleUpdate(c2.ctx, cb(601, `uk:ok:m:${find("m", "811.512.133")}`));
+  await handleUpdate(c2.ctx, priv(601, "etnolingvistika"));
+  assert.equal(c2.sent.at(-1).text.includes("alohida indeks sifatida yo'q"), false); // aspekt qadamida qidiruv boshqa jadval
+  await handleUpdate(c2.ctx, cb(601, "uk:s:m"));
+  await handleUpdate(c2.ctx, priv(601, "etnolingvistika"));
+  await handleUpdate(c2.ctx, cb(601, "uk:hint:etno:0"));
+  assert.ok(c2.sent.at(-1).text.includes("811.512.133:39"));
+  assert.deepEqual(composeUdk({ m: find("m", "81"), a: -1, r: find("m", "39"), e: -1, p: -1, t: "", l: -1, s: -1, f: -1, k: -1 }).index, "81:39");
+});
+
+test("zamonaviy yo'nalishlar: bor bo'lganlari to'g'ridan-to'g'ri, yo'qlari uchun halol birikma", async () => {
+  // qo'llanmada alohida yozuvi bor
+  const top = (q) => searchRows("m", q).rows.map((i) => UDK.m[i][0]);
+  assert.equal(top("psixolingvistika")[0], "81’23");
+  assert.equal(top("sotsiolingvistika")[0], "81’27");
+  assert.equal(top("Психолингвистика")[0], "81’23");
+  // yo'qlari: kalit, so'rov variantlari, birinchi va muqobil birikmalar
+  const cases = [
+    ["kult", ["Lingvokulturologiya", "lingvokulturologiya", "Lingvomadaniyatshunoslik", "Лингвокультурология"], ["81:008", "81:130.2", "81:39"]],
+    ["neyro", ["Neyrolingvistika", "neyro lingvistika", "Нейролингвистика"], ["81:612.8", "81:616.8"]],
+    ["sud", ["Sud lingvistikasi", "forensik lingvistika", "yuridik lingvistika", "Lingvoekspertiza"], ["81:34", "81:343.9", "81:340.6"]],
+    ["media", ["Medialingvistika", "media lingvistika", "Медиалингвистика"], ["81:070", "81:659.3"]],
+  ];
+  let uid = 700;
+  for (const [key, qs, combos] of cases) {
+    for (const q of qs) {
+      const { ctx, sent } = makeCtx();
+      const V = uid++;
+      await handleUpdate(ctx, cb(V, "res:udk"));
+      await handleUpdate(ctx, priv(V, q));
+      const m = sent.at(-1);
+      assert.match(m.text, /alohida indeks sifatida yo'q/, q);
+      assert.ok(m.text.includes(combos[0]), `${q}: ${combos[0]}`);
+      assert.ok(cbs(m.markup).includes(`uk:hint:${key}:0`), q);
+    }
+    for (let n = 0; n < combos.length; n++) {
+      const { ctx, sent } = makeCtx();
+      const V = uid++;
+      await handleUpdate(ctx, cb(V, "res:udk"));
+      await handleUpdate(ctx, priv(V, qs[0]));
+      await handleUpdate(ctx, cb(V, `uk:hint:${key}:${n}`));
+      const r = sent.at(-1);
+      assert.ok(r.text.includes(`<code>${combos[n]}</code>`), combos[n]);
+      assert.match(r.text, /alohida indeks sifatida yo'q/);
+    }
+  }
+  // neyrolingvistika: yaqin mavjud bo'lim (psixolingvistika) tugmasi ham bor
+  const { ctx, sent } = makeCtx();
+  await handleUpdate(ctx, cb(790, "res:udk"));
+  await handleUpdate(ctx, priv(790, "neyrolingvistika"));
+  assert.ok(cbs(sent.at(-1).markup).includes(`uk:ok:m:${find("m", "81’23")}`));
+  // til tanlangan bo'lsa birikma shu til bilan
+  const c2 = makeCtx();
+  await handleUpdate(c2.ctx, cb(791, "res:udk"));
+  await handleUpdate(c2.ctx, cb(791, `uk:ok:m:${find("m", "811.512.133")}`));
+  await handleUpdate(c2.ctx, cb(791, "uk:s:m"));
+  await handleUpdate(c2.ctx, priv(791, "medialingvistika"));
+  await handleUpdate(c2.ctx, cb(791, "uk:hint:media:0"));
+  assert.ok(c2.sent.at(-1).text.includes("811.512.133:070"));
+});
